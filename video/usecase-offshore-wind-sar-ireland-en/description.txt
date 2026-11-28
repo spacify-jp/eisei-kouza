@@ -1,0 +1,46 @@
+SAR satellites map offshore wind resource around Ireland (free data)
+
+What this video covers
+How a university study mapped the offshore wind resource around Ireland from free SAR satellite data, checked against buoys. Where it fits in site selection, what it decides, how accurate it is, and its limits as of 2026. About 6 minutes.
+
+▶ For an RFP and competitive quotes, contact us from the form
+https://ssskobj-dev.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-offshore-wind-sar-ireland-en
+
+🎓 Earn two certifications: Satellite Data Analysis Engineer and Satellite Data Marketer
+https://ssskobj-dev.github.io/eisei-kouza/en/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-offshore-wind-sar-ireland-en&utm_content=cert
+
+About Satellite to Decision
+Satellite to Decision organises what you need to know to use satellite data in business decisions, from the buyer's side. Independent of any satellite operator or analytics company.
+What we offer:
+- Satellite data market reports (market size, players, overseas cases, barriers by sector)
+- Satellite data use cases (where it fits in the workflow, what decision it supports, cost estimates)
+- Training in satellite data analysis and use (courses, analysis curriculum, case questions)
+- Certifications: Satellite Data Marketer / Satellite Data Analysis Engineer
+- For organisations: help writing RFPs and gathering competitive quotes, training
+Website: https://ssskobj-dev.github.io/eisei-kouza/en/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-offshore-wind-sar-ireland-en&utm_content=about
+Certifications: https://ssskobj-dev.github.io/eisei-kouza/en/cert.html
+
+Chapters
+0:00 Mapping offshore wind resource with SAR satellites
+0:25 About Satellite to Decision
+0:39 Where, who, and why
+1:12 Where it fits in the workflow
+1:51 How the satellite reads the wind
+2:23 The validation around Ireland
+3:02 Why it still works for wind resource
+3:47 Satellite data market reports
+3:57 What decisions it supports
+4:33 Limits as of 2026
+5:18 How far does free data go?
+6:01 When it fits, and when it does not
+6:53 Considering it for your region?
+7:07 Two certifications you can earn
+
+Sources and credits
+Source: de Montera et al., Wind Energy Science 5, 1023, 2020. https://wes.copernicus.org/articles/5/1023/2020/
+Data licence: Copernicus Sentinel data licence. https://ads.atmosphere.copernicus.eu/licences/ec-sentinel
+Satellite: ESA Copernicus, Sentinel-1 mission
+Voice: Piper TTS (en_US-ryan, MIT) · Host: Ryan
+
+Satellite to Decision | From Earth observation data to business decisions.
+Made independently of any satellite operator or analytics company.
