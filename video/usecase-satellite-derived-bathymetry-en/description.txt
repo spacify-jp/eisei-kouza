@@ -1,0 +1,47 @@
+Satellite data for shallow-sea depth: about 2 m error to 10 m, not chart-grade
+
+What this video covers
+Can you map the depth of shallow seas from a satellite image? Yes, roughly. Japan's hydrographic bodies tested it and got about 2 m error down to around 10 m, which is useful for planning surveys but below the chart standard. Where it fits, what you can decide, and its limits as of 2026. About 6 minutes.
+
+▶ For an RFP and competitive quotes, contact us from the form
+https://ssskobj-dev.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-satellite-derived-bathymetry-en
+
+🎓 Earn two certifications: Satellite Data Analysis Engineer and Satellite Data Marketer
+https://ssskobj-dev.github.io/eisei-kouza/en/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-satellite-derived-bathymetry-en&utm_content=cert
+
+About Satellite to Decision
+Satellite to Decision organises what you need to know to use satellite data in business decisions, from the buyer's side. Independent of any satellite operator or analytics company.
+What we offer:
+- Satellite data market reports (market size, players, overseas cases, barriers by sector)
+- Satellite data use cases (where it fits in the workflow, what decision it supports, cost estimates)
+- Training in satellite data analysis and use (courses, analysis curriculum, case questions)
+- Certifications: Satellite Data Marketer / Satellite Data Analysis Engineer
+- For organisations: help writing RFPs and gathering competitive quotes, training
+Website: https://ssskobj-dev.github.io/eisei-kouza/en/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-satellite-derived-bathymetry-en&utm_content=about
+Certifications: https://ssskobj-dev.github.io/eisei-kouza/en/cert.html
+
+Chapters
+0:00 Satellite-derived bathymetry for shallow seas
+0:30 About Satellite to Decision
+0:44 Where, who, and why
+1:17 Where it fits in the workflow
+2:01 What the satellite tested on
+2:44 Satellite versus people
+3:14 What decisions it supports
+3:48 Satellite data market reports
+3:58 Limits as of 2026
+4:42 How far do free satellites go?
+5:16 Where the cost falls
+5:57 When it fits, and when it does not
+6:38 Considering it for your waters?
+6:53 Two certifications you can earn
+
+Sources and credits
+Source: Japan Coast Guard, Hydrographic and Oceanographic Dept, research presentation (8 Mar 2017) https://www1.kaiho.mlit.go.jp/kenkyu/happyo/2016/O-5_Matsumoto_H290308.pdf
+Source: Matsumoto et al., 'Outlook for ocean information work using satellite-derived bathymetry', Report of Hydrographic and Oceanographic Researches No.54 (27 Mar 2017) https://www1.kaiho.mlit.go.jp/kenkyu/report/rhr54/rhr54-TR01.pdf
+Satellite specs: WorldView-2, 8 bands, 1.84 m, as cited in the report above
+Note: the free-data (Sentinel-2) idea is our own assumption, not from the source study
+Voice: Piper TTS (en_US-ryan, MIT) · Host: Ryan
+
+Satellite to Decision | From Earth observation data to business decisions.
+Made independently of any satellite operator or analytics company.
