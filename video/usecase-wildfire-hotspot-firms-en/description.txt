@@ -1,0 +1,45 @@
+Tracking wildfire spread with free NASA satellite data
+
+What this video covers
+How free NASA satellite fire detections (FIRMS) were used to follow a wildfire you cannot enter. A 3,370-hectare forest fire in Japan, what the data lets you decide in the first days, how far the free data goes, and its limits as of 2026. About 6 minutes.
+
+▶ For an RFP and competitive quotes, contact us from the form
+https://ssskobj-dev.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-wildfire-hotspot-firms-en
+
+🎓 Earn two certifications: Satellite Data Analysis Engineer and Satellite Data Marketer
+https://ssskobj-dev.github.io/eisei-kouza/en/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-wildfire-hotspot-firms-en&utm_content=cert
+
+About Satellite to Decision
+Satellite to Decision organises what you need to know to use satellite data in business decisions, from the buyer's side. Independent of any satellite operator or analytics company.
+What we offer:
+- Satellite data market reports (market size, players, overseas cases, barriers by sector)
+- Satellite data use cases (where it fits in the workflow, what decision it supports, cost estimates)
+- Training in satellite data analysis and use (courses, analysis curriculum, case questions)
+- Certifications: Satellite Data Marketer / Satellite Data Analysis Engineer
+- For organisations: help writing RFPs and gathering competitive quotes, training
+Website: https://ssskobj-dev.github.io/eisei-kouza/en/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-wildfire-hotspot-firms-en&utm_content=about
+Certifications: https://ssskobj-dev.github.io/eisei-kouza/en/cert.html
+
+Chapters
+0:00 Tracking wildfire spread with free NASA satellite data
+0:29 About Satellite to Decision
+0:44 Where, who, and why
+1:13 How FIRMS works
+1:44 The 2025 Ofunato forest fire
+2:35 What decisions it supports
+3:12 Satellite data certifications
+3:25 Limits as of 2026
+4:20 What it costs
+5:08 When it fits, and when it does not
+5:45 Considering it for your region?
+5:59 Two certifications you can earn
+
+Sources and credits
+Case: Tokio Marine dR, column on the Ofunato forest fire (6 Mar 2025) https://www.tokio-dr.jp/publication/column/182.html
+Damage figures: Cabinet Office, White Paper on Disaster Management 2025 https://www.bousai.go.jp/kaigirep/hakusho/r07/honbun/1b_3s_03_01.html
+FIRMS & specs: NASA Earthdata, Active Fire Data Attributes https://www.earthdata.nasa.gov/data/tools/firms/active-fire-data-attributes-modis-viirs
+Data policy: NASA Earthdata, Data Use Policy https://www.earthdata.nasa.gov/earth-observation-data/data-use-policy
+Voice: Piper TTS (en_US-ryan, MIT) · Host: Ryan
+
+Satellite to Decision | From Earth observation data to business decisions.
+Made independently of any satellite operator or analytics company.
