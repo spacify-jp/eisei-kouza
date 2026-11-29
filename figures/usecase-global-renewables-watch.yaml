@@ -1,0 +1,90 @@
+# ユースケースの記事「世界の太陽光発電所8.6万件と風車37.5万基を衛星データで四半期ごとに台帳にする」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 世界の太陽光発電所と陸上風車を約4.7mの画像で四半期ごとに検出
+        - 初めて現れた四半期を建設の時期とする
+        - 2018年の土地被覆図と重ねて元の土地を推定
+    right:
+      title: 人が行う
+      items:
+        - 屋根置きと洋上風力は別の統計で補う
+        - 容量は公式の統計と照らす
+        - 土地との競合の判断と計画
+    note: 衛星は大規模な設備の「分布と増え方」を出す。容量と稼働は統計と現地で
+
+  - id: bar
+    type: bar
+    alt: 国ごとの容量の統計（IRENA 2023年）との一致：太陽光と陸上風力
+    unit: 決定係数を%で表示（100に近いほど国ごとの容量の統計と合う）
+    source: Robinson et al., arXiv:2503.14860（2025年）表2
+    items:
+      - label: GRW 太陽光
+        value: 96.0
+      - label: GRW 陸上風力
+        value: 93.2
+      - label: OpenStreetMap 陸上風力
+        value: 89.8
+      - label: OpenStreetMap 太陽光
+        value: 47.8
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 太陽光は1万m²超だけ
+        text: 屋根置きは対象外
+        role: none
+      - title: 風車は陸上だけ
+        text: 洋上風力と小さな風車は対象外
+        role: none
+      - title: 設備ごとの見逃し
+        text: 検証用データで再現率19.6%
+        role: none
+      - title: 容量は粗い換算
+        text: 面積と1基3MW。世界の太陽光は574.5GW少ない
+        role: none
+      - title: 元の土地は2018年の地図
+        text: 300mの土地被覆図との重ね合わせ
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 公開データを、導入の実態の把握に入れる手順
+    steps:
+      - title: 切り出す
+        text: 対象の国や地域
+        who: satellite
+      - title: 増え方を見る
+        text: 四半期ごとの件数と面積
+        who: satellite
+      - title: 競合の場所を出す
+        text: 農地や自然地に建った設備
+        who: satellite
+      - title: 統計と照らす
+        text: 差の大きい地域を確かめる
+        who: human
+      - title: 補って報告
+        text: 屋根置きと洋上は別の統計
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 広域の増え方
+        text: 国や地域で大規模な設備を追う
+      - title: 土地との競合
+        text: 農地や自然地の設備を抽出
+      - title: 導入量の全体
+        text: 屋根置きと洋上は写らない
+      - title: 個々の設備
+        text: 容量と稼働の確認

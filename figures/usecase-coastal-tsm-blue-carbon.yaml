@@ -1,0 +1,75 @@
+# ユースケースの記事「沿岸のブルーカーボン調査の地点を、海洋の衛星データで絞る」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 沿岸の懸濁物質（TSM）を250mの升目で広域に推定
+        - 河口や藻場との位置関係を統計で示す
+        - 年平均の分布図を公開データで作る
+    right:
+      title: 人が行う
+      items:
+        - 採水と堆積物の調査の地点を決める
+        - 有機物の濃度と組成を現地で測る
+        - 炭素量の算定と申請は現地の値で
+    note: 衛星は「どこを測るか」を決める道具。炭素量は現地で測る
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 無機物も含む
+        text: TSMは炭素量ではない。濁り＝炭素とは言えない
+        role: none
+      - title: 別の理由でも上がる
+        text: 植物プランクトン、海底の巻き上げ
+        role: none
+      - title: 現地との照合はまだ
+        text: 有機物の濃度との直接の検証はこれから
+        role: none
+      - title: 年平均、岸から1,500m
+        text: 季節の変化と湾の沖側は対象外
+        role: none
+      - title: 250mの升目
+        text: 小さな藻場は1升に収まり、位置は分からない
+        role: none
+
+  - id: flow
+    type: flow
+    alt: TSMの分布を、沿岸の炭素調査の計画に入れる手順
+    steps:
+      - title: 既存の情報を集める
+        text: 藻場の記録と河川の位置、調査年
+        who: human
+      - title: TSMの分布図を作る
+        text: 年平均、250mの升目
+        who: satellite
+      - title: 重ねて候補を出す
+        text: 河口の影響と藻場の周りを分ける
+        who: satellite
+      - title: 地点を決める
+        text: 高い場所と低い場所を対照に
+        who: human
+      - title: 現地で測って照合
+        text: 有機物の濃度と組成
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 調査の計画段階
+        text: 湾の全体で地点を選ぶ
+      - title: 藻場の記録がある沿岸
+        text: 候補の海域の絞り込み
+      - title: 河口の直近
+        text: 陸の土砂と有機物の切り分け
+      - title: 炭素量の算定
+        text: 1つの藻場の値を出す

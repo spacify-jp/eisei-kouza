@@ -1,0 +1,90 @@
+# ユースケースの記事「全国の太陽光パネル571km²を無償の衛星データで地図にする」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 全国のパネルの範囲を10〜20mの画素で一度に抽出
+        - 土地利用図と重ねて転用の内訳を出す
+        - 同じ方法で毎年更新できる
+    right:
+      title: 人が行う
+      items:
+        - 50kW未満と屋根の設備は台帳と現地で補う
+        - 伐採や転用の可否を判断する
+        - 規制と促進の区域を決める
+    note: 衛星は中〜大規模の設備の「分布」を出す。個々の扱いは台帳と現地で
+
+  - id: bar
+    type: bar
+    alt: 太陽光パネルの面積：この研究と、既存の地図の比較
+    unit: km²（日本全国のパネルの合計面積）
+    source: Shimada & Takeuchi, Scientific Reports 15, 26671（2025年）
+    items:
+      - label: この研究（Sentinel-2、2022年）
+        value: 571
+      - label: JAXAの土地被覆図から抽出（2022年）
+        value: 646
+      - label: 手作業の地図（2020年）
+        value: 352
+      - label: 世界規模の機械学習の地図（2018年）
+        value: 215
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 50kW未満は拾えない
+        text: 約600m²は10mの画素で数画素。検出の限界
+        role: none
+      - title: 薄膜型と広い間隔
+        text: 反射の特徴が違う設備は見逃す
+        role: none
+      - title: 2022年秋の1時点
+        text: 建設の年は分からない
+        role: none
+      - title: 基準は2009年の土地利用
+        text: 100mの地図との比較。途中の変化は不明
+        role: none
+      - title: 容量は面積からの換算
+        text: 1haあたり0.86MWの仮定
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 全国のパネルの地図を、自治体の区域の検討に入れる手順
+    steps:
+      - title: 地図を切り出す
+        text: 公開データから自分の区域
+        who: satellite
+      - title: 転用の量を出す
+        text: 土地利用図と重ねる
+        who: satellite
+      - title: 重点の場所を絞る
+        text: 保護区域と災害リスク
+        who: human
+      - title: 台帳と現地で補う
+        text: 50kW未満と屋根の設備
+        who: human
+      - title: 区域の案を作る
+        text: 分布図と内訳で説明
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 広域の分布と転用
+        text: 都道府県でメガワット級を把握
+      - title: 集中する場所の抽出
+        text: 市町村の区域で絞り込む
+      - title: 小規模の件数
+        text: 50kW未満は拾えない
+      - title: 個々の設備の確認
+        text: 認定や許可は台帳と現地
