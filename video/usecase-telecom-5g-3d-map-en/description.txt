@@ -1,0 +1,46 @@
+Satellite data for 5G network planning: buying a 3D city map
+
+What this video covers
+How telecom carriers buy a 3D map of buildings and trees, built from satellite data, to plan where 5G base stations go. Where it fits in the design workflow, what it lets you decide, published price examples, and its limits as of 2026. About 6 minutes.
+
+▶ For an RFP and competitive quotes, contact us from the form
+https://ssskobj-dev.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-telecom-5g-3d-map-en
+
+🎓 Earn two certifications: Satellite Data Analysis Engineer and Satellite Data Marketer
+https://ssskobj-dev.github.io/eisei-kouza/en/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-telecom-5g-3d-map-en&utm_content=cert
+
+About Satellite to Decision
+Satellite to Decision organises what you need to know to use satellite data in business decisions, from the buyer's side. Independent of any satellite operator or analytics company.
+What we offer:
+- Satellite data market reports (market size, players, overseas cases, barriers by sector)
+- Satellite data use cases (where it fits in the workflow, what decision it supports, cost estimates)
+- Training in satellite data analysis and use (courses, analysis curriculum, case questions)
+- Certifications: Satellite Data Marketer / Satellite Data Analysis Engineer
+- For organisations: help writing RFPs and gathering competitive quotes, training
+Website: https://ssskobj-dev.github.io/eisei-kouza/en/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-telecom-5g-3d-map-en&utm_content=about
+Certifications: https://ssskobj-dev.github.io/eisei-kouza/en/cert.html
+
+Chapters
+0:00 Satellite data for 5G network planning: buying a 3D city map
+0:25 About Satellite to Decision
+0:39 Where, who, and why
+1:11 Where it fits in the workflow
+1:56 What the satellite does, and what people do
+2:33 What decisions it supports
+3:10 Limits as of 2026
+4:15 Plans and training for organisations
+4:26 How far do free satellites go?
+4:57 What it costs (published examples)
+5:48 When it fits, and when it does not
+6:36 Considering it for your network?
+6:50 Two certifications you can earn
+
+Sources and credits
+Case & product: NTT DATA, 'AW3D Telecom for 5G' launch (21 Feb 2019) https://www.nttdata.com/jp/ja/news/release/2019/022101/
+Specs (2 m / 1-2 m / 25 sq km min): NTT DATA, English press release (21 Feb 2019) https://www.nttdata.com/global/en/news/press-release/2019/february/ntt-data-launches-advanced-3d-digital-map-package-for-5g-network-planning
+Prices: AW3D domestic telecom material (2021) https://www.aw3d.jp/wp/wp-content/uploads/2021/12/Library_telecom.pdf
+Price example in USD assumes 150 yen/USD (conversion by us)
+Voice: Piper TTS (en_US-ryan, MIT) · Host: Ryan
+
+Satellite to Decision | From Earth observation data to business decisions.
+Made independently of any satellite operator or analytics company.
