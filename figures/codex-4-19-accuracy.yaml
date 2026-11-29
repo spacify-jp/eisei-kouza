@@ -1,0 +1,53 @@
+# 「精度の測り方：当たり、見逃し、誤検出」の章の図。型は patterns/figures.md を参照。
+# scripts/figures.py が、ここから figures/codex-4-19-accuracy/<id>.svg を作る。
+# 分母の定義の出典：scikit-learn「Metrics and scoring」、FAO「Map Accuracy Assessment and Area Estimation」（2016年）。
+# imbalance の数字は、本文と同じ「例として置いた値」で、出典はない。
+
+figures:
+  - id: denominators
+    type: split
+    alt: 見逃しの少なさと誤検出の少なさは分母が違う
+    link: vs
+    left:
+      title: 見逃しの少なさ
+      role: satellite
+      items:
+        - 再現率、生産者精度とも呼ぶ
+        - 分母は本当に対象のもの
+        - 当たり÷（当たり＋見逃し）
+        - 見るべき区画の取りこぼし
+    right:
+      title: 誤検出の少なさ
+      role: human
+      items:
+        - 適合率、利用者精度とも呼ぶ
+        - 分母は対象と判定したもの
+        - 当たり÷（当たり＋誤検出）
+        - 候補の一覧の空振り
+    note: 出典：scikit-learn「Metrics and scoring」、FAO（2016年）
+
+  - id: imbalance
+    type: cards
+    alt: 全体の精度が高くても、少ない種類は見逃している
+    columns: 2
+    items:
+      - title: 当たり 40筆
+        text: 対象と判定し、本当に対象だった
+        role: satellite
+      - title: 見逃し 60筆
+        text: 本当は対象なのに、対象でないと判定
+        role: none
+      - title: 誤検出 20筆
+        text: 対象でないのに、対象と判定
+        role: none
+      - title: 正しく外した 1,880筆
+        text: 対象でないと判定し、本当に対象でなかった
+        role: satellite
+      - title: 全体の精度 96.0%
+        text: 全部を「耕作中」にしても95.0%。1ポイントしか違わない
+        role: none
+        mark: "!"
+      - title: 見逃しの少なさ 40%
+        text: 40÷100。誤検出の少なさは40÷60で66.7%
+        role: human
+        mark: "!"

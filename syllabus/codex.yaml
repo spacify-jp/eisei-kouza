@@ -220,7 +220,7 @@ parts:
       - 当たり、見逃し、誤検出の表と種類ごとの割合を出し、正しい分母で精度を読める
     must_include: [見逃しと誤検出を分ける, 対象が少ない種類の分母, 「精度90%」の落とし穴, どの種類同士を取り違えるか]
     material: ""
-    status: todo
+    status: done
 
   # ---------- 第5部 水と大気（1級 B） ----------
   - id: codex-5-20-water-quality
@@ -230,7 +230,7 @@ parts:
       - 湖の範囲で植物プランクトンの量の目安を計算し、水面だけの取り出しと大気の影響の除去を確かめられる
     must_include: [水面だけを取り出す, 岸の画素を除く, 大気の影響を除いたデータ, 計算式の出どころ, 岸に沿った高い帯]
     material: ""
-    status: todo
+    status: done
 
   - id: codex-5-21-atmospheric-gas
     title: 大気のガスを見る：月平均の地図を作る

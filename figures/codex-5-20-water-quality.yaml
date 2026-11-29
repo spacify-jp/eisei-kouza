@@ -1,0 +1,74 @@
+# 「水の色から水質を見る：植物プランクトンの目安」の章の図。型は patterns/figures.md を参照。
+# scripts/figures.py が、ここから figures/codex-5-20-water-quality/<id>.svg を作る。
+# 3つの光の出典：ESA「Sentinel-2 Level-2A ATBD」V2.10.0 の4.5節（隣接効果）。
+
+figures:
+  - id: mechanism
+    type: scene
+    alt: 水面の画素の値は、3つの光の足し算でできている。大気で散らばって届く光、水面から跳ね返った光、岸の森で跳ね返って大気で散らばり視線に入る光（隣接効果）。知りたいのは水面からの光だけで、水面は暗いので、ほかの2つの割合が大きい
+    height: 200
+    between: "+"
+    panels:
+      - title: 大気で散らばる光
+        role: none
+        sky: day
+        ground: water
+        draw:
+          - {icon: sun, x: 0.86, y: 0.16, size: 40}
+          - {icon: satellite, x: 0.28, y: 0.2, size: 62}
+          - {icon: cloud, x: 0.60, y: 0.46, size: 70, color: "#c9d3dd"}
+          - {beam: [0.78, 0.24, 0.62, 0.42], style: solid, color: warm, head: false}
+          - {beam: [0.58, 0.44, 0.34, 0.34], style: dashed, color: warm, width: 2.5}
+          - {label: 水面に届かずに戻る, x: 0.78, y: 0.60, size: 11.5, units: 8, weight: normal}
+        items:
+          - 水面の情報を含まない
+      - title: 水面から跳ね返る光
+        role: satellite
+        sky: day
+        ground: water
+        draw:
+          - {icon: sun, x: 0.86, y: 0.16, size: 40}
+          - {icon: satellite, x: 0.28, y: 0.2, size: 62}
+          - {icon: water, x: 0.50, y: 0.86, size: 130, calm: true}
+          - {beam: [0.80, 0.26, 0.52, 0.74], style: solid, color: warm, head: false}
+          - {beam: [0.52, 0.74, 0.34, 0.36], style: solid, color: warm, width: 2.5}
+          - {label: 知りたい光, x: 0.52, y: 0.62, size: 12, units: 6, weight: normal, mark: check}
+        items:
+          - 水面は暗く、この光は小さい
+      - title: 岸から回り込む光
+        role: none
+        sky: day
+        ground: water
+        draw:
+          - {icon: sun, x: 0.86, y: 0.16, size: 40}
+          - {icon: satellite, x: 0.28, y: 0.2, size: 62}
+          - {icon: tree, x: 0.84, y: 0.62, size: 60}
+          - {icon: water, x: 0.42, y: 0.88, size: 110, calm: true}
+          - {beam: [0.80, 0.26, 0.80, 0.52], style: solid, color: warm, head: false}
+          - {beam: [0.78, 0.54, 0.56, 0.44], style: dashed, color: warm, width: 2.5, head: false}
+          - {beam: [0.56, 0.44, 0.34, 0.36], style: dashed, color: warm, width: 2.5}
+          - {label: 岸に近いほど増える, x: 0.20, y: 0.62, size: 11.5, units: 8, weight: normal, mark: warning}
+        items:
+          - 隣接効果。岸の森の明るさが混ざる
+    note: 出典：ESA「Sentinel-2 Level-2A ATBD」V2.10.0 4.5節
+
+  - id: artifacts
+    type: split
+    alt: 岸に沿った高い帯と、湖の中の本当の増え方の見分け方
+    link: vs
+    left:
+      title: 岸に沿った高い帯
+      role: none
+      items:
+        - 岸から離れるほど値が下がる
+        - 混ざった画素、隣接効果、湖底
+        - 内側に縮めて帯ごとの中央値を見る
+        - 縮める前後の画素数を記録
+    right:
+      title: 湖の中の本当の増え方
+      role: satellite
+      items:
+        - 入り江や風下に固まる
+        - 岸からの距離と関係がない
+        - 日を追って広がる
+        - 現地の値と同じ向きに動く
