@@ -1710,3 +1710,47 @@
   publisher: 森林総合研究所
   url: https://www.ffpri.affrc.go.jp/pubs/chukiseika/documents/5th-chuukiseika31-3.pdf
   tags: [森林, ナラ枯れ, 林業, 研究, Sentinel, 無償データ, NDVI]
+
+# ---- 資格の教材（解析教材 1級）：精度の測り方、水の色から水質（2026-11-30 追記） ----
+
+- id: sklearn-model-evaluation
+  title: 3.4. Metrics and scoring：quantifying the quality of predictions（scikit-learn 1.9.1の公式文書。accuracy_scoreは正しい予測の割合。precision＝tp÷(tp＋fp)、recall＝tp÷(tp＋fn)。confusion_matrixの要素(i, j)は本当はiでjと予測した件数（行が本当、列が予測）。balanced_accuracy_scoreは種類ごとの再現率の平均で、種類の数に偏りがあるデータで水増しされた精度を避ける。macroは種類を同じ重みで平均、weightedは本当の件数で重み付け。classification_reportは種類ごとの適合率、再現率、F値、件数を出す）
+  publisher: scikit-learn
+  url: https://scikit-learn.org/stable/modules/model_evaluation.html
+  tags: [精度, 機械学習, 解析教材]
+
+- id: fao-map-accuracy-2016
+  title: Map Accuracy Assessment and Area Estimation：A Practical Guide（National forest monitoring assessment working paper No.46/E、2016年。誤差行列（混同行列）は通常は行が地図の種類、列が参照の種類。対角線が正しく分類された件数、対角線の外が誤検出（commission）と見逃し（omission）。全体精度、利用者精度（地図でその種類とされた範囲のうち参照でもその種類の割合）、生産者精度（参照でその種類の範囲のうち地図でもその種類の割合）。信頼区間は分散の平方根×1.96。κ係数は勧めない。全体精度が高くても個々の種類の精度が高いとは限らない。森林の変化は全体の1%未満が多く、全体精度99%の地図2枚では変化が誤りで説明できる。確率に基づく抽出（層化無作為など）を使う）
+  publisher: 国連食糧農業機関（FAO）
+  url: https://www.fao.org/3/i5601e/i5601e.pdf
+  tags: [精度, 土地被覆, 変化検出, 解析教材]
+
+- id: nagano-fixed-asset-ai-2025
+  title: 内閣府モデル実証事業「AIを活用した衛星データによる固定資産異動判読調査業務の効率化」（2025年6月4日更新。AIの判断の正確さと見逃しの少なさを総合的に評価すると、建物異動判読の検出精度は88.3%（人による修正は前提）。撮影角度による家形の誤認識が課題）
+  publisher: 長野市
+  url: https://www.city.nagano.nagano.jp/n140600/contents/p006170.html
+  tags: [固定資産, 建物検出, 自治体, 精度, 解析教材]
+
+- id: soomets-2020-baltic-lakes
+  title: Validation and Comparison of Water Quality Products in Baltic Lakes Using Sentinel-2 MSI and Sentinel-3 OLCI Data（Soomets, T. ほか。Sensors 20(3) 742、2020年、DOI 10.3390/s20030742。ラトビアとエストニアの4つの湖の49地点で2018年に現地と衛星を比較。クロロフィルaは植物プランクトンの主な色素で量の目安。湖は光学的に複雑で、1つの方法を全部に当てる方法はうまくいかず、水の種類ごとに式を分ける。Sentinel-2は20mにそろえ、clear inland waterの画素だけを使い、検証は3×3画素の平均。最もよく合った式はどれも705nm（OLCIは709nm）を含む帯の比で、決定係数はSentinel-2で0.84、RMSEは10.5mg/m³。低い濃度は難しい）
+  publisher: Soomets ほか（MDPI Sensors、PubMed Centralに全文）
+  url: https://doi.org/10.3390/s20030742
+  tags: [水質, 湖沼, Sentinel, クロロフィル, 解析教材]
+
+- id: mlit-lake-wq-indicator-2010
+  title: 今後の湖沼水質管理の指標について（案）（平成22年3月。アオコは湖沼で藻類が大発生し水面に集積して濃い緑色を呈する現象。アオコを含む植物プランクトンの発生状況を示す指標として「クロロフィルa」を設定。単位はμg/L。住民が測る簡易な方法としてろ紙を用いた確認）
+  publisher: 国土交通省河川局河川環境課
+  url: https://www.mlit.go.jp/river/shishin_guideline/kankyo/suishitsukanri/shihyou2.pdf
+  tags: [水質, 湖沼, アオコ, 指標, 解析教材]
+
+- id: env-water-standard-lake
+  title: 水質汚濁に係る環境基準 別表2 生活環境の保全に関する環境基準（2）湖沼（天然湖沼及び貯水量1,000万m³以上で滞留時間4日以上の人工湖。項目は水素イオン濃度、COD、浮遊物質量、溶存酸素量、大腸菌数（表ア）と全窒素、全燐（表イ）。表イの類型の指定は植物プランクトンの著しい増殖のおそれがある湖沼について行う。クロロフィルaは項目ではない）
+  publisher: 環境省
+  url: https://www.env.go.jp/content/000344421.pdf
+  tags: [水質, 湖沼, 環境基準, 制度, 解析教材]
+
+- id: sentiwiki-olci-products
+  title: OLCI Products（SentiWiki。Sentinel-3のOLCIのLevel-2の水の製品（OL_2_WFR、OL_2_WRR）は水と大気の物理量を含み、海の製品はEUMETSATが作る。Full Resolutionは衛星直下で約300m、Reduced Resolutionは約1.2km。海の色の製品に植物プランクトンの色素の量（CHL）、浮遊物質の量（TSM）。陸水（INLAND_WATER）と浅い水（TIDAL）の印）
+  publisher: ESA
+  url: https://sentiwiki.copernicus.eu/web/olci-products
+  tags: [基礎, Sentinel, 水質, 波長帯, 解析教材]
