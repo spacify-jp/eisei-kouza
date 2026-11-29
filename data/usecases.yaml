@@ -1909,6 +1909,7 @@ usecases:
   verified: true
 - 'no': 96
   name: 沿岸の有機物分布の広域把握
+  slug: coastal-tsm-blue-carbon
   theme: 水産・海洋
   field: 水産・養殖
   stage: 研究
@@ -1928,6 +1929,7 @@ usecases:
   verified: true
 - 'no': 97
   name: 太陽光発電設備の全国の分布把握
+  slug: solar-pv-nationwide-s2
   theme: 都市・行政
   field: 都市・不動産
   stage: 研究
@@ -1947,6 +1949,7 @@ usecases:
   verified: true
 - 'no': 98
   name: 太陽光・風力発電所の世界台帳
+  slug: global-renewables-watch
   theme: エネルギー・資源
   field: エネルギー
   stage: 研究

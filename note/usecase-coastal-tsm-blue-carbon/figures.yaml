@@ -1,0 +1,47 @@
+# note記事「ブルーカーボンの調査、湾のどこを測ればいい。海洋の衛星データの「濁り」は地点選びにどこまで使えるか」の見出し画像と図。
+figures:
+  - id: thumbnail
+    type: thumbnail
+    kind: usecase
+    tag: 水産・海洋
+    title: ブルーカーボン調査の地点を絞る
+    sub: しきさいの懸濁物質、250mの升目。濁り＝炭素とは言えない
+
+  - id: fig-1
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 沿岸の懸濁物質（TSM）を250mの升目で広域に推定
+        - 河口や藻場との位置関係を統計で示す
+        - 年平均の分布図を公開データで作る
+    right:
+      title: 人が行う
+      items:
+        - 採水と堆積物の調査の地点を決める
+        - 有機物の濃度と組成を現地で測る
+        - 炭素量の算定と申請は現地の値で
+    note: 衛星は「どこを測るか」を決める道具。炭素量は現地で測る
+
+  - id: fig-2
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 無機物も含む
+        text: TSMは炭素量ではない。濁り＝炭素とは言えない
+        role: none
+      - title: 別の理由でも上がる
+        text: 植物プランクトン、海底の巻き上げ
+        role: none
+      - title: 現地との照合はまだ
+        text: 有機物の濃度との直接の検証はこれから
+        role: none
+      - title: 年平均、岸から1,500m
+        text: 季節の変化と湾の沖側は対象外
+        role: none
+      - title: 250mの升目
+        text: 小さな藻場は1升に収まり、位置は分からない
+        role: none
