@@ -1,0 +1,75 @@
+# ユースケースの記事「災害直後の道路の被災を衛星データの小型SARで把握する」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 夜間や悪天候でも広域を撮る
+        - 前後の画像を比べて崩壊の疑い箇所を出す
+        - 点検と調査ルートの候補を絞る
+    right:
+      title: 人が行う
+      items:
+        - 夜明け後にヘリ・ドローン・現地で確かめる
+        - 通行可否と啓開の順番を決める
+        - 判読できない区間は従来の手段で見る
+    note: 衛星は初動の「疑い」を出す。通れるかどうかは現地で決める
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 斜面の向きで決まる
+        text: 正対する斜面は白く写る。反対側は影
+        role: none
+      - title: 目安は25m四方
+        text: より小さな崩壊は未検証
+        role: none
+      - title: 樹木と家屋のそば
+        text: 倒れ込みで判読できない領域が出る
+        role: none
+      - title: 路面の段差は未検証
+        text: 通行できるかは直接出ない
+        role: none
+      - title: 干渉解析ができない
+        text: 小型SARの課題。観測の頻度も課題
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 小型SARの判読を、道路の初動に入れる手順
+    steps:
+      - title: 平時の準備
+        text: 道路線と見えない領域の図
+        who: human
+      - title: 観測を要請
+        text: 発災直後に緊急観測
+        who: satellite
+      - title: 前後を比べる
+        text: 白く写った箇所を抽出
+        who: satellite
+      - title: 順番を決める
+        text: 路線図に重ねて点検順
+        who: human
+      - title: 確かめて啓開
+        text: 夜明け後にヘリと現地で
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 夜間・悪天候の初動
+        text: 現地に入れない間に絞る
+      - title: 正対する斜面の崩壊
+        text: 25m四方以上なら白く写る
+      - title: 樹木・家屋のそば
+        text: 反対側の斜面も判読困難
+      - title: 通行可否の判定
+        text: 路面の段差は未検証
