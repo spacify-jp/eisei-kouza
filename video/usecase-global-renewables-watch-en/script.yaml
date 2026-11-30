@@ -1,0 +1,117 @@
+# English use-case video. Same facts as casebook/global-renewables-watch.qmd; English narration & slides.
+lang: en
+voice: Ryan
+title: "Satellite data maps 86,000 solar farms and 375,000 wind turbines"
+series: CASEBOOK
+kicker: Use case
+number: 98
+total: 221
+thumb: 462k sites mapped
+summary: How Microsoft, Planet, and The Nature Conservancy detected 86,410 solar farms and 375,197 onshore wind turbines worldwide from satellite imagery, quarter by quarter from 2017 to 2024. What the open dataset lets energy teams decide, how far it goes, and what it cannot see. 6 minutes.
+scenes:
+  - kind: cover
+    heading: Mapping the world's solar and wind from space
+    sub: An open, quarterly ledger of large renewable sites, 2017 to 2024
+    say: Can you track every large solar farm and wind turbine on Earth, and see when each one was built? Largely, yes. The answer is to detect them from satellite imagery, quarter after quarter. A research team at Microsoft, Planet, and The Nature Conservancy did exactly this and released the data for free. In this video, we look at who uses it, where it fits, what it lets you decide, how far it goes, and what it costs.
+
+  - kind: bullets
+    heading: Where, who, and why
+    items:
+      - "Scope: global. A research dataset, with the data made public"
+      - "Who: Microsoft AI for Good, Planet Labs, The Nature Conservancy"
+      - "For: energy policymakers, investors, and conservation groups"
+      - "Why: official statistics on where and when renewables are built are slow and patchy"
+    say: The work is global. It comes from researchers at Microsoft's AI for Good lab, Planet Labs, and The Nature Conservancy. The audience is energy policymakers, investors, and conservation groups. The problem they tackle is this. Official statistics on where and when renewable plants are built arrive slowly, with gaps that differ country by country, and maps of their locations go stale fast. So they used satellites to build a consistent, repeatable picture.
+
+  - kind: steps
+    heading: How the dataset was built
+    items:
+      - Take PlanetScope quarterly mosaics, about 4.7 metres per pixel
+      - Run deep-learning models over more than 13 trillion pixels worldwide
+      - Detect solar farms as shapes, and wind turbines as points
+      - For each site, estimate the build quarter and the land it replaced
+      - Period covered, the fourth quarter of 2017 to the second quarter of 2024
+    say: Here is how it was built. They start from Planet's PlanetScope quarterly mosaic imagery, about four point seven metres per pixel. They run deep-learning models across more than thirteen trillion pixels, covering the whole world. Solar farms are detected as shapes, and wind turbines as points. For each site, they estimate the quarter it first appears, which they take as the build date, and the land cover it replaced. The series runs from the fourth quarter of 2017 to the second quarter of 2024.
+
+  - kind: table
+    heading: The satellite versus the analyst
+    columns: [The satellite and models do, The people do]
+    widths: [0.5, 0.5]
+    rows:
+      - [Detect large solar and onshore wind sites, Add rooftop and offshore from other data]
+      - [Estimate build quarter and prior land, Check results against official statistics]
+      - ["", Judge land conflicts and plan]
+    say: The division of work looks like this. The satellite and the models detect large solar and onshore wind sites, and estimate each one's build quarter and the land it replaced. The people fill in rooftop solar and offshore wind from other sources, check the counts against official statistics, and make the judgments about land conflicts and planning. The satellite gives the map. The decisions stay with people.
+
+  - kind: table
+    heading: How well does it match official figures?
+    columns: [Comparison, Result]
+    widths: [0.55, 0.45]
+    rows:
+      - [Solar sites detected (Q2 2024), "86,410"]
+      - [Onshore wind turbines detected, "375,197"]
+      - [Solar capacity vs IRENA 2023, "r-squared 0.96"]
+      - [Onshore wind capacity vs IRENA 2023, "r-squared 0.93"]
+    say: So how well does it hold up? By the second quarter of 2024, the dataset holds eighty-six thousand four hundred and ten solar sites, and three hundred seventy-five thousand one hundred and ninety-seven onshore wind turbines. Rolled up to the country level and compared with IRENA's 2023 capacity figures, the match is close. The r-squared is zero point nine six for solar and zero point nine three for onshore wind. That is higher than other open sources. But note what this is. It is a strong match on totals by country, not proof that every single site is captured.
+
+  - kind: bullets
+    heading: Limits as of 2026
+    items:
+      - "Solar: only sites over 10,000 square metres. Rooftop solar is excluded"
+      - "Wind: onshore only. Offshore and turbines under 47 m rotor are excluded"
+      - "Per-site recall is 19.6%, so many individual sites are missed"
+      - "Capacity is a rough conversion, so global solar comes out 574.5 GW lower"
+      - "The 'land replaced' uses a 2018 land-cover map at 300 m"
+    say: Now the limits, stated plainly by the authors. First, solar covers only sites larger than ten thousand square metres, so rooftop solar is left out. Second, wind is onshore only, and small turbines under a forty-seven metre rotor are excluded. Third, per-site recall against a validation set is about nineteen point six percent, so many individual sites are missed, even though country totals match well. Fourth, capacity is a rough conversion from area and turbine count, which is why the global solar total comes out five hundred seventy-four point five gigawatts lower than IRENA. And the land each site replaced is estimated from a 2018 map at three hundred metres.
+
+  - kind: bullets
+    heading: What satellites cannot tell you here
+    items:
+      - Who owns a site, and whether it is connected to the grid
+      - The actual power generated, and whether a site is running
+      - Repowering, when old turbines are replaced by more powerful ones
+      - Rooftop solar and offshore wind, which need separate statistics
+    say: There are things the image simply cannot show. It cannot tell you who owns a site, or whether it is wired into the grid. It cannot tell you how much power a site actually generates, or whether it is even running. If old turbines are swapped for more powerful ones on the same spot, the picture barely changes, so that capacity gain is invisible. And rooftop solar and offshore wind are out of scope, so for a full deployment figure you still need separate statistics. The authors are clear that this complements official counts, it does not replace them.
+
+  - kind: steps
+    heading: How a consultant would use it
+    items:
+      - Download the open dataset and cut out the country or region you need
+      - Count sites and area by build quarter to see the pace of growth
+      - Flag sites built on farmland or natural land, for conflict analysis
+      - Compare with IRENA or national figures, and investigate large gaps
+      - Add rooftop and offshore from other data, and report scope clearly
+    say: If you were doing this for a client, here is the flow. Download the open dataset and cut out the country or region you care about. Count sites and area by build quarter to see how fast deployment is growing, and where. Use the 'land replaced' field to flag sites built on farmland or natural land, for conflict analysis. Compare with IRENA or national statistics, and where the gap is large, work out whether it is rooftop solar, offshore wind, or just slow official reporting. Then fill those in from other data, and in the report, keep 'what the satellite saw' separate from 'the full picture'.
+
+  - kind: table
+    heading: What it costs
+    columns: [Item, Approach]
+    widths: [0.3, 0.7]
+    rows:
+      - [Data, "The finished dataset is free (MIT licence). Readable in Google Earth Engine"]
+      - [Imagery, "The source PlanetScope imagery is commercial; its price is not public"]
+      - [Analysis, "Using the open data needs almost no analysis, just GIS work"]
+      - [To update yourself, "Needs commercial imagery and heavy compute (prior work: 550 TB, 1M CPU-hours, 20k GPU-hours)"]
+    say: On cost, the good news is that the finished dataset is free, under an MIT licence, and you can read it in Google Earth Engine. The source PlanetScope imagery behind it is commercial, and its price is not public. The research cost is not published either. If you only use the open data, there is almost no analysis cost, just the GIS work to cut and count. But if you wanted to rebuild it for a newer quarter yourself, that is a different scale. Related global mapping work used around five hundred fifty terabytes of imagery, a million CPU hours, and twenty thousand GPU hours. For most teams, the point is to use what is already public.
+
+  - kind: table
+    heading: When it fits, and when it does not
+    columns: [Factor, Fits, Does not fit]
+    widths: [0.24, 0.38, 0.38]
+    rows:
+      - [Target, Large solar and onshore wind, Rooftop solar or offshore wind]
+      - [Question, Growth and location trends, Exact capacity or generation]
+      - [Area, Country or regional comparison, Confirming one specific site]
+      - [After-work, You cross-check official stats, You settle totals from this alone]
+    say: Finally, where it fits. It fits when your target is large solar and onshore wind, when the question is about growth and where sites are clustering, and when you compare at the country or regional scale. It fits when you have a way to cross-check against official statistics. It does not fit if you need rooftop or offshore, if you need exact capacity or actual generation, if you must confirm one specific site given the low per-site recall, or if you plan to settle deployment totals from this data alone. When you propose it, say 'large sites, matched to country totals' - never 'a complete ledger of every installation'.
+
+  - kind: cta
+    heading: Tracking renewables in a market you cover?
+    action: For an RFP and competitive quotes, contact us from the form
+    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    credits:
+      - "Source: Robinson et al., 'Global Renewables Watch: A Temporal Dataset of Solar and Wind Energy Derived from Satellite Imagery', arXiv:2503.14860, 19 Mar 2025 (CC BY 4.0) https://arxiv.org/abs/2503.14860"
+      - "Data: Awesome GEE Community Catalog, 'Global Renewables Watch' (MIT licence; GEE catalog updated 3 Dec 2025) https://gee-community-catalog.org/projects/grw/"
+      - "Capacity comparison: IRENA 2023 country-level capacity (via the source paper)"
+    say: To use this for your own market or client, here is the next step. We help you write the RFP and gather competitive quotes, independent of any satellite operator or analytics company. Use the form in the description to get in touch. Thanks for watching.
