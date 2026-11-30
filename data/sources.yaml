@@ -1754,3 +1754,29 @@
   publisher: ESA
   url: https://sentiwiki.copernicus.eu/web/olci-products
   tags: [基礎, Sentinel, 水質, 波長帯, 解析教材]
+
+# ---- 資格の教材（解析教材）：大気のガスの月平均、現地確認との組み合わせ（2026-12-01 追記） ----
+
+- id: sentiwiki-s5p-mission
+  title: S5P Mission（SentiWiki。Sentinel-5Pは2017年10月13日に打ち上げ。観測器はTROPOMI。太陽同期軌道で赤道を通る時刻は13時30分（平均太陽時）。幅108度（地上で約2,600km）で、緯度7度より高い地域は毎日全面を観測。1日14周、16日で1周期。設計時の空間のサンプリングは7km×7km）
+  publisher: ESA
+  url: https://sentiwiki.copernicus.eu/web/s5p-mission
+  tags: [基礎, Sentinel, 大気, 解析教材]
+
+- id: sentiwiki-s5p-products
+  title: S5P Products（SentiWiki。Sentinel-5Pの製品はCopernicus Data Space Ecosystemで無償。Level-2の製品の一覧：L2__NO2___（二酸化窒素の全体と対流圏の柱の量）、L2__SO2___、L2__CO____、L2__CH4___、L2__HCHO__、L2__O3____、L2__CLOUD_、L2__AER_AI など。製品ごとにPUM、ATBD、PRFがある）
+  publisher: ESA
+  url: https://sentiwiki.copernicus.eu/web/s5p-products
+  tags: [基礎, Sentinel, 大気, 処理の段階, 解析教材]
+
+- id: knmi-s5p-no2-pum-2026
+  title: Sentinel-5 precursor/TROPOMI Level 2 Product User Manual Nitrogendioxide（S5P-KNMI-L2-0021-MA、issue 5.0.0、処理の版3.0.0向け、2026年11月11日。量はSI単位のmol/m²で、molec/cm²に直す係数6.02214×10¹⁹とDUに直す係数2241.15が付属情報にある。qa_valueは0〜1で、0.75より大きい画素がほとんどの利用者への推奨（雲の光の割合が0.5より大きい画素、雪氷の一部、誤りと問題のある画素を除く）。0.5より大きい画素まで使うのは雲の上の観測を含めたい同化やモデル比較向け。成層圏の柱の量はTM5モデルの量で品質の値で選ぶ必要はない。表6：可視化とLevel-3の格子・時間平均には対流圏の柱の量とqa_valueを使う。画素は飛行方向5.5km（2019年8月6日より前は7km）、NO2は5.5km×3.5km。変数名はnitrogendioxide_tropospheric_column など）
+  publisher: KNMI（ESA Sentinel-5P Mission Performance Cluster）
+  url: https://sentiwiki.copernicus.eu/__attachments/a_5a81ac2643b806bcaf9fb051d9723865cc9ceb434a059fe3e5baa96cdefcd8b7/S5P-KNMI-L2-0021-MA-Product-User-Manual-for-the-Sentinel-5-precursor-Nitrogen-dioxide-4.6.0-20261111.pdf
+  tags: [基礎, Sentinel, 大気, 品質, 単位, 解析教材]
+
+- id: env-air-standard
+  title: 大気汚染に係る環境基準（二酸化窒素は1時間値の1日平均値が0.04ppmから0.06ppmまでのゾーン内又はそれ以下。昭和53年7月11日告示。測定方法はザルツマン試薬を用いる吸光光度法又はオゾンを用いる化学発光法。環境基準は工業専用地域、車道その他一般公衆が通常生活していない地域または場所には適用しない）
+  publisher: 環境省
+  url: https://www.env.go.jp/kijun/taiki.html
+  tags: [大気, 環境基準, 制度, 解析教材]

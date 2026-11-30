@@ -1,0 +1,45 @@
+# 「現地確認との組み合わせ：順位を付け、抜き取りで見る」の章の図。型は patterns/figures.md を参照。
+# scripts/figures.py が、ここから figures/codex-6-22-field-check-combo/<id>.svg を作る。
+# 「数%の抜き取り」の出典：農林水産省「現地確認業務における衛星画像の活用について」（2026年8月）。
+# 「包含確率がゼロの単位を作らない」「非回答の割合を明記」の出典：FAO（2016年）。
+
+figures:
+  - id: funnel
+    type: funnel
+    alt: 全候補から、順位の上位と無作為の抜き取りの2本に分けて現地へ
+    stages:
+      - label: 全区画
+        title: 衛星で確からしさの数字を付ける
+        text: 判定できない区画は別に残す
+        who: none
+      - label: 順位付きの一覧
+        title: 確からしさ×業務の重みで並べる
+        text: 行きやすさは順位に入れない
+        who: satellite
+      - label: 現地で見る場所
+        title: 上位と、無作為の抜き取り
+        text: 問題なし側からも選び、行けない所も記録
+        who: human
+    note: 出典：農林水産省（2026年8月、数%の抜き取り）、FAO（2016年）
+
+  - id: sampling
+    type: split
+    alt: 偏った抜き取りと、無作為の抜き取りの見分け方
+    link: vs
+    left:
+      title: 偏った抜き取り
+      role: none
+      items:
+        - 道路沿いや市街地の近くに固まる
+        - 台帳の番号順の先頭
+        - 行けない場所を消している
+        - 精度が100%や0%になる
+    right:
+      title: 無作為の抜き取り
+      role: human
+      items:
+        - 母集団は「問題なし」の全部
+        - 乱数の種を記録する
+        - 道路からの距離の分布が母集団と同じ
+        - 行けなかった場所も件数に残す
+    note: 出典：FAO「Map Accuracy Assessment and Area Estimation」（2016年）

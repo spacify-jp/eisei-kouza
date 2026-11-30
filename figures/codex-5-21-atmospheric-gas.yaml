@@ -1,0 +1,77 @@
+# 「大気のガスを見る：月平均の地図を作る」の章の図。型は patterns/figures.md を参照。
+# scripts/figures.py が、ここから figures/codex-5-21-atmospheric-gas/<id>.svg を作る。
+# 柱の量（mol/m²）、品質の値0.75、画素5.5km×3.5kmの出典：KNMI「S5P L2 PUM Nitrogendioxide」issue 5.0.0（2026年11月11日）。
+
+figures:
+  - id: mechanism
+    type: scene
+    alt: 柱の量は、地面から上空までの筒の中の量。雲があると測れず、画素は都市の一部を丸ごと含む。左は晴れた日で、太陽の光が地表で跳ね返って衛星に届き、筒の中の二酸化窒素の量（mol/m²）が分かる。中は雲の日で、雲がさえぎって雲の下は測れず、品質の値が下がる（0.75以下は除く）。右は画素の大きさで、5.5km×3.5kmの箱に道路も工場も住宅地も入り、箱の中の模様は分からない
+    height: 200
+    panels:
+      - title: 晴れた日：筒の中の量
+        role: satellite
+        sky: day
+        ground: sand
+        draw:
+          - {icon: sun, x: 0.86, y: 0.16, size: 40}
+          - {icon: satellite, x: 0.26, y: 0.2, size: 62}
+          - {icon: buildings, x: 0.56, y: 0.80, size: 90}
+          - {beam: [0.82, 0.26, 0.66, 0.72], style: solid, color: warm, head: false}
+          - {beam: [0.66, 0.72, 0.34, 0.36], style: solid, color: warm, width: 2.5}
+          - {beam: [0.56, 0.40, 0.56, 0.72], style: dotted, color: satellite, head: false}
+          - {beam: [0.78, 0.40, 0.78, 0.72], style: dotted, color: satellite, head: false}
+          - {label: 筒の中の量 mol/m², x: 0.10, y: 0.66, size: 11.5, units: 6, weight: normal, mark: check}
+        items:
+          - 地面から上空までの柱に含まれる量
+      - title: 雲の日：測れない
+        role: none
+        sky: day
+        ground: sand
+        draw:
+          - {icon: sun, x: 0.86, y: 0.16, size: 40}
+          - {icon: satellite, x: 0.26, y: 0.2, size: 62}
+          - {icon: cloud, x: 0.64, y: 0.46, size: 80, color: "#c9d3dd"}
+          - {icon: buildings, x: 0.60, y: 0.82, size: 80}
+          - {beam: [0.82, 0.26, 0.70, 0.40], style: solid, color: warm, head: false}
+          - {beam: [0.64, 0.38, 0.34, 0.34], style: dashed, color: warm, width: 2.5}
+          - {label: 品質の値が下がる, x: 0.08, y: 0.60, size: 11.5, units: 5, weight: normal, mark: cross}
+        items:
+          - 0.75以下の画素は除く
+      - title: 画素は 5.5km×3.5km
+        role: none
+        sky: day
+        ground: sand
+        draw:
+          - {icon: satellite, x: 0.26, y: 0.2, size: 62}
+          - {icon: buildings, x: 0.50, y: 0.84, size: 64}
+          - {icon: building, x: 0.70, y: 0.86, size: 42}
+          - {icon: house, x: 0.86, y: 0.88, size: 34}
+          - {beam: [0.34, 0.56, 0.96, 0.56], style: solid, color: none, head: false}
+          - {beam: [0.34, 0.56, 0.34, 0.97], style: solid, color: none, head: false}
+          - {beam: [0.96, 0.56, 0.96, 0.97], style: solid, color: none, head: false}
+          - {label: 箱の中は分からない, x: 0.30, y: 0.40, size: 11.5, units: 9, weight: normal, mark: warning}
+        items:
+          - 道路も工場も住宅地も1つの箱に入る
+    note: 出典：KNMI「S5P L2 PUM Nitrogendioxide」issue 5.0.0（2026年）
+
+  - id: readable
+    type: split
+    alt: 読んでよい差と、読んではいけない模様
+    link: vs
+    left:
+      title: 読んでよいこと
+      role: satellite
+      items:
+        - 都市の中心と郊外の差
+        - 日数が十分な月どうしの増減
+        - 去年と今年の同じ月の比較
+        - 測定局と同じ向きの動き
+    right:
+      title: 読んではいけないこと
+      role: none
+      items:
+        - 1本の道路、1つの工場の寄与
+        - 日数が数日の月の平均
+        - 地上の濃度（ppm）、環境基準
+        - 午後1時半以外の時刻の様子
+    note: 出典：KNMI「S5P L2 PUM Nitrogendioxide」、ESA「S5P Mission」
