@@ -1,0 +1,47 @@
+# note記事「感染症と環境の関係を調べたいが、観測所がない。衛星の雨量や地表面温度をまとめて渡すJAXAの基盤は、どこまで使えるか」の見出し画像と図。
+figures:
+  - id: thumbnail
+    type: thumbnail
+    kind: usecase
+    tag: 公衆衛生・人道支援
+    title: 感染症の研究に、衛星の雨量と温度
+    sub: JAXAの配信基盤JPMAPは7種類。格子は5〜25km
+
+  - id: fig-1
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 7種類の環境変数を全球で日単位に蓄積
+        - 地点と期間を指定した時系列をCSVで出す
+        - 空間の平均と期間の集計を済ませる
+    right:
+      title: 人が行う
+      items:
+        - 患者数のデータを集めて匿名化する
+        - 変数を選んでモデルに入れる
+        - 雲で欠けた期間と格子の粗さを補う
+    note: 衛星は環境の「代理の指標」を出す。患者数と因果は人が扱う
+
+  - id: fig-2
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 格子は5〜25km
+        text: 集落や街区の単位は見えない
+        role: none
+      - title: 雲があると欠ける
+        text: 地表面温度、NDVI、エアロゾル
+        role: none
+      - title: 期間は2002〜2016年
+        text: 最近の年は更新の状況を確かめる
+        role: none
+      - title: PM2.5や気温ではない
+        text: 測るのはAOTと地表面温度
+        role: none
+      - title: 患者数は別に集める
+        text: 日単位の欠けはモデルで埋める
+        role: none

@@ -1,0 +1,75 @@
+# ユースケースの記事「感染症の研究に衛星データの環境変数をまとめて渡す」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 7種類の環境変数を全球で日単位に蓄積
+        - 地点と期間を指定した時系列をCSVで出す
+        - 空間の平均と期間の集計を済ませる
+    right:
+      title: 人が行う
+      items:
+        - 患者数のデータを集めて匿名化する
+        - 変数を選んでモデルに入れる
+        - 雲で欠けた期間と格子の粗さを補う
+    note: 衛星は環境の「代理の指標」を出す。患者数と因果は人が扱う
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 格子は5〜25km
+        text: 集落や街区の単位は見えない
+        role: none
+      - title: 雲があると欠ける
+        text: 地表面温度、NDVI、エアロゾル
+        role: none
+      - title: 期間は2002〜2016年
+        text: 最近の年は更新の状況を確かめる
+        role: none
+      - title: PM2.5や気温ではない
+        text: 測るのはAOTと地表面温度
+        role: none
+      - title: 患者数は別に集める
+        text: 日単位の欠けはモデルで埋める
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の環境変数を、疫学解析の前処理に入れる手順
+    steps:
+      - title: 単位を決める
+        text: 患者数の地域と期間
+        who: human
+      - title: CSVを得る
+        text: 変数と期間を指定
+        who: satellite
+      - title: 欠けを見る
+        text: 有効画素数で雲を確認
+        who: satellite
+      - title: 変数を選ぶ
+        text: 患者数と結合して検討
+        who: human
+      - title: 現地と照合
+        text: 保健機関と対策を議論
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 途上国の郡単位
+        text: 長期の面的なデータが唯一
+      - title: 季節の周期
+        text: 雨季と流行の時期の関係
+      - title: 都市の中の地区の差
+        text: 格子が粗く雲で欠ける
+      - title: 個人の曝露量
+        text: 住所の単位は見えない

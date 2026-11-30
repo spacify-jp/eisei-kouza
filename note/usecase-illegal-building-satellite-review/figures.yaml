@@ -1,0 +1,47 @@
+# note記事「違法建築を衛星で見つけられないか。国の検討が「30cm以下の解像度が要り、費用対効果が課題」で止まっている理由」の見出し画像と図。
+figures:
+  - id: thumbnail
+    type: thumbnail
+    kind: usecase
+    tag: 都市・行政
+    title: 違法建築の監視、衛星は使えるか
+    sub: 国の検討は30cm以下が要り、費用対効果が課題で止まる
+
+  - id: fig-1
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 2時期の画像から建物が増えた場所を出す
+        - 広い管内を同じ基準で見る
+        - 盛土や土地利用の変化は運用の例がある
+    right:
+      title: 人が行う
+      items:
+        - 建築確認の記録と突き合わせる
+        - 特定行政庁が現地で違反かどうかを決める
+        - 高解像度の画像を買い続ける費用対効果を判断
+    note: 衛星は「建物が増えた候補」まで。違反の判断は記録と現地で
+
+  - id: fig-2
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 30cm以下が要る
+        text: 建物の把握。無償の衛星では足りない
+        role: none
+      - title: 費用対効果が課題
+        text: 広域で繰り返し買う事業性
+        role: none
+      - title: 頻度と撮影角度
+        text: 斜めの画像は家形を誤認する
+        role: none
+      - title: 違反かどうかは出ない
+        text: 記録の照合と現地で決まる
+        role: none
+      - title: 屋内と用途は見えない
+        text: 増築、用途変更、貸しルーム
+        role: none

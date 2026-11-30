@@ -1,0 +1,47 @@
+# note記事「夜も雨の日も、道路のどこが崩れたか分からない。衛星の小型SARで、能登半島地震の斜面崩壊はどこまで判読できたか」の見出し画像と図。
+figures:
+  - id: thumbnail
+    type: thumbnail
+    kind: usecase
+    tag: 安全保障・物流
+    title: 道路の崩壊、小型SARで4か所を判読
+    sub: 能登半島地震の6か所を国総研が検証。目安は25m四方
+
+  - id: fig-1
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 夜間や悪天候でも広域を撮る
+        - 前後の画像を比べて崩壊の疑い箇所を出す
+        - 点検と調査ルートの候補を絞る
+    right:
+      title: 人が行う
+      items:
+        - 夜明け後にヘリ・ドローン・現地で確かめる
+        - 通行可否と啓開の順番を決める
+        - 判読できない区間は従来の手段で見る
+    note: 衛星は初動の「疑い」を出す。通れるかどうかは現地で決める
+
+  - id: fig-2
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 斜面の向きで決まる
+        text: 正対する斜面は白く写る。反対側は影
+        role: none
+      - title: 目安は25m四方
+        text: より小さな崩壊は未検証
+        role: none
+      - title: 樹木と家屋のそば
+        text: 倒れ込みで判読できない領域が出る
+        role: none
+      - title: 路面の段差は未検証
+        text: 通行できるかは直接出ない
+        role: none
+      - title: 干渉解析ができない
+        text: 小型SARの課題。観測の頻度も課題
+        role: none

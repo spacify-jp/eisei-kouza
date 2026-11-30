@@ -1,0 +1,75 @@
+# ユースケースの記事「違法建築の監視に衛星データは使えるか」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 2時期の画像から建物が増えた場所を出す
+        - 広い管内を同じ基準で見る
+        - 盛土や土地利用の変化は運用の例がある
+    right:
+      title: 人が行う
+      items:
+        - 建築確認の記録と突き合わせる
+        - 特定行政庁が現地で違反かどうかを決める
+        - 高解像度の画像を買い続ける費用対効果を判断
+    note: 衛星は「建物が増えた候補」まで。違反の判断は記録と現地で
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 30cm以下が要る
+        text: 建物の把握。無償の衛星では足りない
+        role: none
+      - title: 費用対効果が課題
+        text: 広域で繰り返し買う事業性
+        role: none
+      - title: 頻度と撮影角度
+        text: 斜めの画像は家形を誤認する
+        role: none
+      - title: 違反かどうかは出ない
+        text: 記録の照合と現地で決まる
+        role: none
+      - title: 屋内と用途は見えない
+        text: 増築、用途変更、貸しルーム
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 建物の変化抽出を、建築パトロールの前段に入れる手順（実証の想定）
+    steps:
+      - title: 区域を絞る
+        text: 画像の費用を試算
+        who: human
+      - title: 変化を抽出
+        text: 2時期の画像を比べる
+        who: satellite
+      - title: 記録と照合
+        text: 申請のない場所を残す
+        who: human
+      - title: 現地で判断
+        text: 違反かどうかを決める
+        who: human
+      - title: 費用と比べる
+        text: 件数と費用で続けるか
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 盛土・土地利用の変化
+        text: 対象が大きく運用例あり
+      - title: 絞った区域の建物
+        text: 高解像度の画像で候補出し
+      - title: 管内全域を毎年
+        text: 画像の費用が壁
+      - title: 増築・用途・屋内
+        text: 上からは写らない

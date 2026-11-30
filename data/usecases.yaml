@@ -1969,6 +1969,7 @@ usecases:
   verified: true
 - 'no': 99
   name: 災害直後の道路の被災の把握
+  slug: noto-road-slope-small-sar
   theme: 安全保障・物流
   field: 物流
   stage: 研究
@@ -1988,6 +1989,7 @@ usecases:
   verified: true
 - 'no': 100
   name: 感染症研究向けの環境データ提供
+  slug: jpmap-epidemiology-env-data
   theme: 公衆衛生・人道支援
   field: 公衆衛生
   stage: 研究
@@ -2007,6 +2009,7 @@ usecases:
   verified: true
 - 'no': 101
   name: 違法建築の監視（国内の検討）
+  slug: illegal-building-satellite-review
   theme: 都市・行政
   field: 都市・不動産
   stage: 研究
