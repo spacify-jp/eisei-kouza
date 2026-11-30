@@ -239,7 +239,7 @@ parts:
       - 都市の範囲でガスの量の月平均を作り、品質の基準、単位、日数を確かめられる
     must_include: [品質の低い観測を除く, 単位の明示, 日ごとの枚数, 画素より細かい模様を読まない, 雲の多い月]
     material: ""
-    status: todo
+    status: done
 
   # ---------- 第6部 結果を使う（1級 C〜E） ----------
   - id: codex-6-22-field-check-combo
@@ -249,7 +249,7 @@ parts:
       - 候補に順位を付け、現地で見る場所と抜き取りで見る場所の一覧を作り、無作為と偏りを確かめられる
     must_include: [順位の付け方, 無作為の抜き取り, 行きやすい場所への偏り, 「問題なし」側からも選ぶ]
     material: ""
-    status: todo
+    status: done
 
   - id: codex-6-23-maps-and-tables
     title: 結果を地図と表にする：区画や路線の単位にまとめる
