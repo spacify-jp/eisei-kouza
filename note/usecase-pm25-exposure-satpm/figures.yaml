@@ -1,0 +1,45 @@
+# note記事「測定局のない地域のPM2.5、どう見積もるか。衛星から推計した全球データの使いどころと限界」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: 公衆衛生・人道支援
+  title: 測定局のない地域のPM2.5を、衛星で推計
+  sub: 1998〜2024年、約1km格子、無償。年・月平均が中心
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と公開元が行う
+    items:
+    - 全球の大気の濁り（AOD）を長期に測る
+    - モデルと測定局で地上濃度に換算する
+    - 約1km格子の年・月平均を無償で配る
+  right:
+    title: 人が行う
+    items:
+    - 対象者の住所や地域に濃度を割り当てる
+    - 健康データと結合して統計解析する
+    - 格子の粗さと換算の誤差を限界に書く
+  note: 衛星の推計は曝露の「代理の指標」。病気との関係は人が扱う
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 地上の濃度ではない
+    text: 測るのは大気の濁り。換算に誤差
+    role: none
+  - title: 細かな濃淡は出ない
+    text: 約1km格子でも道路沿いの差は無理
+    role: none
+  - title: 年・月平均だけ
+    text: 日単位の高濃度は追えない
+    role: none
+  - title: 測定局が少ないと弱い
+    text: 較正の検証が薄くなる
+    role: none
+  - title: 個人の曝露は分からない
+    text: 屋内の時間や成分は別に集める
+    role: none

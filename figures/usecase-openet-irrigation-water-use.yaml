@@ -1,0 +1,75 @@
+# ユースケースの記事「かんがい用水の消費量を、流量計の代わりに衛星データの蒸発散量で報告する」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 地表面温度と反射光から蒸発散量を計算
+        - 約0.1haごとに毎週更新する
+        - 無償の画面とデータで配る
+    right:
+      title: 人が行う
+      items:
+        - 圃場の境界と水利権の対応表を作る
+        - 消費量と取水量の換算を制度に書く
+        - 地上の観測で精度を確かめる
+    note: 衛星が出すのは「消費量」の推定。報告の約束は人が決める
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 単位は約0.1ha
+        text: 日本の小区画では隣が混ざる
+        role: none
+      - title: 農地の誤差は月17%
+        text: 森林や低木地では精度が落ちる
+        role: none
+      - title: 雲が多いと欠ける
+        text: 生育期の雲が課題（ブラジル）
+        role: none
+      - title: 最良のモデルが違う
+        text: 作物や地域で変わる。平均を使う
+        role: none
+      - title: 取水量ではない
+        text: 出どころや降雨の分は分からない
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の蒸発散量を、取水の報告と割り当ての業務に入れる手順
+    steps:
+      - title: 対応表を作る
+        text: 圃場、取水口、水利権
+        who: human
+      - title: 蒸発散量を計算
+        text: 圃場ごとの月別の値
+        who: satellite
+      - title: 誤差を確かめる
+        text: 地上の観測と比べる
+        who: satellite
+      - title: 換算を決める
+        text: 消費量から報告する量へ
+        who: human
+      - title: 報告と割り当て
+        text: 年ごとの根拠に使う
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 乾燥地の大区画
+        text: 月別・年別の消費量
+      - title: 地域の水需要
+        text: 分布と年ごとの変化
+      - title: 小区画や樹園地
+        text: 混ざる、精度が落ちる
+      - title: 取水量そのもの
+        text: 出どころは分からない
