@@ -1,0 +1,43 @@
+# 「結果を地図と表にする：区画や路線の単位にまとめる」の章の図。型は patterns/figures.md を参照。
+# scripts/figures.py が、ここから figures/codex-6-23-maps-and-tables/<id>.svg を作る。
+# 「圃場ごとの平均」の出典：北海道立総合研究機構 十勝農業試験場（2023年3月）。
+# 段階の分け方の名前の出典：総務省統計局「jSTAT MAP 操作説明書」第2.7版（令和8年7月）。
+
+figures:
+  - id: aggregate
+    type: cards
+    alt: 問いで決まる3つのまとめ方
+    columns: 3
+    items:
+      - title: 平均
+        text: 面の状態を知りたい。生育の指数。1か所の変状は薄まる
+        role: satellite
+      - title: 最大
+        text: 1か所でも危ない変状。地盤変位。塊の大きさと一緒に出す
+        role: human
+      - title: 割合
+        text: どれだけの部分か。浸水、耕作放棄。分母に欠けを入れない
+        role: satellite
+    note: 出典：十勝農業試験場（2023年、圃場ごとの平均）
+
+  - id: review
+    type: split
+    alt: 印象で読ませる表と地図、確かめられる表と地図
+    link: vs
+    left:
+      title: 印象で読ませる
+      role: none
+      items:
+        - 行の数の和が出ていない
+        - 欠けが0で最低の段階
+        - 等間隔で9割が同じ色
+        - 画素の数の列が無い
+    right:
+      title: 確かめられる
+      role: human
+      items:
+        - 両方・解析だけ・台帳だけの件数
+        - 欠けと画素不足は灰色の別区分
+        - 境界を固定し、件数を添える
+        - 画素の数と塊の大きさの列
+    note: 出典：総務省統計局「jSTAT MAP 操作説明書」第2.7版（2026年）

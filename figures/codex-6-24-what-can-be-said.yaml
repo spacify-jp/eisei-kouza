@@ -1,0 +1,45 @@
+# 「言えることと言えないことの書き方：報告の文の下書き」の章の図。型は patterns/figures.md を参照。
+# scripts/figures.py が、ここから figures/codex-6-24-what-can-be-said/<id>.svg を作る。
+# 「視線方向の1次元」「非干渉では計測できない」の出典：国土地理院「旧干渉SARのQ&A」。
+# 「都市や密な植生では検出できない」の出典：Copernicus EMS「GFM Product Definition Document」v4.0（2025年10月）。
+
+figures:
+  - id: layers
+    type: flow
+    alt: 測った値から推定まで、報告の文の根拠の3層。原因は層の外
+    steps:
+      - title: 測った値
+        text: 明るさ、位相の差
+        who: satellite
+      - title: 計算した数
+        text: 指数、視線方向の変化
+        who: satellite
+      - title: 推定
+        text: 沈下、耕作放棄。仮定を添える
+        who: human
+      - title: 原因
+        text: 圧密、干ばつ。データに無い
+        who: none
+    note: 出典：国土地理院「干渉SARのQ&A」（視線方向の1次元、沈下は仮定による換算）
+
+  - id: not-detected
+    type: split
+    alt: 「異常なし」と「検出されなかった」の書き分け
+    link: vs
+    left:
+      title: 「異常なし」と書ける行
+      role: human
+      items:
+        - 計測できた区画で、しきい値未満
+        - 複数の期間で向きが一致
+        - 画素と画像の数が足りる
+        - 現地で確かめた
+    right:
+      title: 「検出されず」「計測できず」
+      role: none
+      items:
+        - 非干渉で値が無い
+        - 都市や密な植生で検出できない
+        - 雲や除外で欠けた
+        - 別の区分として件数を出す
+    note: 出典：国土地理院「干渉SARのQ&A」、Copernicus EMS「GFM PDD」v4.0（2025年）

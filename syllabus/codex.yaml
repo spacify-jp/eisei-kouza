@@ -258,7 +258,7 @@ parts:
       - 画素の結果を区画や路線の単位にまとめ、台帳の番号つきの表にして、落ちた行と色分けの印象を確かめられる
     must_include: [区画にまたがる画素, 平均・最大・割合の使い分け, 番号の突き合わせ, 色分けの段階]
     material: ""
-    status: todo
+    status: done
 
   - id: codex-6-24-what-can-be-said
     title: 言えることと言えないことの書き方：報告の文の下書き
@@ -268,7 +268,7 @@ parts:
     must_include: [測ったことと推定したこと, AIが結果にない原因を書き足す, 「異常なし」と「検出されなかった」, 条件と限界]
     tradeoffs: [state_what_cannot_be_said]
     material: ""
-    status: todo
+    status: done
 
   - id: codex-6-25-briefing-vendors
     title: 解析を頼むときの伝え方：指示文を依頼文に直す
