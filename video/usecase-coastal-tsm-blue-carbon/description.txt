@@ -1,0 +1,51 @@
+衛星データでブルーカーボン調査の地点を絞る：しきさい250mの濁りと藻場の関係
+
+■ この動画の内容
+東京都立大学と京都大学の研究者が、海洋の観測衛星しきさいの懸濁物質（TSM）のデータを250mの升目で解析し、相模湾と駿河湾の沿岸で、河口に近いほど、また藻場のある場所でTSMが高いことを確かめた2026年の研究の事例。ブルーカーボンの現地調査の地点を選ぶ材料にする使い方と、「濁っている＝炭素が多い」とは言えない限界、費用のかかる所までを7分で解説します。
+
+▶ RFPの作成と相見積もりの相談は、フォームから
+https://ssskobj-dev.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-coastal-tsm-blue-carbon
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-coastal-tsm-blue-carbon&utm_content=cert
+
+■ Satellite to Decision について
+Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
+提供しているもの：
+・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）
+・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）
+・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
+・資格試験：衛星データマーケッター／衛星データ解析エンジニア
+・法人向け：RFPの作成と相見積もりの支援、研修
+サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-coastal-tsm-blue-carbon&utm_content=about
+資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+
+■ 章立て
+0:00 衛星データでブルーカーボン調査の地点を絞る
+0:35 Satellite to Decision とは
+0:50 どこで、誰が、何のために
+1:42 業務の流れの、どこに入るか
+2:50 衛星に任せることと、人が行うこと
+3:20 研究で分かったこと
+4:19 何を決める材料になるか
+5:09 RFPと相見積もりの支援
+5:22 2026年時点の限界
+6:42 無償の衛星で、どこまでできるか
+7:34 費用の考え方
+8:36 向いている条件、向いていない条件
+9:24 自分の業務で検討する方へ
+9:44 2つの資格が取得できます
+
+■ 出典と表記
+出典：東京都公立大学法人「地球観測衛星しきさいから沿岸域の『ブルーカーボン』を広域的に把握する新たな可能性」（共同通信PRワイヤー、2026年9月11日）
+　　　https://kyodonewsprwire.jp/release/202609075420
+　　　京都大学「同」（研究ニュース、2026年9月11日。論文：Osawa, Tsutsumida, Doi, Environmental Advances, 25, 100747, 2026）
+　　　https://www.kyoto-u.ac.jp/ja/research-news/2026-09-11
+衛星の仕様：JAXA「About GCOM-C "SHIKISAI"」（SGLIは250m〜1kmの分解能、2〜3日に1回の全球観測） https://global.jaxa.jp/projects/sat/gcom_c/
+データ：JAXA「G-Portal」（利用登録のうえ公開） https://gportal.jaxa.jp/
+費用：この研究の費用は非公開。衛星データは無償のため、有償画像の概算は置いていない。「仮定：」の文は、もとの記事の想定
+作例の数字は置いていない。「たとえば」で挙げた数字（250mの升目、岸から1,500m、1km沖）は出典の範囲の中の言い換え
+音声：AivisSpeech: 阿井田 茂（ACML 1.0）/ Style-Bert-VITS2　案内役：阿井田茂
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
