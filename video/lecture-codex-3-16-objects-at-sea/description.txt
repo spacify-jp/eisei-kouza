@@ -1,0 +1,55 @@
+衛星データで海の船を数える：Sentinel-1の明るい点、AIが誤る4点
+
+■ この動画の内容
+Sentinel-1のレーダー画像で、静かな海は暗く、船や構造物は明るい点になることを使って、海の上の物を数える章。海の明るさは風や入射角で場所ごとに違うので、しきい値は画像全体で1つではなく、対象・保護・背景の3つの窓で周りの海から決めること、陸は海岸線に海側100mほどの余白を足して広めに除くこと、風車ややぐらは毎回同じ場所に出ること、明るい船は進行方向の決まった距離に弱い虚像を作ることを、しくみから見ます。較正せず余白も足さない、画像全体で1つのしきい値、陸を除く前の画像で数える、画素の数を隻数と呼ぶ、という4つの誤りを、AIが返した擬似コードと「312隻」の説明を一緒に点検して見つけます。候補の地図と表を手元で確かめる練習と、宿題つき。
+
+▶ 出典、指示文の例、ケース問題2問は章のページで
+https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-3-16-objects-at-sea.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-16-objects-at-sea
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-16-objects-at-sea&utm_content=cert
+
+■ Satellite to Decision について
+Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
+提供しているもの：
+・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）
+・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）
+・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
+・資格試験：衛星データマーケッター／衛星データ解析エンジニア
+・法人向け：RFPの作成と相見積もりの支援、研修
+サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-16-objects-at-sea&utm_content=about
+資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+
+■ 章立て
+0:00 海の上の物の検出：明るい点を拾って数える
+0:53 Satellite to Decision とは
+1:09 できるようになること
+2:46 しくみ：海は暗く、船は明るい。でも海の明るさは一定ではない
+4:32 しくみ：周りの海に合わせたしきい値（3つの窓）
+6:05 手順：図の5段階。最後の確認が人
+7:37 虚像（ゴースト）と、毎回同じ場所に出る点
+9:06 AIへの頼み方
+11:08 一緒に：抜粋を読む
+13:00 RFPと相見積もりの支援
+13:16 一緒に：判定する
+15:19 一緒に：候補の地図と表を確かめる
+17:05 船ではない明るい点4つと、例2つ
+19:23 この型が向かない条件
+21:04 手順のまとめ
+23:18 宿題：ケース問題 問1
+25:08 宿題を解いたら、章のページへ
+25:22 2つの資格が取得できます
+
+■ 出典と表記
+出典：NASA Earthdata「SAR Image Interpretation」（滑らかな面は暗く、角で電波を返す物は明るい。風で波立った水面は明るく返す）
+出典：ESA「SNAP Help：Object Detection」（Sentinel-1 Toolbox 9.0.0。対象・保護・背景の3つの窓、誤警報率、かたまりの大きさの選別）
+出典：Greidanus ほか「The SUMO Ship Detector Algorithm」（Remote Sensing、2017年。JRC。約100mの余白、200×200画素の区画、虚像、前の検出との重ね）
+出典：ESA「Sentinel-1 Instrument Payload」「S1 Products」「Thermal Denoising…」（IW幅250km、画素10m・分解能約20m×22m、EW 20m×40m、熱雑音はVHで明らか）
+出典：NASA SERVIR「Synthetic Aperture Radar (SAR) & Google Earth Engine」（2020年3月。風と海流は特にXとCバンドで返りを強める）
+出典：宇宙政策委員会 宇宙安全保障部会「『海洋状況把握に関する調査』について」（2017年2月。SARとAISの照合、VHで船・VVで航跡）
+出典：デューク大学「New Map Casts Light on Massive Scope of Hidden Human Activity in Oceans」（2024年1月。漁船の約75%が未追跡、風車がやぐらより多く）
+312個、62個、5倍、風車5基、東だけ風の強い朝は、章とケース問題の例として置いた架空の値と場面（作例）で、出典はありません
+音声：小春音アミ（あみたろの声素材工房）/ Style-Bert-VITS2　案内役：小春音アミ
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
