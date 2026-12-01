@@ -1,0 +1,49 @@
+衛星データで星空保護区の光害を追う：98地域で上向きの光が年1.6%減
+
+■ この動画の内容
+星空保護区に認定された地域の周辺98か所で、衛星が測る上向きの光が年1.6%減ったという研究（VIIRS、2012〜2020年）を、自治体や観光協会の業務に置き換えて解説します。無償の夜間光データで何が決められ、約500mの格子では何が見えないのか、白色LEDへの更新で見かけ上減る落とし穴まで、6分で見ていきます。
+
+▶ RFPの作成と相見積もりの相談は、フォームから
+https://ssskobj-dev.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-dark-sky-viirs-light-pollution
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-dark-sky-viirs-light-pollution&utm_content=cert
+
+■ Satellite to Decision について
+Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
+提供しているもの：
+・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）
+・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）
+・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
+・資格試験：衛星データマーケッター／衛星データ解析エンジニア
+・法人向け：RFPの作成と相見積もりの支援、研修
+サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-dark-sky-viirs-light-pollution&utm_content=about
+資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+
+■ 章立て
+0:00 星空を守る効果を、衛星で確かめる
+0:35 Satellite to Decision とは
+0:50 どこで、誰が、何のために
+1:43 研究の中身：98地域と98地域を比べた
+3:06 日本の認定地では、照明を何灯替えたか
+3:45 業務の流れの、どこに入るか
+4:34 衛星に任せることと、人が行うこと
+5:12 何を決める材料になるか
+5:55 RFPと相見積もりの支援
+6:09 2026年時点の限界
+7:13 無償の衛星で、どこまでできるか
+8:04 費用の考え方（データは無償、金額は非公開）
+8:56 向いている条件、向いていない条件
+9:42 自分の地域で検討する方へ
+10:02 2つの資格が取得できます
+
+■ 出典と表記
+出典：Kyba, Coesfeld（2021）International Journal of Sustainable Lighting, Vol.23 https://lightingjournal.org/index.php/path/article/view/111
+出典：Hyde ほか（2019）International Journal of Sustainable Lighting, Vol.21 https://open-science.unesco.org/records/yfgbt-f5226
+データ：Earth Observation Group（Colorado School of Mines）「VIIRS Nighttime Light」（2026年11月閲覧） https://eogdata.mines.edu/products/vnl/
+出典：越智信彰「星空保護区認定制度の概要とその意義」（東洋大学紀要、2024年） https://toyo.repo.nii.ac.jp/record/2000815/files/shizenkagaku68_015-034.pdf
+費用：この事例は無償データで成り立つ構成のため、有償画像の概算は置いていない。数字はすべて上の出典の値で、作例（例として置いた値）はない
+音声：AivisSpeech: 阿井田 茂（ACML 1.0）/ Style-Bert-VITS2　案内役：阿井田茂
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
