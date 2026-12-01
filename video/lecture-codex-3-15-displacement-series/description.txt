@@ -1,0 +1,52 @@
+衛星データの地盤変位の時系列：速度と累積、AIが誤る4点
+
+■ この動画の内容
+公開されている干渉SAR時系列解析の変位データ（欧州のEGMS、国土地理院の成果）を開き、年あたりの速度（mm/年）の地図と、1点の累積の変位（mm）の推移のグラフを出す章。速度は時系列に直線を当てはめた傾き、累積は期間の最初の観測を0とした履歴で、どちらも基準の点と期間に対する相対の値であること、上りと下りの軌道は別のデータであること、測点の無い場所は「動いていない」ではなく「測れていない」であることを、しくみから見ます。上りと下りを混ぜる、負の値を沈下と決めつける、速度に年数を掛けて累積を作る、測点の無い場所を補間で塗りつぶす、という4つの誤りを、AIが返したコードと説明を一緒にレビューして見つけます。地図とグラフを手元で確かめる練習と、宿題つき。
+
+▶ 出典、指示文の例、ケース問題2問は章のページで
+https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-3-15-displacement-series.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series&utm_content=cert
+
+■ Satellite to Decision について
+Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
+提供しているもの：
+・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）
+・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）
+・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
+・資格試験：衛星データマーケッター／衛星データ解析エンジニア
+・法人向け：RFPの作成と相見積もりの支援、研修
+サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series&utm_content=about
+資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+
+■ 章立て
+0:00 変位の時系列：速度、累積、基準の点
+0:51 Satellite to Decision とは
+1:07 できるようになること
+2:46 しくみ：速度と累積は別の量
+5:29 読む前に知っておく3つのこと
+7:52 AIへの頼み方
+9:57 一緒に：抜粋を読む
+11:55 一緒に：判定する
+14:19 衛星データの資格
+14:34 一緒に：地図とグラフを確かめる
+16:31 塗りつぶしてはいけない4つと、例2つ
+18:51 この型が向かない条件
+20:42 手順のまとめ
+23:04 宿題：ケース問題 問1
+25:07 宿題を解いたら、章のページへ
+25:21 2つの資格が取得できます
+
+■ 出典と表記
+出典：Copernicus Land Monitoring Service「EGMS Product User Manual」（版1.6、2022年）
+出典：Copernicus Land Monitoring Service「EGMS Product Description and Format Specification」（版3、2025年）
+出典：国土地理院「干渉SAR時系列解析」「岩手山の干渉SAR時系列解析結果（北行）」（2025年10月）
+出典：国土地理院「3次元的な変動把握」「衛星SARによる上下変動測量マニュアル」「干渉SARの誤差と補正」
+2019年まで−8mm/年、2020年以降横ばい、全期間の速度−4mm/年、2023年末の累積−36mm（速度×全期間の年数）は章の例2の値
+最大72mm、森の年2mm、±6mm/年は章とケース問題の例として置いた架空の値で、出典はありません
+港の埋立地、古い市街地、東の森は章で例として置いた場面
+音声：小春音アミ（あみたろの声素材工房）/ Style-Bert-VITS2　案内役：小春音アミ
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
