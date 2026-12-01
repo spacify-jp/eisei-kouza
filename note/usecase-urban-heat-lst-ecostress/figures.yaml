@@ -1,0 +1,45 @@
+# note記事「暑さ対策、どの地区から手を付けるか。衛星の地表面温度で市内の偏りを見る方法と、気温とは別物という前提」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: 公衆衛生・人道支援
+  title: 都市の暑さの偏りを、衛星の地表面温度で
+  sub: デリーの深夜、市街地39℃と農地15℃。画素は約70m
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星が行う
+    items:
+    - 市内全域の地表面温度を約70mで一度に測る
+    - 昼と夜の違う時刻に観測して偏りを示す
+    - データを無償で配信する
+  right:
+    title: 人が行う
+    items:
+    - 高齢者の分布や搬送の件数と重ねる
+    - 気温や暑さ指数を現地で測って関係を確かめる
+    - 対策の優先地区と手段を決める
+  note: 衛星が測るのは地面の温度。気温と健康被害は人が扱う
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 気温ではない
+    text: 測るのは地面の温度。昼は気温より高い
+    role: none
+  - title: 画素は約70m
+    text: 日なたと日かげは分けられない
+    role: none
+  - title: 雲があると欠ける
+    text: 梅雨や雷雨の時期は得にくい
+    role: none
+  - title: 時刻が日ごとに変わる
+    text: 比べる画像は時刻をそろえる
+    role: none
+  - title: 患者とは直接結べない
+    text: 搬送の統計は別に集める
+    role: none

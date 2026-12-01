@@ -2029,6 +2029,7 @@ usecases:
   verified: true
 - 'no': 102
   name: 都市の暑さの偏りの把握
+  slug: urban-heat-lst-ecostress
   theme: 公衆衛生・人道支援
   field: 公衆衛生
   stage: 研究
@@ -2048,6 +2049,7 @@ usecases:
   verified: true
 - 'no': 103
   name: PM2.5の長期曝露の推計
+  slug: pm25-exposure-satpm
   theme: 公衆衛生・人道支援
   field: 公衆衛生
   stage: 研究
@@ -2067,6 +2069,7 @@ usecases:
   verified: true
 - 'no': 104
   name: かんがい用水の消費量把握
+  slug: openet-irrigation-water-use
   theme: 農業・食料
   field: 農業
   stage: 商用

@@ -1,0 +1,75 @@
+# ユースケースの記事「都市の暑さの偏りを衛星データの地表面温度で見る」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 市内全域の地表面温度を約70mで一度に測る
+        - 昼と夜の違う時刻に観測して偏りを示す
+        - データを無償で配信する
+    right:
+      title: 人が行う
+      items:
+        - 高齢者の分布や搬送の件数と重ねる
+        - 気温や暑さ指数を現地で測って関係を確かめる
+        - 対策の優先地区と手段を決める
+    note: 衛星が測るのは地面の温度。気温と健康被害は人が扱う
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 気温ではない
+        text: 測るのは地面の温度。昼は気温より高い
+        role: none
+      - title: 画素は約70m
+        text: 日なたと日かげは分けられない
+        role: none
+      - title: 雲があると欠ける
+        text: 梅雨や雷雨の時期は得にくい
+        role: none
+      - title: 時刻が日ごとに変わる
+        text: 比べる画像は時刻をそろえる
+        role: none
+      - title: 患者とは直接結べない
+        text: 搬送の統計は別に集める
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の地表面温度を、暑熱対策計画の作成に入れる手順
+    steps:
+      - title: 画像を選ぶ
+        text: 晴れた日の昼と夜
+        who: satellite
+      - title: 地区で集計
+        text: 町丁目ごとの平均
+        who: satellite
+      - title: 統計と重ねる
+        text: 高齢者と搬送の件数
+        who: human
+      - title: 優先地区を決める
+        text: 緑化、遮熱、涼み処
+        who: human
+      - title: 現地で確かめる
+        text: 気温と暑さ指数を実測
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 地区ごとの偏り
+        text: 市内全域を一度に比べる
+      - title: 昼と夜の違い
+        text: 時刻の違う観測がある
+      - title: 街区や道路の単位
+        text: 約70mでは粗い
+      - title: 気温や暑さ指数
+        text: 地面の温度は別の量
