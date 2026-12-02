@@ -277,7 +277,7 @@ parts:
       - 自分の指示文を、目的、対象、範囲、頻度、許せる誤り、成果物、検収の方法がそろった依頼文に直せる
     must_include: [7項目との対応, 依頼文の型, 検収の方法, 抜けの見つけ方]
     material: ""
-    status: todo
+    status: done
 
   - id: codex-6-26-common-failures
     title: よくある失敗：誤りを仕込んだコードと結果を読む（総合問題）
@@ -287,4 +287,4 @@ parts:
       - 共通のレビュー観点を上から順に当て、コードと結果の問題を挙げられる
     must_include: [共通の観点を順に当てる, 複数の誤りが重なった例, 直し方の優先順位]
     material: ""
-    status: todo
+    status: done
