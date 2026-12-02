@@ -1,0 +1,117 @@
+# English use-case video. Same facts as casebook/urban-heat-lst-ecostress.qmd; English narration & slides.
+lang: en
+voice: Ryan
+title: "Mapping a city's heat with satellite land surface temperature"
+series: CASEBOOK
+kicker: Use case
+number: 102
+total: 221
+thumb: City heat map
+summary: How a city's environment and health teams can use thermal satellite data to compare land surface temperature district by district and narrow down where to act on heat. Based on NASA's ECOSTRESS observation of the 2022 Delhi heat wave. Who uses it, where it fits, what it decides, the limits as of 2026, and the cost. About 6 minutes.
+scenes:
+  - kind: cover
+    heading: Mapping a city's heat with satellite thermal data
+    sub: Which districts are hottest, seen as a surface-temperature map
+    say: In a heat wave, some districts of a city run far hotter than others. Can you see that difference across a whole city at once, instead of from a handful of weather stations? Thermal satellites can show it. They measure the temperature of the ground surface, district by district. In this video we look at who uses it, where it fits, what it lets you decide, the limits as of 2026, and the cost. One note up front - this measures the temperature of the ground, not the air people feel.
+
+  - kind: bullets
+    heading: Where, who, and why
+    items:
+      - "Who: a city's environment and public-health departments (the buyer)"
+      - "Why: to choose which districts to act on first in a heat wave"
+      - "The problem: a few weather stations cannot show heat district by district"
+      - "The idea: a thermal satellite maps surface temperature across the whole city"
+    say: The buyer here is a city's environment and public-health departments. In a heat wave they have to decide, on a limited budget, which districts get cooling shelters, street trees, greening, or heat-reflective paving first. Traditionally they judged this from a few weather stations and from complaint or ambulance counts. But stations are few, and nothing showed the spread of heat at the district level. A thermal satellite measures the heat coming off the ground and maps surface temperature across the whole city at once, so you can compare districts and pick where to act.
+
+  - kind: bullets
+    heading: "What ECOSTRESS saw in Delhi"
+    items:
+      - "ECOSTRESS: NASA's thermal instrument on the International Space Station, launched 2018"
+      - "Night of May 5, 2022, during an Indian heat wave: a research observation, not a city project"
+      - "Delhi and nearby villages above 35 C at night, peaking around 39 C"
+      - "Rural fields nearby had cooled to around 15 C - a difference of more than 20 C"
+      - "The image covers about 12,350 sq km, home to about 28 million people"
+    say: The example comes from NASA. ECOSTRESS - the Ecosystem Spaceborne Thermal Radiometer Experiment on Space Station - is a thermal instrument launched to the International Space Station in 2018. On the night of May 5, 2022, during an Indian heat wave, it captured heat islands near Delhi. This is a research observation that shows what the instrument can do, not a case where a city used it to decide on measures. Nighttime surface temperatures in Delhi and several smaller villages were above 35 degrees Celsius, peaking at about 39. The rural fields nearby had cooled to around 15 degrees - a difference of more than 20 degrees. The image covers about twelve thousand three hundred fifty square kilometres, home to about 28 million people.
+
+  - kind: steps
+    heading: "A hypothetical workflow"
+    items:
+      - Pick cloud-free day and night images for the target summer
+      - Average the surface temperature by district to map the spread across the city
+      - Overlay the elderly population, ambulance counts, and cooling-shelter locations
+      - Choose priority districts and measures - greening, reflective paving, shelters
+      - Confirm on site by measuring air temperature and a heat index
+    say: Here is a hypothetical workflow, not a real procedure. First, pick cloud-free day and night images for the summer you care about; since the observation time varies day to day, choose images taken at similar times. Second, average the surface temperature within each district and map the spread across the city. Third, overlay what the satellite cannot see - the elderly population, ambulance counts, and where cooling shelters are - from the city's own statistics. Fourth, choose the priority districts and the measures. And fifth, confirm on site by measuring air temperature and a heat index, both before and after the measures.
+
+  - kind: table
+    heading: Satellite versus people
+    columns: [The satellite does, The people do]
+    widths: [0.5, 0.5]
+    rows:
+      - [Map surface temperature across the city at about 70 m, Overlay health statistics and the elderly population]
+      - ["Show the spread between districts, day and night", Check the link to air temperature and ambulance counts]
+      - [Deliver the data free of charge, Decide the priority districts and the measures]
+    say: The split of roles looks like this. The satellite maps surface temperature across the whole city at about seventy-metre pixels, shows the spread between districts both day and night, and the data comes free of charge. The people overlay the health statistics and the elderly population, check how the surface temperature relates to air temperature and ambulance counts, and decide which districts to act on and how. The satellite shows you where heat concentrates; it does not choose the measures.
+
+  - kind: table
+    heading: What decisions it supports
+    columns: [What you receive, What you can decide]
+    widths: [0.44, 0.56]
+    rows:
+      - ["City-wide surface-temperature image, day and night", "The spread of heat, and candidate districts to study"]
+      - ["Average surface temperature by district (you build this)", "Priority order, and sites for greening or paving"]
+      - [Quality and cloud-mask information, Which pixels to drop and which images to use]
+      - [Overlay with elderly population and ambulance counts, "Where heat and vulnerability overlap, and shelter placement"]
+    say: Here is the data and what it lets you decide. The city-wide surface-temperature image, by day and by night, shows the spread of heat and the candidate districts to study. Averaging it by district - which you build yourself in a GIS - gives you a priority order and candidate sites for greening or reflective paving. The quality and cloud-mask information tells you which pixels to drop and which images are usable. And overlaying the elderly population and ambulance counts shows where heat and vulnerability overlap, which guides where to place cooling shelters.
+
+  - kind: bullets
+    heading: Limits as of 2026
+    items:
+      - It measures ground temperature, not the air temperature or heat index people feel
+      - At about 70 m a pixel cannot separate sun from shade, or a road from a street tree
+      - Clouds block it; the observation time varies day to day; frequency depends on the site
+      - It cannot tell you where or when heatstroke cases occur, or anything indoors
+      - A research observation so far, not a record of a city deciding measures with it
+    say: The limits, as of 2026. First, it measures the temperature of the ground. At night that is close to the air temperature, but by day the ground runs hotter, and it is not the heat index that reflects how a body feels. Second, at about seventy metres a single pixel cannot separate sun from shade, or a road from a street tree. Third, clouds block it, the observation time shifts from day to day because the station is not in a sun-synchronous orbit, and how often a place is seen depends on the site. Fourth, it cannot tell you where or when heatstroke cases occur, or anything happening indoors - the satellite sees the outdoor ground surface. And it remains a research observation, not a record of a city deciding its measures with it.
+
+  - kind: bullets
+    heading: How far do free satellites go?
+    items:
+      - "ECOSTRESS data is free from NASA's LP DAAC; the surface-temperature product comes about a day after observation"
+      - "Landsat 8 and 9 thermal: 100 m pixels, a fixed observation time, free from USGS since 2008"
+      - "Use ECOSTRESS for about 70 m at varying times; Landsat for a fixed time over long periods"
+      - "Either way the data cost is zero; the cost is the labour to analyse and cross-check"
+    say: So how far do free satellites take you? ECOSTRESS data is free from NASA's land-processes archive, and the surface-temperature product is published about a day after each observation. For a steady, fixed observation time over long periods, Landsat 8 and 9 carry a thermal sensor at one hundred metres, on a fixed schedule, free from the US Geological Survey since 2008. The rule of thumb - use ECOSTRESS when you need about seventy metres at different times of day, and Landsat when you need a fixed time compared across years. Either way the data itself costs nothing; the cost is the labour to analyse it and cross-check it.
+
+  - kind: table
+    heading: What it costs
+    columns: [Item, Note]
+    widths: [0.3, 0.7]
+    rows:
+      - [Data, "ECOSTRESS from NASA's LP DAAC, and Landsat from USGS, are both free"]
+      - [Analysis, "The main cost - selecting images, averaging by district, overlaying statistics (labour)"]
+      - [System, "A GIS is enough; no new hardware needed"]
+      - [Operating, "Reselect images each summer; measure air temperature on site before and after"]
+    say: On cost. The data is free - ECOSTRESS from NASA's archive and Landsat from the US Geological Survey. The main cost is labour - selecting the images, averaging by district, and overlaying the city's statistics. A geographic information system is enough; no new hardware is needed. Then each summer you reselect images, and you keep measuring air temperature on site before and after the measures. NASA built the ECOSTRESS instrument under a thirty-million-dollar cost cap, but that is NASA's development cost, not anything the user pays. No service price for this kind of work is published, so this runs on free data, with the budget going to people and field measurement.
+
+  - kind: table
+    heading: When it fits, and when it does not
+    columns: [Factor, Fits, Does not fit]
+    widths: [0.22, 0.39, 0.39]
+    rows:
+      - [What you want, Which districts are relatively hotter, The absolute air temperature or heat index]
+      - [Spatial unit, "District or school-zone (about 70 m pixels)", "A single block, road, or building"]
+      - [Time, Clear-day differences between day and night, "Cloudy spells, or daily continuous monitoring"]
+      - [After the data, You have health statistics and field measurement, Deciding from the image alone]
+    say: Finally, where it fits. It fits when you want to know which districts are relatively hotter, at the scale of a district or a school zone, comparing clear-day images between day and night, and when you have health statistics and field measurement to back it up. It does not fit when you need the absolute air temperature or heat index, when you need the scale of a single block, road, or building, during cloudy spells or for daily continuous monitoring, or when you would decide from the satellite image alone. Three points when you propose it - confirm the planning unit first, never say the satellite gives you air temperature, and be clear that this is still a research-stage observation.
+
+  - kind: cta
+    heading: Considering it for your city?
+    action: For an RFP and competitive quotes, contact us from the form
+    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    credits:
+      - "Source: NASA/JPL news release (12 May 2022) https://www.jpl.nasa.gov/news/nasas-ecostress-detects-heat-islands-in-extreme-indian-heat-wave"
+      - "Instrument specs: NASA/JPL ECOSTRESS Mission & FAQ (FAQ dated 1 Apr 2024) https://ecostress.jpl.nasa.gov/mission"
+      - "Landsat thermal and free access: USGS, Landsat 8-9 OLI/TIRS and Landsat Data Access (free since 2008) https://www.usgs.gov/landsat-missions/landsat-data-access"
+    say: To consider this for your own city or client, here is the next step. We help you write the RFP and gather competitive quotes, independent of any satellite operator or analytics company. Use the form in the description to get in touch. Thanks for watching.
