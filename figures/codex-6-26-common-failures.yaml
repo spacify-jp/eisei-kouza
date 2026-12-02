@@ -1,0 +1,46 @@
+# 「よくある失敗：誤りを仕込んだコードと結果を読む（総合問題）」の章の図。型は patterns/figures.md を参照。
+# scripts/figures.py が、ここから figures/codex-6-26-common-failures/<id>.svg を作る。
+# 12項目の観点は、この教材の第0部「コードの読み方とレビューの基本」の整理。
+
+figures:
+  - id: order
+    type: flow
+    alt: 共通のレビュー観点12項目を、5つの塊の順に当てる
+    steps:
+      - title: 取る
+        text: データ、実在、波長帯、倍率
+        who: satellite
+      - title: 選ぶ
+        text: 雲と影、座標、比べる条件
+        who: satellite
+      - title: 計算する
+        text: 基準の値、学習と確認
+        who: satellite
+      - title: まとめる
+        text: 欠けた値、面積
+        who: satellite
+      - title: 出す
+        text: 失敗の隠れ
+        who: satellite
+    note: 上流を直すと下流の数字が変わる。上から順に当て、上流から直す
+
+  - id: priority
+    type: funnel
+    alt: 誤りを直す順番：上流から、結果を無効にするものから
+    stages:
+      - label: 無効にする誤り
+        title: 倍率、比べる条件、学習と確認
+        text: 直す前の結果に意味がない。最初に直す
+        who: human
+      - label: 取る・選ぶ
+        title: 雲と影、位置と座標
+        text: 直すと計算以降が全部変わる
+        who: satellite
+      - label: 計算・まとめる
+        title: 基準の値、欠けた値、面積
+        text: 上流を直してから出し直す
+        who: satellite
+      - label: 出す
+        title: 失敗の隠れ、件数の表示
+        text: 残さず直す。次に使うとき黙って0になる
+        who: none

@@ -1,0 +1,52 @@
+# 「解析を頼むときの伝え方：指示文を依頼文に直す」の章の図。型は patterns/figures.md を参照。
+# scripts/figures.py が、ここから figures/codex-6-25-briefing-vendors/<id>.svg を作る。
+# 「要求水準を示し、手順は受注者の検討事項」の出典：環境省「地盤沈下観測等における衛星活用マニュアル」令和8年3月改訂版 2-6-1。
+# 「検査は10日以内」の出典：政府契約の支払遅延防止等に関する法律 第5条。
+
+figures:
+  - id: mapping
+    type: split
+    alt: AIへの指示文の7項目と、事業者への依頼文の7項目の対応
+    link: 直す
+    left:
+      title: 指示文（AIへ）
+      role: satellite
+      items:
+        - 目的、場所、期間
+        - 衛星と処理の段階
+        - 手順（計算の順番）
+        - 出力、確かめ方（途中の値）
+    right:
+      title: 依頼文（事業者へ）
+      role: human
+      items:
+        - 目的、対象、範囲、頻度
+        - 許せる誤り（指標・母数・線）
+        - 成果物（別表）
+        - 検収の方法（10日で見る項目）
+    note: 出典：環境省「衛星活用マニュアル」（要求水準を示し、手順は受注者の検討事項）
+
+  - id: checks
+    type: cards
+    alt: 依頼文の抜けを見つける6つの確認
+    columns: 3
+    items:
+      - title: 手順の残り
+        text: 関数名、計算の順番、ソフト名
+        role: human
+      - title: 指標・母数・線
+        text: 「精度95%」は3つとも無い
+        role: human
+      - title: 固定と提案
+        text: 同一の衛星は固定、選定は提案
+        role: human
+      - title: 成果物の別表
+        text: 形式、属性、座標系、欠ける場所
+        role: human
+      - title: 検収は10日以内
+        text: 現地確認は契約不適合へ
+        role: human
+      - title: 照査と不一致
+        text: 照査報告書、補足修正の負担
+        role: human
+    note: 出典：川崎市の仕様書（2025年度）、環境省「衛星活用マニュアル」、支払遅延防止法 第5条
