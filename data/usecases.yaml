@@ -2089,6 +2089,7 @@ usecases:
   verified: true
 - 'no': 105
   name: 土壌炭素クレジットの推定
+  slug: soil-carbon-credit-remote-sensing
   theme: 林業・カーボン
   field: カーボン
   stage: 商用
@@ -2108,6 +2109,7 @@ usecases:
   verified: true
 - 'no': 106
   name: 集魚灯漁船の夜間把握
+  slug: viirs-ais-dark-fleet-matching
   theme: 水産・海洋
   field: 水産・養殖
   stage: 商用
@@ -2127,6 +2129,7 @@ usecases:
   verified: true
 - 'no': 107
   name: 送配電線に近づく樹木の管理
+  slug: powerline-vegetation-satellite-risk
   theme: インフラ・建設
   field: インフラ維持管理
   stage: 商用

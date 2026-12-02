@@ -1,0 +1,75 @@
+# ユースケースの記事「放牧地の土壌炭素のカーボンクレジットを、衛星データとAIの推定で申請する」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星と解析が行う
+      items:
+        - 地表の反射と地形・気候から土壌炭素を推定
+        - 採取していない面積に推定を広げる
+        - 不確かさを見積もる
+    right:
+      title: 人が行う
+      items:
+        - 較正と検証のための土壌を採取する
+        - 方法論に沿って登録と検証を受ける
+        - 放牧の管理を続け、貯留を保つ
+    note: 衛星が出すのはモデルの推定。発行の根拠になるかは方法論と審査で決まる
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 土の中は直接測れない
+        text: 地表の反射からモデルで推定する
+        role: none
+      - title: 採取はなくならない
+        text: 較正と検証の土壌採取が残る
+        role: none
+      - title: 測り方が方法論で違う
+        text: 深さや方法が違い、比べにくい
+        role: none
+      - title: 貯留の継続は分からない
+        text: 永続期間とバッファは制度の話
+        role: none
+      - title: 測定の中身が非公表
+        text: 衛星名、採取の点数、精度
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の土壌炭素の推定を、クレジット事業の測定の工程に入れる手順
+    steps:
+      - title: 方法論を選ぶ
+        text: 使える版か
+        who: human
+      - title: 採取を設計
+        text: 較正と検証
+        who: human
+      - title: モデルを作る
+        text: 衛星＋地上
+        who: satellite
+      - title: 変化量を出す
+        text: 不確かさも
+        who: satellite
+      - title: 審査と発行
+        text: 検証と申請
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 広い放牧地
+        text: 採取の点を減らす
+      - title: 追加の採取地点
+        text: 不確かさの大きい所
+      - title: 小さな農地
+        text: 区画ごとの数値
+      - title: 採取なしの発行
+        text: 根拠にならない
