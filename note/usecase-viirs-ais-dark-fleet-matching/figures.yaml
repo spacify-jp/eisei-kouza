@@ -1,0 +1,45 @@
+# note記事「AISを出さない漁船の船舶検知はどこまでできるか。夜の衛星データの光3,150万件を照合して分かった「5分の1しか船が分からない」という現実」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: 水産・海洋
+  title: 夜の衛星の光で、AISを出さない漁船を数える
+  sub: 3,150万件の光のうち、船が分かったのは5分の1強
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星が行う
+    items:
+    - 毎晩、船の光の位置と明るさを検出する
+    - AISの航跡と照合し、対応する船を推定
+    - 合わない光の分布を地図にする
+  right:
+    title: 人が行う
+    items:
+    - 巡視と航空機の派遣先を決める
+    - 現場で船を確認し、違法かを判断する
+    - AISの義務づけや外交の申し入れを検討
+  note: 衛星が示すのは光の有無と明るさ。違法かどうかは人が判断する
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 1画素は750m
+    text: 近くの船が1つに数えられる
+    role: none
+  - title: 雲と月明かり
+    text: 見えない夜がある
+    role: none
+  - title: 光の有無と明るさだけ
+    text: 船の種類や違法かは分からない
+    role: none
+  - title: 弱い光は誤検出が混じる
+    text: 宇宙線、飛行機、オーロラ
+    role: none
+  - title: 光を使わない船は見えない
+    text: 底びき網や延縄は別の手段で
+    role: none

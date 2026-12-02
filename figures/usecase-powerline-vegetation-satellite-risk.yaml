@@ -1,0 +1,75 @@
+# ユースケースの記事「送電線に近づく樹木の危険度を衛星データで径間ごとに評価し、伐採の順番を決める」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 線路の全長を径間ごとに評価する
+        - 接近と倒木の危険を色分けする
+        - 1〜2年先の接近を予測する
+    right:
+      title: 人が行う
+      items:
+        - 木の健康と樹種を現地で見る
+        - 伐採と剪定の順番と予算を決める
+        - 作業と結果を記録に戻す
+    note: 衛星は「どの径間を先に見るか」の材料。切るかどうかは現地で決める
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 解析は年1回
+        text: 間の成長や倒木は追えない
+        role: none
+      - title: 結果まで約8週間
+        text: 嵐の直後や週単位には向かない
+        role: none
+      - title: 木の健康は現地で
+        text: 根の浮き、病気、樹種は衛星で分からない
+        role: none
+      - title: 衛星と分解能が非公表
+        text: 無償データで成り立つかは不明
+        role: none
+      - title: 停電50%減は公表値
+        text: 提供側の数字で第三者の検証はない
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の植生の危険度を、伐採の年次計画に入れる手順
+    steps:
+      - title: 基準を整える
+        text: 線路と離隔
+        who: human
+      - title: 径間を評価
+        text: 接近と倒木
+        who: satellite
+      - title: 現地で見る
+        text: 健康と樹種
+        who: human
+      - title: 順番と予算
+        text: 伐採と剪定
+        who: human
+      - title: 記録に戻す
+        text: 翌年と比べる
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 数百kmの年次計画
+        text: 伐採の順番を決める
+      - title: 1〜2年先の予測
+        text: 予算の配分
+      - title: 嵐の直後
+        text: 年1回では追えない
+      - title: 木の健康と樹種
+        text: 現地で見るしかない

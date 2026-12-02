@@ -1,0 +1,86 @@
+# ユースケースの記事「夜の衛星データの光とAISを照合し、信号を出さない漁船の分布を毎晩つかむ」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星が行う
+      items:
+        - 毎晩、船の光の位置と明るさを検出する
+        - AISの航跡と照合し、対応する船を推定
+        - 合わない光の分布を地図にする
+    right:
+      title: 人が行う
+      items:
+        - 巡視と航空機の派遣先を決める
+        - 現場で船を確認し、違法かを判断する
+        - AISの義務づけや外交の申し入れを検討
+    note: 衛星が示すのは光の有無と明るさ。違法かどうかは人が判断する
+
+  - id: matched
+    type: bar
+    alt: 2017〜2021年の光の検出と、AISの船と対応づけられた数
+    unit: 万件（夜間の光の検出）
+    source: Global Fishing Watch「New Techniques Reveal Fishing Vessel Identities in the Dark of Night」（2022年4月）
+    items:
+      - label: 船とみられる光の検出
+        value: 3150
+      - label: AISの船と対応づけられた
+        value: 720
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 1画素は750m
+        text: 近くの船が1つに数えられる
+        role: none
+      - title: 雲と月明かり
+        text: 見えない夜がある
+        role: none
+      - title: 光の有無と明るさだけ
+        text: 船の種類や違法かは分からない
+        role: none
+      - title: 弱い光は誤検出が混じる
+        text: 宇宙線、飛行機、オーロラ
+        role: none
+      - title: 光を使わない船は見えない
+        text: 底びき網や延縄は別の手段で
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 夜間光とAISの照合を、海域の監視計画に入れる手順
+    steps:
+      - title: 対象を決める
+        text: 海域と漁の種類
+        who: human
+      - title: 光を照合する
+        text: 検出と航跡
+        who: satellite
+      - title: 地図にする
+        text: 合わない光の傾向
+        who: satellite
+      - title: 派遣先を選ぶ
+        text: 巡視船と航空機
+        who: human
+      - title: 現場で確認
+        text: 違法の判断
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 集魚灯の船団
+        text: 分布と季節の変化
+      - title: AISを出さない船
+        text: 集まる海域の特定
+      - title: 密集した船団
+        text: 隻数は数えにくい
+      - title: 光を使わない漁
+        text: 違法かも分からない
