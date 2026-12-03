@@ -1,0 +1,86 @@
+# ユースケースの記事「ガスフレアの燃焼量を衛星データで国・施設ごとに推定する：世界銀行が夜の赤外（VIIRS）から毎年公表する追跡の仕組み」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星側が行う
+      items:
+        - 夜の熱から約1,100℃以上の熱源を毎晩検出
+        - 放射の強さをガスの量に換算する
+        - 施設ごと、国ごとの年間の推定値を公表
+    right:
+      title: 人が行う
+      items:
+        - 施設台帳と突き合わせ、持ち主を特定する
+        - 回収設備を入れる油田の優先順位を決める
+        - 自己申告と推定の差を点検し、現地で実測
+    note: 衛星の推定は傾向と点検の順番を決める材料。確定値は現地の計量で
+
+  - id: volume
+    type: bar
+    alt: 世界のフレア量（新しい手法による推定）
+    unit: bcm（10億m³、上流の石油・ガス施設）
+    source: 世界銀行「Global Gas Flaring Tracker Report」（2026年6月）
+    items:
+      - label: 2024年
+        value: 157
+      - label: 2025年
+        value: 167
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 推定値であって実測ではない
+        text: 現地の計測は反映していない
+        role: none
+      - title: 画素は約750m
+        text: 近いフレアが混ざる
+        role: none
+      - title: 較正が2026年に変わった
+        text: 過去の数字も直された
+        role: none
+      - title: 小さな炎と消えたフレア
+        text: 熱として見えない
+        role: none
+      - title: 持ち主の取り違え
+        text: 台帳との突き合わせで決まる
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星のフレア推定を、削減投資の優先順位づけに入れる手順
+    steps:
+      - title: 公開データ
+        text: 地点ごとの推定量
+        who: satellite
+      - title: 台帳と照合
+        text: 持ち主を特定
+        who: human
+      - title: 申告と比べる
+        text: 施設ごとの経年
+        who: satellite
+      - title: 現地で実測
+        text: 差の大きい施設
+        who: human
+      - title: 優先順位
+        text: 回収設備と目標
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 国や鉱区の傾向
+        text: 年ごとの比較
+      - title: 離れた大きなフレア
+        text: 施設ごとの推定
+      - title: 密集した施設
+        text: 個別の量は混ざる
+      - title: 消えたフレア
+        text: メタン漏れは見えない

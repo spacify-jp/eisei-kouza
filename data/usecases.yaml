@@ -2149,6 +2149,7 @@ usecases:
   verified: true
 - 'no': 108
   name: 地震後の建物・道路の被害判読
+  slug: cems-earthquake-damage-grading
   theme: 防災
   field: 防災・災害対応
   stage: 商用
@@ -2168,6 +2169,7 @@ usecases:
   verified: true
 - 'no': 109
   name: 衛星雨量の天候インデックス保険
+  slug: gsmap-weather-index-insurance
   theme: 保険・金融
   field: 保険
   stage: 商用
@@ -2187,6 +2189,7 @@ usecases:
   verified: true
 - 'no': 110
   name: ガスフレアの量の推定
+  slug: gas-flaring-viirs-tracker
   theme: エネルギー・資源
   field: エネルギー
   stage: 商用

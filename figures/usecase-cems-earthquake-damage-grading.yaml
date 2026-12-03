@@ -1,0 +1,75 @@
+# ユースケースの記事「地震の被害把握に衛星データ：2023年トルコ地震で欧州の緊急地図サービスが発動から40時間で最初の地図を出した仕組み」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星側が行う
+      items:
+        - 地震の翌日から1m未満の光学画像を撮る
+        - 人が判読し、建物と道路の被害を地図に
+        - 地図と図形データを公開する
+    right:
+      title: 当局が行う
+      items:
+        - 救助隊と物資を送る地区の順番を決める
+        - 現地で倒壊の有無と閉じ込めを確かめる
+        - 被害を確定し、支援の配分を決める
+    note: 衛星の地図は配分の順番を決める材料。被害の確定は現地で行う
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 最初の地図まで40時間
+        text: 発災直後の救助には間に合わない
+        role: none
+      - title: 雲で撮り直しが要る
+        text: 全地区の解析は地震の3日後
+        role: none
+      - title: 建物単位は半分の地区
+        text: 残りは被害面積（ha）で示す
+        role: none
+      - title: 外壁や内部は見えない
+        text: 真上からでは損傷を見逃す
+        role: none
+      - title: 閉じ込めは分からない
+        text: 救助の要否は現地で決める
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 地震直後の被害判読図を、初動の配分に入れる手順
+    steps:
+      - title: 平時に備える
+        text: 地区と依頼の窓口
+        who: human
+      - title: 画像を手配
+        text: 発災後すぐ依頼
+        who: human
+      - title: 判読図を集計
+        text: 地区ごとの被害
+        who: satellite
+      - title: 配分を決める
+        text: 救助隊と物資
+        who: human
+      - title: 現地で更新
+        text: 確認結果を戻す
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 地区ごとの多寡
+        text: 配分の順番を決める
+      - title: 通れない道路
+        text: 輸送経路の候補
+      - title: 建物ごとの倒壊
+        text: 半分の地区で判読
+      - title: 外壁や内部の損傷
+        text: 閉じ込めも分からない

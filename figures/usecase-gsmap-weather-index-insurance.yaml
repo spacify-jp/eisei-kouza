@@ -1,0 +1,95 @@
+# ユースケースの記事「雨量計のない地域で衛星データの雨量から保険金を払う天候インデックス保険」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星側が行う
+      items:
+        - 全球の雨量を約10km格子で1時間ごとに推定
+        - 格子ごとの雨季の累積雨量を計算する
+        - 基準との差で支払いの発動を決める
+    right:
+      title: 人が行う
+      items:
+        - 過去の雨量と減収から基準と保険料を設計
+        - 銀行や小口金融機関を通じて販売する
+        - 農家に説明し、現地の減収を聞き取る
+    note: 衛星の雨量は支払いの発動を決める指標。減収そのものは見ていない
+
+  - id: compare
+    type: split
+    alt: 同じ会社の2つの雨量保険の違い
+    link: 対
+    left:
+      title: タイ（気象局の値）
+      role: human
+      items:
+        - 2010年から販売
+        - 指標はタイ気象局の累積降水量
+        - 2012年の干ばつで加入者の80%超に支払い
+    right:
+      title: ミャンマー（衛星の値）
+      role: satellite
+      items:
+        - 2014年12月に開発
+        - 指標はGSMaPの雨季の累積雨量
+        - 2018年12月〜2021年1月に試行。実績は非公表
+    note: 出典：環境省（2016年）、A-PLAT（2022年更新）、損害保険会社の発表資料（2018年）
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 格子は約10km
+        text: 村の中の降り方の違いは表せない
+        role: none
+      - title: 雨量と減収のずれ
+        text: ベーシスリスクが残る
+        role: none
+      - title: 推定値であること
+        text: 雨量計の観測値ではない
+        role: none
+      - title: 実績は公表されていない
+        text: 加入者数、保険料、支払い
+        role: none
+      - title: 販売網がないと売れない
+        text: 融資とセットの銀行や小口金融
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星雨量の天候インデックス保険を、商品開発に入れる手順
+    steps:
+      - title: 対象と販売網
+        text: 地域、作物、銀行
+        who: human
+      - title: 過去を照合
+        text: 衛星雨量と減収
+        who: satellite
+      - title: 基準を設計
+        text: 格子ごとの雨量
+        who: human
+      - title: 販売する
+        text: 農地の位置を格子に
+        who: human
+      - title: 発動と確認
+        text: 累積雨量で支払い
+        who: satellite
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 観測所のない地域
+        text: 広い範囲の少雨
+      - title: 雨季の累積の干ばつ
+        text: 基準で発動できる
+      - title: 村ごとに違う雨
+        text: 10kmの格子では同じ
+      - title: 病害虫や洪水
+        text: 雨量では分からない
