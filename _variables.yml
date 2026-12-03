@@ -69,7 +69,8 @@ cert:
   business: 衛星データマーケッター
   analysis_en: Satellite Data Analysis Engineer
   business_en: Satellite Data Marketer
-  url: "https://ssskobj-dev.github.io/eisei-kouza/cert.html"
+  # 動画の最後の案内に出すアドレス（日本語）。2026年12月から note のアカウントに変更。サイトの資格のページは cert.qmd
+  url: "https://note.com/s_to_decision"
   url_en: "https://ssskobj-dev.github.io/eisei-kouza/en/cert.html"
   fee: "2,980"          # 受験料（1回の受験につき、円）
   lead_months: "3"      # 試験日は、申し込みから何か月後か
