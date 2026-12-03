@@ -1,0 +1,45 @@
+# note記事「雨量計のない地域で、干ばつの保険は作れるか。損害保険会社がミャンマーの農家向けに約10km格子の衛星データの雨量で試作した天候インデックス保険と、残る「雨量と減収のずれ」」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: 保険・金融
+  title: 雨量計のない地域の、干ばつ保険
+  sub: 約10km格子の衛星雨量で払う天候インデックス保険の試作
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星側が行う
+    items:
+    - 全球の雨量を約10km格子で1時間ごとに推定
+    - 格子ごとの雨季の累積雨量を計算する
+    - 基準との差で支払いの発動を決める
+  right:
+    title: 人が行う
+    items:
+    - 過去の雨量と減収から基準と保険料を設計
+    - 銀行や小口金融機関を通じて販売する
+    - 農家に説明し、現地の減収を聞き取る
+  note: 衛星の雨量は支払いの発動を決める指標。減収そのものは見ていない
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 格子は約10km
+    text: 村の中の降り方の違いは表せない
+    role: none
+  - title: 雨量と減収のずれ
+    text: ベーシスリスクが残る
+    role: none
+  - title: 推定値であること
+    text: 雨量計の観測値ではない
+    role: none
+  - title: 実績は公表されていない
+    text: 加入者数、保険料、支払い
+    role: none
+  - title: 販売網がないと売れない
+    text: 融資とセットの銀行や小口金融
+    role: none

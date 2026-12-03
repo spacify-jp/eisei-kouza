@@ -1,0 +1,45 @@
+# note記事「油田で燃やされるガスは、外から測れるか。世界銀行が夜の衛星データ（VIIRS）から毎年公表するフレア量と、「実測ではない」という限界」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: エネルギー・資源
+  title: 油田で燃やされるガスは、外から測れるか
+  sub: 夜の衛星の熱から推定、2025年は167bcm、9か国で83%
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星側が行う
+    items:
+    - 夜の熱から約1,100℃以上の熱源を毎晩検出
+    - 放射の強さをガスの量に換算する
+    - 施設ごと、国ごとの年間の推定値を公表
+  right:
+    title: 人が行う
+    items:
+    - 施設台帳と突き合わせ、持ち主を特定する
+    - 回収設備を入れる油田の優先順位を決める
+    - 自己申告と推定の差を点検し、現地で実測
+  note: 衛星の推定は傾向と点検の順番を決める材料。確定値は現地の計量で
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 推定値であって実測ではない
+    text: 現地の計測は反映していない
+    role: none
+  - title: 画素は約750m
+    text: 近いフレアが混ざる
+    role: none
+  - title: 較正が2026年に変わった
+    text: 過去の数字も直された
+    role: none
+  - title: 小さな炎と消えたフレア
+    text: 熱として見えない
+    role: none
+  - title: 持ち主の取り違え
+    text: 台帳との突き合わせで決まる
+    role: none
