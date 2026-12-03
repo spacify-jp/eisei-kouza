@@ -1,0 +1,46 @@
+衛星データで森林の材積を推定：北海道が光学4種とSAR2種を比べる実証
+
+■ この動画の内容
+北海道の令和8年度の委託事業で、3社の共同体が衛星画像から森林の地上部バイオマス量を推定し、標準地調査をどこまで置き換えられるかを検証する実証（2026年8月開始）を解説します。林業の従事者が35年で約3分の1に減った背景、正解のデータが航空レーザーと地上調査に頼ること、結果がまだ出ていない段階で何が言えて何が言えないか、費用がどこにかかるかまで、7分で見ていきます。
+
+▶ RFPの作成と相見積もりの相談は、フォームから
+https://ssskobj-dev.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=cert
+
+■ Satellite to Decision について
+Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
+提供しているもの：
+・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）
+・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）
+・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
+・資格試験：衛星データマーケッター／衛星データ解析エンジニア
+・法人向け：RFPの作成と相見積もりの支援、研修
+サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=about
+資格：https://note.com/s_to_decision
+
+■ 章立て
+0:00 森林の材積を、衛星で先に粗くつかむ
+0:45 Satellite to Decision とは
+1:01 どこで、誰が、何のために
+2:08 業務の流れの、どこに入るか
+3:21 衛星に任せることと、人が行うこと
+4:28 何を決める材料になるか
+5:18 2026年時点の限界
+6:47 衛星データの資格
+7:00 無償の衛星で、どこまでできるか
+7:46 費用の考え方（事業費は非公開）
+8:52 向いている条件、向いていない条件
+9:40 自分の地域で検討する方へ
+10:00 2つの資格が取得できます
+
+■ 出典と表記
+出典：nitay株式会社「森林資源量推定の実証を開始」（2026年9月8日、PR TIMES） https://prtimes.jp/main/html/rd/p/000000003.000188172.html
+出典：林野庁「リモートセンシング技術やその利用方法等に関する手引き」（2018年3月） https://www.rinya.maff.go.jp/j/keikaku/smartforest/attach/pdf/smart_forestry-20.pdf
+出典：北海道「公募型プロポーザルの実施（衛星データ利活用実証事業委託業務）」（2026年5月13日） https://www.pref.hokkaido.lg.jp/sm/kmc/257922.html
+費用：事業費は非公開で、出典に画像の公開価格がないため、有償画像の概算は置いていない。数字はすべて出典の値で、作例はない
+音声：AivisSpeech: TANAKA（ACML 1.0）/ Style-Bert-VITS2　案内役：TANAKA
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
