@@ -1,0 +1,49 @@
+衛星データで地震の被害を地図に：トルコ地震、初動40時間、建物・街区4,042
+
+■ この動画の内容
+2023年のトルコ地震で、欧州のコペルニクス緊急管理サービス（CEMS）が発動から40時間で最初の被害判読の地図を出し、4日で20地区・53枚、建物または街区4,042・道路72kmの被害を推定した事例。防災当局が救助隊と物資の配分の順番を決める材料にどう使うか、雲と真上からの視点の限界、無償の衛星でどこまでできるか、費用がどこにかかるかまでを6分で解説します。
+
+▶ RFPの作成と相見積もりの相談は、フォームから
+https://ssskobj-dev.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cems-earthquake-damage-grading
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cems-earthquake-damage-grading&utm_content=cert
+
+■ Satellite to Decision について
+Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
+提供しているもの：
+・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）
+・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）
+・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
+・資格試験：衛星データマーケッター／衛星データ解析エンジニア
+・法人向け：RFPの作成と相見積もりの支援、研修
+サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cems-earthquake-damage-grading&utm_content=about
+資格：https://note.com/s_to_decision
+
+■ 章立て
+0:00 衛星データで地震の被害を地図に
+0:36 Satellite to Decision とは
+0:51 どこで、誰が、何のために
+1:43 業務の流れの、どこに入るか
+2:29 衛星に任せることと、人が行うこと
+3:15 何を決める材料になるか
+3:57 2026年時点の限界
+5:11 RFPと相見積もりの支援
+5:25 無償の衛星で、どこまでできるか
+6:14 費用はどこにかかるか（概算）
+7:03 向いている条件、向いていない条件
+7:49 自分の地域で検討する方へ
+8:11 2つの資格が取得できます
+
+■ 出典と表記
+出典：Copernicus EMS「Information Bulletin 165」（2023年2月10日） https://mapping.emergency.copernicus.eu/news/
+出典：Copernicus EMS「EMSR648 AOI04 Kahramanmaras Grading map」（2023年2月8日。画像の仕様と判読の条件）
+出典：JRC「M7.8 and M7.5 Earthquakes in Türkiye and Syria, Update#3」JRC133280（2023年2月10日。664km²、雲、AFADの6,444棟）
+出典：IEEE JSTARS 2025「Post-Earthquake Damage Mapping via Remote Sensing」（外壁や内部の損傷） DOI: 10.1109/JSTARS.2025.3641234
+出典：Copernicus EMS「Who can request the service」（2026年4月21日更新）
+費用：画像の調達額と商用画像の価格は出典に無いため、金額の仮定は置いていない。無償で受け取る前提の仮定は記事と同じ
+「たとえば」の数字（0.5m、雲9%、33度、6,444棟）は出典の記載で、作例ではない。計算した値は無い
+音声：AivisSpeech: 阿井田 茂（ACML 1.0）/ Style-Bert-VITS2　案内役：阿井田茂
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
