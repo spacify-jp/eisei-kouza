@@ -1023,7 +1023,7 @@ def book_colophon(c, bk, variables):
     m = _book_meta(c, bk, variables)
     site = m["site"]
     rows = [("発行", site.get("operator", "")), ("住所", site.get("address", "")),
-            ("連絡先", site.get("email", "")), ("サイト", site["url"]),
+            ("連絡先", "相談フォーム（サイトの「相談する」から）"), ("サイト", site["url"]),
             ("監修", site.get("supervision", ""))]
     if m["date"]:
         rows.insert(0, (m["edition"] + " 発行", m["date"]))
@@ -1085,7 +1085,7 @@ def book_epub(course_id, c, bk, parts, fill_var, variables):
     site = variables["site"]
     body.append("\n# 奥付 {.unnumbered}\n\n" + f"**{title}**\n\n"
                 + (f"{m['edition']}　{m['date']}\n\n" if m["date"] else "")
-                + f"発行：{site.get('operator', '')}  \n連絡先：{site.get('email', '')}  \nサイト：{site['url']}\n\n"
+                + f"発行：{site.get('operator', '')}  \n連絡先：相談フォーム（サイトの「相談する」から）  \nサイト：{site['url']}\n\n"
                 + (f"{site.get('supervision', '')}\n\n" if site.get("supervision") else "")
                 + "本書の内容の無断転載を禁じます。本書に記載の数字・制度は出典に示した時点のもので、変わることがあります。本書は特定の事業者・サービスを推奨するものではありません。\n")
     name = f"{course_id}-epub"
