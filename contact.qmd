@@ -1,0 +1,153 @@
+---
+title: "お問い合わせ"
+subtitle: "ご相談、ご質問、記事の誤りのご指摘を受け付けます"
+description: "Satellite to Decision へのお問い合わせ。法人での利用、研修、資格、検定対策講座、本、取材のご相談、記事の内容についてのご質問を受け付けます。"
+toc: false
+---
+
+下のフォームからお送りください。内容を確かめて、ご入力のメールアドレスにお返事します。お返事まで数日いただくことがあります。
+
+```{=html}
+<style>
+.s2d-contact{max-width:640px;margin:1.5rem 0 2rem}
+.s2d-contact .f{display:flex;flex-direction:column;gap:.35rem;margin-bottom:1.15rem}
+.s2d-contact label{font-weight:700;font-size:.95rem}
+.s2d-contact .req{color:#c2410c;font-size:.8rem;margin-left:.4rem;font-weight:700}
+.s2d-contact .opt{color:var(--bs-secondary-color,#6c757d);font-size:.8rem;margin-left:.4rem;font-weight:400}
+.s2d-contact input[type=text],.s2d-contact input[type=email],.s2d-contact input[type=tel],.s2d-contact select,.s2d-contact textarea{
+  width:100%;font:inherit;padding:.65rem .8rem;border-radius:10px;border:1px solid var(--bs-border-color,#ced4da);
+  background:var(--bs-body-bg,#fff);color:var(--bs-body-color,#212529)}
+.s2d-contact textarea{min-height:11rem;resize:vertical;line-height:1.7}
+.s2d-contact input:focus,.s2d-contact select:focus,.s2d-contact textarea:focus{outline:3px solid rgba(47,93,148,.35);border-color:#2f5d94}
+.s2d-contact .help{font-size:.82rem;color:var(--bs-secondary-color,#6c757d);margin:0}
+.s2d-contact .agree{flex-direction:row;align-items:flex-start;gap:.6rem;font-weight:400}
+.s2d-contact .agree input{margin-top:.35rem;width:1.1rem;height:1.1rem;flex:none}
+.s2d-contact .agree label{font-weight:400}
+.s2d-contact .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.s2d-contact button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:.8rem 1.6rem;background:#2f5d94;color:#fff;cursor:pointer}
+.s2d-contact button[disabled]{opacity:.5;cursor:not-allowed}
+.s2d-contact .err{color:#c43d2f;font-size:.88rem;margin:.3rem 0 0;display:none}
+.s2d-contact .f.bad .err{display:block}
+.s2d-contact .f.bad input,.s2d-contact .f.bad textarea{border-color:#c43d2f}
+.s2d-done{display:none;max-width:640px;border:2px solid #2f5d94;border-radius:14px;padding:1.2rem 1.4rem;margin:1.5rem 0 2rem}
+.s2d-done h2{margin-top:0;font-size:1.25rem}
+.s2d-fail{display:none;color:#c43d2f;margin-top:.8rem}
+</style>
+
+<form class="s2d-contact" id="s2d-contact" novalidate>
+  <div class="f" data-need="1">
+    <label for="c-name">お名前<span class="req">必須</span></label>
+    <input type="text" id="c-name" name="name" autocomplete="name" maxlength="100">
+    <p class="err">お名前を入れてください。</p>
+  </div>
+  <div class="f">
+    <label for="c-org">会社名・団体名<span class="opt">任意</span></label>
+    <input type="text" id="c-org" name="org" autocomplete="organization" maxlength="150">
+  </div>
+  <div class="f" data-need="email">
+    <label for="c-email">メールアドレス<span class="req">必須</span></label>
+    <input type="email" id="c-email" name="email" autocomplete="email" maxlength="200">
+    <p class="help">お返事はこのアドレスに送ります。</p>
+    <p class="err">メールアドレスの形を確かめてください（例：name@example.com）。</p>
+  </div>
+  <div class="f">
+    <label for="c-tel">電話番号<span class="opt">任意</span></label>
+    <input type="tel" id="c-tel" name="tel" autocomplete="tel" maxlength="30">
+  </div>
+  <div class="f">
+    <label for="c-kind">お問い合わせの種類</label>
+    <select id="c-kind" name="kind">
+      <option>会社や部署での利用（法人プラン）</option>
+      <option>社内研修、分野に合わせた講座</option>
+      <option>資格（衛星データマーケッター、衛星データ解析エンジニア）</option>
+      <option>サテライトデータビジネス検定の対策講座</option>
+      <option>本、教材</option>
+      <option>有料登録の開始のお知らせを希望</option>
+      <option>取材、講演、掲載</option>
+      <option>記事の内容についてのご質問、誤りのご指摘</option>
+      <option selected>その他</option>
+    </select>
+  </div>
+  <div class="f" data-need="1">
+    <label for="c-body">お問い合わせの内容<span class="req">必須</span></label>
+    <textarea id="c-body" name="body" maxlength="4000"></textarea>
+    <p class="help">ご相談の場合は、対象の地域や業務、時期、ご予算の目安があると、お返事が早くなります。</p>
+    <p class="err">内容を入れてください。</p>
+  </div>
+  <div class="hp" aria-hidden="true"><label for="c-web">この欄は空のままにしてください</label><input type="text" id="c-web" name="web" tabindex="-1" autocomplete="off"></div>
+  <div class="f agree" data-need="agree">
+    <input type="checkbox" id="c-agree" name="agree">
+    <label for="c-agree"><a href="privacy.html" target="_blank">プライバシーポリシー</a>に同意して送信します<span class="req">必須</span></label>
+    <p class="err" style="flex-basis:100%">同意のチェックを入れてください。</p>
+  </div>
+  <button type="submit" id="c-send" data-s2d-track="contact_submit">送信する</button>
+  <p class="s2d-fail" id="c-fail" role="alert">送信できませんでした。通信の状態を確かめて、もう一度お試しください。うまくいかない場合は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdnVnZ8Zyy489Uv9cZFXWKydWljGHd-dhqgPjqQtlrSQVCxIg/viewform" target="_blank">こちらのフォーム</a>からお送りください。</p>
+</form>
+
+<div class="s2d-done" id="s2d-done" role="status" tabindex="-1">
+  <h2>送信しました</h2>
+  <p>お問い合わせありがとうございます。内容を確かめて、ご入力のメールアドレスにお返事します。数日たってもお返事がない場合は、迷惑メールのフォルダもご確認ください。</p>
+  <p style="margin-bottom:0"><a href="index.html">トップページに戻る</a></p>
+</div>
+
+<noscript><p>このフォームは JavaScript を使います。JavaScript が使えない場合は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSdnVnZ8Zyy489Uv9cZFXWKydWljGHd-dhqgPjqQtlrSQVCxIg/viewform">こちらのフォーム</a>からお送りください。</p></noscript>
+
+<script>
+(function () {
+  // 送り先は Google フォーム（_variables.yml の site.contact と同じフォーム）。
+  // 回答は Google フォームに溜まり、フォームの設定でメール通知を有効にすると持ち主のアドレスに届く。
+  var POST = "https://docs.google.com/forms/d/e/1FAIpQLSdnVnZ8Zyy489Uv9cZFXWKydWljGHd-dhqgPjqQtlrSQVCxIg/formResponse";
+  var F = { name: "entry.2005620554", email: "entry.1045781291", tel: "entry.1166974658", body: "entry.839337160" };
+  var form = document.getElementById("s2d-contact");
+  if (!form) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var okMail = function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); };
+
+  function check() {
+    var good = true;
+    form.querySelectorAll(".f[data-need]").forEach(function (box) {
+      var need = box.getAttribute("data-need");
+      var el = box.querySelector("input,textarea");
+      var v = el.type === "checkbox" ? el.checked : el.value.trim();
+      var ok = need === "email" ? okMail(v) : !!v;
+      box.classList.toggle("bad", !ok);
+      if (!ok && good) { el.focus(); good = false; }
+    });
+    return good;
+  }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    $("c-fail").style.display = "none";
+    if ($("c-web").value) return;          // 機械による送信は捨てる
+    if (!check()) return;
+    var org = $("c-org").value.trim();
+    var body = "【種類】" + $("c-kind").value + "\n"
+      + (org ? "【会社・団体】" + org + "\n" : "")
+      + "【送信元】" + location.href + "\n\n" + $("c-body").value.trim();
+    var data = new URLSearchParams();
+    data.append(F.name, $("c-name").value.trim());
+    data.append(F.email, $("c-email").value.trim());
+    data.append(F.tel, $("c-tel").value.trim());
+    data.append(F.body, body);
+    var btn = $("c-send"); btn.disabled = true; btn.textContent = "送信しています…";
+    fetch(POST, { method: "POST", mode: "no-cors", body: data })
+      .then(function () {
+        form.style.display = "none";
+        var done = $("s2d-done"); done.style.display = "block"; done.focus();
+        if (typeof window.gtag === "function") window.gtag("event", "contact_sent", { kind: $("c-kind").value });
+      })
+      .catch(function () { $("c-fail").style.display = "block"; btn.disabled = false; btn.textContent = "送信する"; });
+  });
+  form.querySelectorAll("input,textarea").forEach(function (el) {
+    el.addEventListener("input", function () { var b = el.closest(".f"); if (b) b.classList.remove("bad"); });
+  });
+})();
+</script>
+```
+
+## 送る前に
+
+- お返事は、平日に順番にお送りします
+- 特定の衛星会社や解析会社をご紹介・ご推薦することは、していません
+- 個人情報の扱いは、[プライバシーポリシー](privacy.qmd)のとおりです

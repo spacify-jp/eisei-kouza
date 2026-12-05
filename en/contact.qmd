@@ -1,0 +1,148 @@
+---
+title: "Contact"
+subtitle: "Enquiries, questions and corrections"
+description: "Contact Satellite to Decision about corporate use, training, certifications, books, press, or questions about an article."
+toc: false
+---
+
+Send us a message with the form below. We will reply to the email address you enter, usually within a few days. We reply in Japanese or English.
+
+```{=html}
+<style>
+.s2d-contact{max-width:640px;margin:1.5rem 0 2rem}
+.s2d-contact .f{display:flex;flex-direction:column;gap:.35rem;margin-bottom:1.15rem}
+.s2d-contact label{font-weight:700;font-size:.95rem}
+.s2d-contact .req{color:#c2410c;font-size:.8rem;margin-left:.4rem;font-weight:700}
+.s2d-contact .opt{color:var(--bs-secondary-color,#6c757d);font-size:.8rem;margin-left:.4rem;font-weight:400}
+.s2d-contact input[type=text],.s2d-contact input[type=email],.s2d-contact input[type=tel],.s2d-contact select,.s2d-contact textarea{
+  width:100%;font:inherit;padding:.65rem .8rem;border-radius:10px;border:1px solid var(--bs-border-color,#ced4da);
+  background:var(--bs-body-bg,#fff);color:var(--bs-body-color,#212529)}
+.s2d-contact textarea{min-height:11rem;resize:vertical;line-height:1.7}
+.s2d-contact input:focus,.s2d-contact select:focus,.s2d-contact textarea:focus{outline:3px solid rgba(47,93,148,.35);border-color:#2f5d94}
+.s2d-contact .help{font-size:.82rem;color:var(--bs-secondary-color,#6c757d);margin:0}
+.s2d-contact .agree{flex-direction:row;align-items:flex-start;gap:.6rem;font-weight:400}
+.s2d-contact .agree input{margin-top:.35rem;width:1.1rem;height:1.1rem;flex:none}
+.s2d-contact .agree label{font-weight:400}
+.s2d-contact .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.s2d-contact button{font:inherit;font-weight:700;border:0;border-radius:12px;padding:.8rem 1.6rem;background:#2f5d94;color:#fff;cursor:pointer}
+.s2d-contact button[disabled]{opacity:.5;cursor:not-allowed}
+.s2d-contact .err{color:#c43d2f;font-size:.88rem;margin:.3rem 0 0;display:none}
+.s2d-contact .f.bad .err{display:block}
+.s2d-contact .f.bad input,.s2d-contact .f.bad textarea{border-color:#c43d2f}
+.s2d-done{display:none;max-width:640px;border:2px solid #2f5d94;border-radius:14px;padding:1.2rem 1.4rem;margin:1.5rem 0 2rem}
+.s2d-done h2{margin-top:0;font-size:1.25rem}
+.s2d-fail{display:none;color:#c43d2f;margin-top:.8rem}
+</style>
+
+<form class="s2d-contact" id="s2d-contact" novalidate>
+  <div class="f" data-need="1">
+    <label for="c-name">Name<span class="req">required</span></label>
+    <input type="text" id="c-name" name="name" autocomplete="name" maxlength="100">
+    <p class="err">Please enter your name.</p>
+  </div>
+  <div class="f">
+    <label for="c-org">Company or organisation<span class="opt">optional</span></label>
+    <input type="text" id="c-org" name="org" autocomplete="organization" maxlength="150">
+  </div>
+  <div class="f" data-need="email">
+    <label for="c-email">Email<span class="req">required</span></label>
+    <input type="email" id="c-email" name="email" autocomplete="email" maxlength="200">
+    <p class="help">We will reply to this address.</p>
+    <p class="err">Please check the email address (e.g. name@example.com).</p>
+  </div>
+  <div class="f">
+    <label for="c-tel">Phone<span class="opt">optional</span></label>
+    <input type="tel" id="c-tel" name="tel" autocomplete="tel" maxlength="30">
+  </div>
+  <div class="f">
+    <label for="c-kind">Topic</label>
+    <select id="c-kind" name="kind">
+      <option>Using the site in a company (corporate plan)</option>
+      <option>Training or a course for your field</option>
+      <option>Certifications</option>
+      <option>Books and materials</option>
+      <option>Press, talks, listings</option>
+      <option>Questions or corrections about an article</option>
+      <option selected>Other</option>
+    </select>
+  </div>
+  <div class="f" data-need="1">
+    <label for="c-body">Message<span class="req">required</span></label>
+    <textarea id="c-body" name="body" maxlength="4000"></textarea>
+    <p class="help">For enquiries, telling us the region, the task, the timing and a rough budget helps us reply sooner.</p>
+    <p class="err">Please enter a message.</p>
+  </div>
+  <div class="hp" aria-hidden="true"><label for="c-web">Leave this field empty</label><input type="text" id="c-web" name="web" tabindex="-1" autocomplete="off"></div>
+  <div class="f agree" data-need="agree">
+    <input type="checkbox" id="c-agree" name="agree">
+    <label for="c-agree">I agree to the <a href="privacy.html" target="_blank">privacy policy</a><span class="req">required</span></label>
+    <p class="err" style="flex-basis:100%">Please tick to agree.</p>
+  </div>
+  <button type="submit" id="c-send" data-s2d-track="contact_submit">Send</button>
+  <p class="s2d-fail" id="c-fail" role="alert">The message could not be sent. Please check your connection and try again. If it still fails, use <a href="https://docs.google.com/forms/d/e/1FAIpQLSdnVnZ8Zyy489Uv9cZFXWKydWljGHd-dhqgPjqQtlrSQVCxIg/viewform" target="_blank">this form</a> instead.</p>
+</form>
+
+<div class="s2d-done" id="s2d-done" role="status" tabindex="-1">
+  <h2>Message sent</h2>
+  <p>Thank you. We will reply to the email address you entered. If you do not hear back within a few days, please check your spam folder.</p>
+  <p style="margin-bottom:0"><a href="index.html">Back to the home page</a></p>
+</div>
+
+<noscript><p>This form needs JavaScript. Without it, please use <a href="https://docs.google.com/forms/d/e/1FAIpQLSdnVnZ8Zyy489Uv9cZFXWKydWljGHd-dhqgPjqQtlrSQVCxIg/viewform">this form</a> instead.</p></noscript>
+
+<script>
+(function () {
+  // Sends to the same Google Form as the Japanese contact page (site.contact).
+  var POST = "https://docs.google.com/forms/d/e/1FAIpQLSdnVnZ8Zyy489Uv9cZFXWKydWljGHd-dhqgPjqQtlrSQVCxIg/formResponse";
+  var F = { name: "entry.2005620554", email: "entry.1045781291", tel: "entry.1166974658", body: "entry.839337160" };
+  var form = document.getElementById("s2d-contact");
+  if (!form) return;
+  var $ = function (id) { return document.getElementById(id); };
+  var okMail = function (v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); };
+
+  function check() {
+    var good = true;
+    form.querySelectorAll(".f[data-need]").forEach(function (box) {
+      var need = box.getAttribute("data-need");
+      var el = box.querySelector("input,textarea");
+      var v = el.type === "checkbox" ? el.checked : el.value.trim();
+      var ok = need === "email" ? okMail(v) : !!v;
+      box.classList.toggle("bad", !ok);
+      if (!ok && good) { el.focus(); good = false; }
+    });
+    return good;
+  }
+
+  form.addEventListener("submit", function (ev) {
+    ev.preventDefault();
+    $("c-fail").style.display = "none";
+    if ($("c-web").value) return;          // drop bot submissions
+    if (!check()) return;
+    var org = $("c-org").value.trim();
+    var body = "[Topic] " + $("c-kind").value + "\n"
+      + (org ? "[Organisation] " + org + "\n" : "")
+      + "[Page] " + location.href + "\n\n" + $("c-body").value.trim();
+    var data = new URLSearchParams();
+    data.append(F.name, $("c-name").value.trim());
+    data.append(F.email, $("c-email").value.trim());
+    data.append(F.tel, $("c-tel").value.trim());
+    data.append(F.body, body);
+    var btn = $("c-send"); btn.disabled = true; btn.textContent = "Sending…";
+    fetch(POST, { method: "POST", mode: "no-cors", body: data })
+      .then(function () {
+        form.style.display = "none";
+        var done = $("s2d-done"); done.style.display = "block"; done.focus();
+        if (typeof window.gtag === "function") window.gtag("event", "contact_sent", { kind: $("c-kind").value });
+      })
+      .catch(function () { $("c-fail").style.display = "block"; btn.disabled = false; btn.textContent = "Send"; });
+  });
+  form.querySelectorAll("input,textarea").forEach(function (el) {
+    el.addEventListener("input", function () { var b = el.closest(".f"); if (b) b.classList.remove("bad"); });
+  });
+})();
+</script>
+```
+
+
+- We do not recommend or introduce specific satellite or analytics companies
+- We handle personal information as set out in the [privacy policy](privacy.qmd)

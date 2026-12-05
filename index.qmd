@@ -54,7 +54,7 @@ listing:
 
 [会社や部署でのご利用を考えている場合は、ご相談ください。{{< var site.exam_course >}}]{.body}
 
-[相談フォームを開く]({{< var site.contact >}}){.cta-link target="_blank"}
+[相談フォームを開く](contact.qmd){.cta-link}
 :::
 
 ## 記事の読み方

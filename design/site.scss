@@ -21,9 +21,10 @@ $footer-fg: $brand-slate;
 $font-family-sans-serif: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif;
 $font-family-monospace: "IBM Plex Mono", "SFMono-Regular", Menlo, monospace;
 $headings-color: $brand-navy;
+$font-size-root: 15px;   // 文字の基準の大きさ（Quarto の標準は 17px）
 
 /*-- scss:rules --*/
-body { line-height: 1.85; }
+body { line-height: 1.8; }
 
 // ---- 上のメニュー ----
 .navbar { border-bottom: 1px solid $brand-line; }
@@ -229,3 +230,115 @@ body:has(a[data-s2d-track="register_form_open"]) .s2d-register { display: none; 
 }
 
 .s2d-paywall a.s2d-paywall-note { text-decoration: underline; }
+
+
+// ---- 札（タグ）：一覧のカードと、左のメニューで共通 ----
+.s2d-tag {
+  display: inline-block; font-size: 0.7rem; font-weight: 700; line-height: 1; white-space: nowrap;
+  padding: 0.3em 0.55em; border-radius: 999px; color: #fff; background: #495057; vertical-align: middle;
+}
+.s2d-tag-s { font-size: 0.62rem; padding: 0.28em 0.5em; margin-right: 0.45em; }
+.s2d-tag-org { background: $brand-navy; color: #fff; }
+.s2d-tag-line { background: transparent; color: inherit; box-shadow: inset 0 0 0 1px currentColor; opacity: 0.75; }
+.s2d-st-c { background: #1f8a5b; }          // 商用
+.s2d-st-p { background: $brand-orange-text; } // 実証
+.s2d-st-r { background: #6c7a89; }          // 研究
+
+// ---- 左のメニュー：短い名前、札、件数 ----
+#quarto-sidebar {
+  font-size: 0.84rem;
+  .sidebar-item { margin-bottom: 0.15rem; }
+  .sidebar-item-text { line-height: 1.5; }
+  .sidebar-item-section > .sidebar-item-container .sidebar-item-text { font-weight: 700; }
+  ul ul .sidebar-item-container { padding: 0.12rem 0; }
+  .sidebar-link.active { font-weight: 700; }
+}
+.s2d-n {
+  display: inline-block; min-width: 1.6em; text-align: center; font-family: $font-family-monospace; font-size: 0.68rem;
+  font-weight: 500; padding: 0.1em 0.45em; border-radius: 999px; background: rgba(142, 160, 184, 0.25); margin-left: 0.3em;
+}
+.s2d-dot { display: inline-block; width: 0.6em; height: 0.6em; border-radius: 50%; margin-right: 0.5em; }
+
+// ---- 一覧のカード（scripts/listpages.py が作る入口ページ） ----
+.s2d-list { margin-top: 1.2rem; }
+.s2d-stats {
+  display: flex; flex-wrap: wrap; gap: 0.5rem 1.6rem; align-items: baseline; font-size: 0.9rem; margin-bottom: 0.9rem;
+  b { font-family: "Plus Jakarta Sans", $font-family-sans-serif; font-size: 1.7rem; margin-right: 0.15em; }
+  .s2d-legend { font-size: 0.8rem; .s2d-tag { margin-right: 0.35em; } }
+}
+.s2d-chips {
+  display: flex; flex-wrap: wrap; gap: 0.45rem; margin: 0 0 0.5rem;
+  a {
+    display: inline-flex; align-items: center; gap: 0.4em; font-size: 0.8rem; font-weight: 700; text-decoration: none;
+    color: inherit; border: 1px solid rgba(142, 160, 184, 0.55); border-radius: 999px; padding: 0.3em 0.8em; line-height: 1.4;
+  }
+  a:hover { border-color: $brand-orange; color: $brand-orange-text; }
+  i { width: 0.65em; height: 0.65em; border-radius: 50%; }
+  b { font-family: $font-family-monospace; font-weight: 500; font-size: 0.72rem; opacity: 0.7; }
+}
+main h2.s2d-sec {
+  display: flex; align-items: center; gap: 0.5em; border: 0; padding: 0; margin: 2.2rem 0 0.8rem; font-size: 1.1rem;
+  scroll-margin-top: 5rem;
+  &::before { content: none; }
+  i { width: 0.75em; height: 0.75em; border-radius: 3px; }
+  span { font-size: 0.78rem; font-weight: 400; opacity: 0.65; margin-left: 0.4em; }
+}
+.s2d-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 1rem; }
+a.s2d-lc {
+  display: flex; flex-direction: column; text-decoration: none; color: inherit; border-radius: 12px; overflow: hidden;
+  border: 1px solid rgba(142, 160, 184, 0.4); background: rgba(255, 255, 255, 0.03); transition: transform 0.15s, border-color 0.15s;
+  &:hover { transform: translateY(-2px); border-color: $brand-orange; }
+  .s2d-lc-img { display: block; aspect-ratio: 640 / 335; background: $brand-mist; img { width: 100%; height: 100%; object-fit: cover; display: block; } }
+  .s2d-lc-noimg { background: linear-gradient(135deg, $brand-navy, #2f5d94); }
+  .s2d-lc-body { display: flex; flex-direction: column; gap: 0.4rem; padding: 0.7rem 0.8rem 0.85rem; }
+  .s2d-lc-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; align-items: center; }
+  .s2d-lc-date { font-family: $font-family-monospace; font-size: 0.7rem; opacity: 0.7; margin-right: 0.2rem; }
+  .s2d-lc-title {
+    font-weight: 700; font-size: 0.93rem; line-height: 1.5;
+    display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden;
+  }
+  .s2d-lc-sub {
+    font-size: 0.78rem; line-height: 1.55; opacity: 0.75;
+    display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  }
+}
+@media (min-width: 720px) {
+  a.s2d-lc-big {
+    grid-column: 1 / -1; flex-direction: row;
+    .s2d-lc-img { flex: 0 0 46%; }
+    .s2d-lc-body { justify-content: center; padding: 1.2rem 1.4rem; gap: 0.6rem; }
+    .s2d-lc-title { font-size: 1.2rem; -webkit-line-clamp: 4; }
+    .s2d-lc-sub { font-size: 0.88rem; -webkit-line-clamp: 3; }
+  }
+}
+
+// 市場レポート：テーマごとの進み具合と、8つの切り口
+.s2d-topics { display: grid; gap: 1rem; }
+.s2d-topic {
+  border: 1px solid rgba(142, 160, 184, 0.4); border-radius: 14px; padding: 1rem 1.1rem;
+  header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
+  h3 { margin: 0; font-size: 1.05rem; }
+  em { font-style: normal; font-family: $font-family-monospace; font-size: 0.75rem; opacity: 0.75; }
+  p { font-size: 0.82rem; opacity: 0.8; margin: 0.4rem 0 0.7rem; }
+  .s2d-prog { flex: 1 1 120px; max-width: 220px; height: 8px; border-radius: 99px; background: rgba(142, 160, 184, 0.3); overflow: hidden;
+    i { display: block; height: 100%; background: $brand-orange; border-radius: 99px; } }
+}
+.s2d-angles {
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 0.45rem;
+  a, span {
+    display: flex; align-items: center; gap: 0.5em; font-size: 0.8rem; font-weight: 700; line-height: 1.35; text-decoration: none;
+    border-radius: 10px; padding: 0.5em 0.7em; border: 1px dashed rgba(142, 160, 184, 0.6); color: inherit; opacity: 0.55;
+  }
+  a.on { opacity: 1; border: 1px solid $brand-orange; background: rgba(255, 107, 44, 0.1); }
+  a.on:hover { background: rgba(255, 107, 44, 0.2); }
+  b { font-family: $font-family-monospace; font-weight: 500; font-size: 0.72rem; }
+}
+.s2d-grid-q { grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); }
+.s2d-q {
+  border-radius: 12px; padding: 0.8rem 0.9rem; background: rgba(142, 160, 184, 0.14); display: flex; flex-direction: column; gap: 0.25rem;
+  > b { font-family: "Plus Jakarta Sans", $font-family-sans-serif; font-size: 1.3rem; color: $brand-orange-text; line-height: 1; }
+  strong { font-size: 0.95rem; }
+  p { font-size: 0.8rem; line-height: 1.6; margin: 0; opacity: 0.85; flex: 1; }
+  .s2d-q-links { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-top: 0.4rem; font-size: 0.74rem;
+    a { font-weight: 700; } span { opacity: 0.55; } }
+}

@@ -46,6 +46,6 @@ One use case per report, drawn from 221 cases found in research and in announcem
 
 If you would like to be notified when sign-up opens, please use the form.
 
-[Open the form]({{< var site.contact >}}){.s2d-button target="_blank" data-s2d-track="register_form_open"}
+[Open the form](contact.qmd){.s2d-button data-s2d-track="register_form_open"}
 
 For corporate use, please use the same form. Sales terms are set out in the [Japanese legal notice](../tokushoho.qmd).

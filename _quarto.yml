@@ -8,6 +8,7 @@ project:
     - register.qmd
     - privacy.qmd
     - tokushoho.qmd
+    - contact.qmd
     - cert.qmd
     - guide.qmd
     - en/**/*.qmd
@@ -16,6 +17,9 @@ project:
     - learn/**/*.qmd
     - themes/*.qmd
     - news/*.qmd
+  # 一覧のカードに使う見出し画像
+  resources:
+    - "note/*/thumbnail.png"
 
 # メニュー。scripts/build.py nav が作る。
 metadata-files:
@@ -79,6 +83,8 @@ website:
       - text: "運営：Spacify合同会社"
         href: about.qmd
     right:
+      - text: "お問い合わせはこちら"
+        href: contact.qmd
       - text: "プライバシーポリシー"
         href: privacy.qmd
       - text: "特定商取引法に基づく表記"
