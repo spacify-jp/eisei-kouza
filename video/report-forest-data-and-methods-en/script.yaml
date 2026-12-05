@@ -74,8 +74,8 @@ scenes:
   - kind: cta
     heading: Planning forest or carbon monitoring?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Free & open optical: Sentinel-2 (ESA/Copernicus), Landsat (USGS)  -  Forest-loss figures: WRI Global Forest Watch / Univ. of Maryland GLAD, 2026 (wri.org)"
       - "JJ-FAST L-band alerts: JICA/JAXA (eorc.jaxa.jp/jjfast)  -  EUDR: European Commission (environment.ec.europa.eu)"

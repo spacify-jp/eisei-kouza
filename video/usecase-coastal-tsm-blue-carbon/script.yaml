@@ -108,8 +108,8 @@ scenes:
   - kind: cta
     heading: 自分の業務で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：東京都公立大学法人「地球観測衛星しきさいから沿岸域の『ブルーカーボン』を広域的に把握する新たな可能性」（共同通信PRワイヤー、2026年9月11日）"
       - "　　　https://kyodonewsprwire.jp/release/202609075420"

@@ -150,8 +150,8 @@ scenes:
   - kind: cta
     heading: 管内を当てはめたら、章のページへ
     action: 比較表の出典とケース問題3問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/agri/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-satellite-vs-drone.html
+    url: spacify-jp.github.io/eisei-kouza/learn/agri/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-satellite-vs-drone.html
     credits:
       - "出典：ESA「Sentinel-2 Mission」、国土地理院「公共測量におけるUAVの使用に関する安全基準（案）」（2016年3月）"
       - "出典：富山県農林水産総合技術センター 研究成果 vol.39（2024年1月）、林野庁 リモートセンシング技術の手引き（2018年3月）"

@@ -108,8 +108,8 @@ scenes:
   - kind: cta
     heading: Tracking renewables in a market you cover?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Robinson et al., 'Global Renewables Watch: A Temporal Dataset of Solar and Wind Energy Derived from Satellite Imagery', arXiv:2503.14860, 19 Mar 2025 (CC BY 4.0) https://arxiv.org/abs/2503.14860"
       - "Data: Awesome GEE Community Catalog, 'Global Renewables Watch' (MIT licence; GEE catalog updated 3 Dec 2025) https://gee-community-catalog.org/projects/grw/"

@@ -155,8 +155,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 8項目の表、記録の指示文の例、ケース問題2問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-0-4-reproducible.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-0-4-reproducible.html
     credits:
       - "出典：ESA「S2 Products」SentiWiki（処理の版04.00から、Level-2Aの画素の値に波長帯ごとのずらし。反射率は（画素の値＋ずらし）÷倍率。値は付属情報に記載）"
       - "出典：ESA「S2 Processing」SentiWiki（QUANTIFICATION_VALUEは10000。ずらしは処理の版04.00から、2022年1月25日に導入）"

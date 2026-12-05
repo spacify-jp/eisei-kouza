@@ -82,8 +82,8 @@ scenes:
   - kind: cta
     heading: Planning forest or carbon monitoring?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Case 1 - WRI Global Forest Watch (Apr 2026): https://www.wri.org/news/release-tropical-rainforest-loss-drops-36-2025-fires-threaten-global-progress"
       - "Case 2 - European Commission, EUDR: https://environment.ec.europa.eu/topics/forests/deforestation/regulation-deforestation-free-products_en"

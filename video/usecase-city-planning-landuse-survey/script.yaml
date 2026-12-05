@@ -84,8 +84,8 @@ scenes:
   - kind: cta
     heading: 自分の自治体で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：内閣府「衛星リモートセンシングデータ利用タスクフォース 案件整理リスト」（第3回大臣会合 資料1-1、令和6年3月）"
       - "　　　https://www8.cao.go.jp/space/taskforce/rs/dai3/siryou1_1.pdf"

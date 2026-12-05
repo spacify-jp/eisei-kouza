@@ -73,8 +73,8 @@ scenes:
   - kind: cta
     heading: Planning infrastructure monitoring?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Sentinel-1 C-band SAR, Copernicus free & open - ESA/Copernicus - https://land.copernicus.eu/en/feature-articles/sentinel-1c-secures-the-future-of-radar-data"
       - "European Ground Motion Service - Sentinel-1 InSAR, mm, yearly - Copernicus Land - https://land.copernicus.eu/pan-european/european-ground-motion-service"

@@ -39,13 +39,13 @@
 2. **建設コンサルタント**：衛星の観測を含む業務の仕様書に、「撮像の照会 → 注文 → 納品 → 解析」の流れと、注文したのに撮れなかったときの扱い（再撮影か、別の衛星か、支払いはどうなるか）を書く欄を用意する。観測の頻度は、将来の計画の数字ではなく、照会で得た「今の体制で何日おきか」で書く
 3. **SARを初めて頼む人**：光学とSARの違い、分解能と観測頻度の読み方を、本編の章で押さえてから照会する
 
-→ 本編：光学とSARの違い、解像度と観測頻度 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-optical-sar.html
+→ 本編：光学とSARの違い、解像度と観測頻度 https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html
 
-→ 本編：データの入手方法と費用の考え方：無償か商用か、過去の蓄積か新しく撮るか https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方：無償か商用か、過去の蓄積か新しく撮るか https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
-→ ユースケース集：夜の浸水を、夜のうちにつかむ：SAR衛星の緊急観測で、翌朝の排水と調査の計画を立てる https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-extent-emergency.html
+→ ユースケース集：夜の浸水を、夜のうちにつかむ：SAR衛星の緊急観測で、翌朝の排水と調査の計画を立てる https://spacify-jp.github.io/eisei-kouza/casebook/flood-extent-emergency.html
 
-→ 時事解説：国産の小型SAR衛星QPS-SAR20号機が11月3日に打ち上げ、初交信とアンテナ展開に成功 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-04-qps-sar20-launch.html
+→ 時事解説：国産の小型SAR衛星QPS-SAR20号機が11月3日に打ち上げ、初交信とアンテナ展開に成功 https://spacify-jp.github.io/eisei-kouza/news/2026-11-04-qps-sar20-launch.html
 
 ## 出典
 

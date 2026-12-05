@@ -39,13 +39,13 @@
 2. **建設コンサルタント**：提案書で「国の実証で使われた」と書くときは、資料名、テーマ名、年度を添える。「有効性が確かめられた」とは書かず、報告にある「課題を整理する」段階であることを正直に書く
 3. **自治体**：民生分野の実装には時間がかかる[2]ことを前提に、災害時の浸水・土砂の把握など、国の解析結果を受け取る形から始める。自分で発注するのは、精度の条件と現地確認の役割を決めてからにする
 
-→ 本編：制度と国の調達の方針：公的な資料で確かめられる範囲 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-policy-procurement.html
+→ 本編：制度と国の調達の方針：公的な資料で確かめられる範囲 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-policy-procurement.html
 
-→ 本編：道路のり面と斜面の広域スクリーニング https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-road-slope-screening.html
+→ 本編：道路のり面と斜面の広域スクリーニング https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-road-slope-screening.html
 
-→ ユースケース集：ロックフィルダムの変位監視（干渉SAR） https://ssskobj-dev.github.io/eisei-kouza/casebook/rockfill-dam-insar.html
+→ ユースケース集：ロックフィルダムの変位監視（干渉SAR） https://spacify-jp.github.io/eisei-kouza/casebook/rockfill-dam-insar.html
 
-→ 時事解説：宇宙基本計画の改定に向けた「論点整理案」を内閣府が11月17日に提示 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-23-space-plan-eo-points.html
+→ 時事解説：宇宙基本計画の改定に向けた「論点整理案」を内閣府が11月17日に提示 https://spacify-jp.github.io/eisei-kouza/news/2026-11-23-space-plan-eo-points.html
 
 ## 出典
 

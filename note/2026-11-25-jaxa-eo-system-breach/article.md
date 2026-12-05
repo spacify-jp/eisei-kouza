@@ -43,9 +43,9 @@
 2. **アカウントを持っている人**：JAXAからの連絡を待つ間に、同じパスワードを他のサービスで使い回していないかを確かめる。JAXAをかたるメールでパスワードを聞かれても答えない。JAXAはメールでパスワードを尋ねないと明言しています[1]
 3. **事業者から解析結果を受け取っている側と、業務を請ける建設コンサルタント**：納品物の元データがJAXAの公開データを含むかを確かめ、停止の間の納期と、元データを差し替えるときの報告の取り決めを文書で残す
 
-→ 時事解説：米国の衛星Suomi NPP、11月2日にデータ配信を終了 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-02-suomi-npp-end.html
+→ 時事解説：米国の衛星Suomi NPP、11月2日にデータ配信を終了 https://spacify-jp.github.io/eisei-kouza/news/2026-11-02-suomi-npp-end.html
 
-→ 本編：データの入手方法と費用の考え方 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方 https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
 ## 出典
 

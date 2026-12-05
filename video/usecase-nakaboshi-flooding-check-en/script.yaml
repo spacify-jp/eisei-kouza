@@ -100,8 +100,8 @@ scenes:
   - kind: cta
     heading: Considering it for your scheme?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: JAXA CONSEO, 'The strength of satellite data: Earth observation in carbon credits' (poster) https://earth.jaxa.jp/conseo/img/poster/poster_04_document.pdf"
       - "Source: MAFF, 'J-Credit methodology: extending the mid-season drainage period in rice cultivation' (Jul 2026) https://www.maff.go.jp/j/seisan/kankyo/ondanka/attach/pdf/index-175.pdf"

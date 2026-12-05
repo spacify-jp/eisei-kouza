@@ -100,8 +100,8 @@ scenes:
   - kind: cta
     heading: Planning an epidemiological study with satellite data?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Oyoshi et al., Geospatial Health 14(1):717, 2019 (CC BY-NC 4.0) https://doi.org/10.4081/gh.2019.717"
       - "Source: JAXA future Earth observation program proposal, Sep 2022, sec. 3.2 Public health https://www.satnavi.jaxa.jp/ja/wp-content/uploads/sites/3/2022/10/report_220922.pdf"

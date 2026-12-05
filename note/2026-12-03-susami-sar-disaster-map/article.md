@@ -39,11 +39,11 @@
 2. **自治体の防災担当**：ハザードマップ、想定氾濫区域、避難所、道路の情報を、衛星の結果を重ねられる形（位置情報付きのデータ）で用意する。国土交通省は想定氾濫区域との比較で浸水箇所を抽出しました[2]。重ねる相手のデータがなければ、検出結果は地図上の色にとどまります
 3. **建設コンサルタント**：衛星の検出結果を「現地調査の優先順位」に変換する手順を、平時に自治体と決めておく。検出結果は候補です[2]。候補のうち、どこから現地へ向かうか、何を確かめて候補を消すかを決めるのは、現地を知る人の仕事です
 
-→ 本編：衛星、航空機、ドローン、現地調査の使い分け https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-vs-other-means.html
+→ 本編：衛星、航空機、ドローン、現地調査の使い分け https://spacify-jp.github.io/eisei-kouza/learn/common/common-vs-other-means.html
 
-→ 本編：解析結果の読み方：言えることと、言えないこと https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-read-results.html
+→ 本編：解析結果の読み方：言えることと、言えないこと https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-read-results.html
 
-→ 時事解説：国交省が都市型水害の対策方針をとりまとめ、「衛星画像の活用等による、浸水範囲を迅速に把握する仕組みの構築」を明記 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-20-mlit-urban-flood-sar.html
+→ 時事解説：国交省が都市型水害の対策方針をとりまとめ、「衛星画像の活用等による、浸水範囲を迅速に把握する仕組みの構築」を明記 https://spacify-jp.github.io/eisei-kouza/news/2026-11-20-mlit-urban-flood-sar.html
 
 ## 出典
 

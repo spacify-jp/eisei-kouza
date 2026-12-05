@@ -45,21 +45,21 @@
 3. **両者**：仕様書と報告書に、使った画像の衛星名と取得日時を書く欄を設ける。欠測が起きたときに、どの画像で判定したかを後から追えるようにする[6]
 4. **両者**：Sentinel Onlineの続報を確かめる。復旧の通知が出れば、通常運用に戻った日付がわかる[1]
 
-→ 本編：衛星データの分解能と撮影の間隔：Sentinel-2の画像を数え、使える枚数と対象の画素数を確かめる https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-1-3-resolution-revisit.html
+→ 本編：衛星データの分解能と撮影の間隔：Sentinel-2の画像を数え、使える枚数と対象の画素数を確かめる https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-1-3-resolution-revisit.html
 
-→ 本編：衛星データの時系列解析：Sentinel-2の1年分の植生指数を筆ごとに並べ、雲の日を除き、欠けた日をつながず、作物の暦と照らす https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-2-11-time-series.html
+→ 本編：衛星データの時系列解析：Sentinel-2の1年分の植生指数を筆ごとに並べ、雲の日を除き、欠けた日をつながず、作物の暦と照らす https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-2-11-time-series.html
 
-→ 本編：無料の衛星データの入手：Sentinel-2とLandsatを場所と期間で探し、雲の割合で絞り、利用の条件を付けて保存する https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-1-5-open-data-access.html
+→ 本編：無料の衛星データの入手：Sentinel-2とLandsatを場所と期間で探し、雲の割合で絞り、利用の条件を付けて保存する https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-1-5-open-data-access.html
 
-→ ユースケース集：遊休農地の調査で、現地に行く農地を衛星で絞る https://ssskobj-dev.github.io/eisei-kouza/casebook/yukyu-nochi-screening.html
+→ ユースケース集：遊休農地の調査で、現地に行く農地を衛星で絞る https://spacify-jp.github.io/eisei-kouza/casebook/yukyu-nochi-screening.html
 
-→ ユースケース集：交付金の作付け確認を、衛星の「ずれ」で絞る https://ssskobj-dev.github.io/eisei-kouza/casebook/sakutsuke-check.html
+→ ユースケース集：交付金の作付け確認を、衛星の「ずれ」で絞る https://spacify-jp.github.io/eisei-kouza/casebook/sakutsuke-check.html
 
-→ 時事解説：Sentinel-2Aの追加観測が2027年末まで延長 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-13-sentinel2a-extension.html
+→ 時事解説：Sentinel-2Aの追加観測が2027年末まで延長 https://spacify-jp.github.io/eisei-kouza/news/2026-10-13-sentinel2a-extension.html
 
-→ 時事解説：無償の光学衛星Sentinel-2B、10月20〜22日の画像に大きな位置ずれ https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-04-sentinel2b-geolocation.html
+→ 時事解説：無償の光学衛星Sentinel-2B、10月20〜22日の画像に大きな位置ずれ https://spacify-jp.github.io/eisei-kouza/news/2026-11-04-sentinel2b-geolocation.html
 
-→ 時事解説：無償の衛星Sentinelの観測計画の基準文書（HLOP）が第4版に https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-16-sentinel-hlop4.html
+→ 時事解説：無償の衛星Sentinelの観測計画の基準文書（HLOP）が第4版に https://spacify-jp.github.io/eisei-kouza/news/2026-11-16-sentinel-hlop4.html
 
 ## 出典
 

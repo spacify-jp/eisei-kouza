@@ -62,8 +62,8 @@ scenes:
   - kind: cta
     heading: Planning infrastructure monitoring?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Case 1 - Copernicus Land Monitoring Service, European Ground Motion Service https://land.copernicus.eu/pan-european/european-ground-motion-service"
       - "Case 2 - LiveEO, 'The first ever analysis of the entire US transmission grid' https://www.live-eo.com/article/the-first-ever-analysis-of-the-entire-us-transmission-grid"

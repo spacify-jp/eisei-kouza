@@ -99,8 +99,8 @@ scenes:
   - kind: cta
     heading: Considering it for your network?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Case & product: NTT DATA, 'AW3D Telecom for 5G' launch (21 Feb 2019) https://www.nttdata.com/jp/ja/news/release/2019/022101/"
       - "Specs (2 m / 1-2 m / 25 sq km min): NTT DATA, English press release (21 Feb 2019) https://www.nttdata.com/global/en/news/press-release/2019/february/ntt-data-launches-advanced-3d-digital-map-package-for-5g-network-planning"

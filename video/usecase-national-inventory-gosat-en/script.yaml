@@ -98,8 +98,8 @@ scenes:
   - kind: cta
     heading: For your country?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Case & figures: Watanabe, Oba, Saito et al., Scientific Reports 13, 15427 (2023) https://www.nature.com/articles/s41598-023-42664-3"
       - "World's first & agreement: Ministry of the Environment, Japan, press release (17 Nov 2023) https://www.env.go.jp/press/press_02207.html"

@@ -143,8 +143,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文の例、誤りを仕込んだ抜粋の解説、ケース問題2問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-1-2-optical-vs-radar-view.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-1-2-optical-vs-radar-view.html
     credits:
       - "出典：ESA「S2 Mission」「S2 Products」「S2 Processing」SentiWiki（Sentinel-2の軌道と再訪、110km四方の区画、シーン分類）"
       - "出典：ESA「S1 Mission」「S1 Products」SentiWiki（Cバンド、昼夜と天候に関係なく観測、再訪、GRDの画素の間隔と分解能、製品の名前の日時）"

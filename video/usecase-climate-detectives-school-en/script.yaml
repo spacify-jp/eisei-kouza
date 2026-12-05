@@ -98,8 +98,8 @@ scenes:
   - kind: cta
     heading: Bringing this to your schools?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: ESA, Climate Detectives Teens: Overview https://climatedetectives.esa.int/overview-teens/"
       - "Source: ESA, Climate Detectives 2026-2027: Registration now open https://www.esa.int/Education/Teachers_Corner/Climate_Detectives_2026_2027_Registration_now_open"

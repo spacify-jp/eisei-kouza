@@ -97,8 +97,8 @@ scenes:
   - kind: cta
     heading: Verifying something you cannot reach?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Cabinet Office, 6th Space Development & Utilization Awards (Ridge-i, 2024) https://www8.cao.go.jp/space/prize/sixth/space_award_06.pdf"
       - "Broadcast date and turnaround: SPACE CONNECT (5 May 2023) https://space-connect.jp/ridge-i-growth/"

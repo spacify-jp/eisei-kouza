@@ -94,8 +94,8 @@ scenes:
   - kind: cta
     heading: Choosing forest or carbon monitoring partners?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Verra / Verified Carbon Standard, figures per Verra (2026) - verra.org/about/overview"
       - "NASA GEDI - eoportal.org/satellite-missions/iss-gedi  |  ESA Biomass (P-band) - esa.int  |  Planet - docs.planet.com"

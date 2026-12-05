@@ -43,11 +43,11 @@ Sentinel-1 は、無償で公開されているレーダー衛星で[6]、地盤
 
 処理ソフトの更新と、Sentinel-1D のデータの欠けは、過去の時事解説で扱っています。成果物の品質の確かめ方は、本編で詳しく書いています。
 
-→ 時事解説：無償のレーダー衛星Sentinel-1、処理ソフトが4.1.1に更新 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-22-sentinel1-baseline.html
+→ 時事解説：無償のレーダー衛星Sentinel-1、処理ソフトが4.1.1に更新 https://spacify-jp.github.io/eisei-kouza/news/2026-10-22-sentinel1-baseline.html
 
-→ 時事解説：無償のレーダー衛星Sentinel-1D、10月26〜27日の観測データが取り戻せず https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-30-sentinel1d-outage.html
+→ 時事解説：無償のレーダー衛星Sentinel-1D、10月26〜27日の観測データが取り戻せず https://spacify-jp.github.io/eisei-kouza/news/2026-10-30-sentinel1d-outage.html
 
-→ 本編：成果物の品質確認と、顧客への説明 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
+→ 本編：成果物の品質確認と、顧客への説明 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
 
 ## 出典
 

@@ -4,10 +4,10 @@
 衛星の生育マップは、そのままでは施肥マップになりません。十勝農業試験場の試験で秋まき小麦の製品収量が6〜18%増えた条件と、施肥マップ・対応農機・作業時期に間に合う画像の3つの準備、撮影日と作業日のずれをカレンダーで逆算する方法を、一緒にやってみます。宿題つき。
 
 ▶ 5つの限界の出典と、向き不向きの表、ケース問題3問は、章のページで
-https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-variable-fertilizer.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-variable-fertilizer
+https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-variable-fertilizer.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-variable-fertilizer
 
 🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-variable-fertilizer&utm_content=cert
+https://spacify-jp.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-variable-fertilizer&utm_content=cert
 
 ■ Satellite to Decision について
 Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
@@ -17,8 +17,8 @@ Satellite to Decision は、衛星データを仕事の判断に使うための�
 ・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
 ・資格試験：衛星データマーケッター／衛星データ解析エンジニア
 ・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-variable-fertilizer&utm_content=about
-資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-variable-fertilizer&utm_content=about
+資格：https://spacify-jp.github.io/eisei-kouza/cert.html
 
 ■ 章立て
 0:00 可変施肥：生育ムラを追肥に反映する

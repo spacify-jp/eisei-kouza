@@ -83,8 +83,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：あいおいニッセイ同和損保「『予測データ活用型流域治水』の長野県での検証開始」（2022年1月26日） https://www.aioinissaydowa.co.jp/corporate/about/news/pdf/2022/news_2022012500936.pdf"
       - "出典：国土交通省 スマートシティ官民連携PF「自治体インタビュー 長野県」（令和4年度） https://www.mlit.go.jp/scpf/efforts/docs/interview/R4_%E9%95%B7%E9%87%8E%E7%9C%8C.pdf"

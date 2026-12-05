@@ -143,8 +143,8 @@ scenes:
   - kind: cta
     heading: 評価の計画を書いたら、章のページへ
     action: チェックリスト11項目とケース問題3問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/agri/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-cost-benefit.html
+    url: spacify-jp.github.io/eisei-kouza/learn/agri/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-cost-benefit.html
     credits:
       - "出典：農研機構「スマート農業導入の経済効果と採算規模」（2023年12月）、「農業経営計画策定支援システムの公開とプレスリリースについて」（2026年1月）"
       - "出典：北海道立総合研究機構 十勝農業試験場 成績概要書（令和2年度）、農林水産省「スマート農業技術活用促進法」チラシ（令和8年5月版）"

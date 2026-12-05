@@ -4,10 +4,10 @@
 衛星の生育診断を配信する営農支援サービスは、一覧の価格と対応作物の名前では選べません。農林水産省のカタログは、価格が各企業の任意の表示で、効果を農林水産省が確認したものでもないと注記しています。事業者の配信、営農管理アプリ、県や産地の仕組み、無償データの4つの入口を、対応作物と草丈、料金の形、更新頻度、細かさ、連携、データと解約、現地の裏付けの7つの観点で比べる方法を、営農指導員が農家に説明できる形で見ていきます。サービスの資料を1つ開いて7つの観点を埋める作業を一緒にやってみます。宿題つき。
 
 ▶ 比較表の出典とケース問題4問は、章のページで
-https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-service-selection.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-service-selection
+https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-service-selection.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-service-selection
 
 🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-service-selection&utm_content=cert
+https://spacify-jp.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-service-selection&utm_content=cert
 
 ■ Satellite to Decision について
 Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
@@ -17,8 +17,8 @@ Satellite to Decision は、衛星データを仕事の判断に使うための�
 ・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
 ・資格試験：衛星データマーケッター／衛星データ解析エンジニア
 ・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-service-selection&utm_content=about
-資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-service-selection&utm_content=about
+資格：https://spacify-jp.github.io/eisei-kouza/cert.html
 
 ■ 章立て
 0:00 営農支援サービスの比べ方

@@ -99,8 +99,8 @@ scenes:
   - kind: cta
     heading: Considering it for your farm or client?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Copernicus Marine Service, 'UMITRON PULSE: high-resolution ocean data map for aquaculture farmers' (use case, Sep 2020) https://marine.copernicus.eu/services/use-cases/umitron-pulse-high-resolution-ocean-data-map-aquaculture-farmers"
       - "Service: UMITRON, 'UMITRON launches PULSE' (press release, Jul 2020) https://pr-en.umitron.com/post/624833147494940672/pulse"

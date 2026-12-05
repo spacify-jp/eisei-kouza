@@ -3,7 +3,7 @@ AIへの頼み方
 衛星データの解析をAIに頼むときに、指示に必ず入れる7項目。あいまいな指示と良い指示の違い、AIが書いたコードを3つの観点で確かめて直すところまでを、一緒にやってみます。宿題つき。
 
 ▶ この章のレビュー観点の一覧とケース問題は、サイトで
-https://ssskobj-dev.github.io/eisei-kouza/learn/index.html?utm_source=youtube&utm_medium=video&utm_campaign=codex-0-2-prompting
+https://spacify-jp.github.io/eisei-kouza/learn/index.html?utm_source=youtube&utm_medium=video&utm_campaign=codex-0-2-prompting
 
 ■ 章立て
 0:00 AIへの頼み方

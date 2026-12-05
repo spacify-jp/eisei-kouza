@@ -39,9 +39,9 @@ CLASは、国土地理院の電子基準点のデータから補正の情報を�
 
 衛星測位（GNSS）は、この講座の主題である衛星画像とは別の技術ですが、発注する側が「精度の条件」と「確かめ方」を押さえる考え方は同じです。衛星画像の成果の品質の確かめ方は、本編で詳しく書いています。
 
-→ 本編：成果物の品質確認と、顧客への説明 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
+→ 本編：成果物の品質確認と、顧客への説明 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
 
-→ 本編：衛星データの選び方と調達の実務 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-procurement.html
+→ 本編：衛星データの選び方と調達の実務 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-procurement.html
 
 ## 出典
 

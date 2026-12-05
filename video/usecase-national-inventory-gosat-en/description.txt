@@ -4,10 +4,10 @@ What this video covers
 How a country can verify the CO2 emissions it reports to the UN using satellite data. Mongolia placed a GOSAT-based estimate beside its own figure for the 2018 energy sector, and the two agreed within about 1.5% - the world's first such case in a UN report. Where it fits in the inventory workflow, what it decides, the limits in 2026, and where the cost falls. About 6 minutes.
 
 ▶ For an RFP and competitive quotes, contact us from the form
-https://ssskobj-dev.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-national-inventory-gosat-en
+https://spacify-jp.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-national-inventory-gosat-en
 
 🎓 Earn two certifications: Satellite Data Analysis Engineer and Satellite Data Marketer
-https://ssskobj-dev.github.io/eisei-kouza/en/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-national-inventory-gosat-en&utm_content=cert
+https://spacify-jp.github.io/eisei-kouza/en/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-national-inventory-gosat-en&utm_content=cert
 
 About Satellite to Decision
 Satellite to Decision organises what you need to know to use satellite data in business decisions, from the buyer's side. Independent of any satellite operator or analytics company.
@@ -17,8 +17,8 @@ What we offer:
 - Training in satellite data analysis and use (courses, analysis curriculum, case questions)
 - Certifications: Satellite Data Marketer / Satellite Data Analysis Engineer
 - For organisations: help writing RFPs and gathering competitive quotes, training
-Website: https://ssskobj-dev.github.io/eisei-kouza/en/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-national-inventory-gosat-en&utm_content=about
-Certifications: https://ssskobj-dev.github.io/eisei-kouza/en/cert.html
+Website: https://spacify-jp.github.io/eisei-kouza/en/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-national-inventory-gosat-en&utm_content=about
+Certifications: https://spacify-jp.github.io/eisei-kouza/en/cert.html
 
 Chapters
 0:00 Satellite data verifies a nation's CO2 report

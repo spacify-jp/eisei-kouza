@@ -38,9 +38,9 @@ PLATEAUは、建物や地形を3次元のデータにして公開する国の事
 
 災害時に衛星の緊急観測で浸水の範囲をつかむ実務と、その時間の制約は、ユースケース集の記事で詳しく書いています。
 
-→ ユースケース集：夜の浸水を、夜のうちにつかむ https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-extent-emergency.html
+→ ユースケース集：夜の浸水を、夜のうちにつかむ https://spacify-jp.github.io/eisei-kouza/casebook/flood-extent-emergency.html
 
-→ 本編：衛星、航空機、ドローン、現地調査の使い分け https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-vs-other-means.html
+→ 本編：衛星、航空機、ドローン、現地調査の使い分け https://spacify-jp.github.io/eisei-kouza/learn/common/common-vs-other-means.html
 
 ## 出典
 

@@ -84,8 +84,8 @@ scenes:
   - kind: cta
     heading: 自分の組織で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：三菱電機「『衛星コンステレーションの整備・運営等事業』の契約締結について」（2026年2月20日） https://www.mitsubishielectric.co.jp/ja/pr/2026/0220/"
       - "出典：防衛省「衛星コンステレーション構築について」（宇宙安全保障部会 第68回 資料1-2） https://www8.cao.go.jp/space/comittee/27-anpo/anpo-dai68/siryou1-2.pdf"

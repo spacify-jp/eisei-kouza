@@ -89,8 +89,8 @@ scenes:
   - kind: cta
     heading: Considering it for a study or client?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Data: SatPM V6.GL.03, Atmospheric Composition Analysis Group, Washington University in St. Louis (CC BY 4.0) https://www.satpm.org/v6-gl-03"
       - "Open-data mirror: Registry of Open Data on AWS, surface-pm2-5-v6gl https://registry.opendata.aws/surface-pm2-5-v6gl/"

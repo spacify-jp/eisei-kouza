@@ -136,8 +136,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文の例、ケース問題2問は章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-2-9-burn-index.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-2-9-burn-index.html
     credits:
       - "出典：USGS「Landsat NBR」「NBR 2」（式、Landsatの帯域、NBR2は回復の研究に）／Humboldt State Univ. GSP 216（USGS FireMonの区切り 0.1／0.27／0.44／0.66、−0.1）"
       - "出典：Key & Benson（2006）FIREMON（dNBR＝前−後、次の生育期の評価は別）／UN-SPIDER「NBR」「burn-severity」（B8AとB12、区切りは目安）"

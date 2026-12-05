@@ -45,11 +45,11 @@
 2. **インフラ管理者**：自分の業務がLバンドSAR（だいち2号・4号）に頼っているか、民間の小型SAR衛星で足りるかを整理する。「公共衛星」の議論と「コンビネーション利用」の議論のどちらに自分の業務が関わるかが分かる[2][4]
 3. **測量・建設コンサルタント**：2026年12月ごろの論点整理と2027年1〜2月ごろの骨子案を追い、「まとめ調達」の対象分野に自社の業務が入るかを確かめる[3]。入る場合、個別の自治体への提案ではなく、国の調達への対応が要る
 
-→ 時事解説：国交省が衛星データの取組方針を策定。発注する側は、何を読み取るか https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-12-mlit-policy.html
+→ 時事解説：国交省が衛星データの取組方針を策定。発注する側は、何を読み取るか https://spacify-jp.github.io/eisei-kouza/news/2026-10-12-mlit-policy.html
 
-→ 時事解説：宇宙戦略基金の「衛星データ利用システム実装加速化事業」、採択17件の技術開発課題の概要を公表 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-11-space-fund-overviews.html
+→ 時事解説：宇宙戦略基金の「衛星データ利用システム実装加速化事業」、採択17件の技術開発課題の概要を公表 https://spacify-jp.github.io/eisei-kouza/news/2026-11-11-space-fund-overviews.html
 
-→ 本編：衛星データの選び方と調達の実務 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-procurement.html
+→ 本編：衛星データの選び方と調達の実務 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-procurement.html
 
 ## 出典
 

@@ -43,9 +43,9 @@ NISAR は2025年7月30日に打ち上げられた衛星で、同じ場所を12�
 
 地盤沈下を面で把握し、水準測量と組み合わせる方法は本編で、だいち2号の保守運用は過去の時事解説で扱っています。
 
-→ 本編：衛星データで地盤沈下を面で把握する https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-subsidence.html
+→ 本編：衛星データで地盤沈下を面で把握する https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-subsidence.html
 
-→ 時事解説：レーダー衛星「だいち2号」が10月18日から約1か月のメンテナンス運用 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-27-alos2-maintenance-scenario.html
+→ 時事解説：レーダー衛星「だいち2号」が10月18日から約1か月のメンテナンス運用 https://spacify-jp.github.io/eisei-kouza/news/2026-10-27-alos2-maintenance-scenario.html
 
 ## 出典
 

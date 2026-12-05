@@ -46,15 +46,15 @@
 3. 災害時の計画では、Sentinel-1の観測が増える「ことがある」を当てにせず、国内の衛星や商用の衛星との役割分担を先に決めておく[2]
 4. データ配布サイトのお知らせを見る担当を決める。文書に反映されない変更（延長、欠落、処理ソフトの変更）は、お知らせで出ます[1][3]
 
-→ 本編：衛星データの選び方と調達の実務 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-procurement.html
+→ 本編：衛星データの選び方と調達の実務 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-procurement.html
 
-→ 本編：衛星データで地盤沈下を面で把握する：水準測量と組み合わせ、翌年の路線を決める https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-subsidence.html
+→ 本編：衛星データで地盤沈下を面で把握する：水準測量と組み合わせ、翌年の路線を決める https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-subsidence.html
 
-→ 本編：衛星データの分解能と撮影の間隔：Sentinel-2の画像を数え、使える枚数と対象の画素数を確かめる https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-1-3-resolution-revisit.html
+→ 本編：衛星データの分解能と撮影の間隔：Sentinel-2の画像を数え、使える枚数と対象の画素数を確かめる https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-1-3-resolution-revisit.html
 
-→ 時事解説：無償のレーダー衛星Sentinel-1D、10月26〜27日の観測データが取り戻せず https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-30-sentinel1d-outage.html
+→ 時事解説：無償のレーダー衛星Sentinel-1D、10月26〜27日の観測データが取り戻せず https://spacify-jp.github.io/eisei-kouza/news/2026-10-30-sentinel1d-outage.html
 
-→ 時事解説：Sentinel-2Aの追加観測が2027年末まで延長 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-13-sentinel2a-extension.html
+→ 時事解説：Sentinel-2Aの追加観測が2027年末まで延長 https://spacify-jp.github.io/eisei-kouza/news/2026-10-13-sentinel2a-extension.html
 
 ## 出典
 

@@ -94,8 +94,8 @@ scenes:
   - kind: cta
     heading: 自分の業務で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：Murata ほか「Identifying the operational status of container terminals from high-resolution nighttime-light satellite image」"
       - "　　　Frontiers in Remote Sensing, Vol.4, 2023（CC BY） https://doi.org/10.3389/frsen.2023.1229745"

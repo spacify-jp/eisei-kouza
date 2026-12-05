@@ -128,8 +128,8 @@ scenes:
   - kind: cta
     heading: カレンダーの逆算を書いたら、章のページへ
     action: 5つの限界の出典と、向き不向きの表、ケース問題3問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/agri/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-variable-fertilizer.html
+    url: spacify-jp.github.io/eisei-kouza/learn/agri/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-variable-fertilizer.html
     credits:
       - "出典：農研機構「スマート農業における可変施肥技術について」（Web講演、2025年5月）"
       - "出典：北海道立総合研究機構 十勝農業試験場 成績概要書（令和2年度）、同 衛星画像を用いた秋まき小麦の実施マニュアル（2023年3月）"

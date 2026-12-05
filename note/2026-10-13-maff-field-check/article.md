@@ -47,7 +47,7 @@
 
 伊万里市の取り組みの費用と効果、効果が出にくい条件は、ユースケース集で詳しく書いています。
 
-→ ユースケース集：中山間地の見回りを衛星で減らす https://ssskobj-dev.github.io/eisei-kouza/casebook/chusankan-patrol.html
+→ ユースケース集：中山間地の見回りを衛星で減らす https://spacify-jp.github.io/eisei-kouza/casebook/chusankan-patrol.html
 
 ## 出典
 

@@ -128,8 +128,8 @@ scenes:
   - kind: cta
     heading: 仕様書を直したら、章のページへ
     action: チェックリスト13項目、事業者に聞く7つの質問、ケース問題3問は章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/agri/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-municipal-spec.html
+    url: spacify-jp.github.io/eisei-kouza/learn/agri/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-municipal-spec.html
     credits:
       - "出典：農林水産省「現地確認業務における衛星画像の活用について」「衛星活用サービス集」「eMAFF地図による農地関連業務のDX」"
       - "出典：農林水産省「農地利用状況調査の効率化ソリューションの実証分析調査委託事業 最終報告書」（令和2年度）"

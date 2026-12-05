@@ -84,8 +84,8 @@ scenes:
   - kind: cta
     heading: 自社の業務で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：内閣官房 国土強靱化推進室「国土強靱化 民間の取組事例集」（令和2年）021 https://www.cas.go.jp/jp/seisaku/kokudo_kyoujinka/r2_minkan/pdf/021.pdf"
       - "出典：アビームコンサルティング「人工衛星を使った災害検知、保険金支払いの高度化への挑戦」（2024年3月18日、JAXA conseo 掲載）"

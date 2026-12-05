@@ -4,10 +4,10 @@
 国土交通省の東京空港整備事務所が、羽田空港の滑走路とエプロンの沈下を衛星SARの時系列干渉解析（InSAR）で測り、水準測量と比べた検討の事例。測量との差はRMSE約1cmで、勾配の管理に要る4mmには届かず、3年に1回の測量は残ります。業務のどこに入れ、何を決める材料になるか、限界と費用の考え方までを6分で解説します。
 
 ▶ RFPの作成と相見積もりの相談は、フォームから
-https://ssskobj-dev.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-airport-pavement-insar-haneda
+https://spacify-jp.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-airport-pavement-insar-haneda
 
 🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-airport-pavement-insar-haneda&utm_content=cert
+https://spacify-jp.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-airport-pavement-insar-haneda&utm_content=cert
 
 ■ Satellite to Decision について
 Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
@@ -17,8 +17,8 @@ Satellite to Decision は、衛星データを仕事の判断に使うための�
 ・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
 ・資格試験：衛星データマーケッター／衛星データ解析エンジニア
 ・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-airport-pavement-insar-haneda&utm_content=about
-資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-airport-pavement-insar-haneda&utm_content=about
+資格：https://spacify-jp.github.io/eisei-kouza/cert.html
 
 ■ 章立て
 0:00 衛星データのInSARで滑走路の沈下を測る

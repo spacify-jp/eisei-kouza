@@ -47,11 +47,11 @@ SAR衛星は、自分で電波を出して地表を撮るため、夜でも雲�
 
 光学とSARの違い、分解能と観測頻度の読み方は、講座の本編で詳しく書いています。
 
-→ 本編：光学とSARの違い、解像度と観測頻度 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-optical-sar.html
+→ 本編：光学とSARの違い、解像度と観測頻度 https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html
 
-→ 本編：事業者の提案を評価する（観測条件と精度の説明を、目的と照らす8つの手順） https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
+→ 本編：事業者の提案を評価する（観測条件と精度の説明を、目的と照らす8つの手順） https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
 
-→ 時事解説：国総研が民間の小型SAR衛星2社と、火災の被害把握の共同研究を開始 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-29-nilim-sar-fire.html
+→ 時事解説：国総研が民間の小型SAR衛星2社と、火災の被害把握の共同研究を開始 https://spacify-jp.github.io/eisei-kouza/news/2026-10-29-nilim-sar-fire.html
 
 ## 出典
 

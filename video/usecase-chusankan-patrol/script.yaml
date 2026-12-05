@@ -85,8 +85,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：農林水産省「衛星画像活用の動きが広がっています！」 https://www.maff.go.jp/j/kanbo/dx/attach/pdf/eisei-3.pdf"
       - "価格：Apollo Mapping, Product Update（2022年12月6日） https://apollomapping.com/blog/product-update-simplified-ordering-options-for-3-m-planetscope-satellite-imagery"

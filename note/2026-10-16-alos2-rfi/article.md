@@ -48,9 +48,9 @@
 
 衛星データの入手の仕方と費用の考え方、調達の実務は、講座の本編で詳しく書いています。
 
-→ 本編：データの入手方法と費用の考え方 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方 https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
-→ 本編：衛星データの選び方と調達の実務 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-procurement.html
+→ 本編：衛星データの選び方と調達の実務 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-procurement.html
 
 ## 出典
 

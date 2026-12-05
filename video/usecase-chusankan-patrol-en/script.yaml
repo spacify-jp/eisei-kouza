@@ -97,8 +97,8 @@ scenes:
   - kind: cta
     heading: Considering it for your region?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: MAFF, 'Satellite imagery use is spreading' https://www.maff.go.jp/j/kanbo/dx/attach/pdf/eisei-3.pdf"
       - "Price: Apollo Mapping, Product Update (6 Dec 2022) https://apollomapping.com/blog/product-update-simplified-ordering-options-for-3-m-planetscope-satellite-imagery"

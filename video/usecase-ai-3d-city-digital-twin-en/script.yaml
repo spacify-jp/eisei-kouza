@@ -106,8 +106,8 @@ scenes:
   - kind: cta
     heading: Considering it for your region?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: UN-SPIDER, 'Digital Twin for Sea Level Rise Simulation in Tonga' https://www.un-spider.org/es/node/13461"
       - "Source: The Commonwealth, 'Space4Resilience launched' (18 Jun 2026) https://thecommonwealth.org/news/space4resilience-launched-strengthen-climate-response"

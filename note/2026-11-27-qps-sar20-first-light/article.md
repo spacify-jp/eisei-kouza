@@ -41,11 +41,11 @@
 2. **提案を受けている自治体・インフラ管理者**：「この衛星の画像の提供開始時期」「今の体制で対象地を撮れる間隔」「提供される画像の分解能の保証の仕方」を、文書で確かめる。将来の計画の数字（24機、平均10分間隔）は、別の欄に分けて書いてもらう
 3. **測量・建設コンサルタント**：今回の発表の「打ち上げから観測開始まで16日」のような実績を、国産SAR衛星ごとに記録しておく。自治体に災害データの提案をするとき、「新しい衛星がいつから使えるか」の目安として使える
 
-→ 時事解説：国産の小型SAR衛星QPS-SAR20号機が11月3日に打ち上げ、初交信とアンテナ展開に成功 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-04-qps-sar20-launch.html
+→ 時事解説：国産の小型SAR衛星QPS-SAR20号機が11月3日に打ち上げ、初交信とアンテナ展開に成功 https://spacify-jp.github.io/eisei-kouza/news/2026-11-04-qps-sar20-launch.html
 
-→ 本編：光学とSARの違い、解像度と観測頻度 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-optical-sar.html
+→ 本編：光学とSARの違い、解像度と観測頻度 https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html
 
-→ 本編：事業者の提案を評価する：衛星データの観測条件と精度の説明を、インフラ監視と農地調査の目的と照らす8つの手順 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
+→ 本編：事業者の提案を評価する：衛星データの観測条件と精度の説明を、インフラ監視と農地調査の目的と照らす8つの手順 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
 
 ## 出典
 

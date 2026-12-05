@@ -44,8 +44,8 @@ policy:
 # サイトとシリーズの名前。変えるときは、ここを直すだけでよい（メニューの文字は _quarto.yml）。
 site:
   name: Satellite to Decision
-  url: "https://ssskobj-dev.github.io/eisei-kouza/"
-  url_en: "https://ssskobj-dev.github.io/eisei-kouza/en/"
+  url: "https://spacify-jp.github.io/eisei-kouza/"
+  url_en: "https://spacify-jp.github.io/eisei-kouza/en/"
   tagline: 地球観測データを、事業の意思決定へ。
   # noteのアカウント（有料の記事を売る場所）。design/paywall.lua にも同じアドレスがある
   note: "https://note.com/s_to_decision"
@@ -71,7 +71,7 @@ cert:
   business_en: Satellite Data Marketer
   # 動画の最後の案内に出すアドレス（日本語）。2026年12月から note のアカウントに変更。サイトの資格のページは cert.qmd
   url: "https://note.com/s_to_decision"
-  url_en: "https://ssskobj-dev.github.io/eisei-kouza/en/cert.html"
+  url_en: "https://spacify-jp.github.io/eisei-kouza/en/cert.html"
   fee: "2,980"          # 受験料（1回の受験につき、円）
   lead_months: "3"      # 試験日は、申し込みから何か月後か
 # 有料登録の条件。変えたら、特定商取引法に基づく表記のページも確かめる

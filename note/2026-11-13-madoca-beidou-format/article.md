@@ -44,11 +44,11 @@ MADOCA-PPPは、衛星の軌道や時計の誤差を補正する情報をみち�
 
 衛星測位（GNSS）は、この講座の主題である衛星画像とは別の技術ですが、「精度の条件」と「確かめ方」を発注者が押さえる考え方は同じです。みちびきの補強信号のなりすまし対策は、10月の時事解説で取り上げました。
 
-→ 本編：成果物の品質確認と、顧客への説明 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
+→ 本編：成果物の品質確認と、顧客への説明 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
 
-→ 本編：衛星データの選び方と調達の実務 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-procurement.html
+→ 本編：衛星データの選び方と調達の実務 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-procurement.html
 
-→ 時事解説：みちびきの衛星測位、補強信号の「なりすまし対策」が2027年度に試験開始へ https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-22-qzss-clas-auth.html
+→ 時事解説：みちびきの衛星測位、補強信号の「なりすまし対策」が2027年度に試験開始へ https://spacify-jp.github.io/eisei-kouza/news/2026-10-22-qzss-clas-auth.html
 
 ## 出典
 

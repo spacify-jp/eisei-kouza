@@ -95,8 +95,8 @@ scenes:
   - kind: cta
     heading: Watching your own sourcing regions?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: MAFF JASMAI, user guide (English) https://jasmai.maff.go.jp/en/user_guide_en/"
       - "Source: MAFF JASMAI overview (PDF) https://www.maff.go.jp/j/zyukyu/jki/jasmai/attach/pdf/index-1.pdf"

@@ -39,11 +39,11 @@
 2. **建設コンサルタント**：提案に「生成AIで見やすくした画像」が含まれていたら、元のSAR画像と並べて納品するよう求める。変換画像のどの部分が観測に基づき、どの部分がAIの補完かを、提案者に説明してもらう。発表元のJAXA自身が評価基準をこれから作る段階です[1]
 3. **両者**：光学画像のように「見える」ものと、SARで「測れる」もの（電波の返りの強さ、2時期の差から分かる地面の動き）を分けて理解しておく。本編の章で、光学とSARの違いを仕組みから整理しています
 
-→ 本編：光学とSARの違い、解像度と観測頻度 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-optical-sar.html
+→ 本編：光学とSARの違い、解像度と観測頻度 https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html
 
-→ 本編：解析結果の読み方：言えることと、言えないこと https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-read-results.html
+→ 本編：解析結果の読み方：言えることと、言えないこと https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-read-results.html
 
-→ 時事解説：内閣府が直近の災害でのSAR衛星の利活用事例をまとめ、判読結果は「可能性のある箇所の抽出」と明記 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-23-cao-disaster-satellite-cases.html
+→ 時事解説：内閣府が直近の災害でのSAR衛星の利活用事例をまとめ、判読結果は「可能性のある箇所の抽出」と明記 https://spacify-jp.github.io/eisei-kouza/news/2026-11-23-cao-disaster-satellite-cases.html
 
 ## 出典
 

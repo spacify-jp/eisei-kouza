@@ -3,7 +3,7 @@ Cutting field patrols in half with satellites
 How a Japanese municipality cut on-site field checks by about half with satellites. Where it fits in the workflow, what decisions it supports, how far free satellites go, and a cost estimate for paid imagery. 6 minutes.
 
 ▶ For an RFP and competitive quotes, contact us from the form
-https://ssskobj-dev.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-chusankan-patrol-en
+https://spacify-jp.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-chusankan-patrol-en
 
 Chapters
 0:00 Cutting field patrols in half with satellites

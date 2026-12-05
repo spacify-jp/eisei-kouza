@@ -4,10 +4,10 @@
 去年と今年の衛星画像（Sentinel-2、Landsat）を比べて、造成や伐採の候補を出す「変化検出」の章。同じ季節・同じ衛星・同じ処理の段階の2枚を選び、位置のずれの公式の仕様（Sentinel-2は5m未満、LandsatのTier 1は12m以下）を押さえ、前と後の両方で雲のない画素だけで差を出すまでを、しくみから見ます。月を見ずに雲の少なさだけで前の画像を選ぶ、後の画像の雲だけを除く、差の絶対値で増減を混ぜる、という3つの誤りを、AIが返したコードを一緒にレビューして見つけます。候補の地図と件数の表を手元で確かめる練習と、宿題つき。
 
 ▶ 出典、指示文の例、ケース問題2問は章のページで
-https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-2-10-change-detection.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-10-change-detection
+https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-2-10-change-detection.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-10-change-detection
 
 🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-10-change-detection&utm_content=cert
+https://spacify-jp.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-10-change-detection&utm_content=cert
 
 ■ Satellite to Decision について
 Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
@@ -17,8 +17,8 @@ Satellite to Decision は、衛星データを仕事の判断に使うための�
 ・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
 ・資格試験：衛星データマーケッター／衛星データ解析エンジニア
 ・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-10-change-detection&utm_content=about
-資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-10-change-detection&utm_content=about
+資格：https://spacify-jp.github.io/eisei-kouza/cert.html
 
 ■ 章立て
 0:00 変化検出：同じ季節の2枚から変化を拾う

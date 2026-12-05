@@ -39,11 +39,11 @@
 2. **森林の解析を発注する人**：指数が高い側で差が出にくいことを前提に、成果の受け取り方を決める。「指数が高い＝健全」ではなく、「指数が高い範囲では差が読めない」として、現地の調査区を置く場所を決める
 3. **解析結果を読む人**：マップの色が均一に見えるとき、対象が均一なのか、指数が頭打ちなのかを、時期と指数の種類から切り分ける。切り分けられないときは、現地の数点の実測で確かめる
 
-→ 本編：生育診断 https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-growth-patrol.html
+→ 本編：生育診断 https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-growth-patrol.html
 
-→ 本編：解析結果の読み方：言えることと、言えないこと https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-read-results.html
+→ 本編：解析結果の読み方：言えることと、言えないこと https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-read-results.html
 
-→ 本編（解析教材）：衛星データの植生指数：Sentinel-2の赤と近赤外から雲を除いて計算し、区画ごとに平均して生育診断の表を作る https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-2-7-vegetation-index.html
+→ 本編（解析教材）：衛星データの植生指数：Sentinel-2の赤と近赤外から雲を除いて計算し、区画ごとに平均して生育診断の表を作る https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-2-7-vegetation-index.html
 
 ## 出典
 

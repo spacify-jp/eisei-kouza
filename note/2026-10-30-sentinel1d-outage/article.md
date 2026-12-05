@@ -47,13 +47,13 @@ Sentinel-1 は、無償で使えるレーダー衛星として、地盤変位の
 
 光学とレーダーの違い、無償の衛星の周期と細かさ、地盤変位の広域監視の事例は、本編と過去の記事で書いています。
 
-→ 本編：光学とSARの違い、解像度と観測頻度 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-optical-sar.html
+→ 本編：光学とSARの違い、解像度と観測頻度 https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html
 
-→ ユースケース集：地盤沈下の監視を、測量と衛星の組み合わせに変える https://ssskobj-dev.github.io/eisei-kouza/casebook/subsidence-wide-area.html
+→ ユースケース集：地盤沈下の監視を、測量と衛星の組み合わせに変える https://spacify-jp.github.io/eisei-kouza/casebook/subsidence-wide-area.html
 
-→ 時事解説：無償のレーダー衛星Sentinel-1、処理ソフトが4.1.1に更新 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-22-sentinel1-baseline.html
+→ 時事解説：無償のレーダー衛星Sentinel-1、処理ソフトが4.1.1に更新 https://spacify-jp.github.io/eisei-kouza/news/2026-10-22-sentinel1-baseline.html
 
-→ 時事解説：災害時に衛星データを無償で集める「国際災害チャータ」が国際賞を受賞 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-28-disaster-charter-award.html
+→ 時事解説：災害時に衛星データを無償で集める「国際災害チャータ」が国際賞を受賞 https://spacify-jp.github.io/eisei-kouza/news/2026-10-28-disaster-charter-award.html
 
 ## 出典
 

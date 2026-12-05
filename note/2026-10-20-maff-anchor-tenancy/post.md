@@ -38,11 +38,11 @@
 
 自治体が衛星サービスを導入するときの仕様書の書き方と、無償・有償のデータの入手の仕方は、講座の本編で詳しく書いています。現地確認の衛星化の事例は、先の時事解説（農水省のセミナー）も参照してください。
 
-→ 本編：自治体が衛星サービスを導入するときの仕様書 https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-municipal-spec.html
+→ 本編：自治体が衛星サービスを導入するときの仕様書 https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-municipal-spec.html
 
-→ 本編：データの入手方法と費用の考え方 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方 https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
-→ 時事解説：農水省が現地確認の衛星活用セミナーを開催 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-13-maff-field-check.html
+→ 時事解説：農水省が現地確認の衛星活用セミナーを開催 https://spacify-jp.github.io/eisei-kouza/news/2026-10-13-maff-field-check.html
 
 ## 出典
 

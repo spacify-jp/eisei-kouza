@@ -41,11 +41,11 @@
 2. **建設コンサルタント**：浸水範囲の推定を納める業務で重ねる想定区域の種類と年度を、仕様書か納品物に書く欄を用意する。APIを使う場合は、平時に利用申請を済ませ、取得したデータの出典と年度を記録しておく[2]
 3. **損害保険の査定担当**：衛星の推定図と重ねる想定区域に、洪水だけでなく内水の想定区域を加える。想定の外で浸水が推定された場所は、現地確認の優先順位を上げる材料にする
 
-→ 時事解説：国交省が都市型水害の対策方針をとりまとめ、「衛星画像の活用等による、浸水範囲を迅速に把握する仕組みの構築」を明記 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-20-mlit-urban-flood-sar.html
+→ 時事解説：国交省が都市型水害の対策方針をとりまとめ、「衛星画像の活用等による、浸水範囲を迅速に把握する仕組みの構築」を明記 https://spacify-jp.github.io/eisei-kouza/news/2026-11-20-mlit-urban-flood-sar.html
 
-→ ユースケース集：夜の浸水を、夜のうちにつかむ：SAR衛星の緊急観測で、翌朝の排水と調査の計画を立てる https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-extent-emergency.html
+→ ユースケース集：夜の浸水を、夜のうちにつかむ：SAR衛星の緊急観測で、翌朝の排水と調査の計画を立てる https://spacify-jp.github.io/eisei-kouza/casebook/flood-extent-emergency.html
 
-→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
+→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
 
 ## 出典
 

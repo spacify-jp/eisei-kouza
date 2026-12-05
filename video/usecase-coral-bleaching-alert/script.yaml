@@ -100,8 +100,8 @@ scenes:
   - kind: cta
     heading: 自分の海域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：NOAA Coral Reef Watch「Daily Global 5km Satellite Coral Bleaching Heat Stress Monitoring (v3.1)」 https://coralreefwatch.noaa.gov/product/5km/"
       - "手法：NOAA Coral Reef Watch「Methodology, Product Description, and Data Availability」 https://coralreefwatch.noaa.gov/product/5km/methodology.php"

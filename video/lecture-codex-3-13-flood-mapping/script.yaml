@@ -142,8 +142,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文の例、ケース問題2問は章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-3-13-flood-mapping.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-3-13-flood-mapping.html
     credits:
       - "出典：国土交通省・JAXA「災害時の人工衛星活用ガイドブック 水害版・浸水編」（2023年9月更新。同じ観測の角度と向き、都市部と水田、50m四方、推定）"
       - "出典：UN-SPIDER「Recommended Practice: Flood Mapping (Sentinel-1, GEE)」（後÷前、基準1.25、10か月、傾斜5%、画素ごとの面積、市街地は過小）"

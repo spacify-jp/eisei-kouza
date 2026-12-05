@@ -85,8 +85,8 @@ scenes:
   - kind: cta
     heading: 自分の学校や地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：ESA「Climate Detectives Teens: Overview」 https://climatedetectives.esa.int/overview-teens/"
       - "出典：ESA「Climate Detectives 2026-2027」 https://www.esa.int/Education/Teachers_Corner/Climate_Detectives_2026_2027_Registration_now_open"

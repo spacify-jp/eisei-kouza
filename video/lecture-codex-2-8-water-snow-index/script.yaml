@@ -150,8 +150,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文の例、ケース問題2問は章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-2-8-water-snow-index.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-2-8-water-snow-index.html
     credits:
       - "出典：McFeeters（1996）NDWI（緑と近赤外で開いた水面）／Xu（2006）MNDWI（短波長赤外で建物の混ざりを抑える）／CESBIO「Two NDWI」（Gao 1996）"
       - "出典：USGS「Normalized Difference Snow Index」（式、Landsatの帯域）／NSIDC「NDSI snow cover」（0より大きければ雪）／ESA「L2A ATBD」V2.10.0（0.35／0.50、SCL）"

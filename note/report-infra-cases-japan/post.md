@@ -47,7 +47,7 @@ JAXAは、衛星SARを使ったことがない利用者でも扱える解析ツ�
 
 この記事の続き（段階で分けると、民間のインフラ会社の動き、共通する使い方の型、コンサルタントへの示唆）は、Satellite to Decision の有料版でお読みいただけます。
 
-▶ 続きを読む：https://ssskobj-dev.github.io/eisei-kouza/landscape/infra/cases-japan.html
+▶ 続きを読む：https://spacify-jp.github.io/eisei-kouza/landscape/infra/cases-japan.html
 
 月額390円で、市場レポートの全文、ユースケース集、学習プログラム、テーマ別の絞り込みがすべて読めます。
 

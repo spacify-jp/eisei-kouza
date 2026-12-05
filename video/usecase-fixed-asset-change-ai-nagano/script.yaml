@@ -84,8 +84,8 @@ scenes:
   - kind: cta
     heading: 自分の自治体で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：長野市「内閣府モデル実証事業（固定資産異動判読調査業務の効率化）」（2025年6月4日更新）"
       - "　　　https://www.city.nagano.nagano.jp/n140600/contents/p006170.html"

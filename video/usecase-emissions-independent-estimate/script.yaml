@@ -89,8 +89,8 @@ scenes:
   - kind: cta
     heading: 自社の業務で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：Climate TRACE「About」（2026年11月閲覧） https://www.climatetrace.org/about"
       - "出典：Climate TRACE「Data Downloads」（2026年11月閲覧、リリース5.12.0。無料、CC BY 4.0、BigQueryの無料枠） https://climatetrace.org/data"

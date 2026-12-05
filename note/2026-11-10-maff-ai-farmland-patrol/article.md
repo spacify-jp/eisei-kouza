@@ -43,11 +43,11 @@
 
 農業委員会の農地利用状況調査で、衛星の「推定」と現地の「判定」を分けて筆数を減らす考え方は、本編の章で扱っています。衛星を使った現地確認の農水省の事例紹介は、10月の時事解説で取り上げました。
 
-→ 本編：農地利用状況調査：衛星データで荒廃農地の候補を先に絞る https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-abandoned-farmland.html
+→ 本編：農地利用状況調査：衛星データで荒廃農地の候補を先に絞る https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-abandoned-farmland.html
 
-→ ユースケース：遊休農地の調査で、現地に行く農地を衛星で絞る https://ssskobj-dev.github.io/eisei-kouza/casebook/yukyu-nochi-screening.html
+→ ユースケース：遊休農地の調査で、現地に行く農地を衛星で絞る https://spacify-jp.github.io/eisei-kouza/casebook/yukyu-nochi-screening.html
 
-→ 時事解説：農水省が、衛星による農地の現地確認の事例を紹介。自治体は何を準備するか https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-13-maff-field-check.html
+→ 時事解説：農水省が、衛星による農地の現地確認の事例を紹介。自治体は何を準備するか https://spacify-jp.github.io/eisei-kouza/news/2026-10-13-maff-field-check.html
 
 ## 出典
 

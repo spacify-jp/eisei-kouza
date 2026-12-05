@@ -76,4 +76,4 @@ See the [Privacy Policy](privacy.qmd) for how we handle personal information and
 
 ## Reporting errors
 
-If you find an error or outdated information, please let us know through the [GitHub issues page](https://github.com/ssskobj-dev/eisei-kouza/issues).
+If you find an error or outdated information, please let us know through the [GitHub issues page](https://github.com/spacify-jp/eisei-kouza/issues).

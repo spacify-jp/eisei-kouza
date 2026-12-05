@@ -136,8 +136,8 @@ scenes:
   - kind: cta
     heading: 突き合わせの表を書いたら、章のページへ
     action: 5つの限界の出典と、費用の事例、ケース問題4問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/agri/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-abandoned-farmland.html
+    url: spacify-jp.github.io/eisei-kouza/learn/agri/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-abandoned-farmland.html
     credits:
       - "出典：農林水産省「現地確認業務における衛星画像の活用について」（令和8年8月）、「衛星画像活用の動きが広がっています！」（令和7年度）"
       - "出典：農林水産省「衛星画像の活用にあたって…Q&A」（令和8年8月）、「地理情報共通管理システム（eMAFF地図）」説明資料"

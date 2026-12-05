@@ -41,13 +41,13 @@
 2. **建設コンサルタント**：仕様書に、診断の単位（管路ごとかメッシュか）、対象範囲（全給水区域か）、結果の使い道（音聴調査の優先づけか、更新計画か）、検証の方法（音聴調査の結果との照合）を書く欄を用意する。発注元が1年で終わらせるのか、柏原市のように複数年の計画に使うのか[1]を先に決めてもらう
 3. **カタログを読む**：国土交通省の上下水道DX技術カタログの実用段階編[2]で、この技術と、同じ目的の他の技術の掲載内容を読み比べる。カタログの追加募集は11月13日に始まっており[3]、掲載技術はこれからも増える
 
-→ ユースケース集：水道管の漏水調査を、衛星で市内の約3割に絞る https://ssskobj-dev.github.io/eisei-kouza/casebook/water-leak-screening.html
+→ ユースケース集：水道管の漏水調査を、衛星で市内の約3割に絞る https://spacify-jp.github.io/eisei-kouza/casebook/water-leak-screening.html
 
-→ ユースケース集：水道管の漏水リスクを衛星データとAIで点数化、約14.8万kmの管路で20万件を特定 https://ssskobj-dev.github.io/eisei-kouza/casebook/water-leak-risk-ai.html
+→ ユースケース集：水道管の漏水リスクを衛星データとAIで点数化、約14.8万kmの管路で20万件を特定 https://spacify-jp.github.io/eisei-kouza/casebook/water-leak-risk-ai.html
 
-→ 時事解説：国交省が上下水道DX技術カタログの追加募集を11月13日に開始、要素技術の例に「人工衛星」を明記 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-16-mlit-water-dx-catalog.html
+→ 時事解説：国交省が上下水道DX技術カタログの追加募集を11月13日に開始、要素技術の例に「人工衛星」を明記 https://spacify-jp.github.io/eisei-kouza/news/2026-11-16-mlit-water-dx-catalog.html
 
-→ 本編：事業者の提案を評価する：衛星データの観測条件と精度の説明を、インフラ監視と農地調査の目的と照らす8つの手順 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
+→ 本編：事業者の提案を評価する：衛星データの観測条件と精度の説明を、インフラ監視と農地調査の目的と照らす8つの手順 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
 
 ## 出典
 

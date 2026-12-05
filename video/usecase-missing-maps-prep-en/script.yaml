@@ -93,8 +93,8 @@ scenes:
   - kind: cta
     heading: Considering this for your work?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Missing Maps (official site) https://missingmaps.org/"
       - "Source: MSF UK, 'Missing Maps' https://msf.org.uk/missing-maps"

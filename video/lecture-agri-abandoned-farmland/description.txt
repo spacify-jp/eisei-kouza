@@ -4,10 +4,10 @@
 農業委員会の農地利用状況調査（農地パトロール）に衛星データを入れると、見回る筆を減らせます。伊万里市は約4,000筆、約50%の削減でした。ただし衛星が出すのは「おそれの推定」で、遊休農地の判定は現地で一筆ごとに行います。5つの限界、5つの手順、費用の3つの分け方、1年目の実証で何を測るかを、章の内容に沿って一緒にやってみます。宿題つき。
 
 ▶ 5つの限界の出典と、費用の事例、ケース問題4問は、章のページで
-https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-abandoned-farmland.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland
+https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-abandoned-farmland.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland
 
 🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=cert
+https://spacify-jp.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=cert
 
 ■ Satellite to Decision について
 Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
@@ -17,8 +17,8 @@ Satellite to Decision は、衛星データを仕事の判断に使うための�
 ・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
 ・資格試験：衛星データマーケッター／衛星データ解析エンジニア
 ・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=about
-資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=about
+資格：https://spacify-jp.github.io/eisei-kouza/cert.html
 
 ■ 章立て
 0:00 農地利用状況調査：荒廃農地の候補を先に絞る

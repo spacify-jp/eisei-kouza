@@ -121,8 +121,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文の例、ケース問題2問は章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-2-11-time-series.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-2-11-time-series.html
     credits:
       - "出典：ESA「S2 Mission」SentiWiki（2機で5日ごと。B4とB8は10m、B8Aは20m）、「Sentinel-2 Level-2A ATBD」V2.10.0（SCL：3が雲の影、8と9が雲、10が薄い雲）"
       - "出典：NASA Earth Observatory「Measuring Vegetation (NDVI & EVI)」、NASA「HLS Product User Guide」V2.0（Landsat 8・9とSentinel-2を30mでそろえ、平均1.6日ごと）"

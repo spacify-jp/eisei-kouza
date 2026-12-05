@@ -83,8 +83,8 @@ scenes:
   - kind: cta
     heading: 自分の施設で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：山田悠斗・有路隆一（関東地方整備局 東京空港整備事務所）「衛星SARを活用した羽田空港路面測量のDX化と実装可能性に関する一提案」"
       - "　https://www.ktr.mlit.go.jp/ktr_content/content/000948272.pdf"

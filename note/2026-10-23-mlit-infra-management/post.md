@@ -39,11 +39,11 @@
 
 国土交通省が9月に出した衛星データの取組方針については、別の記事で整理しています。衛星を使った点検や調査を提案するときの、精度の条件の書き方は本編で詳しく書いています。
 
-→ 時事解説：国交省が衛星データの取組方針を策定 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-12-mlit-policy.html
+→ 時事解説：国交省が衛星データの取組方針を策定 https://spacify-jp.github.io/eisei-kouza/news/2026-10-12-mlit-policy.html
 
-→ 本編：制度と国の調達の方針：公的な資料で確かめられる範囲 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-policy-procurement.html
+→ 本編：制度と国の調達の方針：公的な資料で確かめられる範囲 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-policy-procurement.html
 
-→ 本編：精度の条件と、現地確認の役割 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-accuracy-field-check.html
+→ 本編：精度の条件と、現地確認の役割 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-accuracy-field-check.html
 
 ## 出典
 

@@ -98,8 +98,8 @@ scenes:
   - kind: cta
     heading: Considering it for your business?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Google Maps Platform, Solar API product page https://mapsplatform.google.com/intl/en/maps-products/solar/"
       - "Price: Google Maps Platform core services pricing list (Solar API, updated 14 Oct 2026) https://developers.google.com/maps/billing-and-pricing/pricing"

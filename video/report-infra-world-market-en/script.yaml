@@ -81,8 +81,8 @@ scenes:
   - kind: cta
     heading: Sizing a satellite data opportunity?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Novaspace, 'Geopolitical Shifts and AI Reshapes EO Market' (30 Oct 2025) - nova.space"
       - "Novaspace, 'Commercial EO Market Surpasses $8 Billion by 2033' (27 Nov 2024) - nova.space"

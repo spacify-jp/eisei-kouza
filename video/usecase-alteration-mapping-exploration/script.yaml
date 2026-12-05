@@ -84,8 +84,8 @@ scenes:
   - kind: cta
     heading: 自分の案件で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：矢島太郎（JOGMEC 資源探査部）「鉱物資源探査における光学センサデータの活用」JAXA ALOS-3ワークショップ（2012年12月13日）"
       - "出典URL：https://www.eorc.jaxa.jp/ALOS/conf/workshop/alos2-3ws4/ALOS3_3_5_YajimaTaro.pdf"
