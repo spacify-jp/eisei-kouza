@@ -20,6 +20,8 @@ project:
   # 一覧のカードに使う見出し画像
   resources:
     - "note/*/thumbnail.png"
+    # 検定の対策講座（そのまま配る学習アプリ）
+    - "learn/sdb/app/**"
 
 # メニュー。scripts/build.py nav が作る。
 metadata-files:
