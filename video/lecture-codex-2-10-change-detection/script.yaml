@@ -122,8 +122,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文の例、ケース問題2問は章のページで
-    url: spacify-jp.github.io/eisei-kouza/learn/codex/
-    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-2-10-change-detection.html
+    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
+    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-2-10-change-detection.html
     credits:
       - "出典：ESA「Copernicus Sentinel-2 Collection 1 MSI Level-1C」（別の日の画像どうしの位置のずれは5m未満、95.5%）"
       - "出典：USGS「Landsat Collection 2 Level-1 Data」（Tier 1は12m以下）、「Landsat Collection 2 Quality Assessment Bands」（QA_PIXEL）"
