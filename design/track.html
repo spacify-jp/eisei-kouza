@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", function () {
   var jaRel = isEn ? rel.slice(3) : rel;
   // 英語版のあるページ。増やしたら、ここにも足す
   var translated = ["index.html", "about.html", "register.html", "privacy.html", "landscape/index.html",
-                    "casebook/index.html", "learn/index.html", "learn/sentinel.html", "news/index.html", "cert.html"];
+                    "casebook/index.html", "learn/index.html", "learn/sentinel.html", "news/index.html", "cert.html", "contact.html"];
   var hasEn = translated.indexOf(jaRel) !== -1;
   function relOf(a) {
     try {
@@ -50,6 +50,7 @@ document.querySelectorAll(".nav-footer a").forEach(function (a) {
       var r = relOf(a);
       if (r === "about.html") { a.textContent = "Operated by Spacify LLC"; a.setAttribute("href", rootPath + "en/about.html"); }
       if (r === "privacy.html") { a.textContent = "Privacy Policy"; a.setAttribute("href", rootPath + "en/privacy.html"); }
+      if (r === "contact.html") { a.textContent = "Contact"; a.setAttribute("href", rootPath + "en/contact.html"); }
     });
         document.querySelectorAll("a[data-s2d-register]").forEach(function (a) { a.textContent = "Become a paid member"; });
     document.querySelectorAll("#open_preferences_center, a[data-cc='c-settings']").forEach(function (a) { a.textContent = "Cookie settings"; });

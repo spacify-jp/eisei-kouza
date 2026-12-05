@@ -15,7 +15,7 @@ format:
 - Name: {{< var site.operator_en >}}
 - Address: {{< var site.address_en >}}
 - Representative: Takaya Sato (佐藤孝也)
-- Contact: [contact form]({{< var site.contact >}}){target="_blank"}
+- Contact: [contact form](contact.qmd)
 
 ## Information we collect
 
@@ -56,6 +56,6 @@ Google Analytics uses cookies. Measurement starts only after you agree in the no
 
 ## Your requests
 
-You can ask us to disclose, correct, delete or stop using your information through the [enquiry form]({{< var site.contact >}}){target="_blank"}. We respond in line with the law after confirming your identity.
+You can ask us to disclose, correct, delete or stop using your information through the [enquiry form](contact.qmd). We respond in line with the law after confirming your identity.
 
 Established: 13 October 2026

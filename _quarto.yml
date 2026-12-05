@@ -8,6 +8,7 @@ project:
     - register.qmd
     - privacy.qmd
     - tokushoho.qmd
+    - contact.qmd
     - cert.qmd
     - guide.qmd
     - en/**/*.qmd
@@ -79,6 +80,8 @@ website:
       - text: "運営：Spacify合同会社"
         href: about.qmd
     right:
+      - text: "お問い合わせはこちら"
+        href: contact.qmd
       - text: "プライバシーポリシー"
         href: privacy.qmd
       - text: "特定商取引法に基づく表記"

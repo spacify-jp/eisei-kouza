@@ -66,6 +66,6 @@ format:
 
 受付が始まったときのお知らせを希望する方は、フォームからご連絡ください。内容への要望も受け付けています。
 
-[フォームを開く]({{< var site.contact >}}){.s2d-button target="_blank" data-s2d-track="register_form_open"}
+[フォームを開く](contact.qmd){.s2d-button data-s2d-track="register_form_open"}
 
 法人でのご利用は、同じフォームからご相談ください。販売の条件は、[特定商取引法に基づく表記](tokushoho.qmd)にまとめています。

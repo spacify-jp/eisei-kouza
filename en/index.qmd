@@ -35,7 +35,7 @@ Articles are written in Japanese. The pages listed here are available in English
 
 [If you are considering use across a company or department, please get in touch. We also offer a preparation course for the Satellite Data Business Kentei, a Japanese certification exam.]{.body}
 
-[Open the enquiry form]({{< var site.contact >}}){.cta-link target="_blank"}
+[Open the enquiry form](contact.qmd){.cta-link}
 :::
 
 ## How to read the articles

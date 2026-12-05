@@ -11,7 +11,7 @@ format:
 | 販売事業者 | {{< var site.operator >}} |
 | 運営責任者 | {{< var site.representative >}} |
 | 所在地 | {{< var site.address >}} |
-| 連絡先 | [相談フォーム]({{< var site.contact >}}){target="_blank"} |
+| 連絡先 | [相談フォーム](contact.qmd) |
 | 電話番号 | ご請求があれば、遅滞なくお知らせします |
 | 販売するもの | Satellite to Decision の有料登録（学習コンテンツ、市場レポート、ユースケースレポートの閲覧） |
 | 販売価格 | 有料登録：月額{{< var paid.price >}}円。資格の受験料：1回{{< var cert.fee >}}円（{{< var cert.business >}}・{{< var cert.analysis >}}、各級とも同額） |
@@ -24,6 +24,6 @@ format:
 
 有料登録の申し込みは、まだ受け付けていません。受付を始めるときに、支払い方法と解約の方法をこのページに追記します。
 
-法人でのご利用は、条件が異なります。[相談フォーム]({{< var site.contact >}}){target="_blank"}からご相談ください。
+法人でのご利用は、条件が異なります。[相談フォーム](contact.qmd)からご相談ください。
 
 noteで販売する記事には、noteの販売の条件が適用されます。

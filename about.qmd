@@ -59,14 +59,14 @@ Satellite to Decision は、衛星データを仕事の判断に使いたい人�
 
 {{< var site.exam_course >}}この講座は、検定の主催者が提供する公式のものではありません。
 
-[相談フォームを開く]({{< var site.contact >}}){target="_blank"}
+[相談フォームを開く](contact.qmd)
 
 ## 運営者
 
 - 名称：{{< var site.operator >}}
 - 所在地：{{< var site.address >}}
 - 代表者：{{< var site.representative >}}
-- 連絡先：[相談フォーム]({{< var site.contact >}}){target="_blank"}
+- 連絡先：[相談フォーム](contact.qmd)
 
 個人情報とアクセス解析の扱いは、[プライバシーポリシー](privacy.qmd)にまとめています。
 
