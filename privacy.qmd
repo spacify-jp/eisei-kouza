@@ -13,7 +13,7 @@ format:
 - 名称：{{< var site.operator >}}
 - 所在地：{{< var site.address >}}
 - 代表者：{{< var site.representative >}}
-- 連絡先：{{< var site.email >}}
+- 連絡先：[相談フォーム]({{< var site.contact >}}){target="_blank"}
 
 ## 取得する情報
 
