@@ -40,9 +40,9 @@ listing:
 <a class="s2d-card" href="learn/index.html"><span class="num">03</span><p class="name">Codex</p><span class="ja">{{< var series.learn.lead >}}</span><p class="lead">{{< var series.learn.ja >}}。浸水、農地、地盤の動きなど、ユースケース別に、使う衛星と解析の流れを学べます。</p></a>
 :::
 
-[サテライトデータビジネス検定の対策講座（非公式）を始める](learn/course-sdb.qmd){.s2d-button}
+[サテライトデータビジネス検定の対策講座（非公式）を始める](learn/sdb/app/index.html){.s2d-button}
 
-第1章「衛星データの種類と特性」を無料で公開しています。質問に答えながら進める版もあります。
+「はじめに」と11の章、模擬試験2回を公開しています。質問に答えながら、1ステップずつ進められます。[章の一覧](learn/sdb/index.qmd)
 
 ## 新着
 

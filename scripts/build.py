@@ -651,6 +651,9 @@ def nav():
                    f'aliases:\n  - /course-{c["id"]}.html\n')
         sidebars.append({"id": c["id"], "title": c["title"], "contents": contents})
         course_lines.append(f"- [{c['title']}](course-{c['id']}.qmd)　公開 {done} 章 / 全 {total} 章")
+    # 検定の対策講座は、章立て（syllabus/）ではなく、そのまま配る学習アプリ（learn/sdb/app/）。入口だけ一覧に載せる
+    if (ROOT / "learn" / "sdb" / "index.qmd").exists():
+        course_lines.append("- [サテライトデータビジネス検定 対策講座（非公式）](sdb/index.qmd)　はじめに＋11章＋模擬試験2回")
     n_sentinel, sdoc = sentinel_page(series, cases)
     method_rows = "\n".join(f"| [{m['name']}](sentinel.qmd#{m['id']}) | {m['satellite']} | {m['examples']} |"
                             for m in sdoc["methods"])
