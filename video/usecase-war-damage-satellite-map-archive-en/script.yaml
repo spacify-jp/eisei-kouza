@@ -98,8 +98,8 @@ scenes:
   - kind: cta
     heading: Recording damage for your project?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: University of Tokyo, 'Satellite Images Map of Ukraine' https://www.u-tokyo.ac.jp/adm/uci/en/projects/dp/project_00036.html"
       - "Source: University of Tokyo PR feature (11 Apr 2022) https://www.u-tokyo.ac.jp/focus/en/features/z1304_00194.html"

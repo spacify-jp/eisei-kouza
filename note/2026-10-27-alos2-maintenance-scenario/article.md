@@ -46,11 +46,11 @@
 
 だいち2号の運用を民間に委ねる案については、別の記事で整理しています。SARの変位マップから言えること、言えないことの検収への落とし方は、本編で詳しく書いています。
 
-→ 時事解説：JAXAが、だいち2号の運用を民間に委ねる案で情報提供を募集 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-16-alos2-rfi.html
+→ 時事解説：JAXAが、だいち2号の運用を民間に委ねる案で情報提供を募集 https://spacify-jp.github.io/eisei-kouza/news/2026-10-16-alos2-rfi.html
 
-→ 本編：成果物の品質確認と、顧客への説明 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
+→ 本編：成果物の品質確認と、顧客への説明 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
 
-→ 本編：光学とSARの違い、解像度と観測頻度 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-optical-sar.html
+→ 本編：光学とSARの違い、解像度と観測頻度 https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html
 
 ## 出典
 

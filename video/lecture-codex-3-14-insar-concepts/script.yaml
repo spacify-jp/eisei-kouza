@@ -127,8 +127,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文の例、ケース問題2問は章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-3-14-insar-concepts.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-3-14-insar-concepts.html
     credits:
       - "出典：国土地理院「干渉SARのQ&A」（トップ、Q3 読み方、Q4 誤差）、「干渉SARの誤差と補正」"
       - "出典：ESA「InSAR Principles（TM-19、2007年）」、ESA「Sentinel-1 SAR User Guide：Level-1」、SentiWiki「S1 Mission」"

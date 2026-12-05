@@ -141,8 +141,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 公式の決まりの出典、指示文の例、誤りを仕込んだ抜粋の解説、ケース問題2問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-1-1-what-pixels-measure.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-1-1-what-pixels-measure.html
     credits:
       - "出典：ESA「S2 Mission」SentiWiki（Sentinel-2の波長帯の中心波長と画素の大きさ。B2・B3・B4・B8は10m、B8A・B11・B12は20m）"
       - "出典：ESA「S2 Processing」「S2 Products」SentiWiki（倍率10000、処理の版04.00（2022年1月25日）からのずらし、画素の値0は欠けた値、シーン分類）"

@@ -47,11 +47,11 @@ SAR衛星は自分で電波を出して地表を撮るため、昼夜や天候�
 
 SARと光学衛星の違い、災害直後にSARで被害の疑い箇所を絞り込む事例、災害時に衛星データが届く仕組みは、本編と過去の記事で書いています。
 
-→ 本編：光学とSARの違い、解像度と観測頻度 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-optical-sar.html
+→ 本編：光学とSARの違い、解像度と観測頻度 https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html
 
-→ ユースケース集：災害直後の崩壊斜面を、衛星データのSAR判読で15災害から絞り込む https://ssskobj-dev.github.io/eisei-kouza/casebook/sar-landslide-screening.html
+→ ユースケース集：災害直後の崩壊斜面を、衛星データのSAR判読で15災害から絞り込む https://spacify-jp.github.io/eisei-kouza/casebook/sar-landslide-screening.html
 
-→ 時事解説：災害時に衛星データを無償で集める「国際災害チャータ」が国際賞を受賞 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-28-disaster-charter-award.html
+→ 時事解説：災害時に衛星データを無償で集める「国際災害チャータ」が国際賞を受賞 https://spacify-jp.github.io/eisei-kouza/news/2026-10-28-disaster-charter-award.html
 
 ## 出典
 

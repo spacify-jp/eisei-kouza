@@ -30,7 +30,7 @@ website:
   title: "Satellite to Decision"
   description: "衛星データの市場レポート、活用事例、解析の学習プログラム、資格。遊休農地、地盤変位、災害、インフラ監視など、衛星データを仕事の判断に使うための知識を、使う側の立場で整理します。"
   # 公開先のアドレス。独自ドメインにしたら書き換える（検索エンジン向けのサイトマップに使われる）
-  site-url: "https://ssskobj-dev.github.io/eisei-kouza/"
+  site-url: "https://spacify-jp.github.io/eisei-kouza/"
   favicon: design/brand/icon.png
   # SNSなどで共有されたときに出る画像と説明
   open-graph:
@@ -68,7 +68,7 @@ website:
     type: express
     style: simple
     palette: dark
-    policy-url: "https://ssskobj-dev.github.io/eisei-kouza/privacy.html"
+    policy-url: "https://spacify-jp.github.io/eisei-kouza/privacy.html"
     prefs-text: "クッキーの設定"
   # 各ページの本文の下に出る、有料登録のボタン
   body-footer: |

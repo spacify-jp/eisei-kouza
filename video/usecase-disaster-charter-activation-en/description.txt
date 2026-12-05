@@ -4,10 +4,10 @@ What this video covers
 How national disaster authorities get satellite imagery for free when a major disaster hits, through the International Charter. Who can request it, where it fits in the response, what decisions it supports, its 2026 limits, and the cost picture for the side that receives it. About 6 minutes.
 
 ▶ For an RFP and competitive quotes, contact us from the form
-https://ssskobj-dev.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-disaster-charter-activation-en
+https://spacify-jp.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-disaster-charter-activation-en
 
 🎓 Earn two certifications: Satellite Data Analysis Engineer and Satellite Data Marketer
-https://ssskobj-dev.github.io/eisei-kouza/en/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-disaster-charter-activation-en&utm_content=cert
+https://spacify-jp.github.io/eisei-kouza/en/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-disaster-charter-activation-en&utm_content=cert
 
 About Satellite to Decision
 Satellite to Decision organises what you need to know to use satellite data in business decisions, from the buyer's side. Independent of any satellite operator or analytics company.
@@ -17,8 +17,8 @@ What we offer:
 - Training in satellite data analysis and use (courses, analysis curriculum, case questions)
 - Certifications: Satellite Data Marketer / Satellite Data Analysis Engineer
 - For organisations: help writing RFPs and gathering competitive quotes, training
-Website: https://ssskobj-dev.github.io/eisei-kouza/en/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-disaster-charter-activation-en&utm_content=about
-Certifications: https://ssskobj-dev.github.io/eisei-kouza/en/cert.html
+Website: https://spacify-jp.github.io/eisei-kouza/en/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-disaster-charter-activation-en&utm_content=about
+Certifications: https://spacify-jp.github.io/eisei-kouza/en/cert.html
 
 Chapters
 0:00 Free satellite imagery for big disasters

@@ -100,7 +100,7 @@ cover、bullets、figure、table、code、prompt、steps、cta。項目は `scri
 - **一緒にやってみよう**：章の手順やチェックの中から1つを選び、読者が手元で数分でできる形にして、台本の中で実際にやって見せる（「まず○○を開いて、△△を見て、□□と比べる」）
 - **宿題**：同じ章のケース問題（`learn/quiz/<章のid>.qmd`）から1問を出す。答えは動画では言わず、「答えと解説はサイトのケース問題で」と章のページへ誘導する
 - 図は日本語なので使ってよい（`figures/<章のid>.yaml` にある図を `figure` 場面で使う）。表・手順・箇条書きも使う
-- 締め（`cta`）は、章のページ（`https://ssskobj-dev.github.io/eisei-kouza/learn/<シリーズ>/<章のid>.html`）。呼びかけは1つ
+- 締め（`cta`）は、章のページ（`https://spacify-jp.github.io/eisei-kouza/learn/<シリーズ>/<章のid>.html`）。呼びかけは1つ
 - 手本：`video/codex-0-2-prompting/script.yaml`（場面の並びと「一緒にやってみよう」「宿題」の作り方）
 
 ## 日本語の事例動画
@@ -111,5 +111,5 @@ cover、bullets、figure、table、code、prompt、steps、cta。項目は `scri
 - 台本は `video/usecase-<slug>/script.yaml`。`series: CASEBOOK`、`kicker: ユースケース解説`。声は書かない（`video/voices.yaml` の日本語の声から、動画の id で自動で選ばれる）
 - 中身は記事と同じ事実。数字は記事にあるものだけ。費用の概算は「仮定：」を付け、公開価格の出どころと日付を `credits` に書く。限界（2026年時点）を必ず入れる
 - 図は日本語なので使ってよい（`figures/<slug>.yaml` の図）。表・手順・箇条書きも使う
-- 締め（`cta`）はRFPと相見積もりの相談（`https://ssskobj-dev.github.io/eisei-kouza/register.html`）。呼びかけは1つ
+- 締め（`cta`）はRFPと相見積もりの相談（`https://spacify-jp.github.io/eisei-kouza/register.html`）。呼びかけは1つ
 - 手本：`video/usecase-chusankan-patrol/script.yaml`

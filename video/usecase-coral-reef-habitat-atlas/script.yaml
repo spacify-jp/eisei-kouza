@@ -95,8 +95,8 @@ scenes:
   - kind: cta
     heading: 自分の海域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：Allen Coral Atlas「Resources」「Science & Methods」（2026年11月閲覧） https://allencoralatlas.org/resources/"
       - "出典：ICRI / Arizona State University「Allen Coral Atlas overview」（2021年9月、icriforum.org）"

@@ -49,15 +49,15 @@
 3. **建設コンサル（入札を考える場合）**：全省庁統一資格の「役務の提供等」の等級と、入札説明書の技術点の配点を確かめる[1][2]。提案書の期限は12月4日16時[1]
 4. **建設コンサル（入札しない場合も）**：衛星の被害把握を自治体に提案するとき、過去の災害で消防庁や自治体の公表値と比べた検証結果を添える習慣をつける。国の業務の配点が、それを重く見ている[2]
 
-→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
+→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
 
-→ 本編：衛星データで浸水の範囲と面積を出す：Sentinel-1の災害前後の2枚を同じ軌道でそろえ、比をとり、普段の水面と斜面を除いて浸水の候補を確かめる https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-3-13-flood-mapping.html
+→ 本編：衛星データで浸水の範囲と面積を出す：Sentinel-1の災害前後の2枚を同じ軌道でそろえ、比をとり、普段の水面と斜面を除いて浸水の候補を確かめる https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-3-13-flood-mapping.html
 
-→ ユースケース集：浸水域25.7km²から、浸水深と冠水道路を衛星データで推定する https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-depth-roads.html
+→ ユースケース集：浸水域25.7km²から、浸水深と冠水道路を衛星データで推定する https://spacify-jp.github.io/eisei-kouza/casebook/flood-depth-roads.html
 
-→ ユースケース集：水害の初動を、衛星の浸水解析サービスで組む https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-analysis-service.html
+→ ユースケース集：水害の初動を、衛星の浸水解析サービスで組む https://spacify-jp.github.io/eisei-kouza/casebook/flood-analysis-service.html
 
-→ 時事解説：国総研が民間の小型SAR衛星2社と、火災の被害把握の共同研究を開始 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-29-nilim-sar-fire.html
+→ 時事解説：国総研が民間の小型SAR衛星2社と、火災の被害把握の共同研究を開始 https://spacify-jp.github.io/eisei-kouza/news/2026-10-29-nilim-sar-fire.html
 
 ## 出典
 

@@ -43,11 +43,11 @@
 
 火点情報FIRMSの使い方と限界、夜間の光で漁船の分布を見る使い方は、ユースケース集で詳しく書いています。
 
-→ ユースケース集：林野火災の延焼を、無料の衛星データ（NASA FIRMS）で追う https://ssskobj-dev.github.io/eisei-kouza/casebook/wildfire-hotspot-firms.html
+→ ユースケース集：林野火災の延焼を、無料の衛星データ（NASA FIRMS）で追う https://spacify-jp.github.io/eisei-kouza/casebook/wildfire-hotspot-firms.html
 
-→ ユースケース集：夜の衛星データで漁船の集まりを捉える、水産庁の取締り資料に見る使い方 https://ssskobj-dev.github.io/eisei-kouza/casebook/night-light-fishing-fleet.html
+→ ユースケース集：夜の衛星データで漁船の集まりを捉える、水産庁の取締り資料に見る使い方 https://spacify-jp.github.io/eisei-kouza/casebook/night-light-fishing-fleet.html
 
-→ 本編：光学とSARの違い、解像度と観測頻度 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-optical-sar.html
+→ 本編：光学とSARの違い、解像度と観測頻度 https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html
 
 ## 出典
 

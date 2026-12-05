@@ -120,8 +120,8 @@ scenes:
   - kind: cta
     heading: Considering it for a supplier?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Mitsubishi Electric news release on the JOGMEC commissioned project (25 Jun 2026) https://www.mitsubishielectric.co.jp/ja/pr/2026/0625_ds/"
       - "Satellite specs (GOSAT-GW): JAXA, 'GOSAT-GW press kit' (May 2025) https://fanfun.jaxa.jp/countdown/gosat-gw_h2af50/files/GOSAT-GW_presskit_250516.pdf"

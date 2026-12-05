@@ -84,8 +84,8 @@ scenes:
   - kind: cta
     heading: 自分の海岸で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：浜口耕平、柴田亮（国総研 河川研究部 海岸研究室）「衛星画像を用いた海岸線モニタリングの実用化に向けた検討」国総研レポート2025"
       - "　　　https://www.nilim.go.jp/lab/bcg/siryou/2025report/ar2025hp019.pdf"

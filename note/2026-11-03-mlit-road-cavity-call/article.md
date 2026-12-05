@@ -43,11 +43,11 @@
 
 衛星の干渉SARで地盤の動きを面で追う使い方と、その限界は、ユースケース集と本編で詳しく書いています。
 
-→ ユースケース集：地盤沈下の監視を、測量と衛星の組み合わせに変える https://ssskobj-dev.github.io/eisei-kouza/casebook/subsidence-wide-area.html
+→ ユースケース集：地盤沈下の監視を、測量と衛星の組み合わせに変える https://spacify-jp.github.io/eisei-kouza/casebook/subsidence-wide-area.html
 
-→ ユースケース集：トンネル工事周辺の地盤変位を、衛星データの干渉SARで面的に追う https://ssskobj-dev.github.io/eisei-kouza/casebook/tunnel-ground-insar.html
+→ ユースケース集：トンネル工事周辺の地盤変位を、衛星データの干渉SARで面的に追う https://spacify-jp.github.io/eisei-kouza/casebook/tunnel-ground-insar.html
 
-→ 本編：道路のり面と斜面（干渉SARで広く見る使い方と、植生や向きの限界） https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-road-slope-screening.html
+→ 本編：道路のり面と斜面（干渉SARで広く見る使い方と、植生や向きの限界） https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-road-slope-screening.html
 
 ## 出典
 

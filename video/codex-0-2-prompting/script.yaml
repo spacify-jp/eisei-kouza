@@ -153,8 +153,8 @@ scenes:
   - kind: cta
     heading: 宿題を出したら、次の章へ
     action: この章のレビュー観点の一覧とケース問題は、サイトで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/index.html
+    url: spacify-jp.github.io/eisei-kouza/learn/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/index.html
     credits:
       - "この動画のコードは実際に動かして確かめています。倍率、ずらし、分類の番号は、Copernicus の公式資料で確かめてから使ってください"
     say: 共通のレビュー観点の一覧と、この章のケース問題は、説明欄のリンクから、サイトの学習プログラムで読めます。宿題の答え合わせも、そこでできます。ご視聴ありがとうございました。

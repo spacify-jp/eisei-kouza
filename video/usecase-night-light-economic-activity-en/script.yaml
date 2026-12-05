@@ -110,8 +110,8 @@ scenes:
   - kind: cta
     heading: Considering it for your region?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Keola (ERIA), satellite data in social science research (JAXA CONSEO, 14 May 2024)"
       - "https://earth.jaxa.jp/conseo/news/20240520-1/document_04.pdf"

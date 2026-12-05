@@ -72,4 +72,4 @@ Satellite to Decision は、衛星データを仕事の判断に使いたい人�
 
 ## 誤りを見つけたとき
 
-内容の誤りや、古くなった情報を見つけた場合は、[GitHubの報告ページ](https://github.com/ssskobj-dev/eisei-kouza/issues)からお知らせください。
+内容の誤りや、古くなった情報を見つけた場合は、[GitHubの報告ページ](https://github.com/spacify-jp/eisei-kouza/issues)からお知らせください。

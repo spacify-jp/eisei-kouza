@@ -99,8 +99,8 @@ scenes:
   - kind: cta
     heading: Planning a protected area or coastal assessment?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Sources: Allen Coral Atlas Resources/FAQ (allencoralatlas.org/resources); GEE ACA reef habitat v2.0"
       - "Area estimates: Lyons et al. 2024, Cell Reports Sustainability"

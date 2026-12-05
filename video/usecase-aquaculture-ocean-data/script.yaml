@@ -84,8 +84,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：Copernicus Marine Service「UMITRON PULSE: high-resolution ocean data map for aquaculture farmers」（2020年9月）"
       - "出典：Fish Farming Expert「New 'eye in the sky' service for fish farmers」（2020年7月28日）"

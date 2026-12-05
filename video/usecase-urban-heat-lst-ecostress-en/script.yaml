@@ -108,8 +108,8 @@ scenes:
   - kind: cta
     heading: Considering it for your city?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: NASA/JPL news release (12 May 2022) https://www.jpl.nasa.gov/news/nasas-ecostress-detects-heat-islands-in-extreme-indian-heat-wave"
       - "Instrument specs: NASA/JPL ECOSTRESS Mission & FAQ (FAQ dated 1 Apr 2024) https://ecostress.jpl.nasa.gov/mission"

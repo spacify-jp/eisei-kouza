@@ -109,8 +109,8 @@ scenes:
   - kind: cta
     heading: Considering it for your reefs?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: NOAA Coral Reef Watch, Daily Global 5km Satellite Coral Bleaching Heat Stress Monitoring (v3.1) https://coralreefwatch.noaa.gov/product/5km/"
       - "Method: NOAA Coral Reef Watch, Methodology and Product Description https://coralreefwatch.noaa.gov/product/5km/methodology.php"

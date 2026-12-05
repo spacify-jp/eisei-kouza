@@ -82,8 +82,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：国土交通省「河川分野におけるDXの事例 衛星を活用した浸水状況の把握」 https://www.mlit.go.jp/river/gijutsu/dx/example/satellite.html"
       - "出典：JAXA・国土交通省「災害時の人工衛星活用ガイドブック 水害版・浸水編」（2023年9月更新） https://www.mlit.go.jp/river/shishin_guideline/bousai/jinkoueisei/"

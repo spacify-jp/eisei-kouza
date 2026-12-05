@@ -96,8 +96,8 @@ scenes:
   - kind: cta
     heading: 自分の商品や産地で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：電通「需給連携事業 JA嬬恋村参画による事業共同実証への移行」（2024年6月13日） https://kyodonewsprwire.jp/release/202406122057"
       - "出典：電通・JAXA・JA嬬恋村「キャベツの広告・店頭販促を予測と連動、約50店舗で開始」（2026年8月24日） https://kyodonewsprwire.jp/release/202608184309"

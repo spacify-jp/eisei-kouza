@@ -108,8 +108,8 @@ scenes:
   - kind: cta
     heading: Planning disaster response with satellite data?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: International Charter, 'About the Charter' and '1,000 activations' (2025) https://disasterscharter.org/about-the-charter"
       - "Source: JAXA, Great East Japan EQ report; Sentinel Asia, Kumamoto EQ 2026 https://sentinel-asia.org/EO/2026/article20260728JP.html"

@@ -72,8 +72,8 @@ scenes:
   - kind: cta
     heading: Choosing between satellite providers?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Planet Labs PBC Q4 & FY2026 results, 19 Mar 2026; ICEYE 2025 financials (unaudited)"
       - "NRO Radar Commercial Augmentation awards, 5 Aug 2026 (nro.gov)"

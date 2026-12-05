@@ -84,8 +84,8 @@ scenes:
   - kind: cta
     heading: 自分の自治体で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：総務省「固定資産の現況調査に係る実態調査の調査結果及び先進事例について」（総税評第17号、2024年4月1日） https://www.soumu.go.jp/main_content/000939731.pdf"
       - "価格：NTTデータ・RESTEC「自治体様の現地確認業務を効率化」（AW3D事例集、2021年） https://www.aw3d.jp/wp/wp-content/uploads/2021/12/Library_municipality.pdf"

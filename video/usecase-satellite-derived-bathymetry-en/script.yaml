@@ -106,8 +106,8 @@ scenes:
   - kind: cta
     heading: Considering it for your waters?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Japan Coast Guard, Hydrographic and Oceanographic Dept, research presentation (8 Mar 2017) https://www1.kaiho.mlit.go.jp/kenkyu/happyo/2016/O-5_Matsumoto_H290308.pdf"
       - "Source: Matsumoto et al., 'Outlook for ocean information work using satellite-derived bathymetry', Report of Hydrographic and Oceanographic Researches No.54 (27 Mar 2017) https://www1.kaiho.mlit.go.jp/kenkyu/report/rhr54/rhr54-TR01.pdf"

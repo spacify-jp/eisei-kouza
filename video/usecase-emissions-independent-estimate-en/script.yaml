@@ -114,8 +114,8 @@ scenes:
   - kind: cta
     heading: Considering this for your portfolio?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source & license: Climate TRACE, About / Data (CC BY 4.0), accessed Nov 2026 — climatetrace.org/about, /data"
       - "Monthly updates & 60-day lag: Climate TRACE, 27 Mar 2025 — climatetrace.org/news"

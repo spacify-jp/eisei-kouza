@@ -41,13 +41,13 @@
 2. **自治体の資産税課**：衛星の実証に参加するか、サービスを導入するときは、「抽出された候補のうち、実際に異動があった割合」と「異動があったのに抽出されなかった件数」を、最初の年に職員が確かめる計画を入れる。長野市の例のように、精度の条件が結果の読み方を決めます[5]
 3. **自治体に提案する側**：「航空写真より安い」ではなく、市域全体の画像の費用、解析の費用、現地調査に残る件数を、3年分の合計で並べて示す。総務省の調査にある撮影頻度と委託の実態[4]は、提案先の自治体がどの型かを知る手がかりになります
 
-→ 本編：導入の段取りを組む：衛星データの自治体導入を、小さく試し、既存の点検や調査と併用し、本格運用へ進める7つの手順 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-adoption-path.html
+→ 本編：導入の段取りを組む：衛星データの自治体導入を、小さく試し、既存の点検や調査と併用し、本格運用へ進める7つの手順 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-adoption-path.html
 
-→ 本編：精度の条件と、現地確認の役割 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-accuracy-field-check.html
+→ 本編：精度の条件と、現地確認の役割 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-accuracy-field-check.html
 
-→ ユースケース集：固定資産税の家屋の異動を衛星データとAIで判読する：長野市の実証で検出精度88.3%、人の修正が前提 https://ssskobj-dev.github.io/eisei-kouza/casebook/fixed-asset-change-ai-nagano.html
+→ ユースケース集：固定資産税の家屋の異動を衛星データとAIで判読する：長野市の実証で検出精度88.3%、人の修正が前提 https://spacify-jp.github.io/eisei-kouza/casebook/fixed-asset-change-ai-nagano.html
 
-→ ユースケース集：固定資産の現況確認に、約6km²で約6万円の衛星オルソ画像 https://ssskobj-dev.github.io/eisei-kouza/casebook/fixed-asset-ortho.html
+→ ユースケース集：固定資産の現況確認に、約6km²で約6万円の衛星オルソ画像 https://spacify-jp.github.io/eisei-kouza/casebook/fixed-asset-ortho.html
 
 ## 出典
 

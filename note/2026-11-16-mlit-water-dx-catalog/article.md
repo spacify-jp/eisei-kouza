@@ -44,13 +44,13 @@
 3. 衛星データで漏水リスクの評価を手がける側は、12月11日17時までに応募するかを決める[1]。公的な現場での実証の実績と、費用の試算の条件が書けるかが分かれ目です[3]
 4. 改訂版の公開は2027年3月の予定です[1]。来年度の漏水調査の計画を立てる担当は、改訂版が出る時期を計画の表に入れておく
 
-→ ユースケース集：水道管の漏水調査を、衛星で市内の約3割に絞る https://ssskobj-dev.github.io/eisei-kouza/casebook/water-leak-screening.html
+→ ユースケース集：水道管の漏水調査を、衛星で市内の約3割に絞る https://spacify-jp.github.io/eisei-kouza/casebook/water-leak-screening.html
 
-→ ユースケース集：水道管の漏水リスクを衛星データとAIで点数化、約14.8万kmの管路で20万件を特定 https://ssskobj-dev.github.io/eisei-kouza/casebook/water-leak-risk-ai.html
+→ ユースケース集：水道管の漏水リスクを衛星データとAIで点数化、約14.8万kmの管路で20万件を特定 https://spacify-jp.github.io/eisei-kouza/casebook/water-leak-risk-ai.html
 
-→ 本編：事業者の提案を評価する：衛星データの観測条件と精度の説明を、インフラ監視と農地調査の目的と照らす8つの手順 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
+→ 本編：事業者の提案を評価する：衛星データの観測条件と精度の説明を、インフラ監視と農地調査の目的と照らす8つの手順 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
 
-→ 時事解説：国交省の道路陥没の技術公募で、衛星データの干渉SARを使う技術が選定に https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-03-mlit-road-cavity-call.html
+→ 時事解説：国交省の道路陥没の技術公募で、衛星データの干渉SARを使う技術が選定に https://spacify-jp.github.io/eisei-kouza/news/2026-11-03-mlit-road-cavity-call.html
 
 ## 出典
 

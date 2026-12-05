@@ -40,11 +40,11 @@
 
 無償の衛星データの入手の仕方と、無償でも付く条件は、講座の本編で詳しく書いています。Sentinelの衛星の早見表と、成果物の品質の確かめ方もあわせて読めます。
 
-→ 本編：データの入手方法と費用の考え方 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方 https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
-→ Sentinelで見られるユースケースと解析手法 https://ssskobj-dev.github.io/eisei-kouza/learn/sentinel.html
+→ Sentinelで見られるユースケースと解析手法 https://spacify-jp.github.io/eisei-kouza/learn/sentinel.html
 
-→ 本編：成果物の品質確認と、顧客への説明 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
+→ 本編：成果物の品質確認と、顧客への説明 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
 
 ## 出典
 

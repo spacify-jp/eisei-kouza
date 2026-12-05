@@ -97,8 +97,8 @@ scenes:
   - kind: cta
     heading: Considering it for your project?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Case: Taro Yajima (JOGMEC), 'Use of optical sensor data in mineral resource exploration', JAXA ALOS-3 workshop, 13 Dec 2012 https://www.eorc.jaxa.jp/ALOS/conf/workshop/alos2-3ws4/ALOS3_3_5_YajimaTaro.pdf"
       - "SWIR anomaly: NASA Earthdata, 'ASTER SWIR Anomaly' (updated 17 Dec 2025) https://www.earthdata.nasa.gov/data/alerts-outages/aster-swir-anomaly"

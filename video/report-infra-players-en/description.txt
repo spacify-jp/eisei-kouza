@@ -3,7 +3,7 @@ The satellite data market: who's who
 The main overseas players in the satellite data market, sorted by the three roles - who collects and sells the data, who turns it into answers, and who buys. With named companies in each role, how to read the headline revenue and backlog numbers, and what a consultant should take from it. About 6 minutes.
 
 ▶ For an RFP and competitive quotes, contact us from the form
-https://ssskobj-dev.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=report-infra-players-en
+https://spacify-jp.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=report-infra-players-en
 
 Chapters
 0:00 The satellite data market: who's who

@@ -93,8 +93,8 @@ scenes:
   - kind: cta
     heading: 自社の業務で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：ウェザーニューズ「『北極海の海氷傾向2019』を発表」（2019年6月28日） https://jp.weathernews.com/news/27812"
       - "出典：ウェザーニューズ「『北極海の海氷まとめ2019』を発表」（2019年12月18日） https://jp.weathernews.com/news/30086/"

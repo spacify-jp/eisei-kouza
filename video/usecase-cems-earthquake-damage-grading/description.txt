@@ -4,7 +4,7 @@
 2023年のトルコ地震で、欧州のコペルニクス緊急管理サービス（CEMS）が発動から40時間で最初の被害判読の地図を出し、4日で20地区・53枚、建物または街区4,042・道路72kmの被害を推定した事例。防災当局が救助隊と物資の配分の順番を決める材料にどう使うか、雲と真上からの視点の限界、無償の衛星でどこまでできるか、費用がどこにかかるかまでを6分で解説します。
 
 ▶ RFPの作成と相見積もりの相談は、フォームから
-https://ssskobj-dev.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cems-earthquake-damage-grading
+https://spacify-jp.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cems-earthquake-damage-grading
 
 🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
 https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cems-earthquake-damage-grading&utm_content=cert
@@ -17,7 +17,7 @@ Satellite to Decision は、衛星データを仕事の判断に使うための�
 ・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
 ・資格試験：衛星データマーケッター／衛星データ解析エンジニア
 ・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cems-earthquake-damage-grading&utm_content=about
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cems-earthquake-damage-grading&utm_content=about
 資格：https://note.com/s_to_decision
 
 ■ 章立て

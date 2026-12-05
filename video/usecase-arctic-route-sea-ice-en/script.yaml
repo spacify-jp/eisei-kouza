@@ -108,8 +108,8 @@ scenes:
   - kind: cta
     heading: Considering it for your fleet?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Weathernews, '2019 Arctic sea ice summary' (20 Dec 2019) https://global.weathernews.com/wp-content/uploads/2019/12/20191220_3.pdf"
       - "Source: Weathernews, '2019 Arctic sea ice forecast' (4 Jul 2019) https://global.weathernews.com/wp-content/uploads/2019/07/20190704_2.pdf"

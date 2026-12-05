@@ -39,11 +39,11 @@
 2. **クレジットの事業者や、JAの営農担当**：申告と衛星の湛水・非湛水の時系列が合わない圃場だけ、写真や記録の追加提出を求める、という使い方を検討する。無償のSARデータで試せるので、来年の中干しの時期に向けて、圃場区画のデータを整えておく
 3. **自治体の防災担当、建設コンサルタント**：災害時にJAXAの衛星の観測機会があるかは2機の運用に左右される。緊急観測の依頼の経路（センチネルアジアや国の枠組み）と、民間の小型SAR衛星を含めた代替の経路を、平時に確かめておく
 
-→ ユースケース集：水田の中干しの延長を衛星データで裏づける：制度が求める証跡は記録と写真、衛星はJAXAと企業が実証中 https://ssskobj-dev.github.io/eisei-kouza/casebook/nakaboshi-flooding-check.html
+→ ユースケース集：水田の中干しの延長を衛星データで裏づける：制度が求める証跡は記録と写真、衛星はJAXAと企業が実証中 https://spacify-jp.github.io/eisei-kouza/casebook/nakaboshi-flooding-check.html
 
-→ 本編：カーボンクレジット：中干しの延長を衛星データで証明できるか、農業法人が今決めること https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-carbon-credit.html
+→ 本編：カーボンクレジット：中干しの延長を衛星データで証明できるか、農業法人が今決めること https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-carbon-credit.html
 
-→ 時事解説：国交省が都市型水害の対策方針をとりまとめ、「衛星画像の活用等による、浸水範囲を迅速に把握する仕組みの構築」を明記 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-20-mlit-urban-flood-sar.html
+→ 時事解説：国交省が都市型水害の対策方針をとりまとめ、「衛星画像の活用等による、浸水範囲を迅速に把握する仕組みの構築」を明記 https://spacify-jp.github.io/eisei-kouza/news/2026-11-20-mlit-urban-flood-sar.html
 
 ## 出典
 

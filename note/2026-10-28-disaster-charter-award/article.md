@@ -47,11 +47,11 @@
 
 水害の夜にレーダー衛星の緊急観測で浸水の範囲をつかむ事例と、衛星データの強みと限界の考え方は、本編で詳しく書いています。
 
-→ ユースケース集：夜の浸水を、夜のうちにつかむ https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-extent-emergency.html
+→ ユースケース集：夜の浸水を、夜のうちにつかむ https://spacify-jp.github.io/eisei-kouza/casebook/flood-extent-emergency.html
 
-→ 本編：衛星データの5つの強みと、それぞれの限界 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-strengths-limits.html
+→ 本編：衛星データの5つの強みと、それぞれの限界 https://spacify-jp.github.io/eisei-kouza/learn/common/common-strengths-limits.html
 
-→ 本編：データの入手方法と費用の考え方 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方 https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
 ## 出典
 

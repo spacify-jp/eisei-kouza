@@ -45,13 +45,13 @@
 2. **インフラ管理者**：子吉川の例の「観測から約2時間半」を目安に、深夜に浸水の推定範囲が届いたとき、翌朝までに誰が何を決めるか（排水ポンプ車の配備、ヘリ調査、現地調査の優先順位）を決めておく[2]
 3. **測量・建設コンサルタント**：衛星の判読結果を受け取ってから現地調査に出る手順を、国土交通省の土砂災害調査の二段構えを手本に整える[2]。判読箇所が現地で否定される場合も、報告の形に含めておく
 
-→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
+→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
 
-→ ユースケース集：災害時の衛星の手配を事務局に任せる「日本版災害チャータ」 https://ssskobj-dev.github.io/eisei-kouza/casebook/japan-disaster-charter.html
+→ ユースケース集：災害時の衛星の手配を事務局に任せる「日本版災害チャータ」 https://spacify-jp.github.io/eisei-kouza/casebook/japan-disaster-charter.html
 
-→ ユースケース集：災害直後の崩壊斜面を、衛星データのSAR判読で15災害から絞り込む https://ssskobj-dev.github.io/eisei-kouza/casebook/sar-landslide-screening.html
+→ ユースケース集：災害直後の崩壊斜面を、衛星データのSAR判読で15災害から絞り込む https://spacify-jp.github.io/eisei-kouza/casebook/sar-landslide-screening.html
 
-→ ユースケース集：夜の浸水を、夜のうちにつかむ https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-extent-emergency.html
+→ ユースケース集：夜の浸水を、夜のうちにつかむ https://spacify-jp.github.io/eisei-kouza/casebook/flood-extent-emergency.html
 
 ## 出典
 

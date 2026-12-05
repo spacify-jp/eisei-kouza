@@ -85,8 +85,8 @@ scenes:
   - kind: cta
     heading: 自分の業務で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：内閣府「第6回宇宙開発利用大賞 受賞事例集」（2024年3月） https://www8.cao.go.jp/space/prize/sixth/space_award_06.pdf"
       - "出典：SPACE CONNECT「Ridge-iが東証グロース市場に上場」（2023年5月5日） https://space-connect.jp/ridge-i-growth/"

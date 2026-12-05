@@ -4,10 +4,10 @@
 東京大学が東京港の8つのコンテナターミナルを、分解能5.1mの夜間の衛星画像1枚で「点灯」「消灯」に分けた研究の事例。船の位置情報（AIS）では分からない夜の稼働を照明の明るさから推定する方法と、画像1枚・港1つの検証という限界、無償の夜間光では足りない理由、費用の考え方を5分で解説します。
 
 ▶ RFPの作成と相見積もりの相談は、フォームから
-https://ssskobj-dev.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-container-terminal-night-light
+https://spacify-jp.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-container-terminal-night-light
 
 🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-container-terminal-night-light&utm_content=cert
+https://spacify-jp.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-container-terminal-night-light&utm_content=cert
 
 ■ Satellite to Decision について
 Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
@@ -17,8 +17,8 @@ Satellite to Decision は、衛星データを仕事の判断に使うための�
 ・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
 ・資格試験：衛星データマーケッター／衛星データ解析エンジニア
 ・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-container-terminal-night-light&utm_content=about
-資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-container-terminal-night-light&utm_content=about
+資格：https://spacify-jp.github.io/eisei-kouza/cert.html
 
 ■ 章立て
 0:00 衛星データで港の夜間稼働を見分ける

@@ -86,8 +86,8 @@ scenes:
   - kind: cta
     heading: Considering it for your region?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Case: Tokio Marine dR, column on the Ofunato forest fire (6 Mar 2025) https://www.tokio-dr.jp/publication/column/182.html"
       - "Damage figures: Cabinet Office, White Paper on Disaster Management 2025 https://www.bousai.go.jp/kaigirep/hakusho/r07/honbun/1b_3s_03_01.html"

@@ -43,11 +43,11 @@
 
 計画認定の要件と、導入の前後で比べる項目は、本編の章で扱っています。みちびきの補強信号のなりすまし対策は、10月の時事解説で取り上げました。
 
-→ 本編：費用対効果の測り方 https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-cost-benefit.html
+→ 本編：費用対効果の測り方 https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-cost-benefit.html
 
-→ 本編：衛星データ、ドローン、見回りの使い分け https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-satellite-vs-drone.html
+→ 本編：衛星データ、ドローン、見回りの使い分け https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-satellite-vs-drone.html
 
-→ 時事解説：みちびきの衛星測位、補強信号の「なりすまし対策」が2027年度に試験開始へ https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-22-qzss-clas-auth.html
+→ 時事解説：みちびきの衛星測位、補強信号の「なりすまし対策」が2027年度に試験開始へ https://spacify-jp.github.io/eisei-kouza/news/2026-10-22-qzss-clas-auth.html
 
 ## 出典
 

@@ -105,8 +105,8 @@ scenes:
   - kind: cta
     heading: Considering it for your region?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: de Montera et al., Wind Energy Science 5, 1023, 2020. https://wes.copernicus.org/articles/5/1023/2020/"
       - "Data licence: Copernicus Sentinel data licence. https://ads.atmosphere.copernicus.eu/licences/ec-sentinel"

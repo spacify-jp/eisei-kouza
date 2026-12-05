@@ -41,11 +41,11 @@ JAXAの宇宙戦略基金が、2026年11月9日に「衛星データ利用シス
 
 事業者の提案を、観測の条件と精度の説明から確かめる手順は、本編の章で扱っています。この事業の追加公募の中身（支援額、審査の観点、評価シート）は、10月の時事解説で取り上げました。
 
-→ 本編：事業者の提案を評価する https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
+→ 本編：事業者の提案を評価する https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
 
-→ 本編：データの入手方法と費用の考え方 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方 https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
-→ 時事解説：宇宙戦略基金が衛星データ利用の追加公募。発注する側は、どう関わるか https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-14-space-fund-call.html
+→ 時事解説：宇宙戦略基金が衛星データ利用の追加公募。発注する側は、どう関わるか https://spacify-jp.github.io/eisei-kouza/news/2026-10-14-space-fund-call.html
 
 ## 出典
 

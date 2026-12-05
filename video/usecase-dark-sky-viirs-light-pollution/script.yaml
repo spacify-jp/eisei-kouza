@@ -99,8 +99,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：Kyba, Coesfeld（2021）International Journal of Sustainable Lighting, Vol.23 https://lightingjournal.org/index.php/path/article/view/111"
       - "出典：Hyde ほか（2019）International Journal of Sustainable Lighting, Vol.21 https://open-science.unesco.org/records/yfgbt-f5226"

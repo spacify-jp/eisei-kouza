@@ -109,8 +109,8 @@ scenes:
   - kind: cta
     heading: Considering it for your projects?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source: Cabinet Office Japan, 7th Space Award (Archeda), 17 Mar 2026  https://www8.cao.go.jp/space/prize/seventh/09.pdf"
       - "Forest-monitoring limits: FFPRI REDD, '6 points of forest carbon monitoring', Feb 2020"

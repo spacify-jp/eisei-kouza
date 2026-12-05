@@ -39,11 +39,11 @@
 2. **建設コンサルタント**：仕様書の「観測頻度」「納期」に、特定の衛星の機数を書かない。書くなら「使える衛星の数が減った場合の代替」の条項を添える。事業者の提案書に「7機」とあれば、現時点で使える機数を聞く
 3. **衛星データを初めて頼む人**：光学とSARの違い、分解能と観測頻度の読み方を、本編の章で押さえてから事業者に問い合わせる
 
-→ 本編：光学とSARの違い、解像度と観測頻度 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-optical-sar.html
+→ 本編：光学とSARの違い、解像度と観測頻度 https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html
 
-→ 本編：事業者の提案を評価する：衛星データの観測条件と精度の説明 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
+→ 本編：事業者の提案を評価する：衛星データの観測条件と精度の説明 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-evaluate-proposals.html
 
-→ ユースケース集：衛星データとAIで地図の更新箇所を洗い出す、国土地理院の建物検出は適合率75.8% https://ssskobj-dev.github.io/eisei-kouza/casebook/basemap-change-detection.html
+→ ユースケース集：衛星データとAIで地図の更新箇所を洗い出す、国土地理院の建物検出は適合率75.8% https://spacify-jp.github.io/eisei-kouza/casebook/basemap-change-detection.html
 
 ## 出典
 

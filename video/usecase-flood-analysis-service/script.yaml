@@ -94,8 +94,8 @@ scenes:
   - kind: cta
     heading: 自社や顧客で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：ICEYE プレスリリース（損保ジャパンとの契約、2026年9月7日）"
       - "  https://www.iceye.com/newsroom/press-releases/sompo-japan-and-iceye-partner-to-accelerate-flood-claims-response-using-satellite-intelligence"

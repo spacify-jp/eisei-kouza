@@ -42,11 +42,11 @@ Sentinel-1 は、地盤変位の監視や浸水の範囲の把握など、この
 
 Sentinel-1 で見られるユースケースと、無償データの入手の仕方は、本編で詳しく書いています。成果物の品質の確かめ方もあわせて読めます。
 
-→ Sentinelで見られるユースケースと解析手法 https://ssskobj-dev.github.io/eisei-kouza/learn/sentinel.html
+→ Sentinelで見られるユースケースと解析手法 https://spacify-jp.github.io/eisei-kouza/learn/sentinel.html
 
-→ 本編：データの入手方法と費用の考え方 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方 https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
-→ 本編：成果物の品質確認と、顧客への説明 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
+→ 本編：成果物の品質確認と、顧客への説明 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
 
 ## 出典
 

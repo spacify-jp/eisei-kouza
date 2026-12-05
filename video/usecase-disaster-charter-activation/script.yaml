@@ -91,8 +91,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：International Charter「1,000 activations」（2025年11月） https://disasterscharter.org/news/1000-activations-for-the-international-charter"
       - "出典：International Charter「Universal Access」（2026年8月時点） https://disasterscharter.org/universal-access"

@@ -130,8 +130,8 @@ scenes:
   - kind: cta
     heading: 記録の表を作ったら、章のページへ
     action: 向き不向きの表とケース問題4問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/agri/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-carbon-credit.html
+    url: spacify-jp.github.io/eisei-kouza/learn/agri/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-carbon-credit.html
     credits:
       - "出典：農林水産省「『水稲栽培における中干し期間の延長』のJ－クレジット制度について」（令和8年7月）"
       - "出典：農林水産省「J－クレジット制度を活用して稲作の『中干し期間延長』に取り組んでみませんか？」（令和7年12月版）"

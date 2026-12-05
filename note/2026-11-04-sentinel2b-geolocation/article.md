@@ -47,13 +47,13 @@ Sentinel-2 は、地表を10mの細かさで撮る無償の光学衛星です[5]
 
 無償の衛星データの入手方法と、成果の受け取り方は、講座の本編とSentinelの早見表で詳しく書いています。
 
-→ 本編：データの入手方法と費用の考え方 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方 https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
-→ 本編：精度の条件と、現地確認の役割 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-accuracy-field-check.html
+→ 本編：精度の条件と、現地確認の役割 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-accuracy-field-check.html
 
-→ Sentinelで見られるユースケースと解析手法 https://ssskobj-dev.github.io/eisei-kouza/learn/sentinel.html
+→ Sentinelで見られるユースケースと解析手法 https://spacify-jp.github.io/eisei-kouza/learn/sentinel.html
 
-→ 時事解説：無償のレーダー衛星Sentinel-1D、10月26〜27日の観測データが取り戻せず https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-30-sentinel1d-outage.html
+→ 時事解説：無償のレーダー衛星Sentinel-1D、10月26〜27日の観測データが取り戻せず https://spacify-jp.github.io/eisei-kouza/news/2026-10-30-sentinel1d-outage.html
 
 ## 出典
 

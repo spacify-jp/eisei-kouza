@@ -98,8 +98,8 @@ scenes:
   - kind: cta
     heading: Considering it for your fleet or map program?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "Source, result (10 Mar 2020): https://global.toyota/en/newsroom/corporate/31898884.html"
       - "Source, collaboration (25 Apr 2019): nttdata.com/global/en/news/press-release/2019/april/build-high-definition-maps-for-autonomous-vehicles-from-space"

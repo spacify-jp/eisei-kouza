@@ -120,8 +120,8 @@ scenes:
   - kind: cta
     heading: 試す計画を書いたら、章のページへ
     action: 5つの限界の出典と、ケース問題4問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/agri/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-growth-patrol.html
+    url: spacify-jp.github.io/eisei-kouza/learn/agri/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-growth-patrol.html
     credits:
       - "出典：富山県農林水産総合技術センター農業研究所 研究成果 vol.39（2024年1月）、千葉県農林総合研究センター 試験研究成果普及情報（2018〜2020年度）"
       - "出典：農研機構「Sentinel-2衛星データを用いた水田の取水開始時期の把握手法」（2019年8月）、青森県産業技術センター「青天ナビ」における生育診断システムの活用方法"

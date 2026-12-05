@@ -82,8 +82,8 @@ scenes:
   - kind: cta
     heading: Sizing a forest or carbon monitoring opportunity?
     action: For an RFP and competitive quotes, contact us from the form
-    url: ssskobj-dev.github.io/eisei-kouza/en/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/en/register.html
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
     credits:
       - "EUSPA, EU Space Market Report (26 May 2026) - euspa.europa.eu"
       - "Ecosystem Marketplace / Forest Trends, State of the Voluntary Carbon Market 2024 - ecosystemmarketplace.com"

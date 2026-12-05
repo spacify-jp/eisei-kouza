@@ -142,8 +142,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文の例、誤りを仕込んだ抜粋の解説、ケース問題2問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-1-4-processing-levels.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-1-4-processing-levels.html
     credits:
       - "出典：ESA「S2 Products」「S2 Processing」SentiWiki（Sentinel-2の処理の段階、倍率とずらし、処理の版04.00、雲の分類、地形の補正）"
       - "出典：米国地質調査所（USGS）「Landsat Levels of Processing」「Using the USGS Landsat Level-1 Data Product」「How do I use a scale factor with Landsat Level-2 science products?」「Landsat Collection 2 Surface Reflectance」（Landsatの段階、倍率とずらし、欠けた値、地表の反射率の条件）"

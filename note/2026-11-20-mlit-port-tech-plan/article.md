@@ -46,13 +46,13 @@
 3. **建設コンサル**：港湾の調査・設計の提案で、衛星の使い道を「測位（工事の位置出し）」「観測（土砂、災害情報）」に分けて書く。衛星三次元測位は令和12年度の実用化開始が目標なので、それまでは「検討への協力」の形で書く[2]
 4. **両者**：岸壁や護岸の変位を干渉SARで見る提案は、この計画の施策には直接ありません[2]。使うなら、点検技術カタログや個別の調査の中で、精度の条件と現地確認の役割を添えて位置づける
 
-→ 時事解説：国交省が港湾工事で衛星測位の検討会を開始。潮位の補正は、なくせるか https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-14-port-gnss-datum.html
+→ 時事解説：国交省が港湾工事で衛星測位の検討会を開始。潮位の補正は、なくせるか https://spacify-jp.github.io/eisei-kouza/news/2026-10-14-port-gnss-datum.html
 
-→ 時事解説：国交省の審議会が「インフラマネジメントへの転換」を中間答申。衛星データなど新技術を点検に https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-23-mlit-infra-management.html
+→ 時事解説：国交省の審議会が「インフラマネジメントへの転換」を中間答申。衛星データなど新技術を点検に https://spacify-jp.github.io/eisei-kouza/news/2026-10-23-mlit-infra-management.html
 
-→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
+→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
 
-→ ユースケース集：地震の隆起と海岸線の変化を衛星データで面的に測る https://ssskobj-dev.github.io/eisei-kouza/casebook/noto-uplift-coastline.html
+→ ユースケース集：地震の隆起と海岸線の変化を衛星データで面的に測る https://spacify-jp.github.io/eisei-kouza/casebook/noto-uplift-coastline.html
 
 ## 出典
 

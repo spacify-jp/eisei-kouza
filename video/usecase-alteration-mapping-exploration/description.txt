@@ -4,10 +4,10 @@
 資源会社や資源機関が、権益を取る前の広い範囲から有望な地区を絞るために、無償の衛星データ（ASTER）で変質帯の地図を作る事例。JOGMECの実務をもとに、業務のどこに入れ、何を決める材料になるか、2008年以降の短波長赤外が使えないという限界と費用の考え方までを6分で解説します。
 
 ▶ RFPの作成と相見積もりの相談は、フォームから
-https://ssskobj-dev.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-alteration-mapping-exploration
+https://spacify-jp.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-alteration-mapping-exploration
 
 🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://ssskobj-dev.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-alteration-mapping-exploration&utm_content=cert
+https://spacify-jp.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-alteration-mapping-exploration&utm_content=cert
 
 ■ Satellite to Decision について
 Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
@@ -17,8 +17,8 @@ Satellite to Decision は、衛星データを仕事の判断に使うための�
 ・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
 ・資格試験：衛星データマーケッター／衛星データ解析エンジニア
 ・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-alteration-mapping-exploration&utm_content=about
-資格：https://ssskobj-dev.github.io/eisei-kouza/cert.html
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-alteration-mapping-exploration&utm_content=about
+資格：https://spacify-jp.github.io/eisei-kouza/cert.html
 
 ■ 章立て
 0:00 衛星データで探鉱の候補地を絞る

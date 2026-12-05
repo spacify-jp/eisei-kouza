@@ -93,8 +93,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：Synspective「Analysing the Abukuma River Flood (2019) with Flood Damage Assessment」（2020年12月11日） https://synspective.com/usecase/2020/fda1"
       - "出典：Synspective「Analyzing the flood damage from the Rokkaku River in Saga Prefecture (Kyushu)」（2021年8月19日） https://synspective.com/usecase/2021/fda2"

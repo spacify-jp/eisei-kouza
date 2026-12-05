@@ -121,8 +121,8 @@ scenes:
   - kind: cta
     heading: 試す計画を書いたら、章のページへ
     action: 5つの限界の出典と、ケース問題4問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/agri/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-harvest-order.html
+    url: spacify-jp.github.io/eisei-kouza/learn/agri/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-harvest-order.html
     credits:
       - "出典：農研機構 東北農業研究センター・青森県産業技術センター「衛星画像によるブランド米の生産支援」（実証は2017〜2019年）"
       - "出典：青森県産業技術センター「あおもり米収穫支援システムの使い方」（令和6年度）、同「青天ナビ」ポスター、同 研究成果概要"

@@ -89,8 +89,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：国土地理院「衛星画像及びAI画像分析技術を用いた変化抽出技術の開発」 https://www.gsi.go.jp/common/000272980.pdf"
       - "出典：国土地理院「衛星画像を活用した効率的な電子国土基本図の整備・更新」（2025年） https://www.gsi.go.jp/REPORT/HAPPYOU/2025/pdf/54_09.pdf"

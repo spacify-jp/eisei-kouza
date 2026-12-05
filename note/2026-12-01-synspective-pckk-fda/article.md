@@ -40,13 +40,13 @@
 2. **建設コンサルタント**：災害対応の包括管理業務や応急対応の業務で、衛星の浸水域データをAPIで受け取る前提のシステム構成を検討する。衛星事業者の解析を仕入れる場合は、提供までの時間の実績（中央値と最長）、精度の検証方法、対象の災害規模の基準を契約の条件として確かめる
 3. **提案を受ける側**：「SAR衛星で浸水域を把握できます」という提案には、撮像から提供までの時間の実績値と、市街地での精度の条件、現地確認との組み合わせ方を尋ねる。国の取組方針に書かれた課題（撮像の機会、解析・判読の時間）を、提案がどう扱っているかを確かめる[3]
 
-→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
+→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
 
-→ ユースケース集：水害の初動を、衛星の浸水解析サービスで組む https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-analysis-service.html
+→ ユースケース集：水害の初動を、衛星の浸水解析サービスで組む https://spacify-jp.github.io/eisei-kouza/casebook/flood-analysis-service.html
 
-→ ユースケース集：夜の浸水を、夜のうちにつかむ：SAR衛星の緊急観測で、翌朝の排水と調査の計画を立てる https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-extent-emergency.html
+→ ユースケース集：夜の浸水を、夜のうちにつかむ：SAR衛星の緊急観測で、翌朝の排水と調査の計画を立てる https://spacify-jp.github.io/eisei-kouza/casebook/flood-extent-emergency.html
 
-→ 時事解説：国交省が都市型水害の対策方針をとりまとめ、「衛星画像の活用等による、浸水範囲を迅速に把握する仕組みの構築」を明記 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-20-mlit-urban-flood-sar.html
+→ 時事解説：国交省が都市型水害の対策方針をとりまとめ、「衛星画像の活用等による、浸水範囲を迅速に把握する仕組みの構築」を明記 https://spacify-jp.github.io/eisei-kouza/news/2026-11-20-mlit-urban-flood-sar.html
 
 ## 出典
 

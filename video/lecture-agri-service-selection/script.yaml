@@ -109,8 +109,8 @@ scenes:
   - kind: cta
     heading: 資料を1つ読んだら、章のページへ
     action: 比較表の出典とケース問題4問は、章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/agri/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/agri/agri-service-selection.html
+    url: spacify-jp.github.io/eisei-kouza/learn/agri/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-service-selection.html
     credits:
       - "出典：農林水産省「農業新技術 製品・サービス集」（令和7年9月更新）、同「スマート農業技術カタログ」掲載資料（衛星データによる生育診断、可変施肥）"
       - "出典：農林水産省 技術政策室「農業データの利活用の推進について」（2026年7月）、同「令和6年度 食料・農業・農村白書」（令和7年5月）"

@@ -172,8 +172,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文のひな形、ケース問題2問は章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-2-7-vegetation-index.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-2-7-vegetation-index.html
     credits:
       - "出典：NASA Earth Observatory「Measuring Vegetation (NDVI & EVI)」（しくみ、−1〜+1、値の目安、雲は指数を低くする、密な葉で頭打ち）"
       - "出典：USGS「Landsat Normalized Difference Vegetation Index」（Landsat 8と9はBand 5とBand 4、Landsat 4〜7はBand 4とBand 3）"

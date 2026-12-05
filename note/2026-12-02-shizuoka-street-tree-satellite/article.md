@@ -39,11 +39,11 @@
 2. **街路樹を管理する自治体**：街路樹台帳に、樹種、位置、過去の点検結果、倒木や落枝の記録が入っているかを確かめる。衛星の結果は、台帳と重ねて初めて「どの木を見に行くか」に変わります。台帳がなければ、台帳の整備が先です
 3. **点検を受託する建設コンサルタント**：衛星やAIの結果を受け取る前提で、既存の現地調査の結果（健全度の判定、異常の有無）を、位置と結び付けて整理しておく。衛星の推定が現地の判定とどれだけ一致したかを自分で検証できることが、提案を受けるときの強みになります
 
-→ 本編：精度の条件と、現地確認の役割 https://ssskobj-dev.github.io/eisei-kouza/learn/marketer/marketer-accuracy-field-check.html
+→ 本編：精度の条件と、現地確認の役割 https://spacify-jp.github.io/eisei-kouza/learn/marketer/marketer-accuracy-field-check.html
 
-→ 本編：衛星、航空機、ドローン、現地調査の使い分け https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-vs-other-means.html
+→ 本編：衛星、航空機、ドローン、現地調査の使い分け https://spacify-jp.github.io/eisei-kouza/learn/common/common-vs-other-means.html
 
-→ ユースケース集：自治体の緑被率調査に、衛星データと空中写真をどう使い分けるか https://ssskobj-dev.github.io/eisei-kouza/casebook/green-cover-survey.html
+→ ユースケース集：自治体の緑被率調査に、衛星データと空中写真をどう使い分けるか https://spacify-jp.github.io/eisei-kouza/casebook/green-cover-survey.html
 
 ## 出典
 

@@ -154,8 +154,8 @@ scenes:
   - kind: cta
     heading: 宿題を解いたら、章のページへ
     action: 出典、指示文の例、ケース問題2問は章のページで
-    url: ssskobj-dev.github.io/eisei-kouza/learn/codex/
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-3-16-objects-at-sea.html
+    url: spacify-jp.github.io/eisei-kouza/learn/codex/
+    url_full: https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-3-16-objects-at-sea.html
     credits:
       - "出典：NASA Earthdata「SAR Image Interpretation」（滑らかな面は暗く、角で電波を返す物は明るい。風で波立った水面は明るく返す）"
       - "出典：ESA「SNAP Help：Object Detection」（Sentinel-1 Toolbox 9.0.0。対象・保護・背景の3つの窓、誤警報率、かたまりの大きさの選別）"

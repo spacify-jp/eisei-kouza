@@ -42,15 +42,15 @@
 3. **森林組合・林業事業体**：現場で見た情報（倒木、作業道の損傷、手入れの状況）を市に伝える経路があるかを確かめる。静岡市の実証では、この経路がないことが課題の1つに挙げられています[3]
 4. **両者**：2027年3月15日の中間発表会と2028年3月の成果報告会の情報を追う[1]。自分の地域で同じ実証を始めるなら、森林簿の整備状況、航空レーザ測量の有無、現場の担当者の数を先にそろえておく
 
-→ ユースケース集：森林の資源量（材積）を衛星データで推定し、標準地調査の手間を減らす https://ssskobj-dev.github.io/eisei-kouza/casebook/forest-biomass-satellite-hokkaido.html
+→ ユースケース集：森林の資源量（材積）を衛星データで推定し、標準地調査の手間を減らす https://spacify-jp.github.io/eisei-kouza/casebook/forest-biomass-satellite-hokkaido.html
 
-→ ユースケース集：小規模森林のJ-クレジットを衛星データで安くできるか https://ssskobj-dev.github.io/eisei-kouza/casebook/small-forest-jcredit-satellite.html
+→ ユースケース集：小規模森林のJ-クレジットを衛星データで安くできるか https://spacify-jp.github.io/eisei-kouza/casebook/small-forest-jcredit-satellite.html
 
-→ ユースケース集：伐採跡地と再造林を、1.5mの衛星画像の変化通知で確かめる https://ssskobj-dev.github.io/eisei-kouza/casebook/logging-reforestation-check.html
+→ ユースケース集：伐採跡地と再造林を、1.5mの衛星画像の変化通知で確かめる https://spacify-jp.github.io/eisei-kouza/casebook/logging-reforestation-check.html
 
-→ ユースケース集：山地災害の被害把握に衛星データ：林野庁の調査 https://ssskobj-dev.github.io/eisei-kouza/casebook/forest-road-damage-estimate.html
+→ ユースケース集：山地災害の被害把握に衛星データ：林野庁の調査 https://spacify-jp.github.io/eisei-kouza/casebook/forest-road-damage-estimate.html
 
-→ 時事解説：農水省の「AI×農山漁村」プログラム、選定20件のうち4件が農地パトロールや農地情報の効率化 https://ssskobj-dev.github.io/eisei-kouza/news/2026-11-10-maff-ai-farmland-patrol.html
+→ 時事解説：農水省の「AI×農山漁村」プログラム、選定20件のうち4件が農地パトロールや農地情報の効率化 https://spacify-jp.github.io/eisei-kouza/news/2026-11-10-maff-ai-farmland-patrol.html
 
 ## 出典
 

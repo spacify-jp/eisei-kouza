@@ -44,17 +44,17 @@
 3. **建設コンサル**：災害時の支援業務の提案に、衛星の推定図、浸水センサ、SNSの3つを組み合わせる手順を入れる。参考資料が示した方法そのものです[2]。推定図には必ず「実際の浸水範囲と異なる可能性」の注記を付ける
 4. **両者**：民間の小型SAR衛星の緊急観測について、自分の地域を撮れる衛星の数と再訪の間隔、予約の締め切り、費用の負担者を確かめる。参考資料の図は内閣府の実証の成果で、実証が終わった後の費用の扱いは書かれていません[2]
 
-→ ユースケース集：夜の浸水を、夜のうちにつかむ：SAR衛星の緊急観測で、翌朝の排水と調査の計画を立てる https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-extent-emergency.html
+→ ユースケース集：夜の浸水を、夜のうちにつかむ：SAR衛星の緊急観測で、翌朝の排水と調査の計画を立てる https://spacify-jp.github.io/eisei-kouza/casebook/flood-extent-emergency.html
 
-→ ユースケース集：浸水域25.7km²から、浸水深と冠水道路を衛星データで推定する https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-depth-roads.html
+→ ユースケース集：浸水域25.7km²から、浸水深と冠水道路を衛星データで推定する https://spacify-jp.github.io/eisei-kouza/casebook/flood-depth-roads.html
 
-→ ユースケース集：水害の初動を、衛星の浸水解析サービスで組む https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-analysis-service.html
+→ ユースケース集：水害の初動を、衛星の浸水解析サービスで組む https://spacify-jp.github.io/eisei-kouza/casebook/flood-analysis-service.html
 
-→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
+→ 本編：衛星データで災害の被害把握を補う：測量会社が平時に決めておく5つのこと https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-disaster-damage.html
 
-→ 本編：衛星データで浸水の範囲と面積を出す（Sentinel-1） https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-3-13-flood-mapping.html
+→ 本編：衛星データで浸水の範囲と面積を出す（Sentinel-1） https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-3-13-flood-mapping.html
 
-→ 時事解説：国総研が民間の小型SAR衛星2社と、火災の被害把握の共同研究を開始 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-29-nilim-sar-fire.html
+→ 時事解説：国総研が民間の小型SAR衛星2社と、火災の被害把握の共同研究を開始 https://spacify-jp.github.io/eisei-kouza/news/2026-10-29-nilim-sar-fire.html
 
 ## 出典
 

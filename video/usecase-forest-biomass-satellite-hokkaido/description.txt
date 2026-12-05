@@ -4,7 +4,7 @@
 北海道の令和8年度の委託事業で、3社の共同体が衛星画像から森林の地上部バイオマス量を推定し、標準地調査をどこまで置き換えられるかを検証する実証（2026年8月開始）を解説します。林業の従事者が35年で約3分の1に減った背景、正解のデータが航空レーザーと地上調査に頼ること、結果がまだ出ていない段階で何が言えて何が言えないか、費用がどこにかかるかまで、7分で見ていきます。
 
 ▶ RFPの作成と相見積もりの相談は、フォームから
-https://ssskobj-dev.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido
+https://spacify-jp.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido
 
 🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
 https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=cert
@@ -17,7 +17,7 @@ Satellite to Decision は、衛星データを仕事の判断に使うための�
 ・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
 ・資格試験：衛星データマーケッター／衛星データ解析エンジニア
 ・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://ssskobj-dev.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=about
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=about
 資格：https://note.com/s_to_decision
 
 ■ 章立て

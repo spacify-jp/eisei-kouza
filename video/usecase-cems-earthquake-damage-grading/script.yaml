@@ -94,8 +94,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：Copernicus EMS「Information Bulletin 165」（2023年2月10日） https://mapping.emergency.copernicus.eu/news/"
       - "出典：Copernicus EMS「EMSR648 AOI04 Kahramanmaras Grading map」（2023年2月8日。画像の仕様と判読の条件）"

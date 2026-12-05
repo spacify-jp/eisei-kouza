@@ -45,15 +45,15 @@
 3. **解析を請ける側**：強度画像を納品するときは、観測日時、衛星名、進行方向、観測モードを図の中に書く。今回の国土地理院の図はその手本です[1]。公表物の出典に「原初データ所有：JAXA」の形で、データの持ち主を明記する
 4. **両者**：噴火が続く間は、国土地理院の火山のページと気象庁の火山活動解説資料を定期的に確かめる。国土地理院は内容が更新されることがあると書いています[1][2]
 
-→ ユースケース集：火山の山体膨張を衛星データの干渉SARで監視する：硫黄山の噴火直前に約15cmの隆起、精度は数cm https://ssskobj-dev.github.io/eisei-kouza/casebook/volcano-insar-inflation.html
+→ ユースケース集：火山の山体膨張を衛星データの干渉SARで監視する：硫黄山の噴火直前に約15cmの隆起、精度は数cm https://spacify-jp.github.io/eisei-kouza/casebook/volcano-insar-inflation.html
 
-→ ユースケース集：地震の隆起と海岸線の変化を衛星データで面的に測る、能登半島地震の約4mの隆起と幅約200mの陸化 https://ssskobj-dev.github.io/eisei-kouza/casebook/noto-uplift-coastline.html
+→ ユースケース集：地震の隆起と海岸線の変化を衛星データで面的に測る、能登半島地震の約4mの隆起と幅約200mの陸化 https://spacify-jp.github.io/eisei-kouza/casebook/noto-uplift-coastline.html
 
-→ 本編：衛星データのSAR解析の入口：Sentinel-1の明るさの単位（真値とdB）と偏波（VV・VH）を確かめ、ノイズをならして水面・市街地・斜面を比べる https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-3-12-radar-brightness.html
+→ 本編：衛星データのSAR解析の入口：Sentinel-1の明るさの単位（真値とdB）と偏波（VV・VH）を確かめ、ノイズをならして水面・市街地・斜面を比べる https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-3-12-radar-brightness.html
 
-→ 本編：衛星データの干渉SAR（InSAR）の読み方 https://ssskobj-dev.github.io/eisei-kouza/learn/codex/codex-3-14-insar-concepts.html
+→ 本編：衛星データの干渉SAR（InSAR）の読み方 https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-3-14-insar-concepts.html
 
-→ 時事解説：国総研が民間の小型SAR衛星2社と、火災の被害把握の共同研究を開始 https://ssskobj-dev.github.io/eisei-kouza/news/2026-10-29-nilim-sar-fire.html
+→ 時事解説：国総研が民間の小型SAR衛星2社と、火災の被害把握の共同研究を開始 https://spacify-jp.github.io/eisei-kouza/news/2026-10-29-nilim-sar-fire.html
 
 ## 出典
 

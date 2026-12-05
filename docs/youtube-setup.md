@@ -34,7 +34,7 @@ python scripts/youtube_auth.py client_secret.json
 
 ## 5. GitHub に鍵を登録する
 
-1. https://github.com/ssskobj-dev/eisei-kouza/settings/secrets/actions を開く
+1. https://github.com/spacify-jp/eisei-kouza/settings/secrets/actions を開く
 2. 「New repository secret」で、次の3つを1つずつ登録する
    - `YT_CLIENT_ID`
    - `YT_CLIENT_SECRET`
@@ -44,7 +44,7 @@ python scripts/youtube_auth.py client_secret.json
 
 ## 6. 試しに1本投稿する
 
-1. https://github.com/ssskobj-dev/eisei-kouza/actions → 左の「video」→「Run workflow」
+1. https://github.com/spacify-jp/eisei-kouza/actions → 左の「video」→「Run workflow」
 2. 動画のid に `usecase-chusankan-patrol`、privacy は `unlisted`（限定公開）のまま → Run
 3. 15分ほどで終わります。終わると `video/usecase-chusankan-patrol/youtube.json` にURLが入り、リポジトリにコミットされます
 

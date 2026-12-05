@@ -94,8 +94,8 @@ scenes:
   - kind: cta
     heading: 自分の地域で検討する方へ
     action: RFPの作成と相見積もりの相談は、フォームから
-    url: ssskobj-dev.github.io/eisei-kouza/register.html
-    url_full: https://ssskobj-dev.github.io/eisei-kouza/register.html
+    url: spacify-jp.github.io/eisei-kouza/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/register.html
     credits:
       - "出典：nitay株式会社「森林資源量推定の実証を開始」（2026年9月8日、PR TIMES） https://prtimes.jp/main/html/rd/p/000000003.000188172.html"
       - "出典：林野庁「リモートセンシング技術やその利用方法等に関する手引き」（2018年3月） https://www.rinya.maff.go.jp/j/keikaku/smartforest/attach/pdf/smart_forestry-20.pdf"

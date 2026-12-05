@@ -45,11 +45,11 @@
 
 浸水の範囲を衛星で急いでつかむ事例と、変位マップや浸水図から言えること・言えないことを検収に落とす考え方は、本編で詳しく書いています。
 
-→ ユースケース集：夜の浸水を、夜のうちにつかむ https://ssskobj-dev.github.io/eisei-kouza/casebook/flood-extent-emergency.html
+→ ユースケース集：夜の浸水を、夜のうちにつかむ https://spacify-jp.github.io/eisei-kouza/casebook/flood-extent-emergency.html
 
-→ 本編：成果物の品質確認と、顧客への説明 https://ssskobj-dev.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
+→ 本編：成果物の品質確認と、顧客への説明 https://spacify-jp.github.io/eisei-kouza/learn/survey/survey-quality-explain.html
 
-→ 本編：データの入手方法と費用の考え方 https://ssskobj-dev.github.io/eisei-kouza/learn/common/common-data-cost.html
+→ 本編：データの入手方法と費用の考え方 https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html
 
 ## 出典
 
