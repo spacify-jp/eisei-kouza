@@ -20,3 +20,9 @@ main figure img { background: #ffffff; }
 .s2d-card .num { color: #ff8a57; }
 .s2d-card .lead { color: #a9b7c9; }
 .s2d-paywall { background: #12203a; > p:first-child { color: #f2f5f7; } .s2d-paywall-note { color: #b6c2d2; } }
+
+// 一覧のカードと札
+.s2d-tag-org { background: #e3e9f0; color: #0b1524; }
+a.s2d-lc .s2d-lc-img { background: #13233b; }
+a.s2d-lc:hover, .s2d-chips a:hover { color: #ff8a57; }
+.s2d-q > b { color: #ff8a57; }

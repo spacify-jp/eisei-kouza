@@ -17,6 +17,9 @@ project:
     - learn/**/*.qmd
     - themes/*.qmd
     - news/*.qmd
+  # 一覧のカードに使う見出し画像
+  resources:
+    - "note/*/thumbnail.png"
 
 # メニュー。scripts/build.py nav が作る。
 metadata-files:

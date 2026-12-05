@@ -10,6 +10,7 @@
   python scripts/build.py usecases [本数]  次に書くユースケースの記事を一覧する
 """
 import math
+import listpages
 import re
 import shutil
 import sys
@@ -193,6 +194,10 @@ listing:
   page-size: 30
   filter-ui: false
 """
+
+
+# カードで並べる入口ページ（中身は scripts/listpages.py が作る）
+LIST_PAGE = "paywall: false\ntoc: false\npage-layout: full\n"
 
 
 NEWS_DIR = re.compile(r"^(\d{4}-\d{2}-\d{2})-(.+)$")
@@ -664,12 +669,13 @@ def nav():
                      "contents": ["learn/index.qmd", "learn/sentinel.qmd"]})
 
     # ---- 市場レポート ----
+    published = {(t["id"], k): front_matter(ROOT / "landscape" / t["id"] / f"{k}.qmd").get("title", "")
+                 for t in topics for k in angles if (ROOT / "landscape" / t["id"] / f"{k}.qmd").exists()}
     write_page("landscape/index.qmd", series["landscape"]["ja"], series["landscape"]["brand"] + "　" + series["landscape"].get("lead", ""),
-               "衛星データの利活用を、分野ごとに整理しています。1つの分野を、次の8つの切り口で1本ずつ書いています。\n\n"
-               + "、".join(a["name"] for a in angles.values()) + "\n\n"
-               "市場規模の数字は、出どころ、対象の範囲、年を添えています。調査会社によって推計に幅があるときは、"
-               "1つに決めず、幅のまま示しています。各レポートの前半は無料で読めます。後半は有料です。",
-               LISTING.format(contents="*/*.qmd") + "aliases:\n  - /reports/index.html\n")
+               "衛星データの利活用を、分野（テーマ）ごとに整理しています。1つのテーマを、8つの切り口で1本ずつ書きます。"
+               "市場規模の数字には、出どころ、対象の範囲、年を添えています。各レポートの前半は無料、後半は有料です。\n\n"
+               + listpages.landscape_index(topics, angles, published),
+               LIST_PAGE + "aliases:\n  - /reports/index.html\n")
     contents = ["landscape/index.qmd"]
     n_guides = 0
     for topic in topics:
@@ -681,18 +687,18 @@ def nav():
     sidebars.append({"id": "landscape", "title": series["landscape"]["short"], "contents": contents})
 
     # ---- ユースケース集 ----
-    write_page("casebook/index.qmd", series["casebook"]["ja"], series["casebook"]["brand"] + "　" + series["casebook"].get("lead", ""),
-               "衛星データの使い道を、1つずつ取り上げます。研究事例と、企業や官公庁の発表から拾ったものです。"
-               "どの記事も、同じ順番で書いています。\n\n"
-               "事例、2026年時点の限界、業務に入れるときの想定、意思決定に使えるデータ、費用の考え方、向き不向き\n\n"
-               "費用は、公開されている金額だけを、出どころと条件を添えて書いています。"
-               "各レポートの前半（事例と限界まで）は無料で読めます。後半は有料です。",
-               LISTING.format(contents="*.qmd") + "aliases:\n  - /usecases/index.html\n")
-    by_theme = {}
     for u in cases:
-        by_theme.setdefault(u.get("theme", "その他"), []).append(f"casebook/{u['slug']}.qmd")
-    sidebars.append({"id": "casebook", "title": series["casebook"]["short"],
-                     "contents": ["casebook/index.qmd"] + [{"section": k, "contents": v} for k, v in by_theme.items()]})
+        fm = front_matter(ROOT / "casebook" / f"{u['slug']}.qmd")
+        u["title"], u["subtitle"], u["date"] = fm.get("title", u["name"]), fm.get("subtitle", ""), fm.get("date", "")
+        thumb = ROOT / "note" / f"usecase-{u['slug']}" / "thumbnail.png"
+        u["thumb"] = f"../note/usecase-{u['slug']}/thumbnail.png" if thumb.exists() else ""
+    write_page("casebook/index.qmd", series["casebook"]["ja"], series["casebook"]["brand"] + "　" + series["casebook"].get("lead", ""),
+               "衛星データの使い道を、1件ずつ取り上げます。どの記事も、事例、2026年時点の限界、業務への入れ方、"
+               "意思決定に使えるデータ、費用の考え方、向き不向きの順です。テーマの札から、その分野の事例に飛べます。\n\n"
+               + listpages.casebook_index(cases),
+               LIST_PAGE + "aliases:\n  - /usecases/index.html\n")
+    sidebars.append({"id": "casebook", "title": series["casebook"]["short"], "collapse-level": 1,
+                     "contents": ["casebook/index.qmd"] + listpages.casebook_sidebar(cases)})
 
     # ---- テーマから探す：テーマごとに、3つのシリーズを束ねる ----
     themes = (load("data/themes.yaml") or {}).get("themes", [])
@@ -729,12 +735,17 @@ def nav():
 
     # ---- 時事解説：note用の下書きから、サイトのページを作る ----
     news = news_pages()
+    news_items = []
+    for name in reversed(news):
+        fm = front_matter(ROOT / "news" / f"{name}.qmd")
+        news_items.append({"slug": name, "date": fm.get("date", name[:10]), "title": fm.get("title", name),
+                           "thumb": (ROOT / "note" / name / "thumbnail.png").exists()})
     write_page("news/index.qmd", series["news"]["ja"], series["news"]["brand"] + "　" + series["news"].get("lead", ""),
                "衛星データに関する発表を取り上げ、発注する側にとっての意味を書きます。"
-               "ニュースの要約ではなく、何が変わり、何が変わらないかを整理します。発表元の資料をもとに書いています。",
-               LISTING.format(contents="*.qmd"))
-    sidebars.append({"id": "news", "title": series["news"]["short"],
-                     "contents": ["news/index.qmd"] + [f"news/{n}.qmd" for n in reversed(news)]})
+               "何が変わり、何が変わらないかを、発表元の資料をもとに整理します。\n\n"
+               + listpages.news_index(news_items), LIST_PAGE)
+    sidebars.append({"id": "news", "title": series["news"]["short"], "collapse-level": 1,
+                     "contents": ["news/index.qmd"] + listpages.news_sidebar(news_items)})
 
     english_pages(series, cases)
 
