@@ -93,13 +93,15 @@ function route(){
 window.addEventListener("hashchange", route);
 
 // ---- 講座トップ ----
+// 第3〜11章と模擬試験は、新しいサイト（会員プラン）へ移した
+const NEW_SITE = "https://spacify-jp.github.io/sdb-course/courses/sdb/";
 function card(c){
   const s = load(SUMMARY_KEY, {})[c.id] || {}, open = !!c.file || !!(c.mocks && c.mocks.length);
   return `<li class="chcard ${open ? "" : "soon"} ${c.kind === "exam" ? "exam" : ""}">
     <div class="chno">${c.kind === "exam" ? "模擬試験" : (c.intro ? "はじめに" : "第" + c.no + "章")}</div>
     <div class="chbody"><h3>${esc(c.title)}</h3>
      ${open ? `<div class="chprog"><div class="track"><div class="fill" style="width:${s.pct || 0}%"></div></div><span class="pct">${s.pct || 0}%</span></div>
-       ${s.last !== undefined && s.last !== null ? `<div class="chskill">章末テスト 前回 ${s.last} / ${s.total} 問</div>` : ""}` : `<div class="chskill">準備中</div>`}
+       ${s.last !== undefined && s.last !== null ? `<div class="chskill">章末テスト 前回 ${s.last} / ${s.total} 問</div>` : ""}` : (c.moved ? `<div class="chskill"><a href="${NEW_SITE}">新しいサイトの会員プランで読めます →</a></div>` : `<div class="chskill">準備中</div>`)}
      <details class="chtoc"><summary>この章で学ぶこと</summary>
       <ol>${c.sections.map(x => `<li>${esc(x)}</li>`).join("")}</ol>
       ${c.keywords.length ? `<div class="chips">${c.keywords.map(k => `<span class="chip">${esc(k)}</span>`).join("")}</div>` : ""}
