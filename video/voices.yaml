@@ -8,7 +8,7 @@
 #   style   話し方の調子（モデルにある名前。無ければ最初の調子）。style_weight で強さ
 #   sdp     声の揺れ（0〜1。大きいほど抑揚が付く）。noise / noise_w も揺れ。assist は雰囲気の指示文（任意）
 voices:
-# ---- 日本語：Style-Bert-VITS2（ランダムの対象）
+# ---- 日本語：Style-Bert-VITS2（ランダムの対象は男性の声だけ。2026年12月の方針）
 - name: 小春音アミ
   lang: ja
   engine: sbv2
@@ -16,7 +16,8 @@ voices:
   style: ノーマル
   sdp: 0.5
   credit: 小春音アミ（あみたろの声素材工房）/ Style-Bert-VITS2
-  note: 女性。明るい。商用可・クレジット表記が条件
+  note: 女性。明るい。商用可・クレジット表記が条件。ランダムの対象外（台本で名前を指定したときだけ）
+  random: false
 - name: fumifumi
   lang: ja
   engine: sbv2
