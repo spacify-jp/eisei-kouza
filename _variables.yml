@@ -49,6 +49,8 @@ site:
   tagline: 地球観測データを、事業の意思決定へ。
   # noteのアカウント（有料の記事を売る場所）。design/paywall.lua にも同じアドレスがある
   note: "https://note.com/s_to_decision"
+  # 動画の冒頭の紹介（QRコードとアドレス）に出すアドレス（日本語）。2026年12月から note のアカウント。英語の動画はサイトの url_en のまま
+  video_url: "https://note.com/s_to_decision"
   # 運営者。プライバシーポリシーと「このサイトについて」に出る
   operator: Spacify合同会社
   address: 東京都台東区下谷2-10-1

@@ -71,10 +71,10 @@ L = {
            # 資格の案内（全動画の最後に入る）
            "intro_heading": "Satellite to Decision とは",
            "intro_items": ["衛星データ 利活用市場レポート", "衛星データの資格試験：衛星データマーケッター／衛星データ解析エンジニア", "活用事例・学習プログラム・RFPと相見積もりの相談"],
-           "intro_sub": "サイトはこちら（QRコードでも開けます）",
+           "intro_sub": "noteはこちら（QRコードでも開けます）",
            "intro_say": ("この動画を作っている Satellite to Decision は、衛星データの利活用市場レポートと、"
                          "衛星データの資格試験、衛星データマーケッターと衛星データ解析エンジニアを運営しています。"
-                         "サイトのアドレスとQRコードは、画面のとおりです。"),
+                         "noteのアドレスとQRコードは、画面のとおりです。"),
            "about_head": "■ Satellite to Decision について",
            "about_body": ["Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。",
                           "提供しているもの：",
@@ -498,8 +498,9 @@ SLIDES = {"cover": slide_cover, "bullets": slide_bullets, "figure": slide_figure
 
 def intro_scene(ctx):
     """Satellite to Decision の紹介の場面。_variables.yml の site から URL を取る。"""
-    v = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8"))
-    url = v.get("site", {}).get("url_en" if LANG == "en" else "url", "")
+    v = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8")).get("site", {})
+    # 日本語は note のアカウント（site.video_url。無ければ site.url）、英語はサイトの英語版
+    url = v.get("url_en", "") if LANG == "en" else (v.get("video_url") or v.get("url", ""))
     return {"kind": "intro", "heading": L[LANG]["intro_heading"], "items": L[LANG]["intro_items"], "sub": L[LANG]["intro_sub"],
             "url": url.replace("https://", "").rstrip("/"), "url_full": url, "qr": qr_data_uri(url) if url else "",
             "say": L[LANG]["intro_say"]}
