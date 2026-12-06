@@ -12,7 +12,9 @@ aliases:
 
 [講座を開く](app/index.html){.s2d-button}
 
-検定のシラバス（2026年1月20日版）の6科目を、「はじめに」と11の章で順に学びます。各章は、短く読む、問題を解く、章のテストで確かめる、の順に1ステップずつ進みます。最後に、本番と同じ形式の模擬試験が2回あります。学習の記録は、お使いのブラウザの中にだけ残ります。
+検定のシラバス（2026年1月20日版）の6科目を、「はじめに」と11の章で順に学びます。各章は、短く読む、問題を解く、章のテストで確かめる、の順に1ステップずつ進みます。
+
+ここで読めるのは、「はじめに」と第1〜2章、用語集、10問力試しです。**第3〜11章と模擬試験2回は、[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)の会員プランで読めます。**新しいサイトでは、ログインすると、ほかの端末でも続きから学べます。
 
 ::: {.callout-note}
 ## 非公式の講座です
@@ -27,15 +29,15 @@ Satellite to Decision が独自に作っている受験対策講座です。検�
 | はじめに | [衛星と衛星データの全体像](app/index.html#ch00) |
 | 第1章 | [宇宙開発の歴史と今のトレンド](app/index.html#ch01) |
 | 第2章 | [人工衛星の種類と軌道](app/index.html#ch02) |
-| 第3章 | [人工衛星のしくみ・開発・運用](app/index.html#ch03) |
-| 第4章 | [リモートセンシングとセンサの原理](app/index.html#ch04) |
-| 第5章 | [衛星データの種類と特性](app/index.html#ch05) |
-| 第6章 | [観測データの前処理と、制約と可能性](app/index.html#ch06) |
-| 第7章 | [社会への価値と活用の事例](app/index.html#ch07) |
-| 第8章 | [宇宙産業の構造と市場](app/index.html#ch08) |
-| 第9章 | [衛星データビジネスのモデルと価格](app/index.html#ch09) |
-| 第10章 | [宇宙と衛星データの法律](app/index.html#ch10) |
-| 第11章 | [衛星データプラットフォームと調達](app/index.html#ch11) |
-| 総仕上げ | [模擬試験（約50問・60分）](app/index.html#exam) |
+| 第3章 | 人工衛星のしくみ・開発・運用（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
+| 第4章 | リモートセンシングとセンサの原理（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
+| 第5章 | 衛星データの種類と特性（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
+| 第6章 | 観測データの前処理と、制約と可能性（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
+| 第7章 | 社会への価値と活用の事例（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
+| 第8章 | 宇宙産業の構造と市場（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
+| 第9章 | 衛星データビジネスのモデルと価格（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
+| 第10章 | 宇宙と衛星データの法律（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
+| 第11章 | 衛星データプラットフォームと調達（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
+| 総仕上げ | 模擬試験（約50問・60分）（[新しいサイト](https://spacify-jp.github.io/sdb-course/courses/sdb/)・会員プラン） |
 
 [用語集](app/index.html#glossary)　[10問力試し](app/index.html#quiz)
