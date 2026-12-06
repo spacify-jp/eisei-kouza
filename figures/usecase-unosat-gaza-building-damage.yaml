@@ -1,0 +1,92 @@
+# ユースケースの記事「紛争地の建物被害を衛星データで数える：国連のUNOSATのガザの判読」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星側が行う
+      items:
+        - 紛争の前と後の30〜50cm級の画像を比べる
+        - 建物1棟ごとに被害の程度を判読する
+        - 地区ごとに集計し、地図を公表する
+    right:
+      title: 計画者が行う
+      items:
+        - 支援物資と仮設住宅の規模を見積もる
+        - がれきの量と撤去の計画を立てる
+        - 立ち入れたら現地で確かめる
+    note: 判読は立ち入れない間の見積もりの材料。被害の確定は現地で行う
+
+  - id: trend
+    type: bar
+    alt: 被害を受けた建物の割合の推移
+    unit: '%（全建物に占める割合）'
+    source: UNOSAT・UNITAR（2024〜2025年）。2024年の2回は区分が3つで、数え方が違う
+    items:
+      - label: 2024年1月
+        value: 30
+      - label: 2024年2月
+        value: 35
+      - label: 2024年12月
+        value: 69
+      - label: 2025年7月
+        value: 78
+      - label: 2025年10月
+        value: 81
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 現地では確かめていない
+        text: どの判読も予備的な分析
+        role: none
+      - title: 可能性ありは推定
+        text: 着弾の跡などからの距離で付ける
+        role: none
+      - title: 住宅の戸数は古い統計
+        text: 2017年の資料が元
+        role: none
+      - title: 屋根しか見えない
+        text: 内部や外壁の損傷は軽く出る
+        role: none
+      - title: 原因と死傷者は不明
+        text: 分かるのは建物の形の変化
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 建物被害の判読を、復興の見積もりに入れる手順
+    steps:
+      - title: 結果を集める
+        text: 撮影日と区分
+        who: human
+      - title: 地区で集計
+        text: 区分を分けて
+        who: satellite
+      - title: 量を見積る
+        text: がれきと住宅
+        who: human
+      - title: 配分を決める
+        text: 先に入れる地区
+        who: human
+      - title: 現地で確認
+        text: 見積もりを直す
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 地区ごとの被害の量
+        text: 支援の規模を決める
+      - title: がれきと住宅の量
+        text: 仮定を添えて見積もる
+      - title: 1棟ごとの確定
+        text: 現地の確認が要る
+      - title: 内部、原因、死傷者
+        text: 衛星では分からない

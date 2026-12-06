@@ -1,0 +1,45 @@
+# note記事「湖のアオコ、どこから採水するか。米国のCyANが無償の衛星データで2,000以上の湖を毎週見る仕組み」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: 環境・水
+  title: 湖のアオコ、どこから採水するか
+  sub: 米国のCyAN、無償の衛星データで2,000以上の湖を毎週見る
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星側が行う
+    items:
+    - Sentinel-3で大きな湖を毎日撮る
+    - 藍藻の量を推定し、7日間の最大値に
+    - 無償のアプリで湖ごとに公開する
+  right:
+    title: 当局が行う
+    items:
+    - 濃くなった湖を選んで採水する
+    - 検査で毒素の有無を確かめる
+    - 注意報や取水の切り替えを決める
+  note: 衛星は採水の場所を絞る材料。注意報の根拠は検査の結果
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 測れる湖は約0.6%
+    text: 300m画素が3つ入る湖だけ
+    role: none
+  - title: 岸辺は測れない
+    text: 遊泳場の濃さは採水で見る
+    role: none
+  - title: 毒素は測れない
+    text: 分かるのは藍藻の量だけ
+    role: none
+  - title: 冬と雲で欠ける
+    text: 冬は約7割の湖でデータなし
+    role: none
+  - title: 水面の近くだけ
+    text: 取水口の深さは分からない
+    role: none

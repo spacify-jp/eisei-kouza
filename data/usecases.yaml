@@ -2209,6 +2209,7 @@ usecases:
   verified: true
 - 'no': 111
   name: 湖沼のアオコの監視
+  slug: cyan-lake-bloom-monitoring
   theme: 環境・水
   field: 水資源
   stage: 商用
@@ -2228,6 +2229,7 @@ usecases:
   verified: true
 - 'no': 112
   name: 国境と沿岸の監視
+  slug: frontex-copernicus-border-surveillance
   theme: 安全保障・物流
   field: 安全保障
   stage: 商用
@@ -2247,6 +2249,7 @@ usecases:
   verified: true
 - 'no': 113
   name: 紛争地の建物被害の集計
+  slug: unosat-gaza-building-damage
   theme: 公衆衛生・人道支援
   field: 人道支援・国際開発
   stage: 商用
