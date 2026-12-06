@@ -1,0 +1,41 @@
+# note記事「立ち入れない紛争地で、復興の規模をどう見積もるか。国連のUNOSATのガザの建物被害の判読」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: 公衆衛生・人道支援
+  title: 紛争地の建物被害を数える
+  sub: 国連のUNOSAT、ガザの建物の約81%に被害と判読
+- id: fig-1
+  type: bar
+  alt: 被害を受けた建物の割合の推移
+  unit: '%（全建物に占める割合）'
+  source: UNOSAT・UNITAR（2024〜2025年）。2024年の2回は区分が3つで、数え方が違う
+  items:
+  - label: 2024年1月
+    value: 30
+  - label: 2024年2月
+    value: 35
+  - label: 2024年12月
+    value: 69
+  - label: 2025年7月
+    value: 78
+  - label: 2025年10月
+    value: 81
+- id: fig-2
+  type: cards
+  alt: この使い方の限界
+  columns: 2
+  items:
+  - title: 現地では確かめていない
+    text: どの判読も予備的な分析
+    role: none
+  - title: 可能性ありは推定
+    text: 着弾の跡などからの距離で付ける
+    role: none
+  - title: 住宅の戸数は古い統計
+    text: 2017年の資料が元
+    role: none
+  - title: 区分の数が変わった
+    text: 2024年の2回は3区分
+    role: none

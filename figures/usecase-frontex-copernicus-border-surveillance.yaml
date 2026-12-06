@@ -1,0 +1,75 @@
+# ユースケースの記事「国境と沿岸の監視に衛星データ：EUの国境警備機関Frontex」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星側が行う
+      items:
+        - 求めに応じて沿岸や沖の海域を撮る
+        - 船を検出し、位置の信号と照合する
+        - 不審な動きの船を知らせる
+    right:
+      title: 警備機関が行う
+      items:
+        - 巡視船や航空機を向ける先を決める
+        - 現場で船と乗っている人を確かめる
+        - 救助や摘発を行う
+    note: 衛星は巡視の行き先を絞る材料。救助と摘発は現場の部隊が行う
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: ゴムボートは写りにくい
+        text: 無償のレーダーでは1〜5画素
+        role: none
+      - title: 撮影の合間は見えない
+        text: 船を追い続けられない
+        role: none
+      - title: 届く時間は非公表
+        text: 救助に間に合うか分からない
+        role: none
+      - title: 国境の外は限られる
+        text: データと共有に制約
+        role: none
+      - title: 救助と摘発は現場
+        text: 衛星だけでは完結しない
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の成果物を、巡視の計画に入れる手順
+    steps:
+      - title: 空白を決める
+        text: 回りにくい海域
+        who: human
+      - title: 撮影を決める
+        text: 船の大きさで選ぶ
+        who: human
+      - title: 検出と照合
+        text: 位置の信号と比べる
+        who: satellite
+      - title: 巡視を向ける
+        text: 確かめる船を決める
+        who: human
+      - title: 記録して直す
+        text: 範囲と時刻を見直す
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 広い海域の大きな船
+        text: 巡視の空白を補う
+      - title: 信号のない船
+        text: 照合で洗い出す
+      - title: 小さなゴムボート
+        text: 高分解能の画像が要る
+      - title: 連続した追跡
+        text: 撮影の合間は見えない
