@@ -1,0 +1,90 @@
+# ユースケースの記事「家畜が死ぬ前に保険金を払う：ケニアのKLIP」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星側が行う
+      items:
+        - 植生指数で牧草の状態を測る
+        - 地域ごとに季節の指数を出す
+        - 基準を下回ると支払いの引き金に
+    right:
+      title: 人が行う
+      items:
+        - 保険の単位を住民と決める
+        - 加入する世帯を選んで登録する
+        - 保険会社が携帯送金などで払う
+    note: 衛星が決めるのは「どの地域に、どれだけ」。誰に払うかは名簿で決まる
+
+  - id: payouts
+    type: bar
+    alt: KLIPの季節ごとの支払額（政府の資料と発表）
+    unit: 百万ケニア・シリング
+    source: ケニア政府畜産局の発表資料（2018年）、国際家畜研究所の記事（2019年）
+    items:
+      - label: 2016年 短い雨季
+        value: 215
+      - label: 2017年 長い雨季
+        value: 319
+      - label: 2017年 短い雨季
+        value: 175
+      - label: 2018年 短い雨季
+        value: 87
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 個々の損害とずれる
+        text: 地域の指数で払う（ベーシスリスク）
+        role: none
+      - title: 指数への信頼は半々
+        text: 信頼すると答えた人は半分強
+        role: none
+      - title: 登録の誤りで届かない
+        text: 電話番号1桁の誤りで不払いに
+        role: none
+      - title: 予算と保険料の負担
+        text: 資金不足と保険料の高さが課題
+        role: none
+      - title: 家畜の状態は写らない
+        text: 病気や水不足は指数の外
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 指数保険を設計し、運用する手順
+    steps:
+      - title: 単位を決める
+        text: 住民と区切る
+        who: human
+      - title: 過去と照合
+        text: 指数と家畜の死亡
+        who: human
+      - title: 基準を決める
+        text: 雨季の終わりに締める
+        who: human
+      - title: 名簿を作る
+        text: 番号と口座を確認
+        who: human
+      - title: 指数で支払い
+        text: 乾季の前に届ける
+        who: satellite
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 広域の干ばつ
+        text: 地域で同時に起きる
+      - title: 牧草に頼る放牧
+        text: 指数と損害が合いやすい
+      - title: まだらな被害
+        text: 地域の中で差が大きい
+      - title: 個別の損害
+        text: 病気や盗難は対象外

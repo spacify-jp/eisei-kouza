@@ -1,0 +1,45 @@
+# note記事「雨季の違法伐採を、雲の上から見つけられるか。JICAとJAXAのJJ-FAST」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: 林業・カーボン
+  title: 雨季の違法伐採を衛星で探す
+  sub: JJ-FAST、レーダ衛星で熱帯林の減少を約45日ごとに
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星側が行う
+    items:
+    - だいち2号のレーダで雲を通して撮る
+    - 森林減少を自動で検出する
+    - 約45日ごとにウェブで公開する
+  right:
+    title: 当局が行う
+    items:
+    - 許可や保護区の図と重ねる
+    - 違法の疑いが強い場所を選ぶ
+    - 現地で確かめて取り締まる
+  note: 衛星が示すのは森林減少の疑い。違法かどうかは当局が決める
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 更新は約45日おき
+    text: 見つけた時には伐採が終わることも
+    role: none
+  - title: 見逃しが多い
+    text: 旧版は攪乱の約29%を検出
+    role: none
+  - title: 細かい伐採は苦手
+    text: 元の画像の細かさは約100m
+    role: none
+  - title: 2024年からブラジルだけ
+    text: ほかの77か国は対象外に
+    role: none
+  - title: 違法かは分からない
+    text: 許可の図と現地確認で判断
+    role: none

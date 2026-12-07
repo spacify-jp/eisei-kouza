@@ -1,0 +1,45 @@
+# note記事「干ばつで家畜が死ぬ前に、保険金を届けられるか。ケニア政府のKLIP」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: 農業・食料
+  title: 家畜が死ぬ前に保険金を届ける
+  sub: ケニア政府の干ばつ保険、衛星の植生指数で支払い
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星側が行う
+    items:
+    - 植生指数で牧草の状態を測る
+    - 地域ごとに季節の指数を出す
+    - 基準を下回ると支払いの引き金に
+  right:
+    title: 人が行う
+    items:
+    - 保険の単位を住民と決める
+    - 加入する世帯を選んで登録する
+    - 保険会社が携帯送金などで払う
+  note: 衛星が決めるのは「どの地域に、どれだけ」。誰に払うかは名簿で決まる
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 個々の損害とずれる
+    text: 地域の指数で払う（ベーシスリスク）
+    role: none
+  - title: 指数への信頼は半々
+    text: 信頼すると答えた人は半分強
+    role: none
+  - title: 登録の誤りで届かない
+    text: 電話番号1桁の誤りで不払いに
+    role: none
+  - title: 予算と保険料の負担
+    text: 資金不足と保険料の高さが課題
+    role: none
+  - title: 家畜の状態は写らない
+    text: 病気や水不足は指数の外
+    role: none

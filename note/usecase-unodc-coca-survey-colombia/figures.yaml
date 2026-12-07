@@ -1,0 +1,45 @@
+# note記事「違法作物の畑、どう数えるか。国連とコロンビア政府が衛星データで毎年コカ畑の面積を出す仕組み」の見出し画像と図。
+figures:
+- id: thumbnail
+  type: thumbnail
+  kind: usecase
+  tag: 生活・文化・その他
+  title: 違法作物の畑、どう数えるか
+  sub: 国連とコロンビア政府、衛星画像で毎年コカ畑を数える
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星側が行う
+    items:
+    - 国土全体を中分解能の画像で撮る
+    - 日付の違う画像で雲の穴を埋める
+    - 畑を描く下地の画像になる
+  right:
+    title: 人が行う
+    items:
+    - 画像を目で見てコカ畑を描く
+    - 飛行機から確かめて直す
+    - 雲の下と小さな畑を推計で補う
+  note: 2011年は画像97枚、確認飛行14回・172時間で約64,000haと推計
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 雲の下は推計
+    text: 2011年は監視域の15%を傾向から補正
+    role: none
+  - title: 小さな畑を見落とす
+    text: 0.25ha未満は見つけにくい
+    role: none
+  - title: 撮影は8か月にまたがる
+    text: 2011年8月〜2012年3月の画像
+    role: none
+  - title: 自動では分類できない
+    text: 目視の判読と確認飛行に頼る
+    role: none
+  - title: 生産量や持ち主は写らない
+    text: 収量は別の現地調査で出す
+    role: none
