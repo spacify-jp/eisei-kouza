@@ -2269,6 +2269,7 @@ usecases:
   verified: true
 - 'no': 114
   name: 違法作物（コカ）の栽培面積調査
+  slug: unodc-coca-survey-colombia
   theme: 生活・文化・その他
   field: その他
   stage: 商用
@@ -2288,6 +2289,7 @@ usecases:
   verified: true
 - 'no': 115
   name: 牧畜民の干ばつ指数保険
+  slug: klip-pastoral-drought-insurance
   theme: 農業・食料
   field: 農業
   stage: 商用
@@ -2307,6 +2309,7 @@ usecases:
   verified: true
 - 'no': 116
   name: 熱帯林の伐採早期警戒
+  slug: jjfast-tropical-forest-alert
   theme: 林業・カーボン
   field: 林業
   stage: 商用

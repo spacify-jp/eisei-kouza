@@ -1,0 +1,89 @@
+# ユースケースの記事「雨季でも熱帯林の伐採を衛星データで見つける：JJ-FAST」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星側が行う
+      items:
+        - だいち2号のレーダで雲を通して撮る
+        - 森林減少を自動で検出する
+        - 約45日ごとにウェブで公開する
+    right:
+      title: 当局が行う
+      items:
+        - 許可や保護区の図と重ねる
+        - 違法の疑いが強い場所を選ぶ
+        - 現地で確かめて取り締まる
+    note: 衛星が示すのは森林減少の疑い。違法かどうかは当局が決める
+
+  - id: accuracy
+    type: bar
+    alt: スマトラ島（2021年）の検証で、森林の攪乱を捉えた割合
+    unit: "%"
+    source: Balling ほか（2024年）。JJ-FASTは第3.0版。同じ研究のだいち2号の解析は研究者が独自に行ったもの
+    items:
+      - label: JJ-FAST（全体）
+        value: 29.2
+      - label: JJ-FAST（中くらいの攪乱）
+        value: 13.4
+      - label: 研究者の解析（全体）
+        value: 55.8
+        muted: true
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 更新は約45日おき
+        text: 見つけた時には伐採が終わることも
+        role: none
+      - title: 見逃しが多い
+        text: 旧版は攪乱の約29%を検出
+        role: none
+      - title: 細かい伐採は苦手
+        text: 元の画像の細かさは約100m
+        role: none
+      - title: 2024年からブラジルだけ
+        text: ほかの77か国は対象外に
+        role: none
+      - title: 違法かは分からない
+        text: 許可の図と現地確認で判断
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 森林減少の通知を取り締まりに入れる手順
+    steps:
+      - title: 通知を受ける
+        text: 対象国と間隔
+        who: satellite
+      - title: 図と重ねる
+        text: 許可と保護区
+        who: human
+      - title: 順番を付ける
+        text: 疑いの強い順
+        who: human
+      - title: 現地で確認
+        text: 警察と連携
+        who: human
+      - title: 見逃しを記録
+        text: 別の情報と比べる
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 雨季の大きな皆伐
+        text: 光学で見えない時期
+      - title: 数haの開墾
+        text: 2ha以上は対象
+      - title: 1ha前後の伐採
+        text: 見逃しが増える
+      - title: 森の中の抜き切り
+        text: 捉えにくい
