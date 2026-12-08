@@ -80,7 +80,8 @@ for ch in ("ja", "en"):
             v["unanswered_comments"] = unanswered.get(v["id"], 0)
         channels[ch]["unanswered_comments"] = sum(unanswered.values())
     except HttpError as e:
-        channels[ch]["unanswered_comments"] = f"取れない（HTTP {e.resp.status}）"
+        # コメントの一覧には youtube.force-ssl の権限が要る。今の鍵に無ければ 403。そのときは videos[].comments（件数）で代える
+        channels[ch]["unanswered_comments"] = f"取れない（HTTP {e.resp.status}）。videos[].comments の件数で代える"
     # 分析（権限があれば）
     try:
         ya = build("youtubeAnalytics", "v2", credentials=cr)
