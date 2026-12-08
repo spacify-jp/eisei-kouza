@@ -6,7 +6,56 @@
    "subscribers": 83,
    "views": 311,
    "videos": 49,
-   "analytics": "権限なし（HTTP 403）。鍵に yt-analytics.readonly が要る"
+   "ctr": "取れない（HTTP 400）",
+   "traffic_28d": [
+    {
+     "source": "RELATED_VIDEO",
+     "views": 148,
+     "minutes": 191
+    },
+    {
+     "source": "SUBSCRIBER",
+     "views": 75,
+     "minutes": 7
+    },
+    {
+     "source": "YT_CHANNEL",
+     "views": 26,
+     "minutes": 90
+    },
+    {
+     "source": "YT_SEARCH",
+     "views": 25,
+     "minutes": 5
+    },
+    {
+     "source": "NO_LINK_OTHER",
+     "views": 9,
+     "minutes": 4
+    },
+    {
+     "source": "EXT_URL",
+     "views": 5,
+     "minutes": 0
+    },
+    {
+     "source": "YT_OTHER_PAGE",
+     "views": 3,
+     "minutes": 10
+    },
+    {
+     "source": "NOTIFICATION",
+     "views": 1,
+     "minutes": 0
+    }
+   ],
+   "last_28d": {
+    "views": 292,
+    "subscribersGained": 5,
+    "subscribersLost": 0,
+    "averageViewPercentage": 10.64
+   },
+   "analytics": "取得"
   },
   "en": {
    "name": "Satellite to Decision ",
@@ -28,7 +77,12 @@
    "duration": "PT15M9S",
    "views": 49,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 39,
+   "avg_view_sec": 82,
+   "avg_view_pct": 9.1,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-eudr-plot-check-en",
@@ -67,7 +121,12 @@
    "duration": "PT18M6S",
    "views": 19,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 7,
+   "avg_view_sec": 40,
+   "avg_view_pct": 3.8,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-0-3-code-review",
@@ -80,20 +139,12 @@
    "duration": "PT16M49S",
    "views": 18,
    "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "usecase-alteration-mapping-exploration-en",
-   "id": "8u4NVu7euPs",
-   "title": "Satellite data for mineral exploration: ASTER alteration mapping",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-27",
-   "yt_title": "Satellite data for mineral exploration: ASTER alteration mapping",
-   "duration": "PT5M42S",
-   "views": 15,
-   "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 17,
+   "avg_view_sec": 87,
+   "avg_view_pct": 8.7,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-3-12-radar-brightness",
@@ -106,7 +157,12 @@
    "duration": "PT21M4S",
    "views": 14,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 26,
+   "avg_view_sec": 177,
+   "avg_view_pct": 14.1,
+   "subs_gained": 1,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-conflict-damage-verification-en",
@@ -132,7 +188,12 @@
    "duration": "PT15M6S",
    "views": 13,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 28,
+   "avg_view_sec": 210,
+   "avg_view_pct": 23.3,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-1-2-optical-vs-radar-view",
@@ -145,7 +206,12 @@
    "duration": "PT16M59S",
    "views": 13,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 3,
+   "avg_view_sec": 21,
+   "avg_view_pct": 2.1,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-2-9-burn-index",
@@ -156,6 +222,24 @@
    "published": "2026-11-27",
    "yt_title": "衛星データのNBRとdNBR：Sentinel-2で焼損面積を出す、誤り3つ",
    "duration": "PT22M47S",
+   "views": 13,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 9,
+   "avg_view_sec": 60,
+   "avg_view_pct": 4.4,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "usecase-alteration-mapping-exploration-en",
+   "id": "8u4NVu7euPs",
+   "title": "Satellite data for mineral exploration: ASTER alteration mapping",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-27",
+   "yt_title": "Satellite data for mineral exploration: ASTER alteration mapping",
+   "duration": "PT5M42S",
    "views": 13,
    "likes": 0,
    "comments": 0
@@ -171,7 +255,12 @@
    "duration": "PT11M22S",
    "views": 12,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 3,
+   "avg_view_sec": 17,
+   "avg_view_pct": 2.6,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-2-10-change-detection",
@@ -184,7 +273,12 @@
    "duration": "PT17M52S",
    "views": 12,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 25,
+   "avg_view_sec": 248,
+   "avg_view_pct": 23.2,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-0-4-reproducible",
@@ -197,7 +291,12 @@
    "duration": "PT16M4S",
    "views": 11,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 8,
+   "avg_view_sec": 75,
+   "avg_view_pct": 7.8,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-1-3-resolution-revisit",
@@ -210,7 +309,12 @@
    "duration": "PT18M33S",
    "views": 11,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 10,
+   "avg_view_sec": 86,
+   "avg_view_pct": 7.8,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-rooftop-solar-estimate-en",
@@ -236,7 +340,12 @@
    "duration": "PT18M47S",
    "views": 9,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 10,
+   "avg_view_pct": 0.9,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "report-infra-players-en",
@@ -288,7 +397,12 @@
    "duration": "PT10M1S",
    "views": 7,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 12,
+   "avg_view_sec": 187,
+   "avg_view_pct": 31.1,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-2-7-vegetation-index",
@@ -301,7 +415,12 @@
    "duration": "PT18M28S",
    "views": 6,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 2,
+   "avg_view_sec": 41,
+   "avg_view_pct": 3.7,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-3-16-objects-at-sea",
@@ -314,7 +433,12 @@
    "duration": "PT25M41S",
    "views": 6,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 20,
+   "avg_view_sec": 303,
+   "avg_view_pct": 19.7,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-chusankan-patrol",
@@ -327,7 +451,12 @@
    "duration": "PT6M33S",
    "views": 6,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 7,
+   "avg_view_sec": 72,
+   "avg_view_pct": 18.5,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-3-15-displacement-series",
@@ -340,7 +469,12 @@
    "duration": "PT25M40S",
    "views": 5,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 20,
+   "avg_view_pct": 1.3,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-coral-bleaching-alert-en",
@@ -379,7 +513,12 @@
    "duration": "PT10M58S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 9,
+   "avg_view_sec": 198,
+   "avg_view_pct": 30.2,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-agri-harvest-order",
@@ -392,7 +531,12 @@
    "duration": "PT12M51S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 17,
+   "avg_view_pct": 2.3,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-0-1-roles",
@@ -405,7 +549,12 @@
    "duration": "PT12M54S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 8,
+   "avg_view_sec": 171,
+   "avg_view_pct": 22.2,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-2-6-color-composites",
@@ -418,7 +567,12 @@
    "duration": "PT18M23S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 4,
+   "avg_view_sec": 136,
+   "avg_view_pct": 12.4,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-2-8-water-snow-index",
@@ -431,7 +585,12 @@
    "duration": "PT21M57S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 11,
+   "avg_view_sec": 226,
+   "avg_view_pct": 17.2,
+   "subs_gained": 1,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-4-17-training-data",
@@ -444,7 +603,12 @@
    "duration": "PT20M40S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 20,
+   "avg_view_sec": 621,
+   "avg_view_pct": 50.1,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-4-19-accuracy",
@@ -483,7 +647,12 @@
    "duration": "PT9M26S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 3,
+   "avg_view_sec": 45,
+   "avg_view_pct": 8,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-dark-sky-viirs-light-pollution",
@@ -496,7 +665,12 @@
    "duration": "PT10M19S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 10,
+   "avg_view_sec": 159,
+   "avg_view_pct": 25.8,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-flood-depth-roads",
@@ -509,7 +683,12 @@
    "duration": "PT8M49S",
    "views": 4,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 13,
+   "avg_view_pct": 2.5,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-hdmap-satellite-lanes-en",
@@ -548,7 +727,12 @@
    "duration": "PT12M11S",
    "views": 3,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 6,
+   "avg_view_sec": 201,
+   "avg_view_pct": 27.5,
+   "subs_gained": 1,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-1-1-what-pixels-measure",
@@ -561,7 +745,12 @@
    "duration": "PT15M54S",
    "views": 3,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 48,
+   "avg_view_pct": 5.1,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-3-13-flood-mapping",
@@ -574,7 +763,12 @@
    "duration": "PT24M6S",
    "views": 3,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 12,
+   "avg_view_pct": 0.8,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-3-14-insar-concepts",
@@ -587,7 +781,12 @@
    "duration": "PT24M9S",
    "views": 3,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 113,
+   "avg_view_pct": 7.9,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-5-20-water-quality",
@@ -652,7 +851,12 @@
    "duration": "PT10M18S",
    "views": 3,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 3,
+   "avg_view_sec": 98,
+   "avg_view_pct": 15.9,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-lng-methane-tip-cue-en",
@@ -678,7 +882,12 @@
    "duration": "PT11M56S",
    "views": 2,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 10,
+   "avg_view_pct": 1.5,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-agri-municipal-spec",
@@ -691,7 +900,12 @@
    "duration": "PT14M9S",
    "views": 2,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-agri-variable-fertilizer",
@@ -704,7 +918,12 @@
    "duration": "PT12M43S",
    "views": 2,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 21,
+   "avg_view_pct": 2.8,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "report-forest-cases-overseas-en",
@@ -743,7 +962,12 @@
    "duration": "PT8M29S",
    "views": 2,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 41,
+   "avg_view_pct": 8.1,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-dark-sky-viirs-light-pollution-en",
@@ -795,7 +1019,12 @@
    "duration": "PT11M58S",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-2-11-time-series",
@@ -808,7 +1037,12 @@
    "duration": "PT17M24S",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "report-infra-cases-overseas-en",
@@ -860,7 +1094,12 @@
    "duration": "PT7M30S",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 2,
+   "avg_view_pct": 0.5,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-chusankan-patrol-en",
@@ -886,7 +1125,12 @@
    "duration": "PT7M52S",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-disaster-charter-activation-en",
