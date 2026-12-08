@@ -68,6 +68,30 @@ if thumb.exists():
         yt.thumbnails().set(videoId=yid, media_body=MediaFileUpload(str(thumb))).execute()
     except Exception as e:  # サムネイルの設定は、電話番号の確認が済んだチャンネルだけで使える
         print(f"  サムネイルは設定できませんでした（{e.__class__.__name__}）。YouTubeの画面から設定してください")
+# 再生リスト（台本の playlist:）。無ければ作る。失敗しても投稿は成功のまま
+pl_name = ""
+try:
+    import yaml
+    pl_name = ((yaml.safe_load((vdir / "script.yaml").read_text(encoding="utf-8")) or {}).get("playlist") or "").strip()
+except Exception:
+    pass
+if pl_name:
+    try:
+        pid, tok = None, None
+        while pid is None:
+            r = yt.playlists().list(part="snippet", mine=True, maxResults=50, pageToken=tok).execute()
+            pid = next((p["id"] for p in r.get("items", []) if p["snippet"]["title"] == pl_name), None)
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        if pid is None:
+            pid = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": pl_name, "defaultLanguage": ("en" if channel == "en" else "ja")},
+                                                                      "status": {"privacyStatus": "public"}}).execute()["id"]
+            print(f"  再生リストを作りました：{pl_name}")
+        yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": yid}}}).execute()
+        print(f"  再生リストに入れました：{pl_name}")
+    except Exception as e:
+        print(f"  再生リストに入れられませんでした（{e.__class__.__name__}: {str(e)[:200]}）")
 out = {"id": yid, "url": f"https://youtu.be/{yid}", "privacy": privacy, "title": title}
 (vdir / "youtube.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(f"投稿しました（{privacy}）：{out['url']}")

@@ -685,11 +685,14 @@ def synth(text_, out_wav, ctx):
         sys.exit("音声の合成（Style-Bert-VITS2）に失敗しました")
     if voice.get("engine") == "piper":
         model = Path(os.environ.get("PIPER_VOICE_DIR", str(ROOT / "piper_voices"))) / (voice["model"] + ".onnx")
-        subprocess.run([sys.executable, str(ROOT / "scripts" / "piper_tts.py"), str(model), text_, str(out_wav), str(speed),
-                        str(voice.get("noise", 0.75)), str(voice.get("noise_w", 0.9))],
-                       capture_output=True, text=True, timeout=600)
+        r = subprocess.run([sys.executable, str(ROOT / "scripts" / "piper_say.py"), str(model), text_, str(out_wav), str(speed),
+                            str(voice.get("noise", 0.75)), str(voice.get("noise_w", 0.9))],
+                           capture_output=True, text=True, timeout=600)
         if out_wav.exists():
             return
+        # 英語の声は VOICEVOX に回さない（id が無く、原因の分からない KeyError になっていた）
+        print(r.stdout[-500:], r.stderr[-1500:])
+        sys.exit("音声の合成（Piper）に失敗しました")
     vv = os.environ.get("VOICEVOX_PY")
     if vv:
         env = dict(os.environ)
@@ -959,7 +962,8 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
     cta = next((sc for sc in scenes if sc["kind"] == "cta"), {})
     link = cta.get("url_full") or cta.get("url", "")
     if link and "utm_" not in link:
-        link = ("https://" if not link.startswith("http") else "") + link + ("&" if "?" in link else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}"
+        base, _, frag = link.partition("#")
+        link = ("https://" if not base.startswith("http") else "") + base + ("&" if "?" in base else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}" + (("#" + frag) if frag else "")
     chapters = [f"{hms(starts[i])} {scenes[i].get('heading') or ctx['title']}" for i in range(len(scenes))]
     yt_title = seo_title(ctx, vid)
     cert = next((sc for sc in scenes if sc["kind"] == "cert"), None)
@@ -968,6 +972,13 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
         desc += [L[LANG]["summary_head"], ctx["summary"], ""]
     if cta.get("action"):
         desc += [f"▶ {cta['action']}", link, ""]
+    # 台本の links:（[{label, url}]）。呼びかけのほかに、概要欄にだけ載せるリンク（無料の講座、本など）
+    for lk in ctx.get("links") or []:
+        u = lk.get("url", "")
+        if u and "utm_" not in u:   # # より前に付ける（学習画面は #ch01/s1 の形で開くため）
+            base, _, frag = u.partition("#")
+            u = base + ("&" if "?" in base else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}" + (("#" + frag) if frag else "")
+        desc += [f"▶ {lk.get('label', '')}", u, ""]
     if cert:
         a, b = cert["_names"]
         cert_link = cert.get("url_full", "")
