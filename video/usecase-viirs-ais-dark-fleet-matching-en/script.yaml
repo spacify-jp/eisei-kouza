@@ -1,0 +1,125 @@
+# English use-case video. Same facts as casebook/viirs-ais-dark-fleet-matching.qmd; English narration & slides.
+# Facts checked on 2026-12-09 against the Global Fishing Watch article (6 Apr 2022, by David Kroodsma).
+# The NOAA workshop slides (source 2 of the Japanese article) could not be opened today, so the North Korea
+# figures, the "cluster" definition and the FRA collaboration are left out.
+lang: en
+voice: Ryan
+title: "Finding dark fishing fleets with night lights and AIS"
+yt_title: "Satellite data finds dark fishing fleets: 31.5M night lights vs AIS"
+series: CASEBOOK
+kicker: Use case
+number: 106
+total: 221
+thumb: Lights without AIS
+scene: 1
+issue: 1
+summary: How Global Fishing Watch matched 31.5 million night-time light detections from the VIIRS sensor with vessel tracking (AIS), and found only about one fifth could be tied to a vessel. Where it fits in a fisheries patrol plan, what decisions it supports, its limits as of 2026, and where the costs sit. 6 minutes.
+figure_plan:  # what to show as figures (patterns/outputs/video.md, "図解の設計")
+  - Light detections vs matched to AIS, 2017-2021 (bar)
+  - Satellite side vs people (split)
+  - Five limits (cards)
+  - Five steps into a patrol plan (flow)
+scenes:
+  - kind: cover
+    heading: Finding dark fishing fleets with night lights
+    sub: Matching satellite light detections with vessel tracking (AIS)
+    say: Many fishing boats switch off their location signal, or never had one. Can you still see where they fish at night? For boats that use bright lights to attract fish, yes. A satellite sees those lights every night, and you can check them against the vessels that do broadcast. Global Fishing Watch did exactly this for five years of data. In this video, we look at who uses it, where it fits, what it lets you decide, its limits, and what it costs.
+
+  - kind: bullets
+    heading: Where, who, and why
+    items:
+      - "Who: Global Fishing Watch (GFW), an international non-profit"
+      - "Users: fisheries agencies, coast guards, NGOs"
+      - "The gap: AIS, the vessel tracking signal, is not required for every boat"
+      - "The idea: squid jiggers and purse seiners light up the sea at night"
+    say: The case comes from Global Fishing Watch, an international non-profit that maps fishing activity. The people who use this kind of result are fisheries agencies, coast guards and NGOs. They need to know who is fishing where, in national waters and on the high seas. Many vessels broadcast their position and name through AIS, the automatic identification system. But AIS is not required for every boat, and some switch it off. Here is the opening. Squid jiggers and purse seiners use strong lights at night to draw fish to the surface. Those lights can be seen from space.
+
+  - kind: bullets
+    heading: How the matching works
+    items:
+      - "VIIRS, a sensor on the US satellite Suomi NPP, images the whole Earth every night"
+      - "Colorado School of Mines built a global database of vessel lights from it"
+      - "GFW matched those lights with over 100 billion AIS positions"
+      - "AIS covered 70,000+ fishing vessels and a few hundred thousand others"
+    say: How does it work? A sensor called VIIRS, on the American satellite Suomi NPP, images the whole surface of the Earth every night. A research group at the Colorado School of Mines built a global database of vessel lights from those night images. Global Fishing Watch then took more than one hundred billion AIS positions, from over seventy thousand fishing vessels and a few hundred thousand other vessels, and worked out which light belonged to which boat. A light with no matching vessel is a boat that was not broadcasting.
+
+  - kind: figure
+    heading: Only about one fifth matched
+    image: figures/usecase-viirs-ais-dark-fleet-matching-en/matched.svg
+    caption: "Source: Global Fishing Watch, April 2022"
+    say: Here is the headline. From 2017 to 2021, there were thirty-one and a half million detections of likely vessels. Only slightly more than one fifth, about seven point two million, could be matched to a vessel with AIS. And of those matches, over eighty percent had just one plausible vessel. So what does that mean? On average, the number of vessels using lights was about five times what AIS alone suggests. Among the matched fishing vessels, just over forty percent were squid jiggers. Global Fishing Watch published the method in April 2022.
+
+  - kind: table
+    heading: What it showed by region
+    columns: [Region, What the matching found]
+    widths: [0.36, 0.64]
+    rows:
+      - [East and Southeast Asia, Over two-thirds of the unmatched lights]
+      - ["Off Peru, around the Galapagos", About 70% of lights matched AIS; 30% of the squid fleet was dark]
+      - [High seas between Arabia and India, Only about 25% AIS use; fishing about 4 times what AIS shows]
+      - [Europe, "Little light fishing (Egypt, Adriatic, Turkey)"]
+    say: The picture changes a lot by region. More than two-thirds of the lights with no AIS match were in East and Southeast Asia. On the high seas off Peru and around the Galapagos, about seventy percent of the squid fleet's lights matched AIS, so thirty percent of that fleet was dark. On the high seas between the Arabian Peninsula and India, only about a quarter of the large squid fleet used AIS, and actual fishing was estimated at about four times what AIS shows. Europe has little light fishing. One more point. Global Fishing Watch stresses that most dark fleet activity does not break the law. Dark means not broadcasting. It does not mean illegal.
+
+  - kind: figure
+    heading: Satellite side versus people
+    image: figures/usecase-viirs-ais-dark-fleet-matching-en/split.svg
+    caption: The satellite narrows where to look. People decide.
+    say: So who does what? On the left is the satellite side. Every night it detects vessel lights, matches them to AIS tracks, and maps the lights that have no match. On the right are the people. They choose where to send patrol ships and aircraft, check the vessels on site, and judge whether anything is illegal. They also decide whether to push for wider AIS rules, or raise the issue with another country. For example, a cluster of unmatched lights in the same area every month is a reason to send a patrol, not proof of a crime.
+
+  - kind: figure
+    heading: Five steps into a patrol plan
+    image: figures/usecase-viirs-ais-dark-fleet-matching-en/flow.svg
+    caption: "Assumed workflow, for a consultant supporting an agency. Not a real procedure"
+    say: Here is how an agency could build it into a patrol plan. This is an assumed workflow, not a real one. First, set the target, meaning the sea area and the kind of fishing that uses lights. Second, match each night's lights with AIS tracks, either from the Global Fishing Watch map or in your own system, keeping only the brighter detections. Third, map the unmatched lights month by month and compare with past years. Fourth, pick where and when to send ships and aircraft. Because clouds and moonlight hide some nights, decide from trends over many nights, never from one. Fifth, check on site and feed the results back.
+
+  - kind: table
+    heading: What decisions it supports
+    columns: [What you receive, What you can decide]
+    widths: [0.45, 0.55]
+    rows:
+      - [Nightly light positions and brightness, Where the fleets are and where they are densest]
+      - [AIS match results per light, How large the non-broadcasting share is]
+      - [Monthly map of unmatched lights (you build it), Where and when to send patrols]
+      - [Match rate by sea area over years, Material for AIS rules or diplomatic requests]
+    say: Here is what you receive, and what it lets you decide. The nightly light positions and brightness tell you where fleets are and where they are densest. The match results tell you how large the share of non-broadcasting vessels is. A monthly map of unmatched lights, which you build yourself, tells you where and when to patrol. And the match rate by sea area over several years is material for AIS rules or diplomatic talks. Remember, the lights show where the fleet is. Deciding legality needs licence records and an on-site check.
+
+  - kind: figure
+    heading: Limits as of 2026
+    image: figures/usecase-viirs-ais-dark-fleet-matching-en/limits.svg
+    caption: 1 to 4 are in the source; 5 is our reading of the sensor
+    say: Now the limits. First, each pixel is seven hundred and fifty metres wide, so nearby boats can show up as one light. In a dense fleet, you count fewer lights than boats. Second, clouds and reflected moonlight block some nights. Third, the data only tells you that a vessel is there and how bright it is, not its type or whether it is fishing. Fourth, weak detections include false ones from cosmic rays, more so near South America, plus commercial aircraft and the southern aurora. Fifth, and this one is our own reading of the sensor, boats that use no lights, such as trawlers and longliners, are simply not seen. This method shows the light-using fleet, not the whole dark fleet.
+
+  - kind: table
+    heading: Where the costs sit (assumption)
+    columns: [Item, What it involves]
+    widths: [0.26, 0.74]
+    rows:
+      - [Imagery, "VIIRS night data and the vessel-light detections are published by research bodies"]
+      - [Matching, "Results are on the Global Fishing Watch map; GFW's own program cost is not published"]
+      - [System, "Building and running a feed that maps unmatched lights each month"]
+      - [Operations, "Patrol ships and aircraft: most of the cost"]
+      - [Assumption, "Using the published map plus your own AIS and licence records, no imagery purchase is needed"]
+    say: What does it cost? No amounts are published, so here is the shape, under an assumption. Assume you use the published Global Fishing Watch map and matched data, and compare them with your own AIS and licence records. Then you buy no satellite imagery at all. The money goes into a system that pulls in the data and draws the monthly map, the staff who run it, and above all, the patrol ships and aircraft. The satellite narrows where to send them. Whether it cuts the number of patrols depends on how the agency runs them.
+
+  - kind: table
+    heading: When it fits, and when it does not
+    columns: [Factor, Fits, Does not fit]
+    widths: [0.22, 0.39, 0.39]
+    rows:
+      - [Fishing type, "Light fishing: squid jigging, purse seine", "No lights: trawl, longline"]
+      - [Question, "Fleet location, share without AIS", "Vessel type, legality"]
+      - [Density, Vessels spread out, Many boats inside one 750 m pixel]
+      - [Time scale, Monthly and seasonal trends, A single night]
+    say: Finally, where it fits. It fits light fisheries like squid jigging and purse seining, questions about where fleets are and what share lacks AIS, fleets that are spread out, and decisions based on monthly or seasonal trends. It does not fit fisheries without lights, questions about vessel type or legality, very dense fleets, or a decision based on a single night. If you are proposing this, three points matter. Check first that the target fishery uses lights. Never say it finds illegal boats. And always show many nights and several years.
+
+  - kind: cta
+    heading: Considering it for your waters?
+    action: For an RFP and competitive quotes, contact us from the form
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
+    credits:
+      - "Source: Global Fishing Watch, D. Kroodsma, 'New Techniques Reveal Fishing Vessel Identities in the Dark of Night' (6 Apr 2022)"
+      - "https://globalfishingwatch.org/data/ais-viirs-reveals-dark-fleet/"
+      - "Map: Global Fishing Watch, night light detections (VIIRS) matched with AIS (globalfishingwatch.org/map)"
+      - "Cost: no amounts are published. The cost table is an assumption, not a quote"
+    say: To consider this for your own waters or client, here is the next step. We help you write the RFP and gather competitive quotes, independent of any satellite operator or analytics company. Use the form in the description to get in touch. Thanks for watching.

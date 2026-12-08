@@ -1,0 +1,74 @@
+# Figures for the English use-case video (usecase-viirs-ais-dark-fleet-matching-en).
+# Facts only from casebook/viirs-ais-dark-fleet-matching.qmd, checked against the GFW article (6 Apr 2022) on 2026-12-09.
+figures:
+  - id: matched
+    type: bar
+    alt: Bar chart. From 2017 to 2021, 31.5 million night-time light detections of likely vessels; 7.2 million of them were matched to a vessel broadcasting AIS. Source, Global Fishing Watch, April 2022.
+    title: Night light detections, 2017-2021 (Global Fishing Watch, Apr 2022)
+    items:
+      - label: Likely vessel lights
+        value: 31.5
+        note: million
+      - label: Matched to AIS
+        value: 7.2
+        note: million
+
+  - id: split
+    type: split
+    alt: Left, what the satellite side does - detect vessel lights every night, match them to AIS tracks, map the lights that do not match. Right, what people do - choose where to send patrol ships and aircraft, check vessels on site and judge legality, consider AIS rules or diplomatic requests.
+    link: +
+    left:
+      title: Satellite side
+      items:
+        - Detects vessel lights every night
+        - Matches lights to AIS tracks
+        - Maps lights with no AIS match
+    right:
+      title: People
+      items:
+        - Choose where to send patrols
+        - Check vessels and judge legality
+        - Consider AIS rules or diplomacy
+    note: The satellite shows light and brightness. People judge legality.
+
+  - id: limits
+    type: cards
+    alt: Five limits. Each pixel is 750 metres, so nearby vessels count as one. Clouds and moonlight hide some nights. Only presence and brightness are known. Weak lights include false detections from cosmic rays, aircraft and aurora. Vessels that use no lights are not seen.
+    columns: 3
+    items:
+      - title: 750 m pixels
+        text: Nearby vessels count as one
+        role: none
+      - title: Clouds and moonlight
+        text: Some nights are lost
+        role: none
+      - title: Light and brightness only
+        text: No vessel type, no legality
+        role: none
+      - title: Weak lights are noisy
+        text: Cosmic rays, aircraft, aurora
+        role: none
+      - title: No lights, no detection
+        text: Trawlers, longliners unseen
+        role: none
+
+  - id: flow
+    type: flow
+    legend: false
+    alt: Five steps to add light and AIS matching to a patrol plan. Choose the sea area and fishery, match lights with AIS, map the unmatched lights, choose where to send patrols, check on site and feed results back.
+    steps:
+      - title: Set the target
+        text: Sea area, fishery
+        who: human
+      - title: Match lights
+        text: Lights vs AIS
+        who: satellite
+      - title: Map the gaps
+        text: Monthly trends
+        who: satellite
+      - title: Pick patrols
+        text: Ships, aircraft
+        who: human
+      - title: Check on site
+        text: Judge legality
+        who: human
