@@ -6,6 +6,7 @@
    "subscribers": 83,
    "views": 311,
    "videos": 49,
+   "unanswered_comments": "取れない（HTTP 403）",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
@@ -55,6 +56,20 @@
     "subscribersLost": 0,
     "averageViewPercentage": 10.64
    },
+   "search_terms_28d": [
+    {
+     "term": "学習発表会",
+     "views": 2
+    },
+    {
+     "term": "マイバッハ gls600",
+     "views": 1
+    },
+    {
+     "term": "稲刈り やり方 データ分析",
+     "views": 1
+    }
+   ],
    "analytics": "取得"
   },
   "en": {
@@ -62,6 +77,7 @@
    "subscribers": 0,
    "views": 179,
    "videos": 46,
+   "unanswered_comments": "取れない（HTTP 403）",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
@@ -111,6 +127,16 @@
     "subscribersLost": 0,
     "averageViewPercentage": 17.29
    },
+   "search_terms_28d": [
+    {
+     "term": "eudr",
+     "views": 3
+    },
+    {
+     "term": "ukraine war map",
+     "views": 1
+    }
+   ],
    "analytics": "取得"
   }
  },
@@ -131,7 +157,25 @@
    "avg_view_sec": 82,
    "avg_view_pct": 9.1,
    "subs_gained": 0,
-   "subs_lost": 0
+   "subs_lost": 0,
+   "retention": {
+    "0.05": [
+     0.536,
+     0.336
+    ],
+    "0.25": [
+     0.107,
+     0.382
+    ],
+    "0.5": [
+     0.071,
+     0.449
+    ],
+    "0.95": [
+     0.071,
+     0.376
+    ]
+   }
   },
   {
    "vid": "usecase-eudr-plot-check-en",
@@ -149,7 +193,8 @@
    "avg_view_sec": 50,
    "avg_view_pct": 11.6,
    "subs_gained": 0,
-   "subs_lost": 0
+   "subs_lost": 0,
+   "retention": {}
   },
   {
    "vid": "usecase-telecom-5g-3d-map-en",
@@ -167,7 +212,25 @@
    "avg_view_sec": 95,
    "avg_view_pct": 22.6,
    "subs_gained": 0,
-   "subs_lost": 0
+   "subs_lost": 0,
+   "retention": {
+    "0.05": [
+     0.615,
+     0.077
+    ],
+    "0.25": [
+     0.231,
+     0.358
+    ],
+    "0.5": [
+     0.231,
+     0.471
+    ],
+    "0.95": [
+     0.077,
+     0.482
+    ]
+   }
   },
   {
    "vid": "lecture-codex-1-5-open-data-access",
