@@ -223,15 +223,17 @@ def news_pages():
             if l.startswith("# ") or l.startswith("（note用の下書き") or "（リンクを入れる）" in l:
                 continue
             if l.startswith("## "):
-                skip = l[3:].strip().startswith("要確認")
+                # 「要確認」と、note だけの最後の案内（バナー）はサイトに載せない
+                skip = l[3:].strip().startswith(("要確認", NOTE_FOOTER_HEAD))
             if skip:
                 continue
-            fig = re.fullmatch(r"（ここに (fig-\d+)\.png）", l.strip())
+            fig = NOTE_IMG.fullmatch(l.strip())
             if fig:
-                name = fig.group(1)
+                name, href = fig.group(1), fig.group(2)
                 ext = "svg" if (folder / f"{name}.svg").exists() else "png"
                 if (folder / f"{name}.{ext}").exists():
-                    body.append(f"![](../note/{folder.name}/{name}.{ext}){{fig-alt=\"図\"}}")
+                    img = f"![](../note/{folder.name}/{name}.{ext}){{fig-alt=\"図\"}}"
+                    body.append(f"[{img}]({href})" if href else img)
                 continue
             body.append(re.sub(r"(?<![<(\[])(https?://[^\s<>）」]+)", r"<\1>", l))
         text = "\n".join(body).strip()
@@ -493,6 +495,19 @@ def cert_map_fragment():
 
 
 
+# note の画像の印：「（ここに 名前.png）」か、押すと飛ぶ画像「（ここに 名前.png｜URL）」
+NOTE_IMG = re.compile(r"（ここに ([\w.-]+)\.png(?:｜(https?://[^\s）]+))?）")
+# note の記事の最後の案内（図解のリッチ版で、noteready が自動で付ける。サイトの時事解説には載せない）
+NOTE_FOOTER_HEAD = "Satellite to Decision について"
+NOTE_FOOTER_LEAD = "衛星データを「使う側」の判断材料を、どの衛星会社にも解析会社にも属さない立場で発信しています。"
+NOTE_BANNERS = [
+    ("ban-casebook", "https://spacify-jp.github.io/eisei-kouza/casebook/index.html"),
+    ("ban-learn", "https://spacify-jp.github.io/eisei-kouza/learn/index.html"),
+    ("ban-report", "https://spacify-jp.github.io/eisei-kouza/landscape/index.html"),
+    ("ban-youtube", "https://www.youtube.com/@Satellite-to-Decision-JP"),
+]
+
+
 def noteready():
     """noteに貼れる形（post.md）を作る。編集用のメモ、未記入のリンク、「要確認」の節を外し、
     図の位置を「<<IMG: ファイル名>>」にして、どこで画像を挿入するかが分かるようにする。
@@ -515,15 +530,27 @@ def noteready():
                 skip = l[3:].strip().startswith("要確認")
             if skip:
                 continue
-            fig = re.fullmatch(r"（ここに (fig-\d+)\.png）", l.strip())
+            fig = NOTE_IMG.fullmatch(l.strip())
             if fig:
-                body.append(f"<<IMG: {fig.group(1)}.png>>")
+                # 「（ここに 名前.png｜URL）」は、画像を押すと URL に飛ぶ（note の画像のリンク）
+                body.append(f"<<IMG: {fig.group(1)}.png | {fig.group(2)}>>" if fig.group(2)
+                            else f"<<IMG: {fig.group(1)}.png>>")
                 continue
             fig2 = re.fullmatch(r"（ここに図：([\w.-]+)[ 　]+(.*)）", l.strip())
             if fig2:
                 body.append(f"<<IMG: {fig2.group(1)}.png>>")
                 continue
             body.append(l)
+        # 図解のリッチ版（figures.html がある記事）は、最後に「Satellite to Decision について」のバナーを付ける
+        if (folder / "figures.html").exists() and not any(l.startswith(f"## {NOTE_FOOTER_HEAD}") for l in body):
+            body += ["", f"## {NOTE_FOOTER_HEAD}", "", NOTE_FOOTER_LEAD, ""]
+            for name, href in NOTE_BANNERS:
+                body += [f"<<IMG: {name}.png | {href}>>", ""]
+        for l in body:
+            m = re.fullmatch(r"<<IMG: (ban-[\w-]+)\.png.*>>", l)
+            src_ban = ROOT / "design" / "note" / "banners" / f"{m.group(1)}.png" if m else None
+            if src_ban and src_ban.exists() and not (folder / src_ban.name).exists():
+                shutil.copy(src_ban, folder / src_ban.name)
         text = re.sub(r"\n{3,}", "\n\n", "\n".join(body)).strip()
         (folder / "post.md").write_text(f"{title}\n\n{text}\n", encoding="utf-8")
         made.append(folder.name)

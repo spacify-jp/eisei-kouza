@@ -207,6 +207,14 @@ def check(path, links=False):
         for word in ("（リンクを入れる）", "TODO", "（ここに"):
             if word in body:
                 stop.append(f"書きかけの印「{word}」が残っています")
+    if is_note:
+        # 図の印「（ここに 名前.png）」「（ここに 名前.png｜URL）」の画像がフォルダにあるか（ban-* は noteready が写す）
+        for m in re.finditer(r"（ここに ([\w.-]+)\.png(?:｜(\S+?))?）", body):
+            name, href = m.group(1), m.group(2)
+            if not name.startswith("ban-") and not (path.parent / f"{name}.png").exists():
+                mark.append(f"図 {name}.png がまだありません（python scripts/note_figs.py {path.parent.name}）")
+            if href is not None and not href.startswith(("https://", "http://")):
+                mark.append(f"図 {name}.png のリンク先が URL ではありません：{href}")
     if re.search(r"\[\^\d+\]", body):
         stop.append("脚注の記法（[^1]）が使われています。\\[1\\] の形にしてください")
 

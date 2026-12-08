@@ -73,13 +73,14 @@ Satellite to Decisionの教材を作るリポジトリ。章立てとパター�
 
 1. `data/news_sources.yaml` の情報源を調べ、`patterns/outputs/news.md` の基準を満たす話題を選ぶ。最大3本。基準を満たす話題が足りなければ、本数を減らす。1つもなければ作らず、その旨を報告して終わる
 2. 話題ごとに、発表元の資料を読んで `note/<日付>-<話題>/article.md` を書く
-3. 同じフォルダに `figures.yaml` を書き、`python scripts/figures.py <フォルダ名>` で見出し画像と図（PNG）を作る。できた画像を1枚ずつ見て、文字のはみ出しや切れがないか確かめる
+3. 同じフォルダに `figures.html` を書き、`python scripts/note_figs.py <フォルダ名>` で見出し画像・図・リンクの画像（PNG）を作る。作り方と決まり（見出し画像は場所・数字・対象の絵で具体的に、リンクは「ここをタップ！」の画像に）は `patterns/outputs/note_figures.md`、手本は `design/note/example.html`。先に `apt-get install -y fonts-noto-cjk` を入れる。できた画像を1枚ずつ見て、文字のはみ出しや切れ、数字の誤りがないか確かめる
+3-2. `patterns/outputs/note_learnings.md`（note の数字から分かったこと）を読み、題名と見出し画像に反映する
 4. 「公開前の点検」の手順を行う（`python scripts/verify.py`、`sns.md` の作成）。結果の「印」の一覧をプルリクエストの説明欄に貼る
 4-2. `python scripts/build.py nav` を実行し、サイトの時事解説のページ（`news/`、自動で作られる）ができることを確かめる。`article.md` の形は `patterns/outputs/news.md` の「サイトへの掲載」に従う
 5. ブランチ `note/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、出典、要確認の件数を書く
 6. 最後に、作った本数と題名、プルリクエストの場所を短く報告する
 
-noteへの投稿は人が行う。Claudeは投稿しない。プルリクエストが main に入ると、同じ記事がサイトの「時事解説」に公開される（要確認の節は載らない）。
+noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投稿」が行う（`build.py noteready` の post.md と画像を使う。押すと飛ぶ画像のリンクと、最後のバナーも付ける）。Claudeはこの手順の中では投稿しない。プルリクエストが main に入ると、同じ記事がサイトの「時事解説」に公開される（要確認の節は載らない）。
 
 ## 「今日の市場レポートを作って」と頼まれたら（毎朝の自動実行も同じ）
 
@@ -88,7 +89,7 @@ noteへの投稿は人が行う。Claudeは投稿しない。プルリクエス�
 3. 書くテーマが残っていなければ、作らずに「テーマが残っていません。`landscape/topics.yaml` に足してください」と報告して終わる
 4. 1本ごとに `patterns/outputs/report.md` の手順どおりに書く。下調べは `data/market-report-2026-10/` の該当する章。**数字と事例は、必ず出典の原文を開いて確かめる**
 5. 図を `figures/report-<テーマのid>-<切り口>.yaml` に書き、`python scripts/figures.py report-<テーマのid>-<切り口>` で作る。1枚ずつ見て確かめる
-6. note用の要約を `note/report-<テーマのid>-<切り口>/` に作る（`article.md` と `figures.yaml`。`python scripts/figures.py report-<テーマのid>-<切り口>` で、見出し画像と図のPNGもできる）
+6. note用の要約を `note/report-<テーマのid>-<切り口>/` に作る（`article.md` と `figures.yaml`。`python scripts/figures.py report-<テーマのid>-<切り口>` で、見出し画像と図のPNGもできる）。note の見出し画像は `figures.html` の `thumbnail` で作り直す（`patterns/outputs/note_figures.md`。`python scripts/note_figs.py report-<テーマのid>-<切り口>`）
 7. `python scripts/build.py check` と `nav` を通す
 8. ブランチ `landscape/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、主な出典、要確認の件数と内容を書く
 9. 最後に、作った本数と題名、残りの本数、プルリクエストの場所を短く報告する
@@ -103,7 +104,7 @@ noteへの投稿は人が行う。Claudeは投稿しない。プルリクエス�
 4. 記事を書いたら、`data/usecases.yaml` の該当する行に `slug:` を足す。ほかの行は書き換えない
 4-2. 「公開前の点検」の手順を行う（`python scripts/verify.py`、note用フォルダの `sns.md` の作成）。結果の「印」の一覧をプルリクエストの説明欄に貼る
 5. 図を `figures/usecase-<slug>.yaml` に書き、`python scripts/figures.py usecase-<slug>` で作る。1枚ずつ見て確かめる
-6. note用の要約を `note/usecase-<slug>/` に作る（`article.md` と `figures.yaml`）。同じコマンドで、見出し画像と図のPNGもできる
+6. note用の要約を `note/usecase-<slug>/` に作る（`article.md` と `figures.yaml`）。同じコマンドで、見出し画像と図のPNGもできる。note の見出し画像は `figures.html` の `thumbnail` で作り直す（`patterns/outputs/note_figures.md`。`python scripts/note_figs.py usecase-<slug>`）
 7. `python scripts/build.py check` と `nav` を通す
 8. ブランチ `casebook/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、主な出典、要確認の件数と内容を書く
 9. 最後に、作った本数と題名、残りの本数、プルリクエストの場所を短く報告する
@@ -182,6 +183,18 @@ noteへの投稿は人が行う。Claudeは投稿しない。プルリクエス�
 5. 合格の保証、「公式」と紛らわしい言い方、釣りの題名（中身と違う題名）は使わない
 6. ブランチ `learn/<日付>-yt` でプルリクエスト（自動マージの対象）。マージされると yt-update が YouTube 側の題名・説明・サムネイルを直す
 7. 報告：直した本数と理由（1行ずつ）、足した学び、数字の取れ具合
+
+## 「note を改善して」と頼まれたら（毎週の自動実行「note の改善」も同じ）
+
+打ち手の一覧と、どの数字でどれを打つかは `patterns/outputs/note_playbook.md`。数字は `data/note/stats.json` と `history.jsonl`（毎朝 note-stats が公開の数字を、Mac の投稿のついでに閲覧数を集める）。打った手の記録は `data/note/actions.jsonl`、学びは `patterns/outputs/note_learnings.md`。
+
+1. stats.json を読む。閲覧数（pv）が無ければ、スキ・コメント・フォロワーだけで判断し、報告にそう書く
+2. 公開から7日以上の記事を、同じシリーズ（時事解説・ユースケース・市場レポート）の中で比べ、playbook の合図に当てはまる記事を選ぶ
+3. 投稿済みの記事に打つ手（題名・見出し画像・冒頭・リンクの画像）は、`data/note/updates.json` に足す。Mac の投稿のついでに note 側が直る。週に8本まで。actions.jsonl で28日以内に手を打った記事は触らない
+4. 見出し画像を作り直すときは、その記事の `figures.html` の `thumbnail` を直して `note_figs.py` で作り直す（figures.html の無い古い記事は、`patterns/outputs/note_figures.md` で新しく作る）
+5. 28日以上前の手の前と後を比べ、効いたこと・効かなかったことを note_learnings.md に足す（根拠の数字を添える。弱いものは「仮」）
+6. 事実を変えない。中身と違う釣りの題名、特定の事業者を勧める言い方は使わない
+7. ブランチ `note/<日付>-improve` でプルリクエスト（自動マージの対象）
 
 ## 公開前の点検（どの記事にも共通）
 

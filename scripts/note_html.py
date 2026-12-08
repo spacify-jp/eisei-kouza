@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """note に貼るための HTML を、post.md から作る。
 使い方: python scripts/note_html.py <noteのフォルダ名>
-1行目に題名、2行目以降に HTML を出す。画像の位置は <p data-img="fig-1.png"></p> で残す。"""
+1行目に題名、2行目以降に HTML を出す。画像の位置は <p data-img="fig-1.png"></p> で残す。押すと飛ぶ画像は data-href に URL を入れる。"""
 import html
 import re
 import sys
@@ -41,9 +41,10 @@ for ln in body:
     s = ln.strip()
     if not s:
         flush(); continue
-    m = re.fullmatch(r"<<IMG: ([\w.-]+)>>", s)
+    m = re.fullmatch(r"<<IMG: ([\w.-]+)(?: \| (https?://\S+))?>>", s)
     if m:
-        flush(); out.append(f'<p data-img="{m.group(1)}"></p>'); continue
+        href = f' data-href="{html.escape(m.group(2))}"' if m.group(2) else ""
+        flush(); out.append(f'<p data-img="{m.group(1)}"{href}></p>'); continue
     if s == "---":
         flush(); out.append("<hr>"); continue
     m = re.match(r"^(#{2,3})\s+(.*)$", s)
