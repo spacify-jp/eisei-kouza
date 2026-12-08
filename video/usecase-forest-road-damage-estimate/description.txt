@@ -1,0 +1,49 @@
+衛星データで山地災害の被害額をつかむ：SARで探し光学で測る林野庁の検証
+
+■ この動画の内容
+豪雨や地震のあと、林道の被害額を早くつかむために衛星データをどう使うかを、林野庁の2022年度の調査で解説します。災害前後の光学画像の判読では林道の被害額との相関が0.72〜0.81あった一方、SARだけでは見逃しが7割を超え、被害額の推定に直接は使えませんでした。SARと光学の使い分け、2026年時点の限界、費用がかかる所、向き不向きまで、6分で見ていきます。
+
+▶ 無料の10問力試しで、今の理解を確かめる
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate#quiz
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=cert
+
+■ Satellite to Decision について
+Satellite to Decision は、衛星データの、先輩の代わりです。どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・社内に衛星データを教えられる先輩がいない方 → 先輩の代わり：サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・宇宙業界への転職で、ひとりで学ぶ方 → 自習の道筋：学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
+・できることを示す物差しがほしい方 → 認定という物差し：検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=about
+資格：https://note.com/s_to_decision
+
+■ 章立て
+0:00 山地災害の被害額を、衛星で早くつかむ
+0:38 Satellite to Decision とは
+1:00 どこで、誰が、何のために
+1:51 業務の流れの、どこに入るか
+2:44 衛星に任せることと、人が行うこと
+3:15 何を決める材料になるか
+3:56 どこまで当たるか：判読の方法と再現率
+5:05 2026年時点の限界
+6:11 社内に先輩がいなくても
+6:27 無償の衛星で、どこまでできるか
+7:23 費用がかかる所（概算の考え方）
+8:21 向いている条件、向いていない条件
+8:55 別の事例と並べると、共通の原理が見える
+9:33 検定の範囲で、力試しを
+9:55 2つの資格が取得できます
+
+■ 出典と表記
+出典：林野庁 令和4年度 陸域観測技術衛星を活用した災害対応手法等検討調査 報告書（2023年3月） https://www.rinya.maff.go.jp/j/gyoumu/saigai/attach/pdf/index-1.pdf
+出典：JAXA「H3ロケット試験機1号機の打上げ失敗について」（2023年3月8日） https://www.mext.go.jp/content/20230308-mxt_uchukai01-000028254_1.pdf
+比較の事例：農林水産省「衛星画像活用の動きが広がっています！」（伊万里市） https://www.maff.go.jp/j/kanbo/dx/attach/pdf/eisei-3.pdf
+作例：「100か所崩れていたら26か所ほど」は、再現率26%を100か所に当てはめた例として置いた値（100 × 0.26 ＝ 26）
+費用：光学画像の単価は報告書に無く、公開価格も確かめられないため、金額の概算は置いていない（仮定は撮影回数だけ）。997万7,000円は2022年度の調査全体の契約金額
+サテライトデータビジネス検定の対策講座は非公式です。検定の主催者とは関係ありません
+音声：AivisSpeech: Lux（ACML 1.0）/ Style-Bert-VITS2　案内役：Lux
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
