@@ -11,6 +11,12 @@ head: 衛星データ
 
 # 全分野で使う語（優先順）
 general:
+  # 2026-12-08：3つの場面（patterns/persona.md）の言葉を先に
+  - 入門
+  - 勉強
+  - 独学
+  - 資格
+  - 仕事
   - 市場レポート
   - 活用事例
   - 解析
@@ -127,5 +133,6 @@ market:
 
 # 動画のタグに足す語（YouTube。言語ごと）
 video:
-  ja: [市場レポート, 活用事例, 解析, 遊休農地, 地盤変位, 災害, インフラ監視, モニタリング, SAR, Sentinel]
-  en: [market report, use cases, analysis, InSAR, flood mapping, infrastructure monitoring, agriculture, SAR, Sentinel]
+  # 先頭は3つの場面の言葉（patterns/persona.md：先輩の代わり・自習の道筋・認定という物差し）
+  ja: [入門, 勉強, 独学, 基礎, 資格, 仕事, 活用事例, 解析, SAR, Sentinel]
+  en: [for beginners, self-study, certification, career, use cases, analysis, SAR, Sentinel]
