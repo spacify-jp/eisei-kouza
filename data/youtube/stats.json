@@ -147,19 +147,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-alteration-mapping-exploration-en",
-   "id": "8u4NVu7euPs",
-   "title": "Satellite data for mineral exploration: ASTER alteration mapping",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-27",
-   "yt_title": "Satellite data for mineral exploration: ASTER alteration mapping",
-   "duration": "PT5M42S",
-   "views": 15,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "vid": "lecture-codex-3-12-radar-brightness",
    "id": "PkCvQu1b5s8",
    "title": "衛星データのSAR解析入門：Sentinel-1の明るさでAIが誤る3点",
@@ -243,6 +230,19 @@
    "avg_view_pct": 4.4,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "usecase-alteration-mapping-exploration-en",
+   "id": "8u4NVu7euPs",
+   "title": "Satellite data for mineral exploration: ASTER alteration mapping",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-27",
+   "yt_title": "Satellite data for mineral exploration: ASTER alteration mapping",
+   "duration": "PT5M42S",
+   "views": 13,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "lecture-agri-growth-patrol",
