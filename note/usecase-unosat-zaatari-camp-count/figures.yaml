@@ -1,0 +1,39 @@
+# note記事「難民キャンプの住居を衛星データで数える」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星の画像の判読が行う
+    items:
+    - 50cmの画像で住居と支援の建物を数える
+    - 前の月と比べ、増減と移動を示す
+    - 地図と数を毎月届ける
+  right:
+    title: 人が行う
+    items:
+    - 登録や調査で人数と暮らしを確かめる
+    - 物資と設備の量を決める
+    - キャンプを広げる用地を決める
+  note: 衛星で分かるのは建物の数と増減まで。人数は現地の登録で決まる
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 分かるのは建物の数まで
+    text: 人数は画像からは出ない
+    role: none
+  - title: 細かい画像が要る
+    text: 事例は50cmの画像
+    role: none
+  - title: 撮れる日に左右される
+    text: 雲や砂ぼこりの日は撮れない
+    role: none
+  - title: 月ごとの変化まで
+    text: 数日の急な動きは追えない
+    role: none
+  - title: 建物の中は見えない
+    text: 暮らしの状態は現地で確かめる
+    role: none

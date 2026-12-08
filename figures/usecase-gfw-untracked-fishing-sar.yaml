@@ -1,0 +1,89 @@
+# ユースケースの記事「追跡に現れない漁船を衛星データで数える：Global Fishing Watch」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星とAIが行う
+      items:
+        - レーダ画像から海上の船を見つける
+        - AISと照合し、信号のない船を分ける
+        - 漁船らしさを推定する
+        - 海域ごとの密度にする
+    right:
+      title: 人が行う
+      items:
+        - AISの義務と許可の情報と重ねる
+        - 重点的に監視する海域を決める
+        - 巡視や寄港時の検査で確かめる
+    note: 衛星が示すのは「説明のつかない船が多い海域」まで。違法かどうかは人が確かめる
+
+  - id: share
+    type: range
+    alt: 公開の追跡に現れない活動の割合
+    unit: "%"
+    source: Paolo ほか（Nature、2024年）。2017〜2021年の、解析した海域での推定
+    items:
+      - label: 産業漁船
+        low: 72
+        high: 76
+      - label: 輸送・エネルギーの船の活動
+        low: 21
+        high: 30
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 外洋の大半は撮っていない
+        text: 解析したのは海の15%余り
+        role: none
+      - title: 25m未満の船は見逃しやすい
+        text: 50m以上なら9割超を検出
+        role: none
+      - title: 漁船かどうかは推定
+        text: 判定の正しさは90%超
+        role: none
+      - title: 沿岸1km以内と極域は対象外
+        text: 空白を「船がいない」と読まない
+        role: none
+      - title: 信号がない＝違法ではない
+        text: AISの義務は国と船の大きさで違う
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 重点海域を選ぶ手順
+    steps:
+      - title: 密度を見る
+        text: 公開の地図で
+        who: satellite
+      - title: 空白の確認
+        text: 撮影の範囲
+        who: human
+      - title: 許可と重ねる
+        text: AISの義務も
+        who: human
+      - title: 重点を選ぶ
+        text: 巡視の配分
+        who: human
+      - title: 確かめる
+        text: 結果を記録
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 沿岸の大型漁船
+        text: 50m以上、密度
+      - title: 海域ごとの変化
+        text: 年の単位の比較
+      - title: 25m未満の小型船
+        text: 検出の率が急に下がる
+      - title: 外洋、極域
+        text: 撮影の範囲の外
