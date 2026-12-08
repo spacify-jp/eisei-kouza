@@ -1,0 +1,39 @@
+# 投稿済みの動画に、サムネイルを付け直す。手動でだけ動く。
+# Actions → yt-thumbs → Run workflow で、チャンネルと動画のid（空白区切り。all ならそのチャンネルの全部）を入れる。
+name: yt-thumbs
+
+on:
+  workflow_dispatch:
+    inputs:
+      channel:
+        description: "ja（日本語）または en（英語）"
+        default: ja
+      ids:
+        description: "動画のid（空白区切り）。all で全部"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  thumbs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install google-api-python-client google-auth
+      - name: サムネイルを付ける
+        env:
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          IDS: ${{ github.event.inputs.ids }}
+          CH: ${{ github.event.inputs.channel }}
+        run: |
+          if [ "$IDS" = "all" ]; then python scripts/youtube_thumbs.py --channel "$CH" --all
+          else python scripts/youtube_thumbs.py --channel "$CH" $IDS; fi

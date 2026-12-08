@@ -65,9 +65,11 @@ yid = res["id"]
 thumb = vdir / "thumbnail.png"
 if thumb.exists():
     try:
-        yt.thumbnails().set(videoId=yid, media_body=MediaFileUpload(str(thumb))).execute()
+        yt.thumbnails().set(videoId=yid, media_body=MediaFileUpload(str(thumb), mimetype="image/png")).execute()
     except Exception as e:  # サムネイルの設定は、電話番号の確認が済んだチャンネルだけで使える
-        print(f"  サムネイルは設定できませんでした（{e.__class__.__name__}）。YouTubeの画面から設定してください")
+        detail = getattr(e, "content", b"")
+        detail = detail.decode("utf-8", "replace")[:600] if isinstance(detail, bytes) else str(e)[:600]
+        print(f"  サムネイルは設定できませんでした（{e.__class__.__name__}：{detail}）。scripts/youtube_thumbs.py（Actions の yt-thumbs）で付け直せます")
 # 再生リスト（台本の playlist:）。無ければ作る。同じ playlist の投稿済みの動画で、まだ入っていないものも入れる。
 # 失敗しても投稿は成功のまま（作った直後は 409 が返ることがあるので、少し待って試し直す）
 import time
