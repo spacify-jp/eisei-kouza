@@ -712,12 +712,33 @@ def synth(text_, out_wav, ctx):
 
 
 def sound_logo(out, sr):
-    """2秒のサウンドロゴ。上がる2音（軌道の線のイメージ）と、短い締めの音（ひし形）。"""
-    t = np.arange(int(sr * 2.0)) / sr
-    def tone(f, start, dur, amp):
-        env = np.clip((t - start) / 0.02, 0, 1) * np.clip((start + dur - t) / (dur * 0.6), 0, 1)
-        return amp * env * (np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2 * f * t))
-    x = tone(523.25, 0.05, 0.5, 0.22) + tone(783.99, 0.38, 0.6, 0.22) + tone(1046.5, 0.78, 0.9, 0.18)
+    """2秒のサウンドロゴ「集中に切り替わる音」（2026-12-09 に佐藤さんが選んだ案5）。
+    音がすっと下がって落ち着き（330→98Hz）、低い音（ソ、98Hz）に、1オクターブ上の鐘が重なって止まる。少し響きを付ける。"""
+    n = int(sr * 2.0)
+    t = np.arange(n) / sr
+
+    def env(a, r, start, end):
+        return np.clip((t - start) / a, 0, 1) * np.clip((end - t) / r, 0, 1) * (t >= start)
+
+    f = 330 * np.exp(-t * 1.6) + 98 * (1 - np.exp(-t * 1.6))
+    ph = 2 * np.pi * np.cumsum(f) / sr
+    sweep = (np.sin(ph) + 0.4 * np.sin(2 * ph)) * env(0.05, 0.4, 0, 1.1) * 0.6
+    low = sum((np.sin(2 * np.pi * 98 * k * t) + np.sin(2 * np.pi * 98 * k * 1.002 * t)) / k ** 1.5 for k in range(1, 6))
+    low = low * env(0.2, 0.5, 0.75, 1.75) * 0.6
+    tt = np.clip(t - 0.8, 0, None)
+    bell = (t >= 0.8) * np.exp(-tt * 2.5) * np.clip(tt / 0.004, 0, 1) * (
+        np.sin(2 * np.pi * 196 * tt) + 0.5 * np.sin(2 * np.pi * 392 * tt) * np.exp(-tt * 3)
+        + 0.25 * np.sin(2 * np.pi * 590 * tt) * np.exp(-tt * 5)) * 0.3
+    x = sweep + low + bell
+    wet = np.zeros_like(x)   # 短い響き（いくつかの遅れを重ねる）
+    for d, g in ((0.029, 0.5), (0.037, 0.45), (0.041, 0.4), (0.053, 0.35), (0.067, 0.3)):
+        k = int(sr * d)
+        for j in range(1, 6):
+            if k * j < n:
+                wet[k * j:] += x[:-k * j] * g ** j
+    x = x + 0.35 * wet / 5
+    m = int(sr * 0.2)
+    x[-m:] *= np.linspace(1, 0, m)
     x = (x / max(1e-6, np.abs(x).max()) * 0.5 * 32767).astype(np.int16)
     with wave.open(str(out), "wb") as w:
         w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(x.tobytes())
