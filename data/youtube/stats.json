@@ -6,7 +6,7 @@
    "subscribers": 83,
    "views": 311,
    "videos": 49,
-   "ctr": "取れない（HTTP 400）The query is not supported. Check the documentation at https://developers.google.com/youtube/analytics/v2/available_reports for a list of supported queries.",
+   "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "RELATED_VIDEO",
@@ -62,7 +62,7 @@
    "subscribers": 0,
    "views": 179,
    "videos": 46,
-   "analytics": "権限なし（HTTP 403）。鍵に yt-analytics.readonly が要る"
+   "analytics": "取れない（HTTP 403）YouTube Analytics API has not been used in project 195489089558 before or it is disabled. Enable it by visiting https://console.developers.google.com/apis/api/youtubeanalytics.googleapis.com/overview?"
   }
  },
  "videos": [
@@ -145,6 +145,19 @@
    "avg_view_pct": 8.7,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "usecase-alteration-mapping-exploration-en",
+   "id": "8u4NVu7euPs",
+   "title": "Satellite data for mineral exploration: ASTER alteration mapping",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-27",
+   "yt_title": "Satellite data for mineral exploration: ASTER alteration mapping",
+   "duration": "PT5M42S",
+   "views": 15,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "lecture-codex-3-12-radar-brightness",
@@ -230,19 +243,6 @@
    "avg_view_pct": 4.4,
    "subs_gained": 0,
    "subs_lost": 0
-  },
-  {
-   "vid": "usecase-alteration-mapping-exploration-en",
-   "id": "8u4NVu7euPs",
-   "title": "Satellite data for mineral exploration: ASTER alteration mapping",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-27",
-   "yt_title": "Satellite data for mineral exploration: ASTER alteration mapping",
-   "duration": "PT5M42S",
-   "views": 13,
-   "likes": 0,
-   "comments": 0
   },
   {
    "vid": "lecture-agri-growth-patrol",
