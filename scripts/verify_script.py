@@ -25,6 +25,41 @@ BANNED = [
     (re.compile(r"短波赤外"), "「短波長赤外」に統一"),
     (re.compile(r"一律にずれ"), "ずらしの誤りは「一律」ではなく「0に向かって縮む」。数字は実際の値で計算して置く"),
 ]
+# 図解の決まり（patterns/outputs/video.md の「図解の設計」）。2026-12-09 より前からある台本は対象外（video/figure_exempt.txt）
+FIG_MIN = {"exam": 2, "lecture": 3, "usecase": 3, "codex": 2, "report": 2}
+EXEMPT = ROOT / "video" / "figure_exempt.txt"
+
+
+def figure_check(path, doc):
+    vid = path.parent.name
+    if EXEMPT.exists() and vid in EXEMPT.read_text(encoding="utf-8").split():
+        return [], []
+    stop, mark = [], []
+    kind = vid.split("-")[0]
+    need = FIG_MIN.get(kind, 2)
+    scenes = doc.get("scenes", []) or []
+    figs = [s for s in scenes if s.get("kind") == "figure"]
+    plan = doc.get("figure_plan") or []
+    if not plan:
+        stop.append("figure_plan（何を図解するか）がありません。台本の最初に、図解する中身を1行ずつ書く")
+    if len(figs) < need:
+        stop.append(f"図の場面が {len(figs)} 枚です。この種類（{kind}）は {need} 枚以上（figure_plan の中身を figures/{vid}.yaml に図にする）")
+    for i, s in enumerate(figs):
+        img = str(s.get("image", ""))
+        m = re.match(r"figures/([^/]+)/([^/.]+)", img)
+        if not m:
+            stop.append(f"図の場面の image の形が違います：{img}（figures/<図のファイル名>/<図のid>.svg）")
+            continue
+        spec = ROOT / "figures" / f"{m.group(1)}.yaml"
+        if not spec.exists():
+            stop.append(f"図の定義がありません：figures/{m.group(1)}.yaml")
+            continue
+        ids = [f.get("id") for f in (yaml.safe_load(spec.read_text(encoding="utf-8")) or {}).get("figures", [])]
+        if m.group(2) not in ids:
+            stop.append(f"figures/{m.group(1)}.yaml に id「{m.group(2)}」の図がありません")
+    return stop, mark
+
+
 # 本文の用語が混在していないか（章の中心の用語は1つに決めて通す）
 MIXED = [
     (("NDVI",), ("植生の指数", "植生指数")),
@@ -46,7 +81,7 @@ def changed():
     base = os.environ.get("VERIFY_BASE", "origin/main")
     res = subprocess.run(["git", "diff", "--name-only", f"{base}...HEAD"], cwd=ROOT, capture_output=True, text=True)
     names = {ROOT / n for n in res.stdout.split()}
-    return [p for p in sorted((ROOT / "video").glob("*/script.yaml")) if p in names and not p.parent.name.endswith("-en")]
+    return [p for p in sorted((ROOT / "video").glob("*/script.yaml")) if p in names]
 
 
 def overlap(items, say):
@@ -68,8 +103,11 @@ def check(path):
         doc = yaml.safe_load(path.read_text(encoding="utf-8"))
     except Exception as e:
         return [f"YAML が読めません：{e}"], []
+    fstop, fmark = figure_check(path, doc)
     if doc.get("lang", "ja") != "ja":
-        return [], []
+        return fstop, fmark
+    stop += fstop
+    mark += fmark
     scenes = doc.get("scenes", [])
     if not scenes:
         return ["scenes がありません"], []

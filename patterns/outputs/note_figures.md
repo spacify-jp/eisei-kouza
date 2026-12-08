@@ -4,6 +4,10 @@ note の記事の見出し画像・図・リンクの画像を、HTML と CSS �
 
 手本：`design/note/example.html`（図）と `design/note/example.md`（記事）。大阪広域水道企業団の記事を作り直したもの（note に投稿済み）。
 
+## 先に在庫を探す（2026-12-09）
+
+動画・講座・記事のために作った図は `data/figure_library.json` に目録がある（`python scripts/figure_library.py <言葉>`）。記事の中身と同じ図があれば、その図を記事に入れて作り直さない（`figures/<名前>/<id>.svg` は `python -c "import sys;sys.path.insert(0,'scripts');from figures import to_png;from pathlib import Path;to_png(Path('figures/<名前>/<id>.svg'))"` で PNG にしてから、記事のフォルダにコピーする）。リッチな図を新しく作るのは、在庫に無い中身だけ。作った図は自動で在庫に入り、X でも使われる。
+
 ## 置き場所と作り方
 
 - `note/<フォルダ>/figures.html` に、画像1枚ごとに `<section id="名前">` を書く。共通の見た目は `<link rel="stylesheet" href="../../design/note/base.css">`

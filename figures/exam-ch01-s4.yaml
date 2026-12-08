@@ -1,0 +1,45 @@
+# 検定対策の動画「地球観測の実利用と、無償データの広がり」（exam-ch01-s4）の図。事実は台本と講座の第1章 s4 にあるものだけ。
+figures:
+  - id: start
+    type: flow
+    legend: false
+    alt: 実利用の始まり。1972年にランドサット1号、1977年にひまわり打ち上げ、1978年にひまわりの本格観測、2015年にひまわり8号が観測を引き継ぎ日本付近を2.5分ごとに撮る
+    steps:
+      - title: 1972年
+        text: ランドサット1号
+      - title: 1977年
+        text: ひまわり打ち上げ
+      - title: 1978年
+        text: ひまわりが本格観測
+      - title: 2015年
+        text: 8号が2.5分ごとに観測
+        who: human
+
+  - id: price
+    type: bar
+    alt: ランドサットのデータが無償になる前と後で、保管庫から出ていくシーンの数は1日あたり53から5,775に増えた
+    title: ランドサットのデータが出ていく数（1日あたり）
+    unit: シーン/日
+    source: USGS「Free, Open Landsat Data Unleashed the Power of Remote Sensing a Decade Ago」
+    items:
+      - label: 有料のころ
+        value: 53
+      - label: 無償にしてから
+        value: 5775
+
+  - id: disaster
+    type: split
+    alt: 災害のときの2つの枠組み。国際災害チャータは2000年から、加盟機関が要請に応じて無償でデータを出し合う。センチネルアジアは2006年から、アジア太平洋の約30か国・地域の130機関が参加し、事務局はJAXA
+    link: と
+    left:
+      title: 国際災害チャータ
+      role: satellite
+      items:
+        - 2000年に始まる（JAXAは2005年に加盟）
+        - 要請に応じ、加盟機関が無償で出し合う
+    right:
+      title: センチネルアジア
+      items:
+        - 2006年、APRSAFの取り組みで発足
+        - 約30か国・地域の130機関。事務局はJAXA
+    note: JAXAは、どちらでもだいち2号・4号で緊急観測
