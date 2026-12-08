@@ -159,7 +159,7 @@ noteへの投稿は人が行う。Claudeは投稿しない。プルリクエス�
    - `series: EXAM`、`kicker: サテライトデータビジネス検定 対策講座`、`number`（通し番号）、`total: 106`、`intro: false`、`promo: false`、`cert: false`
    - `playlist: サテライトデータビジネス検定 対策講座（第1〜2章・無料）`
    - `release:` は、今ある exam の台本のいちばん遅い release の翌日（毎日1本ずつ出る。その日の朝の見回りで作って投稿）
-   - `links:` に無料の講座（`https://spacify-jp.github.io/sdb-course/learn/#<章>/<ステップ>`）と Kindle 版（`https://spacify-jp.github.io/sdb-course/book/`）。題名は「〜｜サテライトデータビジネス検定 第N章①」の形（`yt_title`）
+   - `links:` に無料の講座のトップ（`https://spacify-jp.github.io/sdb-course/`。そのステップへのリンクは cta に書く）と Kindle 版（`https://spacify-jp.github.io/sdb-course/book/`）。題名は「〜｜サテライトデータビジネス検定 第N章①」の形（`yt_title`）
    - 場面：表紙（問いと答え）→ この動画で押さえること → 本文の要点2〜4場面（表・箇条書き）→ 練習問題（checks から1問、ア〜エ、正解の位置は前の動画と変える）→ 正解と理由 → 宿題（別の1問。答えは言わず無料の講座へ）→ cta（無料の講座のそのステップ）
    - credits の1行目は「この講座はサテライトデータビジネス検定の非公式の対策講座です。検定の主催者とは関係ありません」。出典名は章の sources のとおり
    - 合格の保証、「公式」と紛らわしい言い方、試験の出題の傾向の断定はしない

@@ -68,7 +68,9 @@ if thumb.exists():
         yt.thumbnails().set(videoId=yid, media_body=MediaFileUpload(str(thumb))).execute()
     except Exception as e:  # サムネイルの設定は、電話番号の確認が済んだチャンネルだけで使える
         print(f"  サムネイルは設定できませんでした（{e.__class__.__name__}）。YouTubeの画面から設定してください")
-# 再生リスト（台本の playlist:）。無ければ作る。失敗しても投稿は成功のまま
+# 再生リスト（台本の playlist:）。無ければ作る。同じ playlist の投稿済みの動画で、まだ入っていないものも入れる。
+# 失敗しても投稿は成功のまま（作った直後は 409 が返ることがあるので、少し待って試し直す）
+import time
 pl_name = ""
 try:
     import yaml
@@ -88,8 +90,37 @@ if pl_name:
             pid = yt.playlists().insert(part="snippet,status", body={"snippet": {"title": pl_name, "defaultLanguage": ("en" if channel == "en" else "ja")},
                                                                       "status": {"privacyStatus": "public"}}).execute()["id"]
             print(f"  再生リストを作りました：{pl_name}")
-        yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": yid}}}).execute()
-        print(f"  再生リストに入れました：{pl_name}")
+            time.sleep(10)
+        have, tok = set(), None
+        while True:
+            r = yt.playlistItems().list(part="contentDetails", playlistId=pid, maxResults=50, pageToken=tok).execute()
+            have |= {i["contentDetails"]["videoId"] for i in r.get("items", [])}
+            tok = r.get("nextPageToken")
+            if not tok:
+                break
+        want = []
+        for sp in sorted((ROOT / "video").glob("*/script.yaml")):
+            yj = sp.parent / "youtube.json"
+            if sp.parent.name == vid or not yj.exists():
+                continue
+            try:
+                if ((yaml.safe_load(sp.read_text(encoding="utf-8")) or {}).get("playlist") or "").strip() == pl_name:
+                    want.append(json.loads(yj.read_text(encoding="utf-8"))["id"])
+            except Exception:
+                pass
+        want.append(yid)
+        for v in want:
+            if v in have:
+                continue
+            for i in range(4):
+                try:
+                    yt.playlistItems().insert(part="snippet", body={"snippet": {"playlistId": pid, "resourceId": {"kind": "youtube#video", "videoId": v}}}).execute()
+                    print(f"  再生リストに入れました：{pl_name}（{v}）")
+                    break
+                except Exception as e:
+                    if i == 3:
+                        raise
+                    time.sleep(15)
     except Exception as e:
         print(f"  再生リストに入れられませんでした（{e.__class__.__name__}: {str(e)[:200]}）")
 out = {"id": yid, "url": f"https://youtu.be/{yid}", "privacy": privacy, "title": title}

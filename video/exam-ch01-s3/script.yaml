@@ -15,8 +15,8 @@ cert: false
 summary: サテライトデータビジネス検定の第1章、ステップ3です。国連の宇宙空間平和利用委員会（COPUOS）から生まれた宇宙条約の主な原則、地球観測のルールである「リモートセンシングに関する原則」、そしてISS（国際宇宙ステーション）の政府間協定まで、試験で問われる所に絞って解説します。
 tags: [サテライトデータビジネス検定, 宇宙条約, ISS, リモートセンシング, 検定対策]
 links:
-  - label: 無料の講座（第1〜2章と10問の力試し）。この動画の本文と出典はこちら
-    url: https://spacify-jp.github.io/sdb-course/learn/#ch01/s3
+  - label: 無料の講座のトップ（第1〜2章と10問の力試し）
+    url: https://spacify-jp.github.io/sdb-course/
   - label: Kindle 版の教科書（1,980円）
     url: https://spacify-jp.github.io/sdb-course/book/
 scenes:
