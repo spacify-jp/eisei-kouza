@@ -18,7 +18,8 @@
 
 1. 「APIとサービス」→「OAuth 同意画面」→ ユーザーの種類は「外部」→ 作成
    - アプリ名：Satellite to Decision、サポートメールと連絡先メールに自分のアドレス
-   - スコープの追加で、`.../auth/youtube.upload` と `.../auth/youtube` を追加
+   - スコープの追加で、`.../auth/youtube.upload`、`.../auth/youtube`、`.../auth/yt-analytics.readonly` を追加（最後のものは、視聴維持率や流入元を集めるため）
+   - 「APIとサービス」→「ライブラリ」で YouTube Analytics API も有効にする
    - テストユーザーに、投稿に使うGoogleアカウントを追加（これで審査なしに自分だけ使えます）
 2. 「認証情報」→「認証情報を作成」→「OAuth クライアント ID」→ 種類は「デスクトップ アプリ」→ 作成
 3. 「JSONをダウンロード」で `client_secret.json` を保存する
