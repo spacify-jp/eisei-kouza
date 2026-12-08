@@ -11,7 +11,7 @@
 | avg_view_pct | videos[] | 平均の視聴率（動画の何%まで見られたか） |
 | retention | videos[]（再生20回以上） | 視聴維持の要所。`"0.05"`＝冒頭、`"0.25"`、`"0.5"`、`"0.95"`＝終わり。値は [見ている人の割合, 同じ長さの動画との比べ（0.5 が平均）] |
 | subs_gained / subs_lost | videos[] | その動画からの登録者の増減 |
-| unanswered_comments | videos[]、channels.* | 返信していないコメント（直近30日）の件数 |
+| unanswered_comments | videos[]、channels.* | 返信していないコメント（直近30日）の件数。今の鍵では取れない（403）ので、comments の増え方で代える |
 | traffic_28d | channels.* | 流入元（YT_SEARCH 検索、SUGGESTED 関連動画、BROWSE ホーム、PLAYLIST、EXT_URL 外部サイト、SHORTS など） |
 | search_terms_28d | channels.* | 検索で見つけてもらった言葉（上位25） |
 
@@ -70,7 +70,7 @@
 
 | 番号 | 打ち手 | 当てる合図 | 何を直すか | 誰が |
 |---|---|---|---|---|
-| E1 | コメントに48時間以内に返す | `unanswered_comments` が1件以上 | Studio でコメントに返信（自動では返信しない） | 人 |
+| E1 | コメントに48時間以内に返す | `unanswered_comments` が1件以上（取れないときは、`history.jsonl` で先週より `comments` が増えた動画） | Studio でコメントに返信（自動では返信しない） | 人 |
 | E2 | 質問の多い点を、次の台本の補足や新しい動画にする | 同じことを聞くコメントが2件以上 | 次の台本・`video_learnings.md` | 次の台本 |
 
 ### F. 届く範囲を広げる
