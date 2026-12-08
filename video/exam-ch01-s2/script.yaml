@@ -15,8 +15,8 @@ cert: false
 summary: サテライトデータビジネス検定の第1章、ステップ2です。NASA、ESA、JAXAの成り立ちとお金の出どころ、そして「衛星をつくった機関」と「データを配る機関」は同じとは限らない、という実務の要点を解説します。ESAの分担金のしくみや、ランドサットのデータがUSGSから配られていることなど、試験で問われる所に絞っています。
 tags: [サテライトデータビジネス検定, ESA, NASA, JAXA, ランドサット, 検定対策]
 links:
-  - label: 無料の講座（第1〜2章と10問の力試し）。この動画の本文と出典はこちら
-    url: https://spacify-jp.github.io/sdb-course/learn/#ch01/s2
+  - label: 無料の講座のトップ（第1〜2章と10問の力試し）
+    url: https://spacify-jp.github.io/sdb-course/
   - label: Kindle 版の教科書（1,980円）
     url: https://spacify-jp.github.io/sdb-course/book/
 scenes:

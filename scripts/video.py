@@ -948,7 +948,7 @@ def seo_title(ctx, vid):
     台本の yt_title があればそれを使う。無ければ title を使い、キーワードが無ければ末尾に足す。"""
     t = (ctx.get("yt_title") or ctx["title"]).strip()
     keys = L[LANG]["seo_keys"]
-    if not any(k.lower() in t.lower() for k in keys):
+    if ctx.get("series") != "EXAM" and not any(k.lower() in t.lower() for k in keys):   # 検定対策は検定の名前が検索の言葉
         t = t + L[LANG]["seo_suffix"]
     limit = 40 if LANG == "ja" else 70
     if len(t) > limit:
