@@ -64,8 +64,19 @@ def wrap_once(text, max_units):
     for ch in str(text):
         w = units(ch)
         if width + w > max_units and cur and ch not in "、。）」』】・ー":
-            lines.append(cur)
-            cur, width = "", 0.0
+            # 英語の単語の途中では折らない（直前の空白で折る）
+            sp = cur.rfind(" ")
+            if ch.isascii() and ch.isalnum() and cur[-1:].isascii() and cur[-1:].isalnum() and sp > 0:
+                lines.append(cur[:sp])
+                cur = cur[sp + 1:]
+                width = sum(units(c) for c in cur)
+            elif ch == " ":
+                lines.append(cur)
+                cur, width = "", 0.0
+                continue
+            else:
+                lines.append(cur)
+                cur, width = "", 0.0
         cur += ch
         width += w
     if cur:
@@ -181,6 +192,8 @@ def fig_flow(spec):
                             anchor="middle", lh=1.45))
         if i < n - 1:
             out.append(arrow(x + bw + 5, y + h / 2, x + bw + gap - 8, y + h / 2, DEEP))
+    if spec.get("legend", True) is False:   # 年表など、色の説明が要らない流れ
+        return y + h + PAD, "".join(out)
     y += h + 30
     out.append(legend(y, roles))
     return y + 8 + PAD - 6, "".join(out)

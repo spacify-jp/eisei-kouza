@@ -1,0 +1,46 @@
+# 図の在庫（data/figure_library.json）を作り直す。図・台本・記事が main で変わったとき。
+# X や note で図を使い回すための目録（scripts/figure_library.py）。新しく図を作る前に、ここから探す。
+name: figure-library
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "figures/*.yaml"
+      - "video/*/script.yaml"
+      - "note/**"
+      - "learn/**/*.qmd"
+      - "casebook/*.qmd"
+      - "landscape/**/*.qmd"
+      - "scripts/figure_library.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: figure-library
+  cancel-in-progress: true
+
+jobs:
+  library:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml
+      - run: python scripts/figure_library.py
+      - name: main に書き戻す
+        shell: bash
+        run: |
+          git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
+          git add data/figure_library.json
+          git commit -m "図の在庫を更新" >/dev/null || { echo "変化なし"; exit 0; }
+          for i in 1 2 3 4 5; do
+            git fetch origin main -q && git rebase --autostash origin/main -q && git push origin HEAD:main -q && exit 0
+            git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 5 + 3))
+          done
+          exit 1

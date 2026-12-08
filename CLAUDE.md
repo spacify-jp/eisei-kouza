@@ -24,6 +24,8 @@ Satellite to Decisionの教材を作るリポジトリ。章立てとパター�
   - 講座の章：**noteには出さない**（サイトだけ。note用のフォルダも作らない）
   - ユースケース集か市場レポートを書いたら、`python scripts/build.py notefull` を実行し、できた `full.md` も一緒にコミットする
 - `news/`（時事解説）も `nav` が `note/<日付>-<話題>/article.md` から作る
+- **図の在庫**（2026-12-09）：動画・講座・記事のために作った図は、`data/figure_library.json`（`python scripts/figure_library.py` が作る。main で図が変わると `figure-library` ワークフローが自動で作り直す）に目録として残る。**新しく図を作る前に、ここから探す**（`python scripts/figure_library.py <言葉>`）。X の下書きでは `image: eisei-kouza:<ref>` と書くと、その図を投稿のときに PNG にして付ける（spacify-jp/sdb-course-private の `ops/x/post.py`）。note でも、同じ中身の図があれば作り直さずに使う
+- **動画は図解を中心にする**（2026-12-09）：すべての動画で、台本を書く前に何を図解するかを決める（`patterns/outputs/video.md` の「図解の設計」。`figure_plan:` と、種類ごとの最低枚数。`verify_script.py` が点検する）
 
 ## 発信の読者（2026-12-08 決定）
 
@@ -122,7 +124,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 
 1. `python scripts/build.py envideos` で、作る候補（公開済み・海外/両方・英語動画が未作成）を確かめる。1回に1本。無ければ作らず報告して終わる
 2. 先頭の候補を1つ選ぶ。もとの日本語記事（`casebook/<slug>.qmd`）と `data/usecases.yaml` の行を読む。`source_url` を開いて、事例・数字・費用を確かめる
-3. `video/usecase-<slug>-en/script.yaml` を、`patterns/outputs/video.md` の「英語の事例動画」と手本に従って書く（英語、US発音の声、図は使わず表・手順で）
+3. `video/usecase-<slug>-en/script.yaml` を、`patterns/outputs/video.md` の「英語の事例動画」と手本に従って書く（英語、US発音の声。図は英語で2枚以上、`patterns/outputs/video.md` の「図解の設計」）
 4. `python scripts/video.py usecase-<slug>-en --slides` でスライドだけ作り、文字のはみ出しや折り返しを1枚ずつ見て直す（動画の生成と投稿は GitHub 側で行うので、ここでは作らない）
 5. ブランチ `video-en/<日付>` を作って台本をコミットし、プッシュしてプルリクエストを出す。説明欄に、題名・もとの事例・主な出典・要確認を書く
 6. 英語チャンネルへの投稿は自動。台本が main に入ると、`video` ワークフロー（毎時の見回り）が未投稿の台本を見つけて動画を生成し、英語チャンネルに**公開（public）**で投稿する。こちらから投稿操作はしない
@@ -133,7 +135,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 1. `python scripts/build.py enreports` で、作る候補（海外向けの切り口で英語動画が未作成）を確かめる。1回に1本。無ければ作らず報告して終わる
 2. 先頭の候補を1つ選ぶ。その切り口の `sources`（`patterns/report_angles.yaml`）が指す `data/market-report-2026-10/` の章を下調べとして読む
 3. **出典の原文を開いて、数字・年・出どころを確かめる**。下調べメモの数字をそのまま写さない。確かめられない数字は台本から外す（字幕には出さない）。足りなければ公的資料や発表元を探す
-4. `video/report-<テーマid>-<切り口>-en/script.yaml` を、`patterns/outputs/video.md` の「英語の市場レポート動画」と手本に従って書く（英語、US発音の声、`series: MARKET`、図は使わず表・手順・箇条書きで）
+4. `video/report-<テーマid>-<切り口>-en/script.yaml` を、`patterns/outputs/video.md` の「英語の市場レポート動画」と手本に従って書く（英語、US発音の声、`series: MARKET`。図は英語で2枚以上、「図解の設計」）
 5. `python scripts/video.py report-<テーマid>-<切り口>-en --slides` でスライドだけ作り、文字のはみ出しや折り返しを1枚ずつ見て直す
 6. ブランチ `video-en/<日付>` を作って台本をコミットし、プッシュしてプルリクエストを出す。説明欄に、題名・切り口・確かめた主な出典（原文のURL）・確かめられず外した数字を書く
 7. 英語チャンネルへの投稿は自動。台本が main に入ると、`video` ワークフロー（毎時の見回り）が未投稿の台本を見つけて動画を生成し、英語チャンネルに**公開（public）**で投稿する。こちらから投稿操作はしない
@@ -143,7 +145,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 
 1. `python scripts/build.py javideos` の「講義動画」で、作る候補（公開済みの章で、動画が未作成）を確かめる。1回に1本。無ければ作らず報告して終わる
 2. 先頭の候補を1つ選ぶ。章の原稿（`learn/<シリーズ>/<章のid>.qmd`）、同じ章のケース問題（`learn/quiz/<章のid>.qmd`）、章の図（`figures/<章のid>.yaml`）を読む。`{{< var >}}` の値は `_variables.yml` で確かめる
-3. `video/lecture-<章のid>/script.yaml` を、`patterns/outputs/video.md` の「日本語の講義動画」「題名（SEO）と、資格の案内」と手本に従って書く（声は台本に書かない（`video/voices.yaml` から動画ごとに自動で選ばれる）、「一緒にやってみよう」と「宿題」を必ず入れる。題名はキーワードを先頭近くに・40字以内。資格の案内は自動で最後に入る）
+3. `video/lecture-<章のid>/script.yaml` を、`patterns/outputs/video.md` の「日本語の講義動画」「題名（SEO）と、資格の案内」と手本に従って書く（声は台本に書かない（`video/voices.yaml` から動画ごとに自動で選ばれる）、「一緒にやってみよう」と「宿題」を必ず入れる。図は3枚以上（「図解の設計」）。題名はキーワードを先頭近くに・40字以内。資格の案内は自動で最後に入る）
 4. `python scripts/video.py lecture-<章のid> --slides` でスライドだけ作り、文字のはみ出しや折り返しを1枚ずつ見て直す（動画の生成と投稿は GitHub 側で自動）
 4-2. **別の目で点検する**：`python scripts/verify_script.py video/lecture-<章のid>/script.yaml` を通したあと、サブエージェント（台本を書いていない Claude）に、台本・章・ケース問題と `patterns/outputs/video_review.md` を渡して点検させ、A（事実・数値）は全部、B（分かりやすさ）は可能な限り直す。直したら `verify_script.py` をもう一度通す。点検の件数（A・B）をプルリクエストの説明欄に書く
 5. ブランチ `learn/<日付>-video` を作って台本をコミットし、プッシュしてプルリクエストを出す（講座の章から作るので `learn/` の下。自動マージの対象）。説明欄に、題名・もとの章・宿題に使ったケース問題を書く。マージ（自動）後、日本語チャンネルに public で投稿される
@@ -153,7 +155,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 
 1. `python scripts/build.py javideos` の「事例動画」で、作る候補（公開済みの記事で、動画が未作成）を確かめる。1回に1本。無ければ作らず報告して終わる
 2. 先頭の候補を1つ選ぶ。記事（`casebook/<slug>.qmd`）と `data/usecases.yaml` の行、図（`figures/<slug>.yaml`）を読む。`source_url` を開いて、事例・数字・費用を確かめる
-3. `video/usecase-<slug>/script.yaml` を、`patterns/outputs/video.md` の「日本語の事例動画」「題名（SEO）と、資格の案内」と手本に従って書く（声は台本に書かない（`video/voices.yaml` から動画ごとに自動で選ばれる）。題名はキーワードを先頭近くに・40字以内。資格の案内は自動で最後に入る）
+3. `video/usecase-<slug>/script.yaml` を、`patterns/outputs/video.md` の「日本語の事例動画」「題名（SEO）と、資格の案内」と手本に従って書く（声は台本に書かない（`video/voices.yaml` から動画ごとに自動で選ばれる）。図は3枚以上（「図解の設計」）。題名はキーワードを先頭近くに・40字以内。資格の案内は自動で最後に入る）
 4. `python scripts/video.py usecase-<slug> --slides` でスライドだけ作り、文字のはみ出しや折り返しを1枚ずつ見て直す
 4-2. **別の目で点検する**：講義動画の 4-2 と同じ（`verify_script.py` → サブエージェントの点検（記事と出典を渡す）→ 直す → もう一度 `verify_script.py`）
 5. ブランチ `casebook/<日付>-video` を作って台本をコミットし、プッシュしてプルリクエストを出す（事例記事から作るので `casebook/` の下。自動マージの対象）。説明欄に、題名・もとの事例・主な出典を書く。マージ（自動）後、日本語チャンネルに public で投稿される
@@ -170,7 +172,8 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
    - `playlist: サテライトデータビジネス検定 対策講座（第1〜2章・無料）`
    - `release:` は、今ある exam の台本のいちばん遅い release の翌日（毎日1本ずつ出る。その日の朝の見回りで作って投稿）
    - `links:` に無料の講座のトップ（`https://spacify-jp.github.io/sdb-course/`。そのステップへのリンクは cta に書く）と Kindle 版（`https://spacify-jp.github.io/sdb-course/book/`）。題名は「〜｜サテライトデータビジネス検定 第N章①」の形（`yt_title`）
-   - 場面：表紙（問いと答え）→ この動画で押さえること → 本文の要点2〜4場面（表・箇条書き）→ 練習問題（checks から1問、ア〜エ、正解の位置は前の動画と変える）→ 正解と理由 → 宿題（別の1問。答えは言わず無料の講座へ）→ cta（無料の講座のそのステップ）
+   - **図解**：`patterns/outputs/video.md` の「図解の設計」に従う。台本の先頭に `figure_plan:`、本文の要点は図を2〜3枚（年表は `flow`、原則・要点は `cards`、対比は `split`、数字は `bar`）。図は `figures/exam-<章>-<ステップ>.yaml` に作る（先に `python scripts/figure_library.py <言葉>` で在庫を探す）。手本：`video/exam-ch01-s3/script.yaml` と `figures/exam-ch01-s3.yaml`
+   - 場面：表紙（問いと答え）→ この動画で押さえること → 本文の要点2〜4場面（図を中心に。表・箇条書きは図にしにくいものだけ）→ 練習問題（checks から1問、ア〜エ、正解の位置は前の動画と変える）→ 正解と理由 → 宿題（別の1問。答えは言わず無料の講座へ）→ cta（無料の講座のそのステップ）
    - credits の1行目は「この講座はサテライトデータビジネス検定の非公式の対策講座です。検定の主催者とは関係ありません」。出典名は章の sources のとおり
    - 合格の保証、「公式」と紛らわしい言い方、試験の出題の傾向の断定はしない
    - `issue: 2`（練習問題）を基本に、`patterns/persona.md` の8原則に合わせる：宿題は「自分の言葉で説明してください」の問いにしてよい、新しい用語は3つまで・初出で言い換え、そのステップに「よくある誤解」か限界があれば1場面にする、5分前後
