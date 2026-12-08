@@ -76,19 +76,25 @@ for ch in ("ja", "en"):
                                          "avg_view_pct": round(d["averageViewPercentage"], 1),
                                          "subs_gained": d["subscribersGained"], "subs_lost": d["subscribersLost"]})
         # 表示回数とクリック率（API で取れないことがある。取れなければ飛ばす）
+        # 動画を絞り込む形は 400 になるため、上位の動画の一覧（並べ替え・最大200本）の形で取る
         try:
-            for i in range(0, len(vids), 40):
-                part = vids[i:i + 40]
-                r = ya.reports().query(ids="channel==MINE", startDate=start, endDate=today.isoformat(), dimensions="video",
-                                       metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate",
-                                       filters="video==" + ",".join(v["id"] for v in part), maxResults=200).execute()
-                cols = [c["name"] for c in r["columnHeaders"]]
-                for row in r.get("rows", []):
-                    d = dict(zip(cols, row))
-                    byid[d["video"]].update({"impressions": d["videoThumbnailImpressions"], "ctr": d["videoThumbnailImpressionsClickRate"]})
+            r = ya.reports().query(ids="channel==MINE", startDate=start, endDate=today.isoformat(), dimensions="video",
+                                   metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate",
+                                   sort="-videoThumbnailImpressions", maxResults=200).execute()
+            cols = [c["name"] for c in r["columnHeaders"]]
+            for row in r.get("rows", []):
+                d = dict(zip(cols, row))
+                if d["video"] in byid:
+                    byid[d["video"]].update({"impressions": d["videoThumbnailImpressions"],
+                                             "ctr": d["videoThumbnailImpressionsClickRate"]})
             channels[ch]["ctr"] = "取得"
         except HttpError as e:
-            channels[ch]["ctr"] = f"取れない（HTTP {e.resp.status}）"
+            msg = ""
+            try:
+                msg = json.loads(e.content.decode())["error"]["message"][:200]
+            except Exception:
+                pass
+            channels[ch]["ctr"] = f"取れない（HTTP {e.resp.status}）{msg}"
         d28 = (today - datetime.timedelta(days=28)).isoformat()
         r = ya.reports().query(ids="channel==MINE", startDate=d28, endDate=today.isoformat(), dimensions="insightTrafficSourceType",
                                metrics="views,estimatedMinutesWatched", sort="-views").execute()
