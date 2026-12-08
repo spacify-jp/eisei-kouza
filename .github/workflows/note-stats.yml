@@ -1,0 +1,39 @@
+# note の数字（スキ・コメント・フォロワー。公開されている分）を毎日集めて data/note/ に書き戻す。
+# 閲覧数はログインが要るので、利用者の Mac の投稿スクリプトが data/note/pv.json を入れる（あれば合わせる）。
+# 毎週の改善（Claude の定期タスク「note の改善」）がこれを読んで、題名・見出し画像・本文の図を直す。
+name: note-stats
+
+on:
+  schedule:
+    - cron: "37 21 * * *"   # 毎朝 6:37（日本時間）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: note-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 数字を集める
+        run: python scripts/note_stats.py
+      - name: main に書き戻す
+        shell: bash
+        run: |
+          git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
+          git add data/note/stats.json data/note/history.jsonl
+          git commit -m "note の数字（$(date +%F)）" >/dev/null || { echo "変化なし"; exit 0; }
+          for i in 1 2 3 4 5; do
+            git fetch origin main -q && git rebase --autostash origin/main -q && git push origin HEAD:main -q && exit 0
+            git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 5 + 3))
+          done
+          exit 1
