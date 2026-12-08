@@ -1,0 +1,47 @@
+Soil carbon credits from satellites and AI: 3.03 million credits in Mexico
+
+What this video covers
+How a grassland restoration project in northern Mexico used satellite-based AI models to estimate soil carbon, cutting down on soil sampling, and how Verra approved 3.03 million credits in February 2026. What satellites can and cannot measure, what the data lets you decide, and where the costs sit. 6 minutes.
+
+▶ For an RFP and competitive quotes, contact us from the form
+https://spacify-jp.github.io/eisei-kouza/en/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-soil-carbon-credit-remote-sensing-en
+
+🎓 Earn two certifications: Satellite Data Analysis Engineer and Satellite Data Marketer
+https://spacify-jp.github.io/eisei-kouza/en/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-soil-carbon-credit-remote-sensing-en&utm_content=cert
+
+About Satellite to Decision
+Satellite to Decision organises what you need to know to use satellite data in business decisions, from the buyer's side. Independent of any satellite operator or analytics company.
+What we offer:
+- Satellite data market reports (market size, players, overseas cases, barriers by sector)
+- Satellite data use cases (where it fits in the workflow, what decision it supports, cost estimates)
+- Training in satellite data analysis and use (courses, analysis curriculum, case questions)
+- Certifications: Satellite Data Marketer / Satellite Data Analysis Engineer
+- For organisations: help writing RFPs and gathering competitive quotes, training
+Website: https://spacify-jp.github.io/eisei-kouza/en/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-soil-carbon-credit-remote-sensing-en&utm_content=about
+Certifications: https://spacify-jp.github.io/eisei-kouza/en/cert.html
+
+Chapters
+0:00 Soil carbon credits from satellites and AI
+0:30 About Satellite to Decision
+0:45 Where, who, and why
+1:19 Why soil carbon is hard to measure
+1:49 How the estimate is made
+2:28 What happened in this case
+3:19 Satellite versus people
+3:58 Satellite data certifications
+4:12 What decisions it supports
+4:51 Limits as of 2026
+5:35 Where the costs sit (no public price)
+6:15 When it fits, and when it does not
+6:51 Planning a soil carbon project?
+7:07 Two certifications you can earn
+
+Sources and credits
+Source: Verra press release (4 Feb 2026) https://verra.org/verra-approves-three-million-credits-from-mexico-grasslands-project/
+Source: Verra case study, 'Scaling Grassland Restoration through Ranching in Northern Mexico' (updated 23 Sep 2026)
+Source: Boomitra press releases (18 Feb 2025 and 4 Feb 2026), boomitra.com
+Cost: no public price for this project. Satellite specs: Copernicus SentiWiki, Sentinel-2 Mission
+Voice: Piper TTS (en_US-joe, MIT) · Host: Joe
+
+Satellite to Decision | From Earth observation data to business decisions.
+Made independently of any satellite operator or analytics company.
