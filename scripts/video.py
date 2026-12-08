@@ -83,7 +83,7 @@ L = {
                           "・社内に衛星データを教えられる先輩がいない方 → 先輩の代わり：サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/",
                           "・宇宙業界への転職で、ひとりで学ぶ方 → 自習の道筋：学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/",
                           "・できることを示す物差しがほしい方 → 認定という物差し：検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/",
-                          "毎朝1問：LINE の1日1問 https://line.me/R/ti/p/@690hrwei"],
+                          "LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei"],
            "about_site": "サイト：", "about_cert": "資格：", "summary_head": "■ この動画の内容",
            "cert_heading": "2つの資格が取得できます",
            "cert_sub": "資格の詳細と受験は、概要欄のリンクから",
