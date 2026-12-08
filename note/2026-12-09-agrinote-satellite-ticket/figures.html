@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../design/note/base.css">
+<style>
+.tiers{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin-top:30px}
+.tier{border-radius:22px;padding:22px 24px 24px;border:3px solid}
+.tier.free{border-color:var(--main);background:var(--pale)}
+.tier.paid{border-color:var(--warm);background:var(--warm-pale)}
+.tier .tn{font-size:20px;font-weight:800;color:#6b7686}
+.tier .tm{font-size:52px;font-weight:900;line-height:1.1;margin-top:4px}
+.tier.free .tm{color:var(--main)} .tier.paid .tm{color:var(--warm-deep)}
+.tier .tm small{font-size:24px}
+.tier .pr{display:inline-block;margin-top:10px;font-size:26px;font-weight:900;color:#fff;border-radius:99px;padding:4px 18px}
+.tier.free .pr{background:var(--main)} .tier.paid .pr{background:var(--warm)}
+.tier .td{font-size:19px;line-height:1.55;color:#3b4757;margin-top:12px}
+.tier svg{float:right;margin-left:12px}
+.partners{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:10px}
+.pt4{background:var(--gray-pale);border-radius:14px;padding:12px 10px;text-align:center}
+.pt4 .a{font-size:19px;font-weight:900;color:var(--deep)}
+.pt4 .b{font-size:15px;color:#4a5668;margin-top:2px}
+.dates{display:flex;gap:12px;margin-top:22px}
+.dt{flex:1;border-radius:14px;padding:12px 14px;background:#fff;border:2px solid #e3e7ee}
+.dt .d1{font-size:22px;font-weight:900;color:var(--deep)}
+.dt .d2{font-size:16px;color:#4a5668;margin-top:2px;line-height:1.4}
+.dt.hl{border-color:var(--warm)} .dt.hl .d1{color:var(--warm-deep)}
+.grids{display:grid;grid-template-columns:1fr 1fr 1fr;gap:22px;margin-top:30px}
+.gcell{text-align:center}
+.gcell .gt{font-size:24px;font-weight:900;color:var(--deep);margin-top:12px}
+.gcell .gn{font-size:40px;font-weight:900;line-height:1.1;margin-top:4px}
+.gcell .gd{font-size:17px;line-height:1.5;color:#4a5668;margin-top:6px}
+</style></head>
+<body>
+
+<!-- ================= THUMBNAIL ================= -->
+<section class="fig" id="thumbnail">
+  <svg class="stars" width="1280" height="670"><g fill="#fff" opacity=".5"><circle cx="660" cy="60" r="1.6"/><circle cx="820" cy="120" r="1.2"/><circle cx="1180" cy="80" r="1.8"/><circle cx="1010" cy="40" r="1.1"/><circle cx="560" cy="30" r="1"/><circle cx="900" cy="30" r="1.4"/></g></svg>
+  <svg class="art" viewBox="0 0 600 670">
+    <defs>
+      <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7fb0ff" stop-opacity=".45"/><stop offset="1" stop-color="#7fb0ff" stop-opacity=".03"/></linearGradient>
+      <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+    </defs>
+    <polygon points="360,140 90,520 600,520" fill="url(#beam)"/>
+    <g id="fields"></g>
+    <g transform="translate(360 130) rotate(-16) scale(.8)">
+      <circle r="46" fill="#7fb0ff" opacity=".25" filter="url(#glow)"/>
+      <rect x="-80" y="-14" width="52" height="28" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/>
+      <rect x="28" y="-14" width="52" height="28" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/>
+      <line x1="-28" y1="0" x2="28" y2="0" stroke="#cfdcec" stroke-width="3"/>
+      <rect x="-20" y="-22" width="40" height="44" rx="6" fill="#e9eef5"/><rect x="-20" y="-22" width="40" height="10" rx="4" fill="#ff6b2c"/>
+      <circle cx="0" cy="30" r="9" fill="#1a2433" stroke="#e9eef5" stroke-width="3"/>
+    </g>
+    <g font-family="Noto Sans CJK JP" font-weight="900" font-size="24">
+      <text x="120" y="640" fill="#cfe0ff">約10m 無料</text>
+      <text x="350" y="640" fill="#ffc2a8">約3m 有料</text>
+    </g>
+  </svg>
+  <div class="txt">
+    <div class="tag"><b>◆ NEWS</b><span>時事解説 ｜ 農業 × 衛星データ入門</span></div>
+    <div class="place"><svg width="30" height="30" viewBox="0 0 40 40"><path d="M20 3 C11 3 6 10 6 17 C6 27 20 37 20 37 C20 37 34 27 34 17 C34 10 29 3 20 3 Z" fill="#ff6b2c"/><circle cx="20" cy="17" r="6" fill="#0b1524"/></svg>アグリノート ｜ 2027年1月6日 正式版</div>
+    <h1>衛星画像の値札は<br><em>画素</em>と面積で決まる</h1>
+    <div class="sub">10mは無料、3mは有料。<br>費用感をこの例で読む</div>
+    <div class="statchip"><b>880円</b><span>高精度画像 1チケット（税込）<br>3圃場以内かつ1ha以内</span></div>
+  </div>
+  <div class="brand">Satellite <em>to</em> Decision</div>
+</section>
+
+<!-- ================= FIG 1 ================= -->
+<section class="fig" id="fig-1"><div class="pad">
+  <div class="eyebrow">発表の要点</div>
+  <h2>同じ圃場の衛星画像に、<br><em>無料の10m</em>と有料の3mの2段階</h2>
+  <div class="tiers">
+    <div class="tier free">
+      <svg width="110" height="110" viewBox="0 0 110 110" id="g10"></svg>
+      <div class="tn">標準画像</div>
+      <div class="tm">約10<small>m</small></div>
+      <div class="pr">無料</div>
+      <div class="td">パソコンのブラウザ版は、申し込みもチケットも不要。無料プランの会員も使える</div>
+    </div>
+    <div class="tier paid">
+      <svg width="110" height="110" viewBox="0 0 110 110" id="g3"></svg>
+      <div class="tn">高精度画像</div>
+      <div class="tm">約3<small>m</small></div>
+      <div class="pr">1チケット 880円</div>
+      <div class="td">税込。1チケットで合計3圃場以内かつ合計1ha以内。利用規約への同意が必要</div>
+    </div>
+  </div>
+  <div class="row-label">共同で開発した4社（画像の解析と提供はバイエル）</div>
+  <div class="partners">
+    <div class="pt4"><div class="a">アグリノート</div><div class="b">営農管理アプリ</div></div>
+    <div class="pt4"><div class="a">井関農機</div><div class="b">対応する農機</div></div>
+    <div class="pt4"><div class="a">ヤンマーアグリ</div><div class="b">対応する農機</div></div>
+    <div class="pt4"><div class="a">バイエル</div><div class="b">衛星画像の解析・提供</div></div>
+  </div>
+  <div class="dates">
+    <div class="dt"><div class="d1">2026年3月5日</div><div class="d2">お試し版を開始</div></div>
+    <div class="dt"><div class="d1">12月21日</div><div class="d2">お試し版の高精度画像が終わる</div></div>
+    <div class="dt hl"><div class="d1">2027年1月6日</div><div class="d2">正式版を開始</div></div>
+  </div>
+  <div class="src">出典：アグリノート株式会社の発表（2026年12月8日、PR TIMES）をもとに作図。マス目の絵はイメージ</div>
+</div></section>
+
+<!-- ================= FIG PIXELS ================= -->
+<section class="fig" id="fig-pixels"><div class="pad">
+  <div class="eyebrow">数字で見る（仮定：10aの正方形の圃場）</div>
+  <h2>10aの圃場は、10mなら<em>約10画素</em>、<br>3mなら約111画素</h2>
+  <div class="grids">
+    <div class="gcell"><svg width="260" height="260" viewBox="0 0 260 260" id="p10"></svg>
+      <div class="gt">標準画像 約10m</div><div class="gn" style="color:var(--main)">約10画素</div>
+      <div class="gd">1画素＝100㎡。<br>圃場の平均が分かる</div></div>
+    <div class="gcell"><svg width="260" height="260" viewBox="0 0 260 260" id="p3"></svg>
+      <div class="gt">高精度画像 約3m</div><div class="gn" style="color:var(--warm-deep)">約111画素</div>
+      <div class="gd">1画素＝9㎡。<br>圃場の中のムラまで描ける</div></div>
+    <div class="gcell"><svg width="260" height="260" viewBox="0 0 260 260" id="p1k"></svg>
+      <div class="gt">比べると：約1km</div><div class="gn" style="color:#4b5563">1画素＝100ha</div>
+      <div class="gd">欧州の土壌水分（無料）。<br>地域の傾向を見る</div></div>
+  </div>
+  <div class="tip"><svg width="36" height="36" viewBox="0 0 36 36" style="flex:none"><circle cx="18" cy="18" r="17" fill="#ff6b2c"/><path d="M18 9 V20" stroke="#fff" stroke-width="4" stroke-linecap="round"/><circle cx="18" cy="26" r="2.4" fill="#fff"/></svg><div>選び方の原理は1つ。<b>画素の大きさを、見たい対象の大きさと比べる</b></div></div>
+  <div class="src">画素の数は筆者の計算（10a＝1,000㎡の正方形とし、境目のずれは考えない）。マス目の絵はイメージ。細かさは、アグリノート株式会社の発表（2026年12月8日）とコペルニクスの発表（2026年12月7日）</div>
+</div></section>
+
+<!-- ================= FIG 2 ================= -->
+<section class="fig" id="fig-2"><div class="pad">
+  <div class="eyebrow">整理</div>
+  <h2>発表で<em>分かること</em>と、<br>発表に書かれていないこと</h2>
+  <div class="split">
+    <div class="col yes">
+      <h3><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#2f5d94"/><path d="M8 15 L13 20 L22 10" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>分かること</h3>
+      <div class="item"><div class="ic"><svg width="28" height="28" viewBox="0 0 28 28"><rect x="4" y="4" width="20" height="20" rx="3" fill="none" stroke="#2f5d94" stroke-width="3"/><path d="M11 4 V24 M17 4 V24 M4 11 H24 M4 17 H24" stroke="#2f5d94" stroke-width="2"/></svg></div><p><b>細かさで値段が分かれる</b>約10mは無料、約3mは有料</p></div>
+      <div class="item"><div class="ic"><svg width="28" height="28" viewBox="0 0 28 28"><path d="M4 8 L14 4 L24 8 V20 L14 24 L4 20 Z" fill="none" stroke="#2f5d94" stroke-width="3" stroke-linejoin="round"/></svg></div><p><b>面積と圃場の数で数える</b>1チケットで3圃場以内かつ1ha以内</p></div>
+      <div class="item"><div class="ic"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="9" cy="19" r="5" fill="none" stroke="#2f5d94" stroke-width="3"/><circle cx="21" cy="20" r="3.5" fill="none" stroke="#2f5d94" stroke-width="3"/><path d="M6 13 V7 H17 L21 13 Z" fill="none" stroke="#2f5d94" stroke-width="3" stroke-linejoin="round"/></svg></div><p><b>可変施肥マップを農機へ</b>井関・ヤンマーの対応農機、XAGのドローン</p></div>
+    </div>
+    <div class="col no">
+      <h3><svg width="30" height="30" viewBox="0 0 30 30"><circle cx="15" cy="15" r="14" fill="#6b7280"/><path d="M15 8 V17" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/><circle cx="15" cy="22" r="2.2" fill="#fff"/></svg>書かれていないこと</h3>
+      <div class="item"><div class="ic"><svg width="28" height="28" viewBox="0 0 28 28"><circle cx="14" cy="14" r="9" fill="none" stroke="#6b7280" stroke-width="3"/><path d="M14 9 V14 L18 17" stroke="#6b7280" stroke-width="3" stroke-linecap="round"/></svg></div><p><b>1チケットで何回撮れるか</b>1回分か、期間か。有効期限も</p></div>
+      <div class="item"><div class="ic"><svg width="28" height="28" viewBox="0 0 28 28"><path d="M8 20 H21 A5 5 0 0 0 20 10 A7 7 0 0 0 7 12 A4 4 0 0 0 8 20 Z" fill="none" stroke="#6b7280" stroke-width="3" stroke-linejoin="round"/></svg></div><p><b>どの衛星か、雲の日はどうなるか</b>何日おきに撮るかも書かれていない</p></div>
+      <div class="item"><div class="ic"><svg width="28" height="28" viewBox="0 0 28 28"><rect x="4" y="16" width="5" height="8" rx="1" fill="#c9d0d9"/><rect x="11.5" y="10" width="5" height="14" rx="1" fill="#c9d0d9"/><rect x="19" y="5" width="5" height="19" rx="1" fill="#c9d0d9"/><path d="M3 3 L25 25" stroke="#6b7280" stroke-width="3" stroke-linecap="round"/></svg></div><p><b>増収の約束はない</b>県の試験で差が出なかった例も</p></div>
+    </div>
+  </div>
+  <div class="src">出典：アグリノート株式会社の発表（2026年12月8日）。県の試験は、当サイトのユースケース集「水稲の可変施肥」の記事による</div>
+</div></section>
+
+<!-- ================= FIG ACTIONS ================= -->
+<section class="fig" id="fig-actions"><div class="pad">
+  <div class="eyebrow">今、できること</div>
+  <h2>費用感を自分で読む<em>3つの練習</em></h2>
+  <div class="acts">
+    <div class="act h"><div class="num">1</div><span class="who">計算する</span>
+      <h4>自分の圃場の<br>画素を数える</h4>
+      <p>10aなら10mで約10画素、3mで約111画素。見たいのは平均か、中のムラか</p>
+      <div class="chk">平均で足りるなら、無料の10mから始める</div></div>
+    <div class="act p"><div class="num">2</div><span class="who">書き出す</span>
+      <h4>料金の形を<br>4つで言う</h4>
+      <p>細かさ、面積、回数、年ごとの条件。今回は「回数」が書かれていない</p>
+      <div class="chk">値段は「何に対して払うか」で比べる</div></div>
+    <div class="act p"><div class="num">3</div><span class="who">聞く</span>
+      <h4>比べるときの<br>4つの質問</h4>
+      <p>どの衛星か、何日おきか、雲の日はどうなるか、1回の料金か期間の料金か</p>
+      <div class="chk">どのサービスにも同じ質問をする</div></div>
+  </div>
+</div></section>
+
+<!-- ================= LINK: QUIZ ================= -->
+<section class="link l-course" id="link-quiz">
+  <div class="shot">
+    <div class="page" style="height:300px;-webkit-mask-image:none">
+      <div class="bar"><i></i><i></i><i></i><span>サテライトデータビジネス検定 対策講座</span></div>
+      <div class="pc">
+        <div class="pk">10問力試し ｜ 無料</div>
+        <div class="pt">サテライトデータビジネス検定<br>10問力試し</div>
+        <div style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:16px"><div style="aspect-ratio:1;border-radius:8px;background:var(--main);color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">1</div><div style="aspect-ratio:1;border-radius:8px;background:var(--main);color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">2</div><div style="aspect-ratio:1;border-radius:8px;background:var(--main);color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">3</div><div style="aspect-ratio:1;border-radius:8px;background:var(--main);color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">4</div><div style="aspect-ratio:1;border-radius:8px;background:var(--main);color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">5</div><div style="aspect-ratio:1;border-radius:8px;background:var(--main);color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">6</div><div style="aspect-ratio:1;border-radius:8px;background:#e3e7ee;color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">7</div><div style="aspect-ratio:1;border-radius:8px;background:#e3e7ee;color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">8</div><div style="aspect-ratio:1;border-radius:8px;background:#e3e7ee;color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">9</div><div style="aspect-ratio:1;border-radius:8px;background:#e3e7ee;color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">10</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="kind">検定対策講座（非公式） ｜ 無料</div>
+    <div class="ttl">今の実力を<br>4択の10問で試す</div>
+    <div class="desc">オリジナルの4択10問。社内に先輩がいなくても、何から学ぶかが分かる</div>
+    <div class="tap"><span class="hand">👆</span>ここをタップ！ 力試しをする</div>
+  </div>
+</section>
+
+<!-- ================= LINK: CASE ================= -->
+<section class="link l-case" id="link-case1">
+  <div class="shot" style="background:linear-gradient(160deg,#eef4fb,#dbe7f5)">
+    <div class="page" style="height:300px;-webkit-mask-image:none">
+      <div class="bar"><i></i><i></i><i></i><span>Satellite <em>to</em> Decision ｜ ユースケース集</span></div>
+      <div class="pc">
+        <div class="pk" style="color:#c2410c">農業・食料 ／ 商用 ／ 国内</div>
+        <div class="pt">水稲の可変施肥を、<br>衛星の施肥マップと田植機で</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px">
+          <div style="background:var(--pale);border-radius:10px;padding:10px"><div style="font-size:24px;font-weight:900;color:var(--main)">4〜5%</div><div style="font-size:12px;color:#4a5668;font-weight:700">実証での増収</div></div>
+          <div style="background:#eef1f3;border-radius:10px;padding:10px"><div style="font-size:24px;font-weight:900;color:#4b5563">563/561kg</div><div style="font-size:12px;color:#4a5668;font-weight:700">県の試験（10aあたり）</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="kind">ユースケース集 ｜ 全文無料</div>
+    <div class="ttl">衛星の施肥マップで<br>収量は本当に増えるか</div>
+    <div class="desc">増えた実証と、差が出なかった県の試験。対応する田植機、雲、圃場の条件という限界</div>
+    <div class="tap"><span class="hand">👆</span>ここをタップ！ 事例を読む</div>
+  </div>
+</section>
+
+<!-- ================= LINK: YOUTUBE ================= -->
+<section class="link l-yt" id="link-yt">
+  <div class="shot" style="background:#000">
+    <svg width="430" height="370" viewBox="0 0 430 370">
+      <defs><linearGradient id="ytg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16314f"/><stop offset="1" stop-color="#0b1524"/></linearGradient></defs>
+      <rect x="30" y="70" width="370" height="208" rx="14" fill="url(#ytg)"/>
+      <g id="ytfields" transform="translate(30 70)"></g>
+      <g transform="translate(215 174)"><rect x="-42" y="-30" width="84" height="60" rx="16" fill="#ff0033"/><path d="M-10 -15 L18 0 L-10 15 Z" fill="#fff"/></g>
+      <rect x="30" y="272" width="370" height="6" fill="#3a3a3a"/><rect x="30" y="272" width="110" height="6" fill="#ff0033"/>
+    </svg>
+  </div>
+  <div class="body">
+    <div class="kind">▶ YouTube ｜ 講義動画</div>
+    <div class="ttl">営農支援サービスの<br>比べ方：7つの観点</div>
+    <div class="desc">作物、料金の形、更新の頻度、細かさ、連携、解約、現地の裏付けで比べる</div>
+    <div class="tap"><span class="hand">👆</span>ここをタップ！ 動画を見る</div>
+  </div>
+</section>
+
+<script>
+const rnd=(()=>{let s=11;return()=>(s=(s*9301+49297)%233280)/233280})();
+const green=v=>{const c=[[214,64,43],[255,176,59],[176,214,110],[86,170,80],[40,120,60]];const i=Math.min(4,Math.max(0,Math.floor(v*5)));return `rgb(${c[i]})`};
+// 圃場の中のムラ（なめらかな場）
+const field=(x,y)=>.55+.3*Math.sin(x*3.1+.4)*Math.cos(y*2.3)+.15*Math.sin((x+y)*6);
+function grid(id,n,size,pad){const g=document.getElementById(id);let o='';const c=(size-2*pad)/n;
+ for(let i=0;i<n;i++)for(let j=0;j<n;j++){const v=field((i+.5)/n,(j+.5)/n);o+=`<rect x="${pad+i*c}" y="${pad+j*c}" width="${c-1}" height="${c-1}" fill="${green(v)}"/>`;}
+ o+=`<rect x="${pad}" y="${pad}" width="${size-2*pad}" height="${size-2*pad}" fill="none" stroke="#0b1524" stroke-width="3" rx="2"/>`;g.innerHTML=o;}
+grid('g10',3,110,6); grid('g3',10,110,6);
+grid('p10',3,260,10); grid('p3',11,260,10);
+// 1km：1画素の中に、たくさんの圃場
+(function(){const g=document.getElementById('p1k');let o=`<rect x="10" y="10" width="240" height="240" fill="#9cb8db" rx="2"/>`;
+ for(let i=0;i<12;i++)for(let j=0;j<12;j++){o+=`<rect x="${14+i*19.6}" y="${14+j*19.6}" width="17" height="17" fill="none" stroke="#fff" stroke-width="1.2" opacity=".8"/>`;}
+ o+=`<rect x="10" y="10" width="240" height="240" fill="none" stroke="#0b1524" stroke-width="3" rx="2"/><text x="130" y="138" text-anchor="middle" font-size="24" font-weight="900" fill="#0b1524" font-family="Noto Sans CJK JP">1画素</text>`;g.innerHTML=o;})();
+// サムネイル：左は粗い圃場、右は細かい圃場（アイソメ）
+(function(){const g=document.getElementById('fields');let o='';
+ const iso=(cx,cy,n,w)=>{const P=(x,y)=>[cx+(x-y)*w,cy+(x+y)*w*.5];let s='';
+  for(let i=0;i<n;i++)for(let j=0;j<n;j++){const v=field((i+.5)/n,(j+.5)/n);const a=P(i/n,j/n),b=P((i+1)/n,j/n),c=P((i+1)/n,(j+1)/n),d=P(i/n,(j+1)/n);
+   s+=`<polygon points="${a} ${b} ${c} ${d}" fill="${green(v)}" stroke="#0b1524" stroke-width="${n>5?.6:1.5}"/>`;}
+  return s;};
+ o+=iso(190,430,3,120); o+=iso(430,430,10,120); g.innerHTML=o;})();
+(function(){const g=document.getElementById('ytfields');let o='';
+ for(let i=0;i<14;i++)for(let j=0;j<8;j++){const v=field(i/14,j/8);o+=`<rect x="${14+i*24.5}" y="${12+j*23.5}" width="23" height="22" fill="${green(v)}" opacity=".8"/>`;}g.innerHTML=o;})();
+</script>
+</body></html>
