@@ -13,6 +13,8 @@ on:
       - "casebook/*.qmd"
       - "landscape/**/*.qmd"
       - "scripts/figure_library.py"
+  schedule:
+    - cron: "23 20 * * *"   # 毎朝 5:23（日本時間）。自動マージは push の見回りを起こさないことがあるため
   workflow_dispatch:
 
 permissions:
