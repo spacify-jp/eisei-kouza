@@ -72,4 +72,4 @@
 
 （ここに ban-report.png｜https://spacify-jp.github.io/eisei-kouza/landscape/index.html）
 
-（ここに ban-youtube.png｜https://www.youtube.com/watch?v=-UTsgJ6yghc）
+（ここに ban-youtube.png｜https://www.youtube.com/@Satellite-to-Decision-JP）
