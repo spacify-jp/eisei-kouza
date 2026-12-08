@@ -90,8 +90,9 @@ L = {
            "cert_say": lambda a, b: (f"最後にお知らせです。Satellite to Decision では、{a}と{b}の2つの資格を取得できます。"
                                      "学んだことを形にしたい方は、概要欄のリンクから資格のページをご覧ください。ご視聴ありがとうございました。"),
            "cert_desc": lambda a, b: f"🎓 {a}・{b}の2つの資格を取得できます",
-           "seo_suffix": "【衛星データ活用】", "seo_keys": ("衛星", "SAR", "Sentinel", "リモートセンシング"),
-           "tags": ["衛星データ", "衛星データ活用", "リモートセンシング", "SAR", "Sentinel", "衛星データ解析", "衛星データ解析エンジニア", "衛星データマーケッター", "地球観測"]},
+           "seo_suffix": "【衛星データ活用】", "seo_keys": ("衛星", "SAR", "Sentinel", "リモートセンシング", "検定", "宇宙"),
+           # 読者は検定を受ける人と、宇宙業界への転職を考える人（patterns/persona.md）
+           "tags": ["衛星データ", "サテライトデータビジネス検定", "宇宙ビジネス", "宇宙業界", "衛星データ活用", "リモートセンシング", "SAR", "Sentinel", "衛星データ解析", "衛星データ解析エンジニア", "衛星データマーケッター", "地球観測"]},
     "en": {"agenda": "In this video", "sources": "Sources", "verify": "To be verified",
            "credit": lambda v: f"Voice: {v['credit']} · Host: {v['name']}",
            "transcript": "Full transcript of the video.", "chapters": "Chapters", "src_head": "Sources and credits",
