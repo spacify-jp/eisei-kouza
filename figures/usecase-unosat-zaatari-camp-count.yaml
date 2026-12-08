@@ -1,0 +1,86 @@
+# ユースケースの記事「難民キャンプの住居を衛星データで数える：国連のUNOSATがヨルダンのザータリで」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星の画像の判読が行う
+      items:
+        - 50cmの画像で住居と支援の建物を数える
+        - 前の月と比べ、増減と移動を示す
+        - 地図と数を毎月届ける
+    right:
+      title: 人が行う
+      items:
+        - 登録や調査で人数と暮らしを確かめる
+        - 物資と設備の量を決める
+        - キャンプを広げる用地を決める
+    note: 衛星で分かるのは建物の数と増減まで。人数は現地の登録で決まる
+
+  - id: count
+    type: bar
+    alt: 2013年9月30日時点のザータリ難民キャンプの建物の数
+    unit: 棟
+    source: UNITAR/UNOSAT（2013年10月4日の発表）。50cmの衛星画像の判読
+    items:
+      - label: 住居
+        value: 25922
+      - label: インフラと支援の建物
+        value: 1679
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 分かるのは建物の数まで
+        text: 人数は画像からは出ない
+        role: none
+      - title: 細かい画像が要る
+        text: 事例は50cmの画像
+        role: none
+      - title: 撮れる日に左右される
+        text: 雲や砂ぼこりの日は撮れない
+        role: none
+      - title: 月ごとの変化まで
+        text: 数日の急な動きは追えない
+        role: none
+      - title: 建物の中は見えない
+        text: 暮らしの状態は現地で確かめる
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 毎月の数を支援の計画に入れる手順
+    steps:
+      - title: 範囲を決める
+        text: 外周と対象
+        who: human
+      - title: 建物を数える
+        text: 50cmの画像で
+        who: satellite
+      - title: 前月と比べる
+        text: 増減と移動
+        who: satellite
+      - title: 登録と照合
+        text: 人数の増減と
+        who: human
+      - title: 計画を決める
+        text: 物資と用地
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 区画されたキャンプ
+        text: 住居の数
+      - title: 月ごとの増減
+        text: 増えた、移された
+      - title: 市街地の避難者
+        text: 建物と見分けにくい
+      - title: 人数と暮らし
+        text: 画像では分からない

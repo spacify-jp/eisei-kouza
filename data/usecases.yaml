@@ -2329,6 +2329,7 @@ usecases:
   verified: true
 - 'no': 117
   name: AIS非発信の漁船の検出
+  slug: gfw-untracked-fishing-sar
   theme: 水産・海洋
   field: 水産・養殖
   stage: 商用
@@ -2348,6 +2349,7 @@ usecases:
   verified: true
 - 'no': 118
   name: パイプライン沿いの無断工事の検知
+  slug: pipeline-third-party-sar
   theme: インフラ・建設
   field: インフラ維持管理
   stage: 商用
@@ -2367,6 +2369,7 @@ usecases:
   verified: true
 - 'no': 119
   name: 避難民キャンプの規模の把握
+  slug: unosat-zaatari-camp-count
   theme: 防災
   field: 防災・災害対応
   stage: 商用

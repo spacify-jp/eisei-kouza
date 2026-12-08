@@ -1,0 +1,87 @@
+# ユースケースの記事「ガス管の上の無断工事を衛星データで見つける：オランダのOrbital Eye」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星の解析が行う
+      items:
+        - 管路の回廊のレーダ画像を定期的に比べる
+        - 変化の出た地点を見つける
+        - 農地や港の無害な変化をふるい落とす
+        - 巡回員のタブレットに知らせる
+    right:
+      title: 人が行う
+      items:
+        - 地点に行き、工事かどうか確かめる
+        - 施工者に連絡し、管の位置を伝える
+        - 結果を記録する
+    note: 衛星が示すのは「変化のあった地点」まで。工事を止めるかは現地で決まる
+
+  - id: found
+    type: bar
+    alt: 欧州の高圧ガス管の事故を、誰が見つけたか
+    unit: "%"
+    source: 欧州ガスパイプライン事故データグループ（EGIG）の集計。欧州宇宙機関の2016年の記事より
+    items:
+      - label: 一般の人が見つけた
+        value: 37
+      - label: 点検で見つかった
+        value: 17
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 即日の検知はできない
+        text: 2016年の試行は平均12日に1回
+        role: none
+      - title: 無害な変化で誤報が出る
+        text: 農地や港の変化をふるい落とす
+        role: none
+      - title: 検出できる大きさは非公表
+        text: どの工事から拾えるか分からない
+        role: none
+      - title: 正しさの定義が非公表
+        text: 「95%超」は会社の説明
+        role: none
+      - title: 現地確認は残る
+        text: 管に触れるかは現地で決まる
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の通知を巡回に入れる手順
+    steps:
+      - title: 回廊の地図
+        text: 管路の位置と幅
+        who: human
+      - title: 変化を拾う
+        text: 無害を除く
+        who: satellite
+      - title: 通知する
+        text: タブレットへ
+        who: satellite
+      - title: 現地で確認
+        text: 施工者に連絡
+        who: human
+      - title: 見直す
+        text: 誤報を記録
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 重機の工事
+        text: 広い沿線、数日続く
+      - title: 建設の現場
+        text: 新しく現れる
+      - title: 農地の中の耕起
+        text: 無害な変化と紛れる
+      - title: 手で掘る作業
+        text: 小さく、短い

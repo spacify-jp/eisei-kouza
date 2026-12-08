@@ -1,0 +1,40 @@
+# note記事「追跡に現れない漁船を衛星データで数える」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星とAIが行う
+    items:
+    - レーダ画像から海上の船を見つける
+    - AISと照合し、信号のない船を分ける
+    - 漁船らしさを推定する
+    - 海域ごとの密度にする
+  right:
+    title: 人が行う
+    items:
+    - AISの義務と許可の情報と重ねる
+    - 重点的に監視する海域を決める
+    - 巡視や寄港時の検査で確かめる
+  note: 衛星が示すのは「説明のつかない船が多い海域」まで。違法かどうかは人が確かめる
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 外洋の大半は撮っていない
+    text: 解析したのは海の15%余り
+    role: none
+  - title: 25m未満の船は見逃しやすい
+    text: 50m以上なら9割超を検出
+    role: none
+  - title: 漁船かどうかは推定
+    text: 判定の正しさは90%超
+    role: none
+  - title: 沿岸1km以内と極域は対象外
+    text: 空白を「船がいない」と読まない
+    role: none
+  - title: 信号がない＝違法ではない
+    text: AISの義務は国と船の大きさで違う
+    role: none
