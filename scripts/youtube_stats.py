@@ -3,7 +3,8 @@
 
 書くもの：
   data/youtube/stats.json     動画ごとの今の数字（再生数、高評価、コメント。鍵に分析の権限があれば、
-                              視聴維持率、平均視聴時間、登録者の増減、表示回数とクリック率も）と、チャンネルごとの流入元（直近28日）
+                              視聴維持率、平均視聴時間、登録者の増減、視聴維持の曲線の要所も）、返信していないコメントの件数、
+                              チャンネルごとの流入元と検索の言葉（直近28日）
   data/youtube/history.jsonl  日ごとの記録（動画ごとの再生数と、取れれば視聴維持率）。伸び方を見るため
 
 分析（YouTube Analytics API）には、鍵に yt-analytics.readonly の権限が要る。無ければ、その部分は飛ばして
@@ -60,6 +61,26 @@ for ch in ("ja", "en"):
     chinfo = yt.channels().list(part="statistics,snippet", mine=True).execute()["items"][0]
     channels[ch] = {"name": chinfo["snippet"]["title"], "subscribers": int(chinfo["statistics"].get("subscriberCount", 0)),
                     "views": int(chinfo["statistics"].get("viewCount", 0)), "videos": int(chinfo["statistics"].get("videoCount", 0))}
+    # 返信していないコメント（直近30日）。本文と書いた人は記録しない（公開リポジトリのため）。動画ごとの件数だけ
+    try:
+        since = (today - datetime.timedelta(days=30)).isoformat()
+        unanswered = {}
+        r = yt.commentThreads().list(part="snippet,replies", allThreadsRelatedToChannelId=chinfo["id"], maxResults=100,
+                                     order="time").execute()
+        for t in r.get("items", []):
+            sn = t["snippet"]
+            top = sn["topLevelComment"]["snippet"]
+            if top.get("publishedAt", "")[:10] < since or top.get("authorChannelId", {}).get("value") == chinfo["id"]:
+                continue
+            replies = (t.get("replies") or {}).get("comments", [])
+            if any(c["snippet"].get("authorChannelId", {}).get("value") == chinfo["id"] for c in replies):
+                continue
+            unanswered[sn.get("videoId", "")] = unanswered.get(sn.get("videoId", ""), 0) + 1
+        for v in vids:
+            v["unanswered_comments"] = unanswered.get(v["id"], 0)
+        channels[ch]["unanswered_comments"] = sum(unanswered.values())
+    except HttpError as e:
+        channels[ch]["unanswered_comments"] = f"取れない（HTTP {e.resp.status}）"
     # 分析（権限があれば）
     try:
         ya = build("youtubeAnalytics", "v2", credentials=cr)
@@ -75,7 +96,6 @@ for ch in ("ja", "en"):
                 byid[d["video"]].update({"minutes": d["estimatedMinutesWatched"], "avg_view_sec": d["averageViewDuration"],
                                          "avg_view_pct": round(d["averageViewPercentage"], 1),
                                          "subs_gained": d["subscribersGained"], "subs_lost": d["subscribersLost"]})
-        # 表示回数とクリック率（API で取れないことがある。取れなければ飛ばす）
         # サムネイルの表示回数とクリック率は、Analytics API の報告に無い（YouTube Studio でだけ見られる）
         channels[ch]["ctr"] = "API に無い（Studio で見る）"
         d28 = (today - datetime.timedelta(days=28)).isoformat()
@@ -86,6 +106,32 @@ for ch in ("ja", "en"):
                                metrics="views,subscribersGained,subscribersLost,averageViewPercentage").execute()
         if r.get("rows"):
             channels[ch]["last_28d"] = dict(zip([c["name"] for c in r["columnHeaders"]], r["rows"][0]))
+        # 検索で見つけてもらった言葉（直近28日、上位25）。題名の言葉選びに使う
+        try:
+            r = ya.reports().query(ids="channel==MINE", startDate=d28, endDate=today.isoformat(),
+                                   dimensions="insightTrafficSourceDetail", metrics="views",
+                                   filters="insightTrafficSourceType==YT_SEARCH", sort="-views", maxResults=25).execute()
+            channels[ch]["search_terms_28d"] = [{"term": a, "views": b} for a, b in r.get("rows", [])]
+        except HttpError as e:
+            channels[ch]["search_terms_28d"] = f"取れない（HTTP {e.resp.status}）"
+        # 視聴維持の曲線（再生20回以上の動画）。冒頭（5%）・前半（25%）・中ほど（50%）・終わり（95%）で、
+        # 見ている人の割合（audienceWatchRatio）と、同じ長さの動画との比べ（relativeRetentionPerformance、0.5 が平均）
+        for v in vids:
+            if v.get("views", 0) < 20:
+                continue
+            try:
+                r = ya.reports().query(ids="channel==MINE", startDate=start, endDate=today.isoformat(),
+                                       dimensions="elapsedVideoTimeRatio", metrics="audienceWatchRatio,relativeRetentionPerformance",
+                                       filters="video==" + v["id"]).execute()
+                rows = r.get("rows", [])
+                pts = {}
+                for want in (0.05, 0.25, 0.5, 0.95):
+                    if rows:
+                        row = min(rows, key=lambda x: abs(x[0] - want))
+                        pts[str(want)] = [round(row[1], 3), round(row[2], 3)]
+                v["retention"] = pts
+            except HttpError:
+                pass
         channels[ch]["analytics"] = "取得"
     except HttpError as e:
         msg = ""

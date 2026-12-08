@@ -88,13 +88,18 @@ jobs:
           sys.exit(0 if doc.get("publish", True) is False else 1)
           EOF
               then echo "skip（publish: false）: $id"; continue; fi
-              # 公開日（release: 2026-12-09。日本時間）より前の台本は、まだ作らない。毎日1本ずつ出すため
+              # 公開日時（release: 2026-12-09 か "2026-12-09 19:00"。日本時間）より前の台本は、まだ作らない。毎日1本ずつ出すため
+              # 時刻が無ければ、その日の 0:00 から。投稿時間を試すときは時刻を書く（patterns/outputs/video_playbook.md の F2）
               if python - "$s" <<'EOF'
           import sys, yaml, datetime
           doc = yaml.safe_load(open(sys.argv[1], encoding="utf-8")) or {}
           rel = doc.get("release")
-          today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date()
-          sys.exit(0 if rel and datetime.date.fromisoformat(str(rel)) > today else 1)
+          now = datetime.datetime.utcnow() + datetime.timedelta(hours=9)
+          if not rel:
+              sys.exit(1)
+          rel = str(rel).strip()
+          when = datetime.datetime.fromisoformat(rel if len(rel) > 10 else rel + " 00:00")
+          sys.exit(0 if when > now else 1)
           EOF
               then echo "まだ（release より前）: $id"; continue; fi
               case "$id" in *-en) ch=en ;; *) ch=ja ;; esac
