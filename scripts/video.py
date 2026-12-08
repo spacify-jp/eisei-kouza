@@ -71,19 +71,19 @@ L = {
                     "どの衛星会社にも解析会社にも属さない立場で作っています。"],
            # 資格の案内（全動画の最後に入る）
            "intro_heading": "Satellite to Decision とは",
-           "intro_items": ["衛星データ 利活用市場レポート", "衛星データの資格試験：衛星データマーケッター／衛星データ解析エンジニア", "活用事例・学習プログラム・RFPと相見積もりの相談"],
+           # 3つの場面（patterns/persona.md）：先輩の代わり・自習の道筋・認定という物差し
+           "intro_items": ["社内に先輩がいなくても：検定対策講座と練習問題（先輩の代わり）", "転職で、ひとりで学ぶなら：学ぶ順番と仕事の対応表（自習の道筋）", "できることを示す：検定と独自資格（認定という物差し）"],
            "intro_sub": "noteはこちら（QRコードでも開けます）",
-           "intro_say": ("この動画を作っている Satellite to Decision は、衛星データの利活用市場レポートと、"
-                         "衛星データの資格試験、衛星データマーケッターと衛星データ解析エンジニアを運営しています。"
+           "intro_say": ("この動画を作っている Satellite to Decision は、衛星データの、先輩の代わりです。"
+                         "社内に教えられる人がいないとき、転職でひとりで学ぶとき、できることを物差しで示したいときのために、講座と練習問題、検定の対策と資格を用意しています。"
                          "noteのアドレスとQRコードは、画面のとおりです。"),
            "about_head": "■ Satellite to Decision について",
-           "about_body": ["Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。",
-                          "提供しているもの：",
-                          "・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）",
-                          "・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）",
-                          "・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）",
-                          "・資格試験：衛星データマーケッター／衛星データ解析エンジニア",
-                          "・法人向け：RFPの作成と相見積もりの支援、研修"],
+           "about_body": ["Satellite to Decision は、衛星データの、先輩の代わりです。どの衛星会社にも解析会社にも属しません。",
+                          "こんな方のために作っています：",
+                          "・社内に衛星データを教えられる先輩がいない方 → 先輩の代わり：サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/",
+                          "・宇宙業界への転職で、ひとりで学ぶ方 → 自習の道筋：学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/",
+                          "・できることを示す物差しがほしい方 → 認定という物差し：検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/",
+                          "毎朝1問：LINE の1日1問 https://line.me/R/ti/p/@690hrwei"],
            "about_site": "サイト：", "about_cert": "資格：", "summary_head": "■ この動画の内容",
            "cert_heading": "2つの資格が取得できます",
            "cert_sub": "資格の詳細と受験は、概要欄のリンクから",
@@ -92,33 +92,32 @@ L = {
            "cert_desc": lambda a, b: f"🎓 {a}・{b}の2つの資格を取得できます",
            "seo_suffix": "【衛星データ活用】", "seo_keys": ("衛星", "SAR", "Sentinel", "リモートセンシング", "検定", "宇宙"),
            # 読者は検定を受ける人と、宇宙業界への転職を考える人（patterns/persona.md）
-           "tags": ["衛星データ", "サテライトデータビジネス検定", "宇宙ビジネス", "宇宙業界", "衛星データ活用", "リモートセンシング", "SAR", "Sentinel", "衛星データ解析", "衛星データ解析エンジニア", "衛星データマーケッター", "地球観測"]},
+           "tags": ["衛星データ", "サテライトデータビジネス検定", "衛星データ 入門", "衛星データ 独学", "宇宙業界 転職", "衛星データ 資格", "宇宙ビジネス", "宇宙業界", "衛星データ活用", "リモートセンシング", "SAR", "Sentinel", "衛星データ解析", "衛星データ解析エンジニア", "衛星データマーケッター", "地球観測"]},
     "en": {"agenda": "In this video", "sources": "Sources", "verify": "To be verified",
            "credit": lambda v: f"Voice: {v['credit']} · Host: {v['name']}",
            "transcript": "Full transcript of the video.", "chapters": "Chapters", "src_head": "Sources and credits",
            "foot": ["Satellite to Decision | From Earth observation data to business decisions.",
                     "Made independently of any satellite operator or analytics company."],
            "intro_heading": "About Satellite to Decision",
-           "intro_items": ["Satellite data market reports", "Two certifications: Satellite Data Marketer / Satellite Data Analysis Engineer", "Use cases, training, and help with RFPs and competitive quotes"],
+           "intro_items": ["No one to teach you at work? Short steps and practice questions", "Changing careers into space? A self-study path", "Show what you can do: certifications as a yardstick"],
            "intro_sub": "Website (scan the QR code to open)",
-           "intro_say": ("Satellite to Decision, which makes this video, publishes satellite data market reports and runs two certifications - "
-                         "Satellite Data Marketer, and Satellite Data Analysis Engineer. The website address and QR code are on screen."),
+           "intro_say": ("Satellite to Decision, which makes this video, is your senior colleague for satellite data - "
+                         "for people with no one to teach them at work, people changing careers into the space industry, and anyone who needs a yardstick to show what they can do. "
+                         "The website address and QR code are on screen."),
            "about_head": "About Satellite to Decision",
-           "about_body": ["Satellite to Decision organises what you need to know to use satellite data in business decisions, from the buyer's side. Independent of any satellite operator or analytics company.",
-                          "What we offer:",
-                          "- Satellite data market reports (market size, players, overseas cases, barriers by sector)",
-                          "- Satellite data use cases (where it fits in the workflow, what decision it supports, cost estimates)",
-                          "- Training in satellite data analysis and use (courses, analysis curriculum, case questions)",
-                          "- Certifications: Satellite Data Marketer / Satellite Data Analysis Engineer",
-                          "- For organisations: help writing RFPs and gathering competitive quotes, training"],
+           "about_body": ["Satellite to Decision is your senior colleague for satellite data. Independent of any satellite operator or analytics company.",
+                          "Made for:",
+                          "- People with no one at work to teach them satellite data -> a stand-in senior: free introductory chapters and practice questions https://spacify-jp.github.io/sdb-course/en/",
+                          "- People changing careers into the space industry -> a self-study path you can follow on your own",
+                          "- Anyone who needs a yardstick to show what they can do -> certifications: Satellite Data Marketer / Satellite Data Analysis Engineer"],
            "about_site": "Website: ", "about_cert": "Certifications: ", "summary_head": "What this video covers",
            "cert_heading": "Two certifications you can earn",
            "cert_sub": "Details and exams - see the link in the description",
            "cert_say": lambda a, b: (f"One last thing. At Satellite to Decision you can earn two certifications - {a}, and {b}. "
                                      "If you want to turn what you learned into a credential, see the link in the description. Thanks for watching."),
            "cert_desc": lambda a, b: f"🎓 Earn two certifications: {a} and {b}",
-           "seo_suffix": " | Satellite Data", "seo_keys": ("satellite", "SAR", "Sentinel", "remote sensing", "Earth observation"),
-           "tags": ["satellite data", "earth observation", "remote sensing", "SAR", "Sentinel", "satellite data analysis", "satellite data analysis engineer", "satellite data marketer", "GIS"]},
+           "seo_suffix": " | Satellite Data", "seo_keys": ("satellite", "SAR", "Sentinel", "remote sensing", "Earth observation", "space"),
+           "tags": ["satellite data", "satellite data for beginners", "learn satellite data", "space industry career change", "satellite data certification", "earth observation", "remote sensing", "SAR", "Sentinel", "satellite data analysis", "satellite data analysis engineer", "satellite data marketer", "GIS"]},
 }
 
 W, H = 1920, 1080
@@ -379,9 +378,17 @@ def slide_cta(s, ctx):
 
 
 # 動画の途中に1回入れる短い告知。種類は動画のidで回す（台本の promo: rfp|corporate|cert|market で固定、promo: false で外す）
+SDB = "https://spacify-jp.github.io/sdb-course/"
 PROMOS = {
     "ja": {
         "kicker": "お知らせ",
+        # 3つの場面（patterns/persona.md）。動画の途中の告知は、この3つを回す
+        "senpai": {"heading": "社内に先輩がいなくても", "lines": ["衛星データの、先輩の代わりに", "何から・どの順に学ぶかを、1ステップ5分の講座と練習問題で"], "url": SDB + "learn/#quiz",
+                   "say": "ひとつお知らせです。社内に衛星データを教えられる先輩がいなくても大丈夫です。何から、どの順に学ぶかを、1ステップ5分の講座と練習問題にしました。まずは無料の10問力試しから。概要欄のリンクへどうぞ。"},
+        "michi": {"heading": "転職で、ひとりで学ぶなら", "lines": ["社内研修の外でも、学ぶ順番はここに", "宇宙業界の仕事と、今の経験の対応表も"], "url": SDB + "career/",
+                  "say": "ひとつお知らせです。宇宙業界への転職を考えていて、ひとりで学ぶしかない方へ。学ぶ順番と、今の経験が業界のどの仕事に当たるかの対応表をまとめました。概要欄のリンクからどうぞ。"},
+        "monosashi": {"heading": "できることを、物差しで示す", "lines": ["サテライトデータビジネス検定の対策講座（非公式）", "独自資格：衛星データマーケッター／解析エンジニア"], "url": SDB + "exam/",
+                      "say": "ひとつお知らせです。学んだことを示す物差しとして、サテライトデータビジネス検定があります。この講座はその非公式の対策講座です。私たちの独自資格もあります。概要欄のリンクからどうぞ。"},
         "rfp": {"heading": "RFPと相見積もりの支援", "lines": ["衛星データの導入を検討中の方へ", "RFP（提案依頼書）の作成と相見積もりを、どの事業者にも属さない立場で支援します"],
                 "say": "ひとつお知らせです。衛星データの導入を検討中なら、RFPの作成と相見積もりを、どの衛星会社にも解析会社にも属さない立場で支援しています。概要欄のフォームからご相談ください。"},
         "corporate": {"heading": "法人プランと研修", "lines": ["法人向けに、社内研修と法人プランがあります", "市場レポート・事例・学習プログラムをチームで使えます"],
@@ -393,6 +400,12 @@ PROMOS = {
     },
     "en": {
         "kicker": "A quick note",
+        "senpai": {"heading": "No one to teach you at work?", "lines": ["Your senior colleague for satellite data", "What to learn, in what order - short steps and practice questions"], "url": SDB + "en/learn/",
+                   "say": "A quick note. If there is no one at work who can teach you satellite data, we put what to learn, and in what order, into short steps with practice questions. Start with the free chapters - see the link in the description."},
+        "michi": {"heading": "Changing careers into space?", "lines": ["A self-study path outside company training", "Start with the free chapters"], "url": SDB + "en/",
+                  "say": "A quick note. If you are moving into the space industry and have to learn on your own, here is a self-study path. See the link in the description."},
+        "monosashi": {"heading": "A yardstick for what you can do", "lines": ["Certifications show what you have learned", "Satellite Data Marketer / Satellite Data Analysis Engineer"], "url": "",
+                      "say": "A quick note. Certifications are a yardstick to show what you can do. More at the end of the video and in the description."},
         "rfp": {"heading": "Help with RFPs and competitive quotes", "lines": ["Considering satellite data for your organisation?", "We help you write the RFP and gather competitive quotes - independent of any vendor"],
                 "say": "A quick note. If you are considering satellite data, we help you write the request for proposal and gather competitive quotes, independent of any satellite operator or analytics company. See the form in the description."},
         "corporate": {"heading": "Plans and training for organisations", "lines": ["In-house training and a corporate plan", "Market reports, use cases and training for your whole team"],
@@ -424,12 +437,14 @@ def slide_promo(s, ctx):
 def promo_scene(ctx, vid):
     """途中の告知の場面を作る。種類は台本の promo か、動画のidで回す。"""
     import hashlib
-    kinds = ["rfp", "corporate", "cert", "market"]
+    kinds = ["senpai", "michi", "monosashi"]   # 3つの場面（patterns/persona.md）。古い種類は台本で指定したときだけ
     want = ctx.get("promo")
-    kind = want if want in kinds else kinds[int(hashlib.md5(vid.encode()).hexdigest(), 16) % len(kinds)]
+    kind = want if want in kinds + ["rfp", "corporate", "cert", "market"] else kinds[int(hashlib.md5(vid.encode()).hexdigest(), 16) % len(kinds)]
     v = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8"))
     url = v.get("site", {}).get("url_en" if LANG == "en" else "url", "")
-    if kind == "cert":
+    if PROMOS[LANG][kind].get("url"):
+        url = PROMOS[LANG][kind]["url"]
+    elif kind in ("cert", "monosashi"):
         url = v.get("cert", {}).get("url_en" if LANG == "en" else "url", url)
     elif kind in ("rfp", "corporate"):
         url = url.rstrip("/") + ("/en/register.html" if LANG == "en" else "/register.html") if url else ""
