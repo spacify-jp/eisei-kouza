@@ -1,0 +1,44 @@
+# 講義動画「衛星データで都市の二酸化窒素を見る」（video/lecture-codex-5-21-atmospheric-gas）の図。
+# 章の図（figures/codex-5-21-atmospheric-gas.yaml の mechanism と readable）に足りない分だけを置く。
+# 中身は章（learn/codex/codex-5-21-atmospheric-gas.qmd）の「手順」と「コードのレビュー観点」から。
+# 品質の値0.75、画素5.5km×3.5km、mol/m²の出典：KNMI「S5P L2 PUM Nitrogendioxide」issue 5.0.0（2026年11月11日）。
+
+figures:
+  - id: errors
+    type: cards
+    alt: AIが返した二酸化窒素の月平均のコードにある4つの誤り。1つ目は品質の値で選んでいないこと（0.75より大きい画素だけを残す）。2つ目は画素の5.5km×3.5kmより細かい0.01度の格子に、滑らかにする補間で落としていること。3つ目は格子ごとの有効な日数を数えていないこと。4つ目は柱の量（mol/m²）に100万を掛けてppmと呼び、環境基準と比べていること
+    columns: 2
+    items:
+      - title: 品質の値で選ばない
+        text: 0.75より大きい画素だけを残し、除いた割合も出す
+        role: none
+      - title: 画素より細かく補間
+        text: 0.01度に滑らかに補間。画素と同じくらいの格子に
+        role: none
+      - title: 日数を数えない
+        text: 格子ごとの有効な日数の地図を、平均と並べる
+        role: none
+      - title: 柱の量をppmに
+        text: mol/m²のまま出す。環境基準との比較は書かせない
+        role: none
+    note: 出典：KNMI「S5P L2 PUM Nitrogendioxide」issue 5.0.0（2026年）、環境省「大気汚染に係る環境基準」
+
+  - id: steps
+    type: flow
+    alt: 二酸化窒素の月平均の地図を作る5つの手順。人が範囲と期間と比べる相手を決め、AIが品質の値で観測を選び、AIが格子に落として月ごとの平均と日数を出し、AIが表にまとめ、人が目視と測定局の値との突き合わせで確かめる
+    steps:
+      - title: 範囲と期間
+        text: 測定局の値も単位つきで
+        who: human
+      - title: 品質で選ぶ
+        text: 0.75より大きい画素だけ
+        who: satellite
+      - title: 平均と日数
+        text: 格子ごとの月平均と日数
+        who: satellite
+      - title: 表にまとめる
+        text: 中央値と日数の最小値
+        who: satellite
+      - title: 確かめる
+        text: 日数の地図と測定局の値
+        who: human
