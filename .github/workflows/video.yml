@@ -12,6 +12,7 @@
 #  - それ以外                     → 日本語チャンネル（Secret は YT_*）。声は video/voices.yaml から動画ごとに自動で選ぶ（Style-Bert-VITS2）
 #  - 公開範囲は public
 #  - 台本に publish: false と書いてあるものは投稿しない（試作など）
+#  - 台本に release: YYYY-MM-DD（日本時間）があるものは、その日になるまで作らない（毎日1本ずつ出す）
 #
 # 一時停止：video/PAUSE というファイルが main にあるあいだ、見回り（schedule・push）は投稿を止める。
 #           ファイルの中に動画のid（1行に1つ。# はコメント、* のワイルドカード可）を書くと、そのidだけ止める。
@@ -87,6 +88,15 @@ jobs:
           sys.exit(0 if doc.get("publish", True) is False else 1)
           EOF
               then echo "skip（publish: false）: $id"; continue; fi
+              # 公開日（release: 2026-12-09。日本時間）より前の台本は、まだ作らない。毎日1本ずつ出すため
+              if python - "$s" <<'EOF'
+          import sys, yaml, datetime
+          doc = yaml.safe_load(open(sys.argv[1], encoding="utf-8")) or {}
+          rel = doc.get("release")
+          today = (datetime.datetime.utcnow() + datetime.timedelta(hours=9)).date()
+          sys.exit(0 if rel and datetime.date.fromisoformat(str(rel)) > today else 1)
+          EOF
+              then echo "まだ（release より前）: $id"; continue; fi
               case "$id" in *-en) ch=en ;; *) ch=ja ;; esac
               pairs="$pairs $id:$ch:public"
               n=$((n+1)); [ "$n" -ge 4 ] && break
