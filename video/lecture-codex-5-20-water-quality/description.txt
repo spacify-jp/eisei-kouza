@@ -1,0 +1,55 @@
+衛星データで湖の水質を見る：Sentinel-2の帯域比と岸の高い帯
+
+■ この動画の内容
+Sentinel-2の705nm（B5）と665nm（B4）の反射率の比で、湖やダム湖の植物プランクトンの目安の地図を作る章。湖の縁が全部高く出る「岸に沿った高い帯」は、混ざった画素、隣接効果、湖底が原因で、植物プランクトンではないことが多いこと、水面だけを取り出して岸から縮め、比のまま現地の値と突き合わせることを押さえます。AIが返した誤りのあるコードを一緒に読み、帯域、岸、係数、単位の4つの誤りを見つけます。宿題つき。
+
+▶ ダム湖の指示文の例とケース問題の解説は、章のページで
+https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-5-20-water-quality.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-20-water-quality
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-20-water-quality&utm_content=cert
+
+■ Satellite to Decision について
+Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
+提供しているもの：
+・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）
+・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）
+・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
+・資格試験：衛星データマーケッター／衛星データ解析エンジニア
+・法人向け：RFPの作成と相見積もりの支援、研修
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-20-water-quality&utm_content=about
+資格：https://note.com/s_to_decision
+
+■ 章立て
+0:00 衛星データで湖の水質を見る
+0:30 Satellite to Decision とは
+0:46 できるようになること
+1:34 しくみ：665nmと705nmの比で見る
+2:49 しくみ：水面の画素の値は、3つの光の足し算
+3:53 しくみ：岸に沿った高い帯と、本当の増え方
+4:47 AIへの頼み方
+5:43 一緒にやってみよう：縮めたら、何画素残るか
+6:37 一緒に：AIのコードを読む
+7:26 法人プランと研修
+7:39 一緒に：判定する
+8:49 結果を目で確かめる
+9:41 言えること、言えないこと
+10:31 向かない条件
+11:13 手順のまとめ
+12:07 宿題：ケース問題 問2（短答）
+12:50 宿題を解いたら、章のページで答え合わせ
+13:02 2つの資格が取得できます
+
+■ 出典と表記
+出典：ESA「S2 Mission」SentiWiki（B4 665nm・10m、B5 705nm・20m、B8 842nm・10m）
+出典：ESA「Sentinel-2 Level-2A ATBD」V2.10.0（水面向けでない、ぎらつきの補正なし、隣接効果1km、SCLの番号）
+出典：Soomets ほか、Sensors 20(3) 742、2020年（4つの湖の49地点、決定係数0.84、誤差10.5mg/m³）
+出典：国土交通省「今後の湖沼水質管理の指標について（案）」平成22年（クロロフィルa、μg/L）
+出典：環境省「水質汚濁に係る環境基準」別表2（湖沼の項目）、ESA「OLCI Products」（約300m）
+幅100mの入り江、岸の帯が2倍、中央値0.9と1.4、12.4mg/L、係数14.0と−7.0は、章の作例です
+計算：100m ÷ 20m ＝ 5画素、5 − 2 × 2 ＝ 1画素。2画素 × 20m ＝ 40m
+計算：12.4mg/L × 1,000 ＝ 12,400μg/L（μg/L ＝ mg/m³）
+音声：AivisSpeech: 立神ケイ（ACML 1.0）/ Style-Bert-VITS2　案内役：立神ケイ
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
