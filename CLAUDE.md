@@ -171,8 +171,8 @@ noteへの投稿は人が行う。Claudeは投稿しない。プルリクエス�
 
 数字は `data/youtube/stats.json`（毎朝 yt-stats が更新）と `history.jsonl`。直した記録は `data/youtube/changes.jsonl`。
 
-1. stats.json の `channels.*.analytics` を見る。「権限なし」なら、再生数・高評価だけで判断し、報告に「視聴維持率とクリック率は鍵の作り直し待ち」と書く
-2. 公開から7日以上の動画を、同じ種類（id の頭：exam、lecture、usecase、report、codex。英語は別）の中で比べる。再生数、視聴維持率（avg_view_pct）、クリック率（ctr）、登録者の増加。数字の少ない動画（再生20回未満など）は判断に使わない
+1. stats.json の `channels.*.analytics` を見る。「取得」でなければ、再生数・高評価だけで判断し、報告にその理由を書く
+2. 公開から7日以上の動画を、同じ種類（id の頭：exam、lecture、usecase、report、codex。英語は別）の中で比べる。再生数、視聴維持率（avg_view_pct）、登録者の増加、流入元（traffic_28d）。クリック率は API で取れないので使わない。数字の少ない動画（再生20回未満など）は判断に使わない
 3. 直すのは週に8本まで。changes.jsonl で28日以内に直した動画は直さない（前と後を比べるため）。直してよいのは次だけ：
    - 題名：台本の `yt_title`（検索の言葉を先頭近くに。事実は変えない。40字以内、英語は70字以内）
    - サムネイル：台本の `thumb`（10字以内）

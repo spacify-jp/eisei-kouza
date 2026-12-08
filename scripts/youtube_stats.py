@@ -76,25 +76,8 @@ for ch in ("ja", "en"):
                                          "avg_view_pct": round(d["averageViewPercentage"], 1),
                                          "subs_gained": d["subscribersGained"], "subs_lost": d["subscribersLost"]})
         # 表示回数とクリック率（API で取れないことがある。取れなければ飛ばす）
-        # 動画を絞り込む形は 400 になるため、上位の動画の一覧（並べ替え・最大200本）の形で取る
-        try:
-            r = ya.reports().query(ids="channel==MINE", startDate=start, endDate=today.isoformat(), dimensions="video",
-                                   metrics="videoThumbnailImpressions,videoThumbnailImpressionsClickRate",
-                                   sort="-videoThumbnailImpressions", maxResults=200).execute()
-            cols = [c["name"] for c in r["columnHeaders"]]
-            for row in r.get("rows", []):
-                d = dict(zip(cols, row))
-                if d["video"] in byid:
-                    byid[d["video"]].update({"impressions": d["videoThumbnailImpressions"],
-                                             "ctr": d["videoThumbnailImpressionsClickRate"]})
-            channels[ch]["ctr"] = "取得"
-        except HttpError as e:
-            msg = ""
-            try:
-                msg = json.loads(e.content.decode())["error"]["message"][:200]
-            except Exception:
-                pass
-            channels[ch]["ctr"] = f"取れない（HTTP {e.resp.status}）{msg}"
+        # サムネイルの表示回数とクリック率は、Analytics API の報告に無い（YouTube Studio でだけ見られる）
+        channels[ch]["ctr"] = "API に無い（Studio で見る）"
         d28 = (today - datetime.timedelta(days=28)).isoformat()
         r = ya.reports().query(ids="channel==MINE", startDate=d28, endDate=today.isoformat(), dimensions="insightTrafficSourceType",
                                metrics="views,estimatedMinutesWatched", sort="-views").execute()
@@ -105,7 +88,12 @@ for ch in ("ja", "en"):
             channels[ch]["last_28d"] = dict(zip([c["name"] for c in r["columnHeaders"]], r["rows"][0]))
         channels[ch]["analytics"] = "取得"
     except HttpError as e:
-        channels[ch]["analytics"] = f"権限なし（HTTP {e.resp.status}）。鍵に yt-analytics.readonly が要る"
+        msg = ""
+        try:
+            msg = json.loads(e.content.decode())["error"]["message"][:200]
+        except Exception:
+            pass
+        channels[ch]["analytics"] = f"取れない（HTTP {e.resp.status}）{msg}"
     except Exception as e:
         channels[ch]["analytics"] = f"取れない（{e.__class__.__name__}）"
 
