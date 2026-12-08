@@ -154,7 +154,7 @@ noteへの投稿は人が行う。Claudeは投稿しない。プルリクエス�
 サテライトデータビジネス検定 対策講座（非公式。サイトは spacify-jp/sdb-course）の、無料の範囲（第1〜2章）を1ステップ1本の動画にする。原稿の正本は sdb-course の `course/chapters/ch01.js`・`ch02.js`（会員の章 第3章以降は**動画にしない**。原稿を公開の場所に出さないため）。
 
 1. `video/exam-ch*/` を見て、まだ台本の無い最初のステップを選ぶ（ch01 の s1 → s8 → tf、次に ch02 の s1 → s8 → tf）。1回に1本。全部あれば作らず報告して終わる
-2. 章のファイルから、そのステップの lead・body・checks（4択）・sources を読む。**台本の事実は章にあるものだけ**（年・数字・順番・解釈を足さない）
+2. `patterns/outputs/video_learnings.md`（数字から分かったこと）を読む。章のファイルから、そのステップの lead・body・checks（4択）・sources を読む。**台本の事実は章にあるものだけ**（年・数字・順番・解釈を足さない）
 3. `video/exam-<章>-<ステップ>/script.yaml` を、`video/exam-ch01-s1/script.yaml` を手本に書く。決まり：
    - `series: EXAM`、`kicker: サテライトデータビジネス検定 対策講座`、`number`（通し番号）、`total: 106`、`intro: false`、`promo: false`、`cert: false`
    - `playlist: サテライトデータビジネス検定 対策講座（第1〜2章・無料）`
@@ -166,6 +166,22 @@ noteへの投稿は人が行う。Claudeは投稿しない。プルリクエス�
 4. `python scripts/video.py exam-<章>-<ステップ> --slides` で文字のはみ出しを見る。`python scripts/verify_script.py` を通す
 5. 別の目の点検：サブエージェントに台本と章のそのステップの本文・確認問題・出典だけを渡し、`patterns/outputs/video_review.md` で点検させる。A（事実）は全部直す
 6. ブランチ `learn/<日付>-exam` でプルリクエスト（自動マージの対象）。マージ後、release の日の見回りで日本語チャンネルに public で投稿される
+
+## 「YouTube を改善して」と頼まれたら（毎週の自動実行「YouTube の改善」も同じ）
+
+数字は `data/youtube/stats.json`（毎朝 yt-stats が更新）と `history.jsonl`。直した記録は `data/youtube/changes.jsonl`。
+
+1. stats.json の `channels.*.analytics` を見る。「権限なし」なら、再生数・高評価だけで判断し、報告に「視聴維持率とクリック率は鍵の作り直し待ち」と書く
+2. 公開から7日以上の動画を、同じ種類（id の頭：exam、lecture、usecase、report、codex。英語は別）の中で比べる。再生数、視聴維持率（avg_view_pct）、クリック率（ctr）、登録者の増加。数字の少ない動画（再生20回未満など）は判断に使わない
+3. 直すのは週に8本まで。changes.jsonl で28日以内に直した動画は直さない（前と後を比べるため）。直してよいのは次だけ：
+   - 題名：台本の `yt_title`（検索の言葉を先頭近くに。事実は変えない。40字以内、英語は70字以内）
+   - サムネイル：台本の `thumb`（10字以内）
+   - 説明：`description.txt` の「この動画の内容」の段落（台本の summary も同じに直す）
+   - 中身（ナレーション、場面）は投稿済みの動画では直さない。学びは次の台本に回す
+4. 直したら、changes.jsonl の前の改善（28日以上前）の前と後の数字を比べ、効いたこと・効かなかったことを `patterns/outputs/video_learnings.md` に足す（根拠の数字を添える。弱いものは「仮」）。流入元（traffic_28d）や視聴維持率から、これからの台本の作り方（冒頭、長さ、場面の並び）の学びも足す
+5. 合格の保証、「公式」と紛らわしい言い方、釣りの題名（中身と違う題名）は使わない
+6. ブランチ `learn/<日付>-yt` でプルリクエスト（自動マージの対象）。マージされると yt-update が YouTube 側の題名・説明・サムネイルを直す
+7. 報告：直した本数と理由（1行ずつ）、足した学び、数字の取れ具合
 
 ## 公開前の点検（どの記事にも共通）
 

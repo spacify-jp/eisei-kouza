@@ -1,0 +1,46 @@
+# YouTube の数字を毎日集めて data/youtube/ に書き戻す（stats.json と history.jsonl）。
+# 毎週の改善（Claude の定期タスク）がこれを読んで、題名・サムネイル・説明と、これからの台本の作り方を直す。
+name: yt-stats
+
+on:
+  schedule:
+    - cron: "13 21 * * *"   # 毎朝 6:13（日本時間）
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yt-stats
+  cancel-in-progress: false
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install google-api-python-client google-auth
+      - name: 数字を集める
+        env:
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/youtube_stats.py
+      - name: main に書き戻す
+        shell: bash
+        run: |
+          git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
+          git add data/youtube/stats.json data/youtube/history.jsonl
+          git commit -m "YouTube の数字（$(date +%F)）" >/dev/null || { echo "変化なし"; exit 0; }
+          for i in 1 2 3 4 5; do
+            git fetch origin main -q && git rebase --autostash origin/main -q && git push origin HEAD:main -q && exit 0
+            git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 5 + 3))
+          done
+          exit 1

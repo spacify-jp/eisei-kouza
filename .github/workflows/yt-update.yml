@@ -1,0 +1,79 @@
+# 投稿済みの動画の題名・説明・サムネイルを、main の中身に合わせて YouTube 側も直す。
+# いつ動くか：投稿済み（youtube.json がある）動画の script.yaml か description.txt が main で変わったとき。手動でも動く。
+# アナリティクスを見た改善（毎週の定期タスク）が台本の yt_title・thumb や説明を直すと、ここで YouTube に反映される。
+name: yt-update
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "video/*/script.yaml"
+      - "video/*/description.txt"
+  workflow_dispatch:
+    inputs:
+      ids:
+        description: "動画のid（空白区切り）"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video-publish   # 投稿（video）と同じ順番待ち。同時に main へ書き戻さない
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: 直す動画を決める
+        id: plan
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            ids="${{ github.event.inputs.ids }}"
+          else
+            ids=$(git diff --name-only "${{ github.event.before }}" "${{ github.sha }}" -- 'video/*/script.yaml' 'video/*/description.txt' 2>/dev/null \
+                  | cut -d/ -f2 | sort -u | while read d; do [ -f "video/$d/youtube.json" ] && echo "$d"; done | xargs)
+          fi
+          echo "直す動画：${ids:-なし}"
+          echo "ids=$ids" >> "$GITHUB_OUTPUT"
+      - uses: actions/setup-python@v5
+        if: steps.plan.outputs.ids != ''
+        with:
+          python-version: "3.11"
+      - name: 準備（フォント、サムネイルを画像にするブラウザ）
+        if: steps.plan.outputs.ids != ''
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q fonts-noto-cjk
+          pip install -q pyyaml pillow numpy qrcode google-api-python-client google-auth playwright
+          python -m playwright install --with-deps chromium-headless-shell
+      - name: サムネイルを作り直し、YouTube 側を直す
+        if: steps.plan.outputs.ids != ''
+        env:
+          YT_CLIENT_ID_EN: ${{ secrets.YT_CLIENT_ID_EN }}
+          YT_CLIENT_SECRET_EN: ${{ secrets.YT_CLIENT_SECRET_EN }}
+          YT_REFRESH_TOKEN_EN: ${{ secrets.YT_REFRESH_TOKEN_EN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        shell: bash
+        run: |
+          for v in ${{ steps.plan.outputs.ids }}; do python scripts/video.py "$v" --thumb; done
+          python scripts/youtube_update.py ${{ steps.plan.outputs.ids }}
+      - name: main に書き戻す
+        if: steps.plan.outputs.ids != '' && always()
+        shell: bash
+        run: |
+          git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
+          git add video/*/thumbnail.png video/*/description.txt video/*/youtube.json data/youtube/changes.jsonl 2>/dev/null || true
+          git commit -m "YouTube の題名・説明・サムネイルを直す：${{ steps.plan.outputs.ids }}" >/dev/null || { echo "変化なし"; exit 0; }
+          for i in 1 2 3 4 5; do
+            git fetch origin main -q && git rebase --autostash origin/main -q && git push origin HEAD:main -q && exit 0
+            git rebase --abort 2>/dev/null || true; sleep $((RANDOM % 5 + 3))
+          done
+          exit 1

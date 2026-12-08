@@ -13,7 +13,9 @@ import sys
 
 from google_auth_oauthlib.flow import InstalledAppFlow
 
-SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube"]
+# yt-analytics.readonly は、視聴維持率・流入元などの数字（scripts/youtube_stats.py）のため
+SCOPES = ["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube",
+          "https://www.googleapis.com/auth/yt-analytics.readonly"]
 
 if len(sys.argv) < 2:
     print(__doc__)

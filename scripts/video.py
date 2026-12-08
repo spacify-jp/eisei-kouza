@@ -4,6 +4,7 @@
 使い方：
   python scripts/video.py <動画のid>            video/<id>/script.yaml から動画を作る
   python scripts/video.py <動画のid> --slides   スライドの画像だけ作る（確認用）
+  python scripts/video.py <動画のid> --thumb    サムネイルだけ作り直す（投稿済みの動画の改善用）
 
 必要なもの：
   - ffmpeg、Chromium（図のPNG化と同じ）、Pillow、numpy
@@ -1009,7 +1010,11 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
             tr.append(f"## {sc['heading']}\n")
         tr.append(sc.get("say", "").strip() + "\n")
     (vdir / "transcript.md").write_text("\n".join(tr), encoding="utf-8")
-    # サムネイル：短い文（4語以内）を大きく
+    make_thumbnail(ctx, vdir)
+
+
+def make_thumbnail(ctx, vdir):
+    """サムネイル（thumbnail.png）。台本の thumb（10字以内の短い文）を大きく出す"""
     thumb = ctx.get("thumb") or ctx["title"]
     lines = wrap(thumb, 10)[:2]
     size = 150 if len(lines) == 1 else 120
@@ -1024,7 +1029,6 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}" font-family="{FONT}">{"".join(body)}</svg>')
     svg_to_png(svg, vdir / "thumbnail.png")
 
-
 def wav_len_mp4(p):
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "json", str(p)], capture_output=True, text=True)
     return float(json.loads(r.stdout)["format"]["duration"])
@@ -1034,4 +1038,10 @@ if __name__ == "__main__":
     if len(sys.argv) < 2:
         print(__doc__)
         sys.exit(0)
-    build(sys.argv[1], "--slides" in sys.argv)
+    if "--thumb" in sys.argv:   # サムネイルだけ作り直す（投稿済みの動画の改善用）
+        c = yaml.safe_load((ROOT / "video" / sys.argv[1] / "script.yaml").read_text(encoding="utf-8"))
+        LANG = c.get("lang", "ja")
+        make_thumbnail(c, ROOT / "video" / sys.argv[1])
+        print("サムネイルを作り直しました")
+    else:
+        build(sys.argv[1], "--slides" in sys.argv)
