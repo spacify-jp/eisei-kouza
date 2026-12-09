@@ -1,0 +1,122 @@
+# English use-case video. Same facts as casebook/powerline-vegetation-satellite-risk.qmd; English narration & slides.
+# Facts checked on 2026-12-10 against the LiveEO case study and the AWS case study (both "Hetch Hetchy Power System").
+# Neither source names the satellite or its resolution, and neither gives any price, so the video gives no cost figures.
+lang: en
+voice: Joe
+title: "Satellites that rank trees near power lines"
+yt_title: "Satellite data for power line vegetation: 50% fewer tree outages?"
+series: CASEBOOK
+kicker: Use case
+number: 107
+total: 221
+thumb: Which span first?
+scene: 1
+issue: 1
+summary: How Hetch Hetchy Power, part of the San Francisco Public Utilities Commission, uses satellite imagery and AI to rate the tree risk on every span of 324 miles of transmission and 45 miles of distribution line. Where it fits in a yearly pruning plan, what decisions it supports, its limits as of 2026, and where the costs sit. 6 minutes.
+figure_plan:  # what to show as figures (patterns/outputs/video.md, "図解の設計")
+  - Time to results, satellite vs earlier LiDAR (bar)
+  - Satellite side vs people (split)
+  - Five limits (cards)
+  - Five steps into a yearly pruning plan (flow)
+scenes:
+  - kind: cover
+    heading: Satellites that rank trees near power lines
+    sub: Rating every span, then deciding which to prune first
+    say: One forester, more than three hundred and sixty miles of power line. How do you decide which trees to deal with first? One answer is to let a satellite rate every span of the line once a year, and send people to the riskiest spans first. A utility in California does this today. In this video, we look at who uses it, where it fits, what it lets you decide, its limits, and where the costs sit.
+
+  - kind: bullets
+    heading: Where, who, and why
+    items:
+      - "Who: Hetch Hetchy Power, part of the San Francisco Public Utilities Commission"
+      - "Lines: 324 miles of transmission, 45 miles of distribution"
+      - "Terrain: Northern California, including Yosemite and Stanislaus National Forest"
+      - "Inspected by one forester, at least once a year"
+    say: The case is Hetch Hetchy Power, the power arm of the San Francisco Public Utilities Commission. It runs three hundred and twenty-four miles of transmission line and forty-five miles of distribution line. The lines cross Northern California, including Yosemite National Park and the Stanislaus National Forest. And all of it was inspected by a single forester, at least once a year. Why does this matter? Trees that touch or fall on lines cause outages, and in California, wildfires. State rules in its fire-responsibility areas require at least four feet from distribution lines and ten feet from two-hundred-thirty-thousand-volt lines.
+
+  - kind: bullets
+    heading: What the satellite analysis shows
+    items:
+      - "Rates each span, the stretch between two poles or towers"
+      - "Colour-codes how close the trees are to the wires"
+      - "Highlights trees that would hit the line if they fell"
+      - "Predicts trees likely to grow into the clearance zone in 1 to 2 years"
+    say: So what does the satellite actually give the forester? The utility uses a service that combines satellite imagery and AI, running on a cloud platform. It rates each span, meaning the stretch of line between two poles or towers. Trees are colour-coded by their distance from the wires. Trees that would strike the line if they fell are highlighted. And it predicts which vegetation is likely to grow into the regulated clearance space in the next one to two years. One thing the sources do not say is which satellite is used, or its resolution.
+
+  - kind: figure
+    heading: Results in weeks, not months
+    image: figures/usecase-powerline-vegetation-satellite-risk-en/speed.svg
+    caption: "Source: LiveEO and AWS case studies"
+    say: Speed is the first difference. The forester requests the data in spring and gets the results in summer, about eight weeks after the images are collected. The earlier aerial laser survey, called LiDAR, took more than eighteen months to deliver. Think about what that means. By the time LiDAR results arrive, a season or two of growth has already happened. Eight weeks lets the forester start work before the landscape has changed much.
+
+  - kind: bullets
+    heading: Reported results after three years
+    items:
+      - "Tree-caused outages: down 50% a year"
+      - "Annual maintenance work for the tree crew: down 50%"
+      - "About 260 hours of the forester's time saved each year"
+      - "Figures come from the provider and its cloud partner, not an independent check"
+    say: What changed? In the three years since adopting the service, the case studies report that tree-related outages fell by half each year, the tree crew's annual maintenance work fell by half, and the forester saved about two hundred and sixty hours a year. Here is the catch. These numbers come from the analytics provider and its cloud partner. They do not explain how the before-and-after was measured, and no third party has checked them. So treat fifty percent as a reported result, not a promise.
+
+  - kind: figure
+    heading: Satellite side versus people
+    image: figures/usecase-powerline-vegetation-satellite-risk-en/split.svg
+    caption: The satellite says where to look first. People decide what to cut.
+    say: Who does what? On the left is the satellite side. It rates every span along the line, colour-codes clearance and fall-in risk, and predicts growth into the clearance zone. On the right are the people. The forester still checks every risky tree for things like root uplift or disease, and the species. People set the order and the budget for pruning, and record the work. For example, a span coloured red is a reason to send the forester there first. It is not, by itself, an order to cut the tree. This utility prefers pruning to removal, so crews come back to the same trees every few years.
+
+  - kind: figure
+    heading: Five steps into a yearly pruning plan
+    image: figures/usecase-powerline-vegetation-satellite-risk-en/flow.svg
+    caption: "Assumed workflow, for a consultant supporting a utility. Not a real procedure"
+    say: Here is how a utility could build it into its yearly plan. This is an assumed workflow, not a real one. First, gather the line positions, wire heights, span boundaries and clearance rules, because the risk colours are measured against them. Second, order the satellite rating in a low-cloud season, early enough that the eight-week wait still fits your planning calendar. Third, send the forester to the highest-risk spans to check tree health and species. Fourth, set the order, the crews and the budget. Fifth, record the work span by span, and compare with next year's analysis.
+
+  - kind: table
+    heading: What decisions it supports
+    columns: [What you receive, What you can decide]
+    widths: [0.47, 0.53]
+    rows:
+      - [Clearance and fall-in risk per span, Order of pruning and where to send crews]
+      - [Trees likely to encroach in 1 to 2 years, Next year's budget and longer-term plan]
+      - [Record that the whole line was inspected, Reporting to management and regulators]
+      - [Spans with constant vegetation pressure, Candidate spans for moving lines underground]
+    say: Here is what you receive, and what it lets you decide. Risk per span tells you the order of pruning and where to send crews. The one-to-two-year prediction feeds next year's budget. A record that the whole line was inspected helps when reporting to management and regulators. And spans where vegetation keeps coming back point to where moving lines underground pays off. The utility also uses the risk map during public safety power shutoffs, to pinpoint risky sections instead of switching off much longer stretches of line.
+
+  - kind: figure
+    heading: Limits as of 2026
+    image: figures/usecase-powerline-vegetation-satellite-risk-en/limits.svg
+    caption: 1 to 3 and 5 are in the sources; 4 is our reading
+    say: Now the limits. First, the analysis runs once a year, and the utility is only considering twice a year. Growth or fallen trees in between are missed. Second, eight weeks is fast compared with LiDAR, but far too slow for damage right after a storm. Third, tree health, roots, disease and species are still judged by the forester. Fourth, and this is our own reading, the sources do not name the satellite or its resolution, so we cannot say whether free ten-metre satellite data would give the same result. Rating single trees likely needs much finer imagery. Fifth, the fifty percent figure is the provider's claim. A common misunderstanding is that the satellite replaces the forester. It does not. It tells the forester where to go first.
+
+  - kind: table
+    heading: Where the costs sit (assumption)
+    columns: [Item, What it involves]
+    widths: [0.26, 0.74]
+    rows:
+      - [Imagery, "Satellite not published, so the imagery cost is unknown"]
+      - [Analysis, "Fee for the imagery-plus-AI service; no price is published"]
+      - [Data and system, "Line and wire data, and links to work orders and records"]
+      - [Operations, "On-site checks and pruning crews: most of the cost"]
+      - [Assumption, "A few hundred km of line, rated once a year; site checks on high-risk spans only"]
+    say: What does it cost? No amounts are published, so here is the shape, under an assumption. Assume a few hundred kilometres of line, rated once a year, with on-site checks only on the high-risk spans. Then the money goes into the analysis service, preparing the line and wire data, connecting results to work orders, and above all, the forester's checks and the pruning crews. The sources say the satellite was cheaper and faster than LiDAR, but they give no figures, so we cannot compare the two on price.
+
+  - kind: table
+    heading: When it fits, and when it does not
+    columns: [Factor, Fits, Does not fit]
+    widths: [0.22, 0.39, 0.39]
+    rows:
+      - [Line length, Hundreds of km on one standard, A short stretch looked at in detail]
+      - [Time scale, Yearly plan and budget, Right after a storm; weekly decisions]
+      - [Question, "Clearance, trees that could fall in", "Tree health, species, roots"]
+      - [Terrain, Hard-to-patrol mountains and forest, Areas covered by cloud most of the year]
+    say: Finally, where it fits. It fits long lines rated on one standard, yearly planning and budgeting, questions about clearance and trees that could fall in, and remote terrain that is hard to patrol. It does not fit damage checks after a storm, questions about tree health or species, or areas under cloud most of the year. Notice the shared idea with other satellite cases, such as screening farm plots before a patrol. In both, the satellite does not finish the inspection. It decides where people look first. If you are proposing this, three points matter. Check the line data and clearance rules first. Never promise that outages will halve. And keep it to decisions that a once-a-year result can support.
+
+  - kind: cta
+    heading: Considering it for your network?
+    action: For an RFP and competitive quotes, contact us from the form
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
+    credits:
+      - "Source: LiveEO, 'Hetch Hetchy Power System' (case study) https://www.live-eo.com/case-study/hetch-hetchy-power-system"
+      - "Source: AWS, 'Hetch Hetchy Power System Case Study' https://aws.amazon.com/solutions/case-studies/hetch-hetchy-case-study"
+      - "Results (50%, 260 hours) are figures published by the provider and its cloud partner, not independently verified"
+      - "Cost: no amounts are published. The cost table is an assumption, not a quote"
+    say: To consider this for your own network or client, here is the next step. We help you write the RFP and gather competitive quotes, independent of any satellite operator or analytics company. Use the form in the description to get in touch. Thanks for watching.
