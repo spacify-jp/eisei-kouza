@@ -1,0 +1,39 @@
+# note記事「世界の経済と軍事の動きを、商用の衛星データのAI解析で数える」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 商用の衛星とAIの解析が行う
+    items:
+    - 航空機、船、車両、貨車を見つけて数える
+    - 決めた場所の変化を見張る
+    - 広い範囲から探す
+  right:
+    title: 分析官が行う
+    items:
+    - どの場所を見るかを決める
+    - 機密の情報と合わせて読む
+    - 意味を判断して報告する
+  note: 衛星の解析は「どこで、何が、どれだけ変わったか」まで。意味は分析官が決める
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 数えられるのは屋外の物
+    text: 屋内の生産や倉庫の中は見えない
+    role: none
+  - title: 光学の衛星は雲と夜に弱い
+    text: SARは雲を通すが種類は見分けにくい
+    role: none
+  - title: AIの検出は誤りを含む
+    text: 精度の数字は公開されていない
+    role: none
+  - title: 場所を決めて見張る
+    text: 世界中を常に見るわけではない
+    role: none
+  - title: 意図や理由は分からない
+    text: 分析官がほかの情報と合わせて読む
+    role: none

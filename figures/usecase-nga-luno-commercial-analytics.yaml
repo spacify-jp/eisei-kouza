@@ -1,0 +1,94 @@
+# ユースケースの記事「世界の経済と軍事の動きを、商用の衛星データのAI解析で数える：米国NGAのLuno A」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 商用の衛星とAIの解析が行う
+      items:
+        - 航空機、船、車両、貨車を見つけて数える
+        - 決めた場所の変化を見張る
+        - 広い範囲から探す
+    right:
+      title: 分析官が行う
+      items:
+        - どの場所を見るかを決める
+        - 機密の情報と合わせて読む
+        - 意味を判断して報告する
+    note: 衛星の解析は「どこで、何が、どれだけ変わったか」まで。意味は分析官が決める
+
+  - id: orders
+    type: bar
+    alt: 2025年7月までのLunoの発注の金額
+    unit: 百万ドル
+    source: NGA（2025年7月2日の発表）。Luno AとLuno Bの発注6件。合計70.8百万ドル（この記事で合計）
+    items:
+      - label: 施設と物の見張り2（A）
+        value: 24.4
+      - label: 物の変化と動きの検出（B）
+        value: 21.0
+      - label: 世界の状況の追跡（A）
+        value: 13.8
+      - label: 人文地理の基礎データ（B）
+        value: 4.5
+      - label: 地物の識別（A）
+        value: 3.6
+      - label: 施設と物の見張り（A）
+        value: 3.5
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 数えられるのは屋外の物
+        text: 屋内の生産や倉庫の中は見えない
+        role: none
+      - title: 光学の衛星は雲と夜に弱い
+        text: SARは雲を通すが種類は見分けにくい
+        role: none
+      - title: AIの検出は誤りを含む
+        text: 精度の数字は公開されていない
+        role: none
+      - title: 場所を決めて見張る
+        text: 世界中を常に見るわけではない
+        role: none
+      - title: 意図や理由は分からない
+        text: 分析官がほかの情報と合わせて読む
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 数と変化の情報を分析の業務に入れる手順
+    steps:
+      - title: 場所を決める
+        text: 港、空港、工場
+        who: human
+      - title: 数える
+        text: 衛星とAIで
+        who: satellite
+      - title: 変化を通知
+        text: 前と比べて
+        who: satellite
+      - title: 確かめて読む
+        text: 分析官が
+        who: human
+      - title: 次を決める
+        text: 詳しく調べる所
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 航空機や船の数
+        text: 開けた場所
+      - title: 施設の造成
+        text: 広がりの変化
+      - title: 雲の多い地域
+        text: 毎日の変化
+      - title: 屋内と意図
+        text: 衛星では分からない

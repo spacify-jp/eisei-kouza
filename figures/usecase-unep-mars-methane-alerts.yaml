@@ -1,0 +1,89 @@
+# ユースケースの記事「メタンの大きな漏れを衛星データで見つけ、政府と企業に知らせる：国連のMARS」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星とIMEOが行う
+      items:
+        - 大きな漏れの広がりを見つける
+        - 場所と規模を見積もる
+        - 政府の窓口と事業者に知らせる
+        - 止まったかを衛星で確かめる
+    right:
+      title: 政府と事業者が行う
+      items:
+        - 漏れの元の設備を突き止める
+        - 修理や運転の手順を変える
+        - 結果をIMEOに返す
+    note: 衛星で分かるのは大きな漏れの場所と規模まで。原因の特定と修理は現地の仕事
+
+  - id: response
+    type: bar
+    alt: MARSの通知に返答があった割合
+    unit: "%"
+    source: UNEP（2024年11月15日の発表。2年間で約1,200件を通知）、IEA（2025年の世界の割合）
+    items:
+      - label: 2024年11月までの2年間
+        value: 1
+        note: 約1,200件中15件
+      - label: 2025年
+        value: 12
+        note: 世界全体
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 大きな漏れだけが対象
+        text: 事例は毎時4〜7トン
+        role: none
+      - title: 衛星ごとに見える量が違う
+        text: 1つのデータで全体は分からない
+        role: none
+      - title: 見えない日と場所がある
+        text: 雲、夜、雪、洋上
+        role: none
+      - title: どの設備かは現地で探す
+        text: 衛星が見るのは大気の中の広がり
+        role: none
+      - title: 通知しても動くとは限らない
+        text: 2年間の返答は約1%
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 通知を保全の手順に入れる流れ
+    steps:
+      - title: 窓口を決める
+        text: 受ける部署
+        who: human
+      - title: 通知を受ける
+        text: 急ぎの度合い
+        who: satellite
+      - title: 現地で探す
+        text: 井戸、配管、フレア
+        who: human
+      - title: 直して返す
+        text: 政府の窓口へ
+        who: human
+      - title: 修理を確かめる
+        text: 次の観測で
+        who: satellite
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 陸上の大きな漏れ
+        text: 続いて出ている
+      - title: 作業の漏れ
+        text: 時々しか出ない
+      - title: 洋上や雪の多い所
+        text: 測りにくい
+      - title: 小さな漏れ
+        text: 設備ごとの量
