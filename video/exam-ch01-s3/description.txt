@@ -1,0 +1,42 @@
+宇宙条約とISSの国際協力｜サテライトデータビジネス検定 第1章③
+
+■ この動画の内容
+サテライトデータビジネス検定の第1章、ステップ3です。国連の宇宙空間平和利用委員会（COPUOS）から生まれた宇宙条約の主な原則、地球観測のルールである「リモートセンシングに関する原則」、そしてISS（国際宇宙ステーション）の政府間協定まで、試験で問われる所に絞って解説します。
+
+▶ 宿題の答えと本文・出典は、無料の講座の第1章で（ログイン不要）
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s3#ch01/s3
+
+▶ 無料の講座のトップ（第1〜2章と10問の力試し）
+https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s3
+
+▶ Kindle 版の教科書（1,980円）
+https://spacify-jp.github.io/sdb-course/book/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s3
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
+・学んだことを示したい方 → 検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s3&utm_content=about
+
+■ 章立て
+0:00 国連の宇宙のルールと、ISSの国際協力
+0:24 この動画で押さえること
+0:43 宇宙条約の主な原則
+1:24 地球観測のルール
+2:00 ISS（国際宇宙ステーション）の歩み
+3:06 練習問題
+3:33 正解はエ
+4:02 宿題
+4:33 答え合わせは、無料の講座で
+
+■ 出典と表記
+この講座はサテライトデータビジネス検定の非公式の対策講座です。検定の主催者とは関係ありません
+出典：外務省「国連宇宙空間平和利用委員会（COPUOS）」、UNOOSA「Outer Space Treaty」、UNOOSA「Principles Relating to Remote Sensing of the Earth from Outer Space」（国連総会決議41/65）
+出典：NASA「20 Years Ago: Station Partners Sign Intergovernmental Agreement (IGA)」、JAXA 宇宙情報センター「国際宇宙ステーション計画」、NASA「The International Space Station Marks 25 Years of Continuous Human Presence」、JAXA「2030年までの国際宇宙ステーション運用延長に日本が正式に参加表明」
+音声：AivisSpeech: 阿井田 茂（ACML 1.0）/ Style-Bert-VITS2　案内役：阿井田茂
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
