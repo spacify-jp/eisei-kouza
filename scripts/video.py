@@ -71,18 +71,18 @@ L = {
                     "どの衛星会社にも解析会社にも属さない立場で作っています。"],
            # 資格の案内（全動画の最後に入る）
            "intro_heading": "Satellite to Decision とは",
-           # 3つの場面（patterns/persona.md）：先輩の代わり・自習の道筋・認定という物差し
-           "intro_items": ["社内に先輩がいなくても：検定対策講座と練習問題（先輩の代わり）", "転職で、ひとりで学ぶなら：学ぶ順番と仕事の対応表（自習の道筋）", "できることを示す：検定と独自資格（認定という物差し）"],
+           # 場面（patterns/persona.md）。決め台詞は「衛星を軸に。」、場面は読み手の困りごとの言い方で（2026-12-09）
+           "intro_items": ["社内で聞ける人がいない：検定対策講座と練習問題", "研修がなく、ひとりで学ぶ：学ぶ順番と仕事の対応表", "学んだことを示したい：検定の準備と独自資格"],
            "intro_sub": "noteはこちら（QRコードでも開けます）",
-           "intro_say": ("この動画を作っている Satellite to Decision は、衛星データの、先輩の代わりです。"
-                         "社内に教えられる人がいないとき、転職でひとりで学ぶとき、できることを物差しで示したいときのために、講座と練習問題、検定の対策と資格を用意しています。"
+           "intro_say": ("衛星を軸に。この動画を作っている Satellite to Decision は、"
+                         "衛星データのことを社内で聞ける人がいないとき、転職でひとりで学ぶとき、学んだことを示したいときのために、講座と練習問題、検定の対策と資格を用意しています。"
                          "noteのアドレスとQRコードは、画面のとおりです。"),
            "about_head": "■ Satellite to Decision について",
-           "about_body": ["Satellite to Decision は、衛星データの、先輩の代わりです。どの衛星会社にも解析会社にも属しません。",
+           "about_body": ["衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。",
                           "こんな方のために作っています：",
-                          "・社内に衛星データを教えられる先輩がいない方 → 先輩の代わり：サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/",
-                          "・宇宙業界への転職で、ひとりで学ぶ方 → 自習の道筋：学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/",
-                          "・できることを示す物差しがほしい方 → 認定という物差し：検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/",
+                          "・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/",
+                          "・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/",
+                          "・学んだことを示したい方 → 検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/",
                           "LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei"],
            "about_site": "サイト：", "about_cert": "資格：", "summary_head": "■ この動画の内容",
            "cert_heading": "2つの資格が取得できます",
@@ -101,13 +101,13 @@ L = {
            "intro_heading": "About Satellite to Decision",
            "intro_items": ["No one to teach you at work? Short steps and practice questions", "Changing careers into space? A self-study path", "Show what you can do: certifications as a yardstick"],
            "intro_sub": "Website (scan the QR code to open)",
-           "intro_say": ("Satellite to Decision, which makes this video, is your senior colleague for satellite data - "
+           "intro_say": ("Satellites at the core. Satellite to Decision, which makes this video, is here "
                          "for people with no one to teach them at work, people changing careers into the space industry, and anyone who needs a yardstick to show what they can do. "
                          "The website address and QR code are on screen."),
            "about_head": "About Satellite to Decision",
-           "about_body": ["Satellite to Decision is your senior colleague for satellite data. Independent of any satellite operator or analytics company.",
+           "about_body": ["Satellites at the core. Satellite to Decision is independent of any satellite operator or analytics company.",
                           "Made for:",
-                          "- People with no one at work to teach them satellite data -> a stand-in senior: free introductory chapters and practice questions https://spacify-jp.github.io/sdb-course/en/",
+                          "- People with no one at work to teach them satellite data -> free introductory chapters and practice questions https://spacify-jp.github.io/sdb-course/en/",
                           "- People changing careers into the space industry -> a self-study path you can follow on your own",
                           "- Anyone who needs a yardstick to show what they can do -> certifications: Satellite Data Marketer / Satellite Data Analysis Engineer"],
            "about_site": "Website: ", "about_cert": "Certifications: ", "summary_head": "What this video covers",
@@ -383,7 +383,7 @@ PROMOS = {
     "ja": {
         "kicker": "お知らせ",
         # 3つの場面（patterns/persona.md）。動画の途中の告知は、この3つを回す
-        "senpai": {"heading": "社内に先輩がいなくても", "lines": ["衛星データの、先輩の代わりに", "何から・どの順に学ぶかを、1ステップ5分の講座と練習問題で"], "url": SDB + "learn/#quiz",
+        "senpai": {"heading": "社内で聞ける人がいなくても", "lines": ["衛星を軸に。", "何から・どの順に学ぶかを、1ステップ5分の講座と練習問題で"], "url": SDB + "learn/#quiz",
                    "say": "ひとつお知らせです。社内に衛星データを教えられる先輩がいなくても大丈夫です。何から、どの順に学ぶかを、1ステップ5分の講座と練習問題にしました。まずは無料の10問力試しから。概要欄のリンクへどうぞ。"},
         "michi": {"heading": "転職で、ひとりで学ぶなら", "lines": ["社内研修の外でも、学ぶ順番はここに", "宇宙業界の仕事と、今の経験の対応表も"], "url": SDB + "career/",
                   "say": "ひとつお知らせです。宇宙業界への転職を考えていて、ひとりで学ぶしかない方へ。学ぶ順番と、今の経験が業界のどの仕事に当たるかの対応表をまとめました。概要欄のリンクからどうぞ。"},
@@ -400,7 +400,7 @@ PROMOS = {
     },
     "en": {
         "kicker": "A quick note",
-        "senpai": {"heading": "No one to teach you at work?", "lines": ["Your senior colleague for satellite data", "What to learn, in what order - short steps and practice questions"], "url": SDB + "en/learn/",
+        "senpai": {"heading": "No one to teach you at work?", "lines": ["Satellites at the core.", "What to learn, in what order - short steps and practice questions"], "url": SDB + "en/learn/",
                    "say": "A quick note. If there is no one at work who can teach you satellite data, we put what to learn, and in what order, into short steps with practice questions. Start with the free chapters - see the link in the description."},
         "michi": {"heading": "Changing careers into space?", "lines": ["A self-study path outside company training", "Start with the free chapters"], "url": SDB + "en/",
                   "say": "A quick note. If you are moving into the space industry and have to learn on your own, here is a self-study path. See the link in the description."},
