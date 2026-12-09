@@ -1,0 +1,44 @@
+# 講義動画「衛星データの候補に順位を付け、現地確認と抜き取りで確かめる」（video/lecture-codex-6-22-field-check-combo）の図。
+# 章の図（figures/codex-6-22-field-check-combo.yaml の funnel と sampling）に足りない分だけを置く。
+# 中身は章（learn/codex/codex-6-22-field-check-combo.qmd）の「手順」と「コードのレビュー観点」から。
+# 「包含確率がゼロの単位を作らない」「非回答（行けなかった地点）の割合を明記」の出典：FAO（2016年）。
+
+figures:
+  - id: errors
+    type: cards
+    alt: AIが返した現地で見る一覧のコードにある4つの誤り。1つ目は変化した面積の絶対値で並べていて、大きい区画ほど上位になること。2つ目は道路から200m以内に絞ってから、台帳の番号順の先頭20件を取っていて、無作為ではないこと。3つ目は行けない場所を一覧から消していること。4つ目は上位と抜き取りに同じ区分を付けていて、当たりの割合と見逃しの割合が計算できないこと
+    columns: 2
+    items:
+      - title: 面積の大きさで並べる
+        text: 確からしさ×業務の重みで並べ直す
+        role: none
+      - title: 道路沿いの先頭20件
+        text: 問題なしの全部から、種を記録して選ぶ
+        role: none
+      - title: 行けない場所を消す
+        text: 「行けなかった」として件数を残す
+        role: none
+      - title: 上位と抜き取りが同じ区分
+        text: 区分の列で上位・抜き取りを分ける
+        role: none
+    note: 出典：FAO「Map Accuracy Assessment and Area Estimation」（2016年）、農林水産省（2026年8月）
+
+  - id: steps
+    type: flow
+    alt: 現地で見る一覧を作る5つの手順。人が行ける件数と順位の決まりを決め、AIが順位付きの一覧を作り、AIが問題なし側から無作為に抜き取り、AIが現地で見る一覧を1つにまとめ、人が現地の結果を戻して偏りと見逃しを確かめる
+    steps:
+      - title: 件数と決まり
+        text: 判定できない条件も
+        who: human
+      - title: 順位の一覧
+        text: 確からしさ×重み
+        who: satellite
+      - title: 無作為の抜き取り
+        text: 母集団の件数と種
+        who: satellite
+      - title: 一覧を1つに
+        text: 区分と行きやすさの列
+        who: satellite
+      - title: 確かめる
+        text: 偏りと見逃しの割合
+        who: human
