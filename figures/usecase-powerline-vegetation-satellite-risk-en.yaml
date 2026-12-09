@@ -1,0 +1,75 @@
+# Figures for the English use-case video (usecase-powerline-vegetation-satellite-risk-en).
+# Facts only from casebook/powerline-vegetation-satellite-risk.qmd, checked against the LiveEO and AWS case studies on 2026-12-10.
+figures:
+  - id: speed
+    type: bar
+    alt: Bar chart of the time from data collection to results. Satellite analysis, about 8 weeks, roughly 2 months. The earlier aerial LiDAR survey, more than 18 months. Source, LiveEO and AWS case studies.
+    title: Time to results, in months (LiveEO and AWS case studies)
+    items:
+      - label: Satellite analysis
+        value: 2
+        note: 8 weeks
+      - label: Earlier LiDAR survey
+        value: 18
+        note: or more
+        muted: true
+
+  - id: split
+    type: split
+    alt: Left, what the satellite side does - rate every span along the whole line, colour-code how close trees are and which could fall on the line, predict trees that will grow into the clearance zone in one to two years. Right, what people do - check tree health and species on site, decide the order and budget for pruning and removal, record the work and compare with next year.
+    link: +
+    left:
+      title: Satellite side
+      items:
+        - Rates every span of the line
+        - Colour-codes clearance and fall-in risk
+        - Predicts growth into clearance zone
+    right:
+      title: People
+      items:
+        - Check tree health and species
+        - Set pruning order and budget
+        - Record work, compare next year
+    note: The satellite says which spans to look at first. People decide what to cut.
+
+  - id: limits
+    type: cards
+    alt: Five limits. Analysis runs once a year, so changes in between are missed. Results take about 8 weeks, too slow after a storm. Tree health, root lift, disease and species are judged on site. The satellite and its resolution are not published. The 50 percent outage cut is the provider's figure, with no independent check.
+    columns: 3
+    items:
+      - title: Once a year
+        text: Changes in between are missed
+        role: none
+      - title: About 8 weeks
+        text: Too slow after a storm
+        role: none
+      - title: Health on site
+        text: Roots, disease, species
+        role: none
+      - title: Sensor not published
+        text: Free data may not be enough
+        role: none
+      - title: 50% is a claim
+        text: Provider figure, not checked
+        role: none
+
+  - id: flow
+    type: flow
+    legend: false
+    alt: Five steps to add satellite vegetation risk to a yearly pruning plan. Set the line data and clearance rules, rate each span by satellite, check high-risk spans on site, set the order and budget, record the work and compare with next year.
+    steps:
+      - title: Set the rules
+        text: Line data, clearances
+        who: human
+      - title: Rate spans
+        text: Clearance, fall-in
+        who: satellite
+      - title: Check on site
+        text: Health, species
+        who: human
+      - title: Order, budget
+        text: Prune or remove
+        who: human
+      - title: Record work
+        text: Compare next year
+        who: human
