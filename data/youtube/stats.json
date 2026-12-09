@@ -1,17 +1,17 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "channels": {
   "ja": {
    "name": "Satellite to Decision JP",
    "subscribers": 83,
-   "views": 311,
-   "videos": 49,
-   "unanswered_comments": "取れない（HTTP 403）",
+   "views": 317,
+   "videos": 52,
+   "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "RELATED_VIDEO",
-     "views": 148,
+     "views": 149,
      "minutes": 191
     },
     {
@@ -21,12 +21,12 @@
     },
     {
      "source": "YT_CHANNEL",
-     "views": 26,
-     "minutes": 90
+     "views": 27,
+     "minutes": 91
     },
     {
      "source": "YT_SEARCH",
-     "views": 25,
+     "views": 24,
      "minutes": 5
     },
     {
@@ -51,10 +51,10 @@
     }
    ],
    "last_28d": {
-    "views": 292,
+    "views": 293,
     "subscribersGained": 5,
     "subscribersLost": 0,
-    "averageViewPercentage": 10.64
+    "averageViewPercentage": 10.58
    },
    "search_terms_28d": [
     {
@@ -75,9 +75,9 @@
   "en": {
    "name": "Satellite to Decision ",
    "subscribers": 0,
-   "views": 179,
+   "views": 188,
    "videos": 46,
-   "unanswered_comments": "取れない（HTTP 403）",
+   "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
@@ -87,7 +87,7 @@
     },
     {
      "source": "YT_SEARCH",
-     "views": 51,
+     "views": 52,
      "minutes": 24
     },
     {
@@ -122,7 +122,7 @@
     }
    ],
    "last_28d": {
-    "views": 144,
+    "views": 145,
     "subscribersGained": 0,
     "subscribersLost": 0,
     "averageViewPercentage": 17.29
@@ -277,7 +277,7 @@
    "published": "2026-11-27",
    "yt_title": "Satellite data for mineral exploration: ASTER alteration mapping",
    "duration": "PT5M42S",
-   "views": 15,
+   "views": 16,
    "likes": 0,
    "comments": 0,
    "minutes": 2,
@@ -359,6 +359,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "lecture-codex-2-10-change-detection",
+   "id": "-UTsgJ6yghc",
+   "title": "衛星データの変化検出：Sentinel-2の2枚でAIが誤る3点を見抜く",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-11-18",
+   "yt_title": "衛星データの変化検出：Sentinel-2の2枚でAIが誤る3点を見抜く",
+   "duration": "PT17M52S",
+   "views": 13,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 25,
+   "avg_view_sec": 248,
+   "avg_view_pct": 23.2,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-codex-2-9-burn-index",
    "id": "dLBYC0-eMqI",
    "title": "衛星データのNBRとdNBR：Sentinel-2で焼損面積を出す、誤り3つ",
@@ -391,24 +409,6 @@
    "minutes": 3,
    "avg_view_sec": 17,
    "avg_view_pct": 2.6,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "lecture-codex-2-10-change-detection",
-   "id": "-UTsgJ6yghc",
-   "title": "衛星データの変化検出：Sentinel-2の2枚でAIが誤る3点を見抜く",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-11-18",
-   "yt_title": "衛星データの変化検出：Sentinel-2の2枚でAIが誤る3点を見抜く",
-   "duration": "PT17M52S",
-   "views": 12,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 25,
-   "avg_view_sec": 248,
-   "avg_view_pct": 23.2,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -521,6 +521,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-coastal-tsm-blue-carbon",
+   "id": "XQvDnuU3MVI",
+   "title": "衛星データでブルーカーボン調査の地点を絞る：しきさい250mの濁りと藻場の関係",
+   "channel": "ja",
+   "kind": "usecase",
+   "published": "2026-12-01",
+   "yt_title": "衛星データでブルーカーボン調査の地点を絞る：しきさい250mの濁りと藻場の関係",
+   "duration": "PT10M1S",
+   "views": 8,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 12,
+   "avg_view_sec": 187,
+   "avg_view_pct": 31.1,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "usecase-night-light-economic-activity-en",
    "id": "h1FV2V13Gww",
    "title": "Reading local economic activity from satellite night lights",
@@ -539,20 +557,20 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-coastal-tsm-blue-carbon",
-   "id": "XQvDnuU3MVI",
-   "title": "衛星データでブルーカーボン調査の地点を絞る：しきさい250mの濁りと藻場の関係",
+   "vid": "lecture-codex-3-16-objects-at-sea",
+   "id": "_UGQDVQLarw",
+   "title": "衛星データで海の船を数える：Sentinel-1の明るい点、AIが誤る4点",
    "channel": "ja",
-   "kind": "usecase",
+   "kind": "lecture",
    "published": "2026-12-01",
-   "yt_title": "衛星データでブルーカーボン調査の地点を絞る：しきさい250mの濁りと藻場の関係",
-   "duration": "PT10M1S",
+   "yt_title": "衛星データで海の船を数える：Sentinel-1の明るい点、AIが誤る4点",
+   "duration": "PT25M41S",
    "views": 7,
    "likes": 0,
    "comments": 0,
-   "minutes": 12,
-   "avg_view_sec": 187,
-   "avg_view_pct": 31.1,
+   "minutes": 20,
+   "avg_view_sec": 303,
+   "avg_view_pct": 19.7,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -571,24 +589,6 @@
    "minutes": 2,
    "avg_view_sec": 41,
    "avg_view_pct": 3.7,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "lecture-codex-3-16-objects-at-sea",
-   "id": "_UGQDVQLarw",
-   "title": "衛星データで海の船を数える：Sentinel-1の明るい点、AIが誤る4点",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-01",
-   "yt_title": "衛星データで海の船を数える：Sentinel-1の明るい点、AIが誤る4点",
-   "duration": "PT25M41S",
-   "views": 6,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 20,
-   "avg_view_sec": 303,
-   "avg_view_pct": 19.7,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -627,6 +627,37 @@
    "avg_view_pct": 1.3,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "lecture-codex-4-19-accuracy",
+   "id": "FO6BDxHDUBI",
+   "title": "衛星データの精度の測り方：全体96%でも対象の6割を見逃す",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-07",
+   "yt_title": "衛星データの精度の測り方：全体96%でも対象の6割を見逃す",
+   "duration": "PT14M52S",
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 44,
+   "avg_view_pct": 5,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "lecture-codex-5-20-water-quality",
+   "id": "LXMRM45mLms",
+   "title": "衛星データで湖の水質を見る：Sentinel-2の帯域比と岸の高い帯",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-08",
+   "yt_title": "衛星データで湖の水質を見る：Sentinel-2の帯域比と岸の高い帯",
+   "duration": "PT13M20S",
+   "views": 5,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "usecase-coral-bleaching-alert-en",
@@ -773,19 +804,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "lecture-codex-4-19-accuracy",
-   "id": "FO6BDxHDUBI",
-   "title": "衛星データの精度の測り方：全体96%でも対象の6割を見逃す",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-07",
-   "yt_title": "衛星データの精度の測り方：全体96%でも対象の6割を見逃す",
-   "duration": "PT14M52S",
-   "views": 4,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "vid": "report-infra-world-market-en",
    "id": "EcbyjWufar8",
    "title": "How big is the Earth observation market, and who is buying?",
@@ -894,6 +912,19 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-pm25-exposure-satpm-en",
+   "id": "fnQJT35BiOE",
+   "title": "Satellite data for PM2.5 exposure where ground monitors are sparse",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-12-08",
+   "yt_title": "Satellite data for PM2.5 exposure where ground monitors are sparse",
+   "duration": "PT5M55S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "lecture-agri-satellite-vs-drone",
    "id": "_xw0E-QOIGQ",
    "title": "衛星データ・ドローン・見回りの使い分け：営農指導員の5つの観点と4つの場合分け",
@@ -966,17 +997,22 @@
    "subs_lost": 0
   },
   {
-   "vid": "lecture-codex-5-20-water-quality",
-   "id": "LXMRM45mLms",
-   "title": "衛星データで湖の水質を見る：Sentinel-2の帯域比と岸の高い帯",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-08",
-   "yt_title": "衛星データで湖の水質を見る：Sentinel-2の帯域比と岸の高い帯",
-   "duration": "PT13M20S",
+   "vid": "usecase-ai-3d-city-digital-twin-en",
+   "id": "SBBhF5Lb8o8",
+   "title": "Building 3D cities from satellites to show flood risk to residents",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-27",
+   "yt_title": "Building 3D cities from satellites to show flood risk to residents",
+   "duration": "PT6M36S",
    "views": 3,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 6,
+   "avg_view_sec": 393,
+   "avg_view_pct": 99.4,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-aquaculture-ocean-data-en",
@@ -1013,6 +1049,19 @@
    "avg_view_pct": 16.3,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "usecase-disaster-charter-activation-en",
+   "id": "Sq3FgScGfJw",
+   "title": "Free satellite imagery for big disasters (International Charter)",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-28",
+   "yt_title": "Free satellite imagery for big disasters (International Charter)",
+   "duration": "PT7M20S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "usecase-emissions-independent-estimate-en",
@@ -1195,19 +1244,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-disaster-charter-activation-en",
-   "id": "Sq3FgScGfJw",
-   "title": "Free satellite imagery for big disasters (International Charter)",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-28",
-   "yt_title": "Free satellite imagery for big disasters (International Charter)",
-   "duration": "PT7M20S",
-   "views": 2,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "vid": "usecase-nakaboshi-flooding-check-en",
    "id": "cJT0CpisgPU",
    "title": "Checking rice-paddy carbon credits with satellite SAR",
@@ -1237,6 +1273,19 @@
    "avg_view_pct": 158.8,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "exam-ch01-s1",
+   "id": "lVnv4Zob2A8",
+   "title": "宇宙開発の歴史を5分で｜サテライトデータビジネス検定 第1章①【衛星データ活用】",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-08",
+   "yt_title": "宇宙開発の歴史を5分で｜サテライトデータビジネス検定 第1章①【衛星データ活用】",
+   "duration": "PT5M45S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "lecture-agri-service-selection",
@@ -1311,24 +1360,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-ai-3d-city-digital-twin-en",
-   "id": "SBBhF5Lb8o8",
-   "title": "Building 3D cities from satellites to show flood risk to residents",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-27",
-   "yt_title": "Building 3D cities from satellites to show flood risk to residents",
-   "duration": "PT6M36S",
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 6,
-   "avg_view_sec": 393,
-   "avg_view_pct": 99.4,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
    "vid": "usecase-aquaculture-ocean-data",
    "id": "ahU0H9uU8kY",
    "title": "衛星データで養殖の給餌と出荷を決める：20か国以上で使われる海の地図",
@@ -1396,6 +1427,19 @@
    "comments": 0
   },
   {
+   "vid": "usecase-jpmap-epidemiology-env-data-en",
+   "id": "0hI2iirRhXM",
+   "title": "Earth observation data for epidemiology: JAXA's JPMAP platform",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-12-01",
+   "yt_title": "Earth observation data for epidemiology: JAXA's JPMAP platform",
+   "duration": "PT6M52S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "usecase-national-inventory-gosat-en",
    "id": "7xDiNjVEBYg",
    "title": "Satellite data verifies a nation's CO2 report: Mongolia's 1.5% match",
@@ -1450,14 +1494,14 @@
    "subs_lost": 0
   },
   {
-   "vid": "exam-ch01-s1",
-   "id": "lVnv4Zob2A8",
-   "title": "宇宙開発の歴史を5分で｜サテライトデータビジネス検定 第1章①【衛星データ活用】",
+   "vid": "exam-ch01-s2",
+   "id": "uDNKyDulvpM",
+   "title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
    "channel": "ja",
    "kind": "exam",
    "published": "2026-12-08",
-   "yt_title": "宇宙開発の歴史を5分で｜サテライトデータビジネス検定 第1章①【衛星データ活用】",
-   "duration": "PT5M45S",
+   "yt_title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
+   "duration": "PT4M56S",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -1471,6 +1515,19 @@
    "published": "2026-12-04",
    "yt_title": "衛星データの機械学習による分類：確認用で99.8%が出たら、答えが漏れている",
    "duration": "PT21M31S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "vid": "lecture-codex-5-21-atmospheric-gas",
+   "id": "Ku0xHd0Dflo",
+   "title": "衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-08",
+   "yt_title": "衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か",
+   "duration": "PT12M29S",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -1515,6 +1572,19 @@
    "comments": 0
   },
   {
+   "vid": "usecase-forest-road-damage-estimate",
+   "id": "85_PVxFANZk",
+   "title": "衛星データで山地災害の被害額をつかむ：SARで探し光学で測る林野庁の検証",
+   "channel": "ja",
+   "kind": "usecase",
+   "published": "2026-12-08",
+   "yt_title": "衛星データで山地災害の被害額をつかむ：SARで探し光学で測る林野庁の検証",
+   "duration": "PT10M13S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "usecase-jasmai-grain-weather-watch-en",
    "id": "opK7FKHIzg8",
    "title": "Watching grain-growing regions with free government satellite maps (JASMAI)",
@@ -1523,19 +1593,6 @@
    "published": "2026-11-28",
    "yt_title": "Watching grain-growing regions with free government satellite maps (JASMAI)",
    "duration": "PT6M5S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "usecase-jpmap-epidemiology-env-data-en",
-   "id": "0hI2iirRhXM",
-   "title": "Earth observation data for epidemiology: JAXA's JPMAP platform",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-12-01",
-   "yt_title": "Earth observation data for epidemiology: JAXA's JPMAP platform",
-   "duration": "PT6M52S",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -1562,19 +1619,6 @@
    "published": "2026-12-08",
    "yt_title": "Reporting irrigation water use with satellites instead of meters (OpenET)",
    "duration": "PT7M42S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "usecase-pm25-exposure-satpm-en",
-   "id": "fnQJT35BiOE",
-   "title": "Satellite data for PM2.5 exposure where ground monitors are sparse",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-12-08",
-   "yt_title": "Satellite data for PM2.5 exposure where ground monitors are sparse",
-   "duration": "PT5M55S",
    "views": 0,
    "likes": 0,
    "comments": 0
