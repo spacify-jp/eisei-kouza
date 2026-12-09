@@ -1,0 +1,51 @@
+衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²
+
+■ この動画の内容
+EUの国境警備機関Frontexは、2015年からコペルニクス計画の国境監視を担い、衛星画像と船の位置の信号（AIS）を照合して、加盟国の警備機関に巡視の行き先を決める材料を届けています。10年で8,759件の成果物、約270万km²という実績と、小さなゴムボートは無償のレーダー画像では1〜5画素にしか写らないという限界、費用がかかる所、向き不向きまで、6分で見ていきます。
+
+▶ 無料の10問力試しで、今の理解を確かめる
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance#quiz
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
+・学んだことを示したい方 → 検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=about
+資格：https://note.com/s_to_decision
+
+■ 章立て
+0:00 国境と沿岸の監視に、衛星データ
+0:37 Satellite to Decision とは
+0:56 どこで、誰が、何のために
+1:44 業務の流れの、どこに入るか
+2:21 衛星に任せることと、人が行うこと
+2:56 何を決める材料になるか
+3:26 2026年時点の限界
+4:16 無償の衛星で、どこまでできるか
+4:56 転職で、ひとりで学ぶなら
+5:10 費用がかかる所（概算の考え方）
+6:02 日本で入れるなら（想定の手順）
+6:41 向いている条件、向いていない条件
+7:24 別の事例と並べると、共通の原理が見える
+7:59 検定の範囲で、力試しを
+8:21 2つの資格が取得できます
+
+■ 出典と表記
+出典：Frontex「Copernicus programme」、同「Frontex to implement border surveillance services…」（2015年12月17日）
+出典：Copernicus「10 years of Copernicus at Frontex」（2025年9月25日） https://www.copernicus.eu/pt-pt/node/100344
+出典：Copernicus In Situ「Border Surveillance: State of Play Report 2024」、Copernicus「Eyes on the EU's external borders」
+出典：欧州連合衛星センター「Copernicus Security Service」（ESA Living Planet Symposium 2022 の発表資料、2022年5月）、Copernicus「Security」
+出典：Lanz ほか「The InflateSAR Campaign」Remote Sensing 13(8), 1487（2021年）
+比較の事例：農林水産省「衛星画像活用の動きが広がっています！」（伊万里市）
+費用：画像の公開価格は出典に無く、概算の金額は置いていない（仮定は撮影の回数と範囲だけ）
+検定の対策講座は非公式です。検定の主催者とは関係ありません
+音声：AivisSpeech: fumifumi（ACML 1.0）/ Style-Bert-VITS2　案内役：fumifumi
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
