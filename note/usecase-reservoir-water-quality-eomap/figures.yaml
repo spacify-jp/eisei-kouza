@@ -1,0 +1,39 @@
+# note記事「ダム湖の濁りとアオコを衛星データで採水なしに見る」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星の解析が行う
+    items:
+    - 湖の全体の濁りとクロロフィルの地図
+    - 数日ごとの変化を時系列にする
+    - 藻が増え始めた場所を示す
+  right:
+    title: 人が行う
+    items:
+    - 採水の地点と日を決める
+    - 毒素や細菌を分析で確かめる
+    - 取水口と薬品の量を決める
+  note: 衛星の地図は「どこを、いつ採水するか」を決める材料。水質の基準は採水で確かめる
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 小さな水面は測れない
+    text: Sentinel-2で50m四方以上
+    role: none
+  - title: 岸の近くは使わない
+    text: 岸から1〜2画素を外す
+    role: none
+  - title: 雲とぎらつきの日は減る
+    text: 雲、影、照り返しを除く
+    role: none
+  - title: アオコは目安
+    text: 濃度ではなく定性的な指標
+    role: none
+  - title: 見えるのは水面に近い層
+    text: 深い層、毒素、細菌は分からない
+    role: none

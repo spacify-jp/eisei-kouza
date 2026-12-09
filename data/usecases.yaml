@@ -2408,6 +2408,7 @@ usecases:
   verified: true
 - 'no': 121
   name: メタン大規模漏えいの通知
+  slug: unep-mars-methane-alerts
   theme: エネルギー・資源
   field: エネルギー
   stage: 商用
@@ -2427,6 +2428,7 @@ usecases:
   verified: true
 - 'no': 122
   name: 貯水池の濁りと水質の監視
+  slug: reservoir-water-quality-eomap
   theme: 環境・水
   field: 水資源
   stage: 商用
@@ -2446,6 +2448,7 @@ usecases:
   verified: true
 - 'no': 123
   name: 経済活動と軍事能力の継続監視
+  slug: nga-luno-commercial-analytics
   theme: 安全保障・物流
   field: 安全保障
   stage: 商用

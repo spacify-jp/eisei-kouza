@@ -1,0 +1,75 @@
+# ユースケースの記事「ダム湖の濁りとアオコを衛星データで採水なしに見る：EOMAP」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星の解析が行う
+      items:
+        - 湖の全体の濁りとクロロフィルの地図
+        - 数日ごとの変化を時系列にする
+        - 藻が増え始めた場所を示す
+    right:
+      title: 人が行う
+      items:
+        - 採水の地点と日を決める
+        - 毒素や細菌を分析で確かめる
+        - 取水口と薬品の量を決める
+    note: 衛星の地図は「どこを、いつ採水するか」を決める材料。水質の基準は採水で確かめる
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 小さな水面は測れない
+        text: Sentinel-2で50m四方以上
+        role: none
+      - title: 岸の近くは使わない
+        text: 岸から1〜2画素を外す
+        role: none
+      - title: 雲とぎらつきの日は減る
+        text: 雲、影、照り返しを除く
+        role: none
+      - title: アオコは目安
+        text: 濃度ではなく定性的な指標
+        role: none
+      - title: 見えるのは水面に近い層
+        text: 深い層、毒素、細菌は分からない
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の水質図を水源の管理に入れる手順
+    steps:
+      - title: 測れる範囲
+        text: 50m四方以上
+        who: human
+      - title: 季節の模様
+        text: 過去の画像で
+        who: satellite
+      - title: 変化を見る
+        text: 週・月の地図
+        who: satellite
+      - title: 採水を決める
+        text: 地点と撮影日
+        who: human
+      - title: 取水を決める
+        text: 取水口と薬品
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 広いダム湖の濁り
+        text: 洪水の後の広がり
+      - title: 藻の増え始め
+        text: 場所と時期
+      - title: 入り江や取水口
+        text: 岸に近く測りにくい
+      - title: 毒素と深い層
+        text: 採水で確かめる
