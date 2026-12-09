@@ -1,0 +1,52 @@
+衛星データの現地確認：抜き取り20件で「見逃し0%」は本当か
+
+■ この動画の内容
+衛星データの解析で出た遊休農地やのり面の変状の候補に順位を付け、現地で見る一覧を作る章。上位だけを見に行っても見逃しは分からないこと、「問題なし」側の全部から乱数の種を記録して無作為に抜き取ること、行きやすさを順位に入れないこと、行けなかった場所を消さずに残すことを押さえます。AIが返した一覧と「見逃し0%」の表から、4つの誤りを一緒に見つけます。宿題つき。
+
+▶ 7項目の指示文の例とケース問題の解説は、章のページで
+https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-6-22-field-check-combo.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-22-field-check-combo
+
+🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
+https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-22-field-check-combo&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
+・学んだことを示したい方 → 検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-22-field-check-combo&utm_content=about
+資格：https://note.com/s_to_decision
+
+■ 章立て
+0:00 衛星データの候補と現地確認
+0:31 Satellite to Decision とは
+0:50 できるようになること
+1:38 衛星の役割は「見に行く場所を絞る」こと
+2:36 しくみ：順位の上位と、無作為の抜き取りの2本
+3:35 なぜ「問題なし」側からも選ぶのか
+4:25 AIへの頼み方
+5:20 一緒にやってみよう：4筆に順位を付ける
+6:40 一緒に：AIのコードを読む
+7:22 転職で、ひとりで学ぶなら
+7:36 一緒に：4つの誤りを判定する
+8:50 偏った抜き取りと、無作為の抜き取り
+9:48 言えること、言えないこと
+10:45 向かない条件
+11:32 手順のまとめ
+12:24 宿題：ケース問題 問2（短答）
+13:05 宿題を解いたら、章のページで答え合わせ
+13:16 2つの資格が取得できます
+
+■ 出典と表記
+出典：農林水産省「現地確認業務における衛星画像の活用について」（2026年8月。伊万里市・玖珠町・取手市の例）
+出典：農林水産省「衛星画像の活用にあたって…Q&Aでお答えします」（令和8年8月。見回る農地の絞り込み、判定が難しい農地）
+出典：FAO「Map Accuracy Assessment and Area Estimation」（2016年。確率に基づく抽出、層ごとの最低20〜100）
+出典：国土交通省 道路局「リモートセンシング技術を活用した道路土構造物の維持管理の効率化に関する研究開発」研究終了報告書
+800筆・300筆・120か所・30か所・重み1.5・0.3未満・50筆・20件・200m・国道から300m・中央値900mは、章の作例です
+計算（動画の作例。確からしさの値は動画で置いた例）：0.6×1.5＝0.9、0.8×1.0＝0.8、0.25×1.5＝0.375、0.25×1.0＝0.25。1ha＝10,000m²の2割＝2,000m²、10a＝1,000m²
+音声：AivisSpeech: fumifumi（ACML 1.0）/ Style-Bert-VITS2　案内役：fumifumi
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
