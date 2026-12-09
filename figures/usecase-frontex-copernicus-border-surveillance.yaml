@@ -73,3 +73,24 @@ figures:
         text: 高分解能の画像が要る
       - title: 連続した追跡
         text: 撮影の合間は見えない
+
+  # 動画（video/usecase-frontex-copernicus-border-surveillance）で使う、欧州での実際の流れ。記事の「事例」の節の事実だけ
+  - id: flow-eu
+    type: flow
+    alt: 欧州の国境監視の流れ。加盟国の警備機関が求め、Frontexが撮影を手配し、EMSAとSatCenが船の検出・AISとの照合・画像の判読を行い、EUROSURで届け、警備機関が巡視船や航空機を向ける
+    steps:
+      - title: 警備機関が求める
+        text: 見たい海域を伝える
+        who: human
+      - title: 撮影を手配
+        text: Frontexが衛星を頼む
+        who: human
+      - title: 検出と照合
+        text: 船を見つけAISと比べる
+        who: satellite
+      - title: 届ける
+        text: EUROSURで共有
+        who: satellite
+      - title: 巡視を向ける
+        text: 確かめ、救助や摘発
+        who: human
