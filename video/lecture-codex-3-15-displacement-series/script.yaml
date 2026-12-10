@@ -1,7 +1,6 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第3部 第15章「衛星データの地盤変位の時系列の読み方：公開された干渉SARの変位データから年あたりの速度（mm/年）と累積の変位、1点の推移を出し、符号と軌道の向きと基準の点を確かめる」（learn/codex/codex-3-15-displacement-series.qmd）
 title: 衛星データの地盤変位の時系列：速度と累積、AIが誤る4点
 series: LEARN
-route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 19
 total: 30

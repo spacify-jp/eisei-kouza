@@ -1,7 +1,6 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第0部 第4章「再現できる形で残す：記録する8項目と版の固定」（learn/codex/codex-0-4-reproducible.qmd）
 title: 衛星データ解析を再現する記録8項目：半年後も同じ地図を作る版の固定
 series: LEARN
-route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 4
 total: 30

@@ -1,7 +1,6 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第1部 第4章「衛星データの処理の段階と補正：Sentinel-2のLevel-1CとLevel-2Aを名前で選び、補正の前後で値を比べる」（learn/codex/codex-1-4-processing-levels.qmd）
 title: 衛星データの処理段階：Sentinel-2の補正前後の値を比べ、誤り4つを見抜く
 series: LEARN
-route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 8
 total: 30

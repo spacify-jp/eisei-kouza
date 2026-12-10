@@ -1,7 +1,6 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第1部 第5章「無料の衛星データの入手：Sentinel-2とLandsatを場所と期間で探し、雲の割合で絞り、利用の条件を付けて保存する」（learn/codex/codex-1-5-open-data-access.qmd）
 title: 衛星データを無料で入手：Sentinel-2の検索でAIが誤る4点を見抜く
 series: LEARN
-route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 9
 total: 30

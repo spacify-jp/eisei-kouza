@@ -41,7 +41,7 @@ Satellite to Decisionの教材を作るリポジトリ。章立てとパター�
 
 「非公式」「運営団体とは関係ありません」の注意書きは、動画・記事・説明欄に書かない（2026-12-10 佐藤さんの決定。sdb-course と同じ）。そのかわり、公式・公認・監修と読める書き方もしない。独自資格の名前は「衛星データビジネス活用」（2026-12-10 に「衛星データマーケッター」から改名。中の名前 `marketer` は変えない）。
 
-**YouTube（日本語）の行き先**（2026-12-11）：説明欄の先頭のリンク（`scripts/video.py` の `TOP_LINKS`）と最後の案内（`END_CARDS`）は、台本の `scene` で決まる。場面4は `industry:`（sdb-course の `data/industries.json` の id。agri、fish、public など）で業界のページ `articles/industry/<id>/` へ。解析の実務者向け（AIで解析のシリーズ、`lecture-codex-*`）は `route: analysis` で解析エンジニア講座 `courses/analysis/` へ。投稿済みの動画の説明欄は `scripts/desc_refresh.py` で直す
+**YouTube（日本語）の行き先**（2026-12-11）：説明欄の先頭のリンク（`scripts/video.py` の `TOP_LINKS`）と最後の案内（`END_CARDS`）は、台本の `scene` で決まる。場面4は `industry:`（sdb-course の `data/industries.json` の id。agri、fish、public など）で業界のページ `articles/industry/<id>/` へ。解析の実務者向け（AIで解析のシリーズ、`lecture-codex-*`）は `route: analysis` で解析エンジニア講座 `courses/analysis/` へ。投稿済みの動画の説明欄は `scripts/desc_refresh.py` で直す（投稿済みの台本には scene などを書き足さない。台本の点検が古い台本の中身で止まるため、行き先の対応表は desc_refresh.py の中に持つ）
 
 
 note・YouTube（日本語）・X の題材選びと言葉づかい、毎週の改善（`video_playbook.md`・`note_playbook.md`）は、次の2人に向ける。定義・課題マップ（32件、根拠の区分 A/B/C）・優先5課題・教材と発信の8原則・検索される言葉は `patterns/persona.md`（正本）。台本・記事には、解く課題を `issue:` で書く。区分C の課題は断定しない。

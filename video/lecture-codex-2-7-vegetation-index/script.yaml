@@ -3,7 +3,6 @@
 # 2026-11-28 絵の図解を4枚足す（葉っぱくん、NDVIメーター、ずらしの重り、SCLの札、0のおばけ）
 title: 衛星データのNDVI：Sentinel-2で雲を除いて区画ごとに平均、誤り4つ
 series: LEARN
-route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 11
 total: 30

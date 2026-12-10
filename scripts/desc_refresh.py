@@ -1,7 +1,7 @@
 """投稿済みの日本語の動画の説明欄（video/<id>/description.txt）を、今の決まりに合わせて直す（2026-12-11）。
 
 直すこと：
-- 台本に場面（scene）・業界（industry）・行き先（route）を書き、題名のすぐ下のリンクを場面ごとの行き先にする（video.py の top_link）
+- 場面（scene）・業界（industry）・行き先（route）を下の対応表で決め、題名のすぐ下のリンクを場面ごとの行き先にする（video.py の top_link。投稿済みの台本は書き換えない）
 - 「非公式」の注意書きを外す（2026-12-10 佐藤さんの決定。sdb-course と同じ）
 - 資格の行を、当社の独自資格（SD認定。旧名「衛星データマーケッター」は 2026-12-10 に「衛星データビジネス活用」へ改名）の案内にし、行き先を講座のサイトにする。
   動画の声と画面の旧名は直せないので、「動画の中の資格名は旧名」と1行添える
@@ -128,7 +128,6 @@ def main():
         new = refresh(name, text, ctx)
         left = [w for w in ("非公式", "ssskobj-dev") if w in new]
         if not dry:
-            set_script_keys(sp, keys)
             desc.write_text(new, encoding="utf-8")
         print(f"{'下見' if dry else '直した'}: {name} {keys}{'  残り: ' + ','.join(left) if left else ''}")
     print(f"残り {max(0, len(todo) - limit)} 本")

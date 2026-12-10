@@ -1,7 +1,6 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第1部 第2章「衛星データの光学とレーダーを同じ場所で並べて見る：日付・範囲・値の単位をそろえる3つの確認」（learn/codex/codex-1-2-optical-vs-radar-view.qmd）
 title: 衛星データの光学とSARを並べる3つの確認：日付・座標・dBの単位
 series: LEARN
-route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 6
 total: 30

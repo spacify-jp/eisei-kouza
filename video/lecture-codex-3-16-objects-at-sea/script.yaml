@@ -1,7 +1,6 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第3部 第16章「衛星データで海の上の船と構造物を検出する：Sentinel-1のレーダー画像から周りの海より明るい点を拾い、陸と既知の構造物を除き、基準を周りの海の明るさに合わせて数える」（learn/codex/codex-3-16-objects-at-sea.qmd）
 title: 衛星データで海の船を数える：Sentinel-1の明るい点、AIが誤る4点
 series: LEARN
-route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 20
 total: 30

@@ -2,7 +2,6 @@
 # 2026-11-27 修正版（ナレーションを話し言葉に。用語を NDWI・MNDWI・NDSI に統一。計算例を置いた。別の目の点検 A・B を反映）
 title: 衛星データのNDWI・NDSI：Sentinel-2で浸水と積雪の面積、誤り4つ
 series: LEARN
-route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 12
 total: 30
