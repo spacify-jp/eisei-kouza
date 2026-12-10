@@ -157,7 +157,7 @@ jobs:
           EOF
       - name: 日本語フォントと ffmpeg を入れる
         if: steps.gate.outputs.go == 'yes'
-        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk fonts-klee fonts-reggae fonts-kouzan-mouhitsu ffmpeg
       - if: steps.gate.outputs.go == 'yes'
         run: pip install pillow numpy qrcode google-api-python-client google-auth google-auth-oauthlib playwright
       - name: スライドを画像にするブラウザ（Playwright の Chromium）の前回の準備結果を取り出す

@@ -1112,7 +1112,14 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
 
 
 def make_thumbnail(ctx, vdir):
-    """サムネイル（thumbnail.png）。台本の thumb（10字以内の短い文）を大きく出す"""
+    """サムネイル（thumbnail.png）。台本の thumb（10字以内の短い文）を大きく出す
+    日本語の動画は、遊び心の型を動画ごとに変える（scripts/thumb_styles.py。2026-12-10）。英語の動画は今までどおり"""
+    if ctx.get("lang", "ja") != "en":
+        import thumb_styles
+        svg, style = thumb_styles.make(ctx, vdir.name, W, H)
+        svg_to_png(svg, vdir / "thumbnail.png")
+        print(f"サムネイルの型：{style}")
+        return
     thumb = ctx.get("thumb") or ctx["title"]
     lines = wrap(thumb, 10)[:2]
     size = 150 if len(lines) == 1 else 120

@@ -49,7 +49,7 @@ jobs:
       - name: 準備（フォント、サムネイルを画像にするブラウザ）
         if: steps.plan.outputs.ids != ''
         run: |
-          sudo apt-get update -q && sudo apt-get install -y -q fonts-noto-cjk
+          sudo apt-get update -q && sudo apt-get install -y -q fonts-noto-cjk fonts-klee fonts-reggae fonts-kouzan-mouhitsu
           pip install -q pyyaml pillow numpy qrcode google-api-python-client google-auth playwright
           python -m playwright install --with-deps chromium-headless-shell
       - name: サムネイルを作り直し、YouTube 側を直す
