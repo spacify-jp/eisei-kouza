@@ -2,6 +2,7 @@
 # 2026-11-27 修正版（ナレーションを話し言葉に。用語を NBR・dNBR に統一。計算例を置いた）
 title: 衛星データのNBRとdNBR：Sentinel-2で焼損面積を出す、誤り3つ
 series: LEARN
+route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 13
 total: 30

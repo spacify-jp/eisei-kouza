@@ -1,6 +1,7 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第1部 第3章「衛星データの分解能と撮影の間隔：Sentinel-2の画像を数え、使える枚数と対象の画素数を確かめる」（learn/codex/codex-1-3-resolution-revisit.qmd）
 title: 衛星データの使える枚数の数え方：Sentinel-2は2か月24回観測で晴天8回
 series: LEARN
+route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 7
 total: 30

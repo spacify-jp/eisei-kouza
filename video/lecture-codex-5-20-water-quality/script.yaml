@@ -1,6 +1,7 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第5部 第20章「衛星データで湖の水質を見る」（learn/codex/codex-5-20-water-quality.qmd）
 title: 衛星データで湖の水質を見る：Sentinel-2の帯域比と岸の高い帯
 series: LEARN
+route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 24
 total: 30

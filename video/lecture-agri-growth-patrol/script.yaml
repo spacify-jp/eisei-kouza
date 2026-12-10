@@ -1,6 +1,8 @@
 # 講義動画の台本。講座「衛星サービスの選び方と使いこなし（農業向け）」第2部「生育診断：圃場を回る順番を決める」（learn/agri/agri-growth-patrol.qmd）
 title: 衛星データで圃場を回る順番を決める：営農指導員の5つの手順と5つの限界
 series: LEARN
+scene: 4
+industry: agri
 kicker: 衛星サービスの選び方と使いこなし
 number: 4
 total: 30

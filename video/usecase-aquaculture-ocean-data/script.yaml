@@ -1,6 +1,8 @@
 # ユースケース解説動画の台本。元の記事：casebook/aquaculture-ocean-data.qmd
 title: 衛星データで養殖の給餌と出荷を決める：20か国以上で使われる海の地図
 series: CASEBOOK
+scene: 4
+industry: fish
 kicker: ユースケース解説
 number: 15
 total: 221

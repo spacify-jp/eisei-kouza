@@ -1,6 +1,7 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第0部 第3章「コードの読み方とレビューの基本」（learn/codex/codex-0-3-code-review.qmd）
 title: 衛星データ解析コードの読み方：5つの塊と12の観点で、書けなくても確かめる
 series: LEARN
+route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 3
 total: 30

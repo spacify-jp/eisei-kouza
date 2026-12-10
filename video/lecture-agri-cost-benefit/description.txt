@@ -1,0 +1,52 @@
+衛星データの営農支援、費用対効果を自分の数字で測る6つの手順
+
+▶ 農業・林業の活用事例と市場：業界のページ（無料の事例集つき）
+https://spacify-jp.github.io/sdb-course/articles/industry/agri/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-cost-benefit&utm_content=top
+
+■ この動画の内容
+衛星の生育マップを配信する営農支援サービスは、年間の利用料を払う価値があるのか。事業者の数字ではなく、自分の圃場の数字で測る手順を、導入前の記録から1年後の差し引きまで一緒にやってみます。補助事業と計画認定の調べ方、宿題つき。
+
+▶ チェックリスト11項目とケース問題3問は、章のページで
+https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-cost-benefit.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-cost-benefit
+
+🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
+https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-cost-benefit&utm_content=cert
+※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-cost-benefit&utm_content=about
+
+■ 章立て
+0:00 費用対効果の測り方
+0:27 Satellite to Decision とは
+0:46 できるようになること
+1:14 6つの手順の全体
+1:44 目的を絞り、基準を記録
+2:38 費用を全部並べる
+3:33 比べ方と、欠測の記録
+4:33 1年後に差し引きで評価
+5:23 補助事業と計画認定
+6:23 一緒にやってみよう
+6:55 悪い例の評価計画
+7:30 良い例に直す（9行）
+8:43 手順のまとめ
+9:33 宿題：更新するか決める
+10:24 評価の計画を書いたら、章のページへ
+10:38 2つの資格が取得できます
+
+■ 出典と表記
+出典：農研機構「スマート農業導入の経済効果と採算規模」（2023年12月）、「農業経営計画策定支援システムの公開とプレスリリースについて」（2026年1月）
+出典：北海道立総合研究機構 十勝農業試験場 成績概要書（令和2年度）、農林水産省「スマート農業技術活用促進法」チラシ（令和8年5月版）
+出典：農林水産省「協同農業普及事業をめぐる情勢」（令和7年6月）、「農業新技術 製品・サービス集」（令和7年9月更新）
+補助事業と税制は年度で変わります。申請の前に、普及指導センターか地方農政局で最新の条件を確かめてください
+音声：VOICEVOX:もち子さん　案内役：もち子
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。

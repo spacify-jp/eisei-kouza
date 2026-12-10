@@ -1,6 +1,7 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第0部 第2章「AIへの頼み方」（learn/codex/codex-0-2-prompting.qmd）
 title: 衛星データ解析のAIへの頼み方：指示に必ず入れる7項目と、途中の値で確かめる型
 series: LEARN
+route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 2
 total: 30

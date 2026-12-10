@@ -1,6 +1,7 @@
 # 講義動画の台本。講座「衛星データ解析エンジニア 資格の教材：AIに書かせて、人が確かめる」第2部 第10章「衛星データの変化検出：Sentinel-2とLandsatの同じ季節の2枚から造成や伐採の変化を拾い、位置のずれと雲の縁の「変化」を除く」（learn/codex/codex-2-10-change-detection.qmd）
 title: 衛星データの変化検出：Sentinel-2の2枚でAIが誤る3点を見抜く
 series: LEARN
+route: analysis
 kicker: 衛星データ解析エンジニア 資格の教材
 number: 14
 total: 30
