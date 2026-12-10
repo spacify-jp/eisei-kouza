@@ -17,6 +17,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
 
 # 言い換えの決まり（左を書かない。右に直す）。日本語の台本だけ
 BANNED = [
@@ -54,9 +55,35 @@ def figure_check(path, doc):
         if not spec.exists():
             stop.append(f"図の定義がありません：figures/{m.group(1)}.yaml")
             continue
-        ids = [f.get("id") for f in (yaml.safe_load(spec.read_text(encoding="utf-8")) or {}).get("figures", [])]
-        if m.group(2) not in ids:
+        defs = {f.get("id"): f for f in (yaml.safe_load(spec.read_text(encoding="utf-8")) or {}).get("figures", [])}
+        if m.group(2) not in defs:
             stop.append(f"figures/{m.group(1)}.yaml に id「{m.group(2)}」の図がありません")
+            continue
+        a_stop, a_mark = art_check_fig(defs[m.group(2)], posted=(path.parent / "youtube.json").exists())
+        stop += a_stop
+        mark += a_mark
+    return stop, mark
+
+
+def art_check_fig(f, posted=False):
+    """絵の決まり（2026-12-10 佐藤さん「箱と矢印だけの図は禁止。ちゃんと絵を描く。アイコンも多用する」）。
+    まだ投稿していない動画の図は、type: illust（scripts/illust.py）で、1枚の絵の面に絵の部品を3つ以上置く"""
+    if posted:
+        return [], []
+    stop, mark = [], []
+    fid, t = f.get("id"), f.get("type")
+    if t != "illust":
+        stop.append(f"図「{fid}」は type: {t}（箱と矢印・左右の箱の図）です。動画の図は type: illust で絵を描く（scripts/illust.py の先頭、patterns/outputs/video.md の「絵を描く」）")
+        return stop, mark
+    import illust
+    for k, p in enumerate(f.get("panels") or []):
+        arts = [d for d in (p.get("art") or []) if d.get("a") in illust.ART]
+        kinds = {d.get("a") for d in arts}
+        if len(arts) < 3 or len(kinds) < 2:
+            stop.append(f"図「{fid}」の{k + 1}枚目の絵が少ない（絵の部品 {len(arts)} 個・{len(kinds)} 種類）。人・衛星・建物・道具などを3つ以上、2種類以上置く")
+        texts = [d for d in (p.get("art") or []) if d.get("a") in ("label", "say", "big")]
+        if len(texts) > 3:
+            mark.append(f"図「{fid}」の{k + 1}枚目は文字の札が多い（{len(texts)}個）。文字は2つまでにし、絵で見せる")
     return stop, mark
 
 
@@ -182,7 +209,24 @@ def check(path):
     return stop, mark
 
 
+def art_only(paths):
+    """動画を作る前の「絵の点検」（video ワークフローが1本ごとに呼ぶ）。箱だけの図が残っていたら終了コード1"""
+    bad = 0
+    for p in paths:
+        doc = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+        if doc.get("lang", "ja") != "ja":
+            continue
+        stop, _ = figure_check(p, doc)
+        stop = [x for x in stop if x.startswith("図「")]
+        for x in stop:
+            print(f"::error::{p.parent.name}：{x}")
+        bad += len(stop)
+    sys.exit(1 if bad else 0)
+
+
 def main():
+    if "--art" in sys.argv:
+        return art_only([ROOT / a for a in sys.argv[1:] if not a.startswith("--")])
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if args:
         targets = [ROOT / a for a in args]

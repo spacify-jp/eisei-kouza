@@ -26,6 +26,7 @@ Satellite to Decisionの教材を作るリポジトリ。章立てとパター�
 - `news/`（時事解説）も `nav` が `note/<日付>-<話題>/article.md` から作る
 - **図の在庫**（2026-12-09）：動画・講座・記事のために作った図は、`data/figure_library.json`（`python scripts/figure_library.py` が作る。main で図が変わると `figure-library` ワークフローが自動で作り直す）に目録として残る。**新しく図を作る前に、ここから探す**（`python scripts/figure_library.py <言葉>`）。X の下書きでは `image: eisei-kouza:<ref>` と書くと、その図を投稿のときに PNG にして付ける（spacify-jp/sdb-course-private の `ops/x/post.py`）。note でも、同じ中身の図があれば作り直さずに使う
 - **動画は図解を中心にする**（2026-12-09）：すべての動画で、台本を書く前に何を図解するかを決める（`patterns/outputs/video.md` の「図解の設計」。`figure_plan:` と、種類ごとの最低枚数。`verify_script.py` が点検する）
+- **動画の図は絵で描く**（2026-12-10 佐藤さんの決定。日本語・英語のすべての動画）：箱と矢印だけの図（flow・split・cards など）は動画に使わない。図は `type: illust`（人・衛星・建物・乗り物などの部品で描く絵のコマ。`scripts/illust.py`、書き方は `patterns/figures.md` の「illust の書き方」）。台本を書く前に**絵を描く工程**を挟む：`figures/<id>.yaml` を illust で書く → `python scripts/figures.py <id>` → SVG を1枚ずつ見て直す → `python scripts/verify_script.py --art video/<id>/script.yaml` を通す。`video` ワークフローも動画を作る直前に同じ点検をし、通らない動画は作らない。サムネイルはその絵から毎回違う形で自動で描く（`scripts/thumb_figs.py`）。試しに作るだけなら Actions の video を `privacy: none` で動かす（投稿せず、動画とサムネイルが成果物 videos に入る）
 
 ## 発信の読者（2026-12-08 決定）
 
@@ -184,7 +185,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
    - `playlist: サテライトデータビジネス検定 対策講座（第1〜2章・無料）`
    - `release:` は、今ある exam の台本のいちばん遅い release の翌日（毎日1本ずつ出る。その日の朝の見回りで作って投稿）
    - `links:` に無料の講座のトップ（`https://spacify-jp.github.io/sdb-course/`。そのステップへのリンクは cta に書く）と Kindle 版（`https://spacify-jp.github.io/sdb-course/book/`）。題名は「〜｜サテライトデータビジネス検定 第N章①」の形（`yt_title`）
-   - **図解**：`patterns/outputs/video.md` の「図解の設計」に従う。台本の先頭に `figure_plan:`、本文の要点は図を2〜3枚（年表は `flow`、原則・要点は `cards`、対比は `split`、数字は `bar`）。図は `figures/exam-<章>-<ステップ>.yaml` に作る（先に `python scripts/figure_library.py <言葉>` で在庫を探す）。手本：`video/exam-ch01-s3/script.yaml` と `figures/exam-ch01-s3.yaml`
+   - **図解（絵を描く工程）**：`patterns/outputs/video.md` の「図解の設計」に従う。台本の先頭に `figure_plan:`、本文の要点は図を2〜3枚。図は**絵で描く**（`type: illust`。年表は3コマ、対比は2コマ、4つの区別は2×2、数字は大きな数字＋絵。箱と矢印の flow・cards・split は使わない）。`figures/exam-<章>-<ステップ>.yaml` に書き、`python scripts/figures.py exam-<章>-<ステップ>` で作って1枚ずつ見て直し、`python scripts/verify_script.py --art video/exam-<章>-<ステップ>/script.yaml` を通す。手本：`figures/exam-ch01-s4.yaml`・`exam-ch01-s6.yaml`
    - 場面：表紙（問いと答え）→ この動画で押さえること → 本文の要点2〜4場面（図を中心に。表・箇条書きは図にしにくいものだけ）→ 練習問題（checks から1問、ア〜エ、正解の位置は前の動画と変える）→ 正解と理由 → 宿題（別の1問。答えは言わず無料の講座へ）→ cta（無料の講座のそのステップ）
    - credits の1行目は「この講座はサテライトデータビジネス検定の非公式の対策講座です。検定の主催者とは関係ありません」。出典名は章の sources のとおり
    - 合格の保証、「公式」と紛らわしい言い方、試験の出題の傾向の断定はしない
@@ -196,7 +197,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 
 ## 「今日の転職向けの動画を作って」と頼まれたら（週2回の自動実行も同じ。2026-12-10）
 
-場面2（会社の研修がないので、ひとりで学ぶしかない）と②転職検討者に向けた CAREER シリーズ。原稿の正本は sdb-course の `scripts/career_intro.py`（無料の「宇宙業界の仕事入門」6ステップ。数字は出典を確かめ済み）。手本は `video/career-s3/script.yaml` と `figures/career-s3.yaml`。
+場面2（会社の研修がないので、ひとりで学ぶしかない）と②転職検討者に向けた CAREER シリーズ。原稿の正本は sdb-course の `scripts/career_intro.py`（無料の「宇宙業界の仕事入門」6ステップ。数字は出典を確かめ済み）。手本は `video/career-s3/script.yaml` と `figures/career-s3.yaml`（絵の図）。
 
 1. `video/career-*/` を見て、まだ台本の無いステップを選ぶ（s3 → s1 → s2 → s4 → s5 → s6。s3 の対応表がいちばん「自分の経験は通用するか」（課題5）に答えるので先）。1回に1本。全部あれば作らず報告して終わる
 2. `patterns/outputs/video_learnings.md` を読む。そのステップの本文・練習問題・説明させる問い・出典を読む。**台本の事実はそこにあるものだけ**（数字・会社の名前・求人の数を足さない）
@@ -204,6 +205,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
    - `series: CAREER`、`kicker: 宇宙業界の仕事入門`、`scene: 2`、`issue:`（対応表のステップは 5、ほかは中身に合わせる）、`playlist: 宇宙業界の仕事入門（転職を考えている方へ・無料）`
    - `release:` は、今ある career の台本のいちばん遅い release から3〜4日後（週2本。火曜と金曜）
    - 題名（`yt_title`）は頭に「宇宙業界に転職」か「宇宙業界の仕事」。40字前後。`tags` に persona.md の場面2の SEO の言葉
+   - **図は絵で描く**（`type: illust`。手本は `figures/career-s3.yaml`）。`python scripts/figures.py career-<ステップ>` で作って1枚ずつ見て直し、`python scripts/verify_script.py --art video/career-<ステップ>/script.yaml` を通す
    - 場面：表紙（読み手の困りごとの問い）→ この動画で押さえること → 本文の要点（図2枚以上）→ 練習問題（そのステップの4択から1問）→ 正解と理由 → 宿題（そのステップの「自分の言葉で説明してください」）→ cta（`career/intro/<ステップ>/`）
    - サムネイル：`thumb_a`・`thumb_b`・`thumb_note` と `thumb_chat`（手本は `video/career-s3/script.yaml`。台本にある事実だけ。`patterns/outputs/video.md` の4）
    - cta の credits の1行目は「表は目安です。転職や採用を約束するものではありません」。「転職できる」「採用される」「年収が上がる」は書かない。特定の会社を勧めない

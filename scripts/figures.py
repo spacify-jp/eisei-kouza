@@ -583,6 +583,7 @@ TYPES = {
     "scale": fig_scale,
     "sightline": fig_sightline,
     "scene": fig_scene,
+    "illust": lambda spec: __import__("illust").fig_illust(spec, W),   # 絵を描く型（scripts/illust.py。2026-12-10）
 }
 
 
