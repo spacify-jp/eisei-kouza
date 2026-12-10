@@ -72,17 +72,18 @@ L = {
            # 資格の案内（全動画の最後に入る）
            "intro_heading": "Satellite to Decision とは",
            # 場面（patterns/persona.md）。決め台詞は「衛星を軸に。」、場面は読み手の困りごとの言い方で（2026-12-09）
-           "intro_items": ["社内で聞ける人がいない：検定対策講座と練習問題", "研修がなく、ひとりで学ぶ：学ぶ順番と仕事の対応表", "学んだことを示したい：検定の準備と独自資格"],
+           "intro_items": ["社内で聞ける人がいない：検定対策講座と練習問題", "研修がなく、ひとりで学ぶ：学ぶ順番と仕事の対応表", "名刺や履歴書に書きたい：検定の準備と独自資格", "担当業界の事例が少ない：業界ごとの活用事例"],
            "intro_sub": "講座はこちら（QRコードでも開けます）",
            "intro_say": ("衛星を軸に。この動画を作っている Satellite to Decision は、"
-                         "衛星データのことを社内で聞ける人がいないとき、転職でひとりで学ぶとき、学んだことを示したいときのために、講座と練習問題、検定の対策と資格を用意しています。"
+                         "衛星データのことを社内で聞ける人がいないとき、転職でひとりで学ぶとき、学んだことを名刺や履歴書で伝えたいとき、担当業界の事例を探すときのために、講座と練習問題、検定の対策と資格、業界ごとの活用事例を用意しています。"
                          "無料の講座のアドレスとQRコードは、画面のとおりです。"),
            "about_head": "■ Satellite to Decision について",
            "about_body": ["衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。",
                           "こんな方のために作っています：",
-                          "・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/",
+                          "・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/",
                           "・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/",
-                          "・学んだことを示したい方 → 検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/",
+                          "・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/",
+                          "・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/",
                           "LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei"],
            "about_site": "サイト：", "about_cert": "資格：", "summary_head": "■ この動画の内容",
            "cert_heading": "2つの資格が取得できます",
@@ -92,7 +93,7 @@ L = {
            "cert_desc": lambda a, b: f"🎓 {a}・{b}の2つの資格を取得できます",
            "seo_suffix": "【衛星データ活用】", "seo_keys": ("衛星", "SAR", "Sentinel", "リモートセンシング", "検定", "宇宙"),
            # 読者は検定を受ける人と、宇宙業界への転職を考える人（patterns/persona.md）
-           "tags": ["衛星データ", "サテライトデータビジネス検定", "衛星データ 入門", "衛星データ 独学", "宇宙業界 転職", "衛星データ 資格", "宇宙ビジネス", "宇宙業界", "衛星データ活用", "リモートセンシング", "SAR", "Sentinel", "衛星データ解析", "衛星データ解析エンジニア", "衛星データマーケッター", "地球観測"]},
+           "tags": ["衛星データ", "サテライトデータビジネス検定", "衛星データ 入門", "衛星データ 独学", "宇宙業界 転職", "衛星データ 資格", "宇宙ビジネス", "宇宙業界", "衛星データ活用", "リモートセンシング", "SAR", "Sentinel", "衛星データ解析", "衛星データ解析エンジニア", "衛星データビジネス活用", "地球観測"]},
     "en": {"agenda": "In this video", "sources": "Sources", "verify": "To be verified",
            "credit": lambda v: f"Voice: {v['credit']} · Host: {v['name']}",
            "transcript": "Full transcript of the video.", "chapters": "Chapters", "src_head": "Sources and credits",
@@ -380,23 +381,50 @@ def slide_cta(s, ctx):
 # 動画の途中に1回入れる短い告知。種類は動画のidで回す（台本の promo: rfp|corporate|cert|market で固定、promo: false で外す）
 SDB = "https://spacify-jp.github.io/sdb-course/"
 # 説明欄のいちばん上（「もっと見る」を押す前に見える所）に置く、講座のサイトへのリンク（日本語の動画だけ。2026-12-10）。
-# 台本の scene（patterns/persona.md の3つの場面）で行き先を変える。scene の無い台本は場面1
+# 台本の scene（patterns/persona.md の4つの場面）で行き先を変える。scene の無い台本は場面1。
+# 場面4は台本の industry（sdb-course の data/industries.json の id）があれば、その業界のページへ（2026-12-11）。
+# 台本の route: analysis は、解析の実務者向け（AIで解析のシリーズ）。行き先は解析エンジニア講座（2026-12-11）
 TOP_LINKS = {
-    1: ("▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章", "learn/#quiz"),
+    1: ("▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章", "learn/#quiz"),
     2: ("▶ 宇宙業界で働きたい方へ：無料の「宇宙業界の仕事入門」と、今の経験と仕事の対応表", "career/"),
-    3: ("▶ サテライトデータビジネス検定の試験情報と勉強法（非公式の対策講座。第1〜2章は無料）", "exam/"),
+    3: ("▶ サテライトデータビジネス検定の試験情報と勉強法（対策講座の第1〜2章は無料）", "exam/"),
+    4: ("▶ 担当業界の活用事例を探す：業界ごとの事例と市場（無料の事例集つき）", "articles/"),
+    "analysis": ("▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）", "courses/analysis/"),
 }
+INDUSTRY_NAMES = {"agri": "農業・林業", "fish": "漁業・水産業", "mining": "鉱業・資源", "construction": "建設業", "manufacturing": "製造業",
+                  "energy": "電気・ガス・水道", "transport": "運輸・物流", "retail": "卸売・小売業", "finance": "金融・保険業",
+                  "realestate": "不動産業", "professional": "調査・測量・コンサルティング", "public": "国・自治体（公務）"}
+
+
+def route_of(ctx):
+    """行き先の種類：'analysis' か、場面の番号（1〜4。無い・不正なら 1）"""
+    if ctx.get("route") == "analysis":
+        return "analysis"
+    try:
+        n = int(ctx.get("scene") or 1)
+    except (TypeError, ValueError):
+        n = 1
+    return n if n in (1, 2, 3, 4) else 1
+
+
+def route_link(ctx, table):
+    """table（TOP_LINKS か END_CARDS）から、この台本の行き先の (項目, パス) を返す。場面4は業界のページに寄せる"""
+    r = route_of(ctx)
+    item = table.get(r, table[1])
+    path = item[1] if isinstance(item, tuple) else item["path"]
+    ind = ctx.get("industry")
+    if r == 4 and ind in INDUSTRY_NAMES:
+        path = f"articles/industry/{ind}/"
+    return item, path
 
 
 def top_link(ctx, vid):
     """説明欄の題名のすぐ下に入れる2行（案内と URL）。英語の動画と、台本の top_link: false では入れない"""
     if ctx.get("lang", "ja") != "ja" or ctx.get("top_link") is False:
         return []
-    try:
-        n = int(ctx.get("scene") or 1)
-    except (TypeError, ValueError):
-        n = 1
-    label, path = TOP_LINKS.get(n, TOP_LINKS[1])
+    (label, _), path = route_link(ctx, TOP_LINKS)
+    if route_of(ctx) == 4 and ctx.get("industry") in INDUSTRY_NAMES:
+        label = f"▶ {INDUSTRY_NAMES[ctx['industry']]}の活用事例と市場：業界のページ（無料の事例集つき）"
     base, _, frag = path.partition("#")
     url = SDB + base + f"?utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=top" + (("#" + frag) if frag else "")
     return [label, url]
@@ -408,14 +436,16 @@ PROMOS = {
                    "say": "ひとつお知らせです。社内に衛星データを教えられる先輩がいなくても大丈夫です。何から、どの順に学ぶかを、1ステップ5分の講座と練習問題にしました。まずは無料の10問力試しから。概要欄のリンクへどうぞ。"},
         "michi": {"heading": "転職で、ひとりで学ぶなら", "lines": ["社内研修の外でも、学ぶ順番はここに", "宇宙業界の仕事と、今の経験の対応表も"], "url": SDB + "career/",
                   "say": "ひとつお知らせです。宇宙業界への転職を考えていて、ひとりで学ぶしかない方へ。学ぶ順番と、今の経験が業界のどの仕事に当たるかの対応表をまとめました。概要欄のリンクからどうぞ。"},
-        "monosashi": {"heading": "できることを、物差しで示す", "lines": ["サテライトデータビジネス検定の対策講座（非公式）", "独自資格：衛星データマーケッター／解析エンジニア"], "url": SDB + "exam/",
-                      "say": "ひとつお知らせです。学んだことを示す物差しとして、サテライトデータビジネス検定があります。この講座はその非公式の対策講座です。私たちの独自資格もあります。概要欄のリンクからどうぞ。"},
+        "monosashi": {"heading": "できることを、物差しで示す", "lines": ["サテライトデータビジネス検定の対策講座", "当社の独自資格：SD認定 衛星データビジネス活用／衛星データ解析実技"], "url": SDB + "exam/",
+                      "say": "ひとつお知らせです。学んだことを名刺や履歴書で伝える物差しとして、サテライトデータビジネス検定があります。その対策講座と、検定とは別の、私たちの独自資格もあります。概要欄のリンクからどうぞ。"},
+        "gyokai": {"heading": "担当業界の事例を探すなら", "lines": ["業界ごとの活用事例と市場", "農業・水産・建設・金融・自治体など"], "url": SDB + "articles/",
+                   "say": "ひとつお知らせです。担当している業界で、衛星データがどう使われているかを探すなら、業界ごとの活用事例と市場をまとめたページがあります。概要欄のリンクからどうぞ。"},
         "rfp": {"heading": "RFPと相見積もりの支援", "lines": ["衛星データの導入を検討中の方へ", "RFP（提案依頼書）の作成と相見積もりを、どの事業者にも属さない立場で支援します"],
                 "say": "ひとつお知らせです。衛星データの導入を検討中なら、RFPの作成と相見積もりを、どの衛星会社にも解析会社にも属さない立場で支援しています。概要欄のフォームからご相談ください。"},
         "corporate": {"heading": "法人プランと研修", "lines": ["法人向けに、社内研修と法人プランがあります", "市場レポート・事例・学習プログラムをチームで使えます"],
                       "say": "ひとつお知らせです。法人向けには、社内研修と法人プランをご用意しています。市場レポート、事例、学習プログラムをチームでお使いいただけます。概要欄のフォームからご相談ください。"},
-        "cert": {"heading": "衛星データの資格", "lines": ["衛星データマーケッター（使う側・頼む側）", "衛星データ解析エンジニア（AIに書かせて、人が確かめる）"],
-                 "say": "ひとつお知らせです。学んだことを形にするなら、衛星データマーケッターと衛星データ解析エンジニア、2つの資格があります。詳しくは動画の最後と、概要欄のリンクへ。"},
+        "cert": {"heading": "衛星データの独自資格", "lines": ["SD認定 衛星データビジネス活用（使う側・頼む側）", "SD認定 衛星データ解析実技（AIに書かせて、人が確かめる）"], "url": SDB + "courses/",
+                 "say": "ひとつお知らせです。学んだことを形にするなら、私たちの独自資格、衛星データビジネス活用と、衛星データ解析実技があります。サテライトデータビジネス検定とは別のものです。詳しくは概要欄のリンクへ。"},
         "market": {"heading": "衛星データ 市場レポート", "lines": ["分野ごとの市場規模、プレイヤー、海外事例、普及の壁", "提案書にそのまま使える材料を、出典付きで"],
                    "say": "ひとつお知らせです。分野ごとの市場規模やプレイヤー、海外の事例は、衛星データ市場レポートに出典付きでまとめています。概要欄のリンクからどうぞ。"},
     },
@@ -460,10 +490,12 @@ def promo_scene(ctx, vid):
     import hashlib
     kinds = ["senpai", "michi", "monosashi"]   # 3つの場面（patterns/persona.md）。古い種類は台本で指定したときだけ
     want = ctx.get("promo")
-    if want in kinds + ["rfp", "corporate", "cert", "market"]:
+    if want in kinds + ["gyokai", "rfp", "corporate", "cert", "market"]:
         kind = want
-    elif ctx.get("scene") in (1, 2, 3):   # 台本の場面に合わせる（2026-12-10）
-        kind = kinds[ctx["scene"] - 1]
+    elif LANG == "ja" and route_of(ctx) == "analysis":
+        kind = "cert"
+    elif ctx.get("scene") in (1, 2, 3, 4) and (LANG == "ja" or ctx["scene"] != 4):   # 台本の場面に合わせる（2026-12-10。場面4は 2026-12-11）
+        kind = (kinds + ["gyokai"])[ctx["scene"] - 1]
     else:
         kind = kinds[int(hashlib.md5(vid.encode()).hexdigest(), 16) % len(kinds)]
     v = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8"))
@@ -549,31 +581,36 @@ def intro_scene(ctx):
             "say": L[LANG]["intro_say"]}
 
 
-# 動画の最後の案内（日本語）。台本の scene（patterns/persona.md の3つの場面）で行き先を変える（2026-12-10）。
-# 場面1と、scene の無い台本は10問力試し、場面2は宇宙業界の仕事入門、場面3は検定の対策と独自資格。行き先はすべて講座のサイト
+# 動画の最後の案内（日本語）。台本の scene（patterns/persona.md の4つの場面）で行き先を変える（2026-12-10）。
+# 場面1と、scene の無い台本は10問力試し、場面2は宇宙業界の仕事入門、場面3は検定の対策と独自資格、場面4は業界のページ（2026-12-11）、
+# route: analysis は解析エンジニア講座。行き先はすべて講座のサイト。「非公式」は書かない（2026-12-10 佐藤さんの決定）
 END_CARDS = {
     1: {"heading": "社内で聞ける人がいなくても", "items": ["無料の10問力試し（約5分）", "無料の第1〜2章"], "path": "learn/#quiz",
         "sub": "何から・どの順に学ぶかは、概要欄のリンクから",
         "say": "最後にお知らせです。衛星データのことを社内で聞ける人がいなくても、何から、どの順に学ぶかは講座にまとめてあります。まずは無料の10問力試しで、今の力を確かめてみてください。リンクは概要欄にあります。ご視聴ありがとうございました。",
-        "desc": "▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の非公式の対策講座、第1〜2章も無料"},
+        "desc": "▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の対策講座、第1〜2章も無料"},
     2: {"heading": "転職で、ひとりで学ぶなら", "items": ["宇宙業界の仕事入門（無料）", "今の経験と仕事の対応表"], "path": "career/",
         "sub": "学ぶ順番は、概要欄のリンクから",
         "say": "最後にお知らせです。宇宙業界への転職を考えていて、ひとりで学ぶしかない方へ。業界の仕事の入門と、今の経験が業界のどの仕事に当たるかの対応表を、無料でまとめました。リンクは概要欄にあります。ご視聴ありがとうございました。",
         "desc": "▶ 宇宙業界で働きたい方へ：無料の「宇宙業界の仕事入門」と、今の経験と仕事の対応表"},
-    3: {"heading": "学んだことを、物差しで示す", "items": ["検定の対策講座（非公式）", "独自資格の案内"], "path": "exam/",
+    3: {"heading": "名刺や履歴書に書けるように", "items": ["検定の試験情報と勉強法", "当社の独自資格（SD認定）"], "path": "exam/",
         "sub": "試験の情報と勉強法は、概要欄のリンクから",
-        "say": "最後にお知らせです。学んだことを示す物差しとして、サテライトデータビジネス検定があります。この講座は、その非公式の対策講座です。試験の情報と勉強法、私たちの独自資格は、概要欄のリンクからどうぞ。ご視聴ありがとうございました。",
-        "desc": "▶ サテライトデータビジネス検定の試験情報と勉強法（非公式の対策講座）、独自資格の案内"},
+        "say": "最後にお知らせです。学んだことを名刺や履歴書で伝える物差しとして、サテライトデータビジネス検定があります。試験の情報と勉強法、それに検定とは別の、私たちの独自資格は、概要欄のリンクからどうぞ。ご視聴ありがとうございました。",
+        "desc": "▶ サテライトデータビジネス検定の試験情報と勉強法、当社の独自資格（SD認定。検定とは別のもの）の案内"},
+    4: {"heading": "担当業界の事例を探すなら", "items": ["業界ごとの活用事例", "業界の市場と事業者"], "path": "articles/",
+        "sub": "業界のページは、概要欄のリンクから",
+        "say": "最後にお知らせです。担当している業界で、衛星データがどう使われているか。業界ごとの活用事例と市場を、講座のサイトにまとめています。リンクは概要欄にあります。ご視聴ありがとうございました。",
+        "desc": "▶ 担当業界の活用事例を探す：業界ごとの事例と市場（無料の事例集つき）"},
+    "analysis": {"heading": "解析を、AIと進めるなら", "items": ["衛星データ解析エンジニア講座", "当社の独自資格 SD認定 衛星データ解析実技"], "path": "courses/analysis/",
+                 "sub": "講座と資格は、概要欄のリンクから",
+                 "say": "最後にお知らせです。今日のように、AIにコードを書かせて人が確かめる進め方は、衛星データ解析エンジニア講座で順に学べます。修了の先には、私たちの独自資格もあります。リンクは概要欄にあります。ご視聴ありがとうございました。",
+                 "desc": "▶ 衛星データ解析エンジニア講座（AIに書かせて、人が確かめる）と、当社の独自資格 SD認定 衛星データ解析実技"},
 }
 
 
 def scene_of(ctx):
-    """台本の scene（1〜3）。無い・不正なら 1。"""
-    try:
-        n = int(ctx.get("scene") or 1)
-    except (TypeError, ValueError):
-        n = 1
-    return n if n in END_CARDS else 1
+    """最後の案内の種類（END_CARDS のキー）。route: analysis か、台本の scene（1〜4）。無い・不正なら 1。"""
+    return route_of(ctx)
 
 
 def cert_scene(ctx):
@@ -583,8 +620,11 @@ def cert_scene(ctx):
     a = v.get("analysis_en" if en else "analysis", "Satellite Data Analysis" if en else "衛星データ解析")
     b = v.get("business_en" if en else "business", "Satellite Data Business" if en else "衛星データビジネス")
     if not en:
-        card = END_CARDS[scene_of(ctx)]
-        url = SDB + card["path"]
+        card, path = route_link(ctx, END_CARDS)
+        if route_of(ctx) == 4 and ctx.get("industry") in INDUSTRY_NAMES:
+            name = INDUSTRY_NAMES[ctx["industry"]]
+            card = dict(card, items=[f"{name}の活用事例", f"{name}の市場と事業者"], desc=f"▶ {name}の活用事例と市場：業界のページ（無料の事例集つき）")
+        url = SDB + path
         return {"kind": "cert", "heading": card["heading"], "items": card["items"], "sub": card["sub"],
                 "url": url.replace("https://", ""), "url_full": url, "qr": qr_data_uri(url, 8),
                 "say": card["say"], "_names": (a, b), "_desc": card["desc"]}
@@ -1084,7 +1124,7 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
         if cert_link and "utm_" not in cert_link:
             cert_link += ("&" if "?" in cert_link else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=cert"
         desc += [cert.get("_desc") or L[LANG]["cert_desc"](a, b), cert_link, ""]
-    site_url = site.get("url_en" if LANG == "en" else "url", "")
+    site_url = site.get("url_en", "") if LANG == "en" else (site.get("video_url") or site.get("url", ""))
     desc += [L[LANG]["about_head"]] + L[LANG]["about_body"]
     desc += [L[LANG]["about_site"] + site_url + ("&" if "?" in site_url else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=about"]
     if cert and LANG == "en":

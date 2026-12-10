@@ -1,0 +1,49 @@
+衛星データで養殖の給餌と出荷を決める：20か国以上で使われる海の地図
+
+▶ 漁業・水産業の活用事例と市場：業界のページ（無料の事例集つき）
+https://spacify-jp.github.io/sdb-course/articles/industry/fish/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-aquaculture-ocean-data&utm_content=top
+
+■ この動画の内容
+魚や貝の養殖事業者が、衛星と海洋モデルから作られる水温やクロロフィルの日次地図を見て、給餌と出荷の時期を決める事例。業務のどこに入れ、何を決める材料になるか、元データの格子の粗さから来る限界、無料の公的データと有料サービスの分け方までを6分で解説します。
+
+▶ RFPの作成と相見積もりの相談は、フォームから
+https://spacify-jp.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-aquaculture-ocean-data
+
+🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
+https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-aquaculture-ocean-data&utm_content=cert
+※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-aquaculture-ocean-data&utm_content=about
+
+■ 章立て
+0:00 衛星データで養殖の給餌と出荷を決める
+0:33 Satellite to Decision とは
+0:52 どこで、誰が、何のために
+1:37 業務の流れの、どこに入るか
+2:21 衛星と海洋モデルに任せることと、人が行うこと
+3:00 何を決める材料になるか
+3:45 2026年時点の限界
+4:31 無料の元データで、どこまでできるか
+5:14 費用の考え方（金額は非公開）
+6:11 向いている条件、向いていない条件
+6:50 自分の地域で検討する方へ
+7:10 2つの資格が取得できます
+
+■ 出典と表記
+出典：Copernicus Marine Service「UMITRON PULSE: high-resolution ocean data map for aquaculture farmers」（2020年9月）
+出典：Fish Farming Expert「New 'eye in the sky' service for fish farmers」（2020年7月28日）
+出典：ウミトロン「UMITRON PULSE のiOS版アプリをリリース」（2020年12月22日、ASCII.jp掲載）
+出典：ウミトロン「プレシリーズBで総額12.2億円を調達」（2022年6月7日）、UMITRON プレスリリース（愛媛県の2022年度事業）
+費用：Copernicus Marine Service ヘルプセンター「will it still be free in 2, 3 or 5 years?」（2026年10月21日閲覧）。有料の購読の金額は公開資料にない
+音声：VOICEVOX:もち子さん　案内役：もち子
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。

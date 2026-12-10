@@ -1,4 +1,4 @@
-# 検定対策の動画。サテライトデータビジネス検定 対策講座（非公式）第1章 ステップ6（無料の範囲）
+# 検定対策の動画。サテライトデータビジネス検定 対策講座第1章 ステップ6（無料の範囲）
 # もと：spacify-jp/sdb-course の course/chapters/ch01.js の s6。数字と年は章にあるものだけ
 title: 日本の宇宙政策と法律、官民連携の仕組み
 yt_title: 宇宙基本法・宇宙活動法・リモセン法の違い｜サテライトデータビジネス検定 第1章⑥
@@ -106,7 +106,6 @@ scenes:
     url: spacify-jp.github.io/sdb-course/
     url_full: https://spacify-jp.github.io/sdb-course/learn/#ch01/s6
     credits:
-      - "この講座はサテライトデータビジネス検定の非公式の対策講座です。検定の主催者とは関係ありません"
       - "出典：内閣府 宇宙開発戦略推進事務局「宇宙政策基礎資料」（2026年2月）、JAXA「沿革 宇宙開発事業団（NASDA）」"
       - "出典：UNOOSA「Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space（Outer Space Treaty）」"
       - "出典：内閣府 宇宙政策委員会資料「衛星リモートセンシング記録の適正な取扱いの確保に関する法律（通称 衛星リモセン法）」、内閣府 宇宙政策「許認可の申請手続き」"

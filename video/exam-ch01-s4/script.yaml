@@ -1,8 +1,10 @@
-# 検定対策の動画。サテライトデータビジネス検定 対策講座（非公式）第1章 ステップ4（無料の範囲）
+# 検定対策の動画。サテライトデータビジネス検定 対策講座第1章 ステップ4（無料の範囲）
 # もと：spacify-jp/sdb-course の course/chapters/ch01.js の s4。数字と年は章にあるものだけ
 title: 地球観測の実利用と、無償データの広がり：ランドサット、ひまわり、災害の枠組み
 yt_title: ランドサット無償化と災害チャータ｜サテライトデータビジネス検定 第1章④
 series: EXAM
+scene: 1
+issue: 2
 kicker: サテライトデータビジネス検定 対策講座
 number: 4
 total: 106
@@ -109,7 +111,6 @@ scenes:
     url: spacify-jp.github.io/sdb-course/
     url_full: https://spacify-jp.github.io/sdb-course/learn/#ch01/s4
     credits:
-      - "この講座はサテライトデータビジネス検定の非公式の対策講座です。検定の主催者とは関係ありません"
       - "出典：NASA Science「Landsat 1」、気象庁「気象衛星のあゆみ」、USGS「Free, Open Landsat Data Unleashed the Power of Remote Sensing a Decade Ago」"
       - "出典：USGS「Fifty Years of Exploration and Innovation: How Landsat Launched the Remote Sensing Era」"
       - "出典：ESA「Free access to Copernicus Sentinel satellite data」、JAXA 地球観測研究センター「国際災害チャータ」「センチネルアジア」"

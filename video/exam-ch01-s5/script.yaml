@@ -1,4 +1,4 @@
-# 検定対策の動画。サテライトデータビジネス検定 対策講座（非公式）第1章 ステップ5（無料の範囲）
+# 検定対策の動画。サテライトデータビジネス検定 対策講座第1章 ステップ5（無料の範囲）
 # もと：spacify-jp/sdb-course の course/chapters/ch01.js の s5。数字と年は章にあるものだけ
 title: 国が民間からサービスを買う時代へ：NASAの輸送と、日本のロケット
 yt_title: NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤
@@ -106,7 +106,6 @@ scenes:
     url: spacify-jp.github.io/sdb-course/
     url_full: https://spacify-jp.github.io/sdb-course/learn/#ch01/s5
     credits:
-      - "この講座はサテライトデータビジネス検定の非公式の対策講座です。検定の主催者とは関係ありません"
       - "出典：A. Lindenmoyer ほか「Commercial Orbital Transportation Services (COTS) Program Lessons Learned」（2015年）NASA技術報告サーバ"
       - "出典：NASA Office of Inspector General「Unlocking the Future Space Economy Through NASA's Commercial Crew and Cargo Transportation Programs」"
       - "出典：USGS「Fifty Years of Exploration and Innovation: How Landsat Launched the Remote Sensing Era」"

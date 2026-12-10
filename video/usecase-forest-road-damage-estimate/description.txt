@@ -1,7 +1,7 @@
 衛星データで山地災害の被害額をつかむ：SARで探し光学で測る林野庁の検証
 
-▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
-https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=top#quiz
+▶ 農業・林業の活用事例と市場：業界のページ（無料の事例集つき）
+https://spacify-jp.github.io/sdb-course/articles/industry/agri/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=top
 
 ■ この動画の内容
 豪雨や地震のあと、林道の被害額を早くつかむために衛星データをどう使うかを、林野庁の2022年度の調査で解説します。災害前後の光学画像の判読では林道の被害額との相関が0.72〜0.81あった一方、SARだけでは見逃しが7割を超え、被害額の推定に直接は使えませんでした。SARと光学の使い分け、2026年時点の限界、費用がかかる所、向き不向きまで、6分で見ていきます。
@@ -9,18 +9,19 @@ https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=vid
 ▶ 無料の10問力試しで、今の理解を確かめる
 https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate#quiz
 
-🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=cert
+🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
+https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=cert
+※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
 
 ■ Satellite to Decision について
 衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
 こんな方のために作っています：
-・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
 ・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
-・学んだことを示したい方 → 検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
 LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
-サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=about
-資格：https://note.com/s_to_decision
+サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=about
 
 ■ 章立て
 0:00 山地災害の被害額を、衛星で早くつかむ
@@ -45,7 +46,6 @@ LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hr
 比較の事例：農林水産省「衛星画像活用の動きが広がっています！」（伊万里市） https://www.maff.go.jp/j/kanbo/dx/attach/pdf/eisei-3.pdf
 作例：「100か所崩れていたら26か所ほど」は、再現率26%を100か所に当てはめた例として置いた値（100 × 0.26 ＝ 26）
 費用：光学画像の単価は報告書に無く、公開価格も確かめられないため、金額の概算は置いていない（仮定は撮影回数だけ）。997万7,000円は2022年度の調査全体の契約金額
-サテライトデータビジネス検定の対策講座は非公式です。検定の主催者とは関係ありません
 音声：AivisSpeech: Lux（ACML 1.0）/ Style-Bert-VITS2　案内役：Lux
 
 Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
