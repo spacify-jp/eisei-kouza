@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1116,
+ "count": 1153,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -453,6 +453,22 @@
    "alt": "圃場と農機の条件と、衛星の可変施肥の向き不向き",
    "used_by": [
     "learn/agri/agri-variable-fertilizer.qmd"
+   ]
+  },
+  {
+   "ref": "figures/career-s3/map",
+   "type": "cards",
+   "alt": "今の経験と、近い衛星データの仕事。法人営業は衛星データ・解析サービスの営業、企画・事業開発は新しい用途の事業づくり、データ分析・GISは解析と成果物づくり、法務・調達・購買は契約とライセンス",
+   "used_by": [
+    "video/career-s3"
+   ]
+  },
+  {
+   "ref": "figures/career-s3/split",
+   "type": "split",
+   "alt": "対応表の見方。近い仕事は今の経験で話せること、足しておきたい知識は自分で学ぶこと。法人営業の例では、課題を聞いて提案する力はすでにあり、足りないのはデータの種類と価格の決まり方",
+   "used_by": [
+    "video/career-s3"
    ]
   },
   {
@@ -960,7 +976,8 @@
    "type": "funnel",
    "alt": "全候補から、順位の上位と無作為の抜き取りの2本に分けて現地へ",
    "used_by": [
-    "learn/codex/codex-6-22-field-check-combo.qmd"
+    "learn/codex/codex-6-22-field-check-combo.qmd",
+    "video/lecture-codex-6-22-field-check-combo"
    ]
   },
   {
@@ -968,7 +985,8 @@
    "type": "split",
    "alt": "偏った抜き取りと、無作為の抜き取りの見分け方",
    "used_by": [
-    "learn/codex/codex-6-22-field-check-combo.qmd"
+    "learn/codex/codex-6-22-field-check-combo.qmd",
+    "video/lecture-codex-6-22-field-check-combo"
    ]
   },
   {
@@ -1073,7 +1091,8 @@
    "alt": "光学衛星とSAR衛星の違い",
    "used_by": [
     "learn/common/common-optical-sar.qmd",
-    "video/usecase-forest-road-damage-estimate"
+    "video/usecase-forest-road-damage-estimate",
+    "video/usecase-frontex-copernicus-border-surveillance"
    ]
   },
   {
@@ -1197,6 +1216,38 @@
    ]
   },
   {
+   "ref": "figures/exam-ch01-s5/nasa",
+   "type": "flow",
+   "alt": "NASAが輸送を民間から買うようになるまで。2006年に開発支援の協定、2008年に物資輸送の契約、2011年にスペースシャトルが最後の飛行、2012年に民間の補給船が運用に入る、2014年に宇宙飛行士の輸送の契約、2020年にスペースX社の宇宙船が認定を受けた",
+   "used_by": [
+    "video/exam-ch01-s5"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s5/cots",
+   "type": "bar",
+   "alt": "NASAのCOTSでの支払い。スペースX社は40の節目を終えて3億9,600万ドル、オービタル社は29の節目を終えて2億8,800万ドル。開発費の半分以上は企業が自分で出した",
+   "used_by": [
+    "video/exam-ch01-s5"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s5/then-now",
+   "type": "split",
+   "alt": "同じ民間へでも、1980年代と今は違う。1980年代のランドサットの民営化は値段が上がって使う人が離れ、続かなかった。今は国が輸送やデータを買う客になって需要の一部を約束し、打ち上げの費用が下がり、小さな衛星を数多く並べられるようになった",
+   "used_by": [
+    "video/exam-ch01-s5"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s5/japan",
+   "type": "flow",
+   "alt": "日本のロケットの民間への移行。2007年にH-IIAの13号機から打ち上げ輸送サービスを三菱重工業に移した。H3は試験機の6号機を除き4号機から三菱重工業が輸送サービスを提供したが、打ち上げを行う者はJAXAのままだった。2026年11月の発表で、22形態は三菱重工業が打ち上げの実施まで担うことで合意。ほかの形態は段階的に移す",
+   "used_by": [
+    "video/exam-ch01-s5"
+   ]
+  },
+  {
    "ref": "figures/lecture-codex-5-21-atmospheric-gas/errors",
    "type": "cards",
    "alt": "AIが返した二酸化窒素の月平均のコードにある4つの誤り。1つ目は品質の値で選んでいないこと（0.75より大きい画素だけを残す）。2つ目は画素の5.5km×3.5kmより細かい0.01度の格子に、滑らかにする補間で落としていること。3つ目は格子ごとの有効な日数を数えていないこと。4つ目は柱の量（mol/m²）に100万を掛けてppmと呼び、環境基準と比べていること",
@@ -1210,6 +1261,22 @@
    "alt": "二酸化窒素の月平均の地図を作る5つの手順。人が範囲と期間と比べる相手を決め、AIが品質の値で観測を選び、AIが格子に落として月ごとの平均と日数を出し、AIが表にまとめ、人が目視と測定局の値との突き合わせで確かめる",
    "used_by": [
     "video/lecture-codex-5-21-atmospheric-gas"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-22-field-check-combo/errors",
+   "type": "cards",
+   "alt": "AIが返した現地で見る一覧のコードにある4つの誤り。1つ目は変化した面積の絶対値で並べていて、大きい区画ほど上位になること。2つ目は道路から200m以内に絞ってから、台帳の番号順の先頭20件を取っていて、無作為ではないこと。3つ目は行けない場所を一覧から消していること。4つ目は上位と抜き取りに同じ区分を付けていて、当たりの割合と見逃しの割合が計算できないこと",
+   "used_by": [
+    "video/lecture-codex-6-22-field-check-combo"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-22-field-check-combo/steps",
+   "type": "flow",
+   "alt": "現地で見る一覧を作る5つの手順。人が行ける件数と順位の決まりを決め、AIが順位付きの一覧を作り、AIが問題なし側から無作為に抜き取り、AIが現地で見る一覧を1つにまとめ、人が現地の結果を戻して偏りと見逃しを確かめる",
+   "used_by": [
+    "video/lecture-codex-6-22-field-check-combo"
    ]
   },
   {
@@ -3366,7 +3433,8 @@
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
    "used_by": [
-    "casebook/frontex-copernicus-border-surveillance.qmd"
+    "casebook/frontex-copernicus-border-surveillance.qmd",
+    "video/usecase-frontex-copernicus-border-surveillance"
    ]
   },
   {
@@ -3374,7 +3442,8 @@
    "type": "cards",
    "alt": "この使い方の5つの限界",
    "used_by": [
-    "casebook/frontex-copernicus-border-surveillance.qmd"
+    "casebook/frontex-copernicus-border-surveillance.qmd",
+    "video/usecase-frontex-copernicus-border-surveillance"
    ]
   },
   {
@@ -3382,7 +3451,8 @@
    "type": "flow",
    "alt": "衛星の成果物を、巡視の計画に入れる手順",
    "used_by": [
-    "casebook/frontex-copernicus-border-surveillance.qmd"
+    "casebook/frontex-copernicus-border-surveillance.qmd",
+    "video/usecase-frontex-copernicus-border-surveillance"
    ]
   },
   {
@@ -3390,7 +3460,16 @@
    "type": "scale",
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
-    "casebook/frontex-copernicus-border-surveillance.qmd"
+    "casebook/frontex-copernicus-border-surveillance.qmd",
+    "video/usecase-frontex-copernicus-border-surveillance"
+   ]
+  },
+  {
+   "ref": "figures/usecase-frontex-copernicus-border-surveillance/flow-eu",
+   "type": "flow",
+   "alt": "欧州の国境監視の流れ。加盟国の警備機関が求め、Frontexが撮影を手配し、EMSAとSatCenが船の検出・AISとの照合・画像の判読を行い、EUROSURで届け、警備機関が巡視船や航空機を向ける",
+   "used_by": [
+    "video/usecase-frontex-copernicus-border-surveillance"
    ]
   },
   {
@@ -4328,6 +4407,46 @@
    ]
   },
   {
+   "ref": "figures/usecase-nga-luno-commercial-analytics/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/nga-luno-commercial-analytics.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-nga-luno-commercial-analytics/orders",
+   "type": "bar",
+   "alt": "2025年7月までのLunoの発注の金額",
+   "used_by": [
+    "casebook/nga-luno-commercial-analytics.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-nga-luno-commercial-analytics/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/nga-luno-commercial-analytics.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-nga-luno-commercial-analytics/flow",
+   "type": "flow",
+   "alt": "数と変化の情報を分析の業務に入れる手順",
+   "used_by": [
+    "casebook/nga-luno-commercial-analytics.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-nga-luno-commercial-analytics/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/nga-luno-commercial-analytics.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-night-light-economic-activity/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -4864,6 +4983,38 @@
    ]
   },
   {
+   "ref": "figures/usecase-powerline-vegetation-satellite-risk-en/speed",
+   "type": "bar",
+   "alt": "Bar chart of the time from data collection to results. Satellite analysis, about 8 weeks, roughly 2 months. The earlier aerial LiDAR survey, more than 18 months. Source, LiveEO and AWS case studies.",
+   "used_by": [
+    "video/usecase-powerline-vegetation-satellite-risk-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-powerline-vegetation-satellite-risk-en/split",
+   "type": "split",
+   "alt": "Left, what the satellite side does - rate every span along the whole line, colour-code how close trees are and which could fall on the line, predict trees that will grow into the clearance zone in one to two years. Right, what people do - check tree health and species on site, decide the order and budget for pruning and removal, record the work and compare with next year.",
+   "used_by": [
+    "video/usecase-powerline-vegetation-satellite-risk-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-powerline-vegetation-satellite-risk-en/limits",
+   "type": "cards",
+   "alt": "Five limits. Analysis runs once a year, so changes in between are missed. Results take about 8 weeks, too slow after a storm. Tree health, root lift, disease and species are judged on site. The satellite and its resolution are not published. The 50 percent outage cut is the provider's figure, with no independent check.",
+   "used_by": [
+    "video/usecase-powerline-vegetation-satellite-risk-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-powerline-vegetation-satellite-risk-en/flow",
+   "type": "flow",
+   "alt": "Five steps to add satellite vegetation risk to a yearly pruning plan. Set the line data and clearance rules, rate each span by satellite, check high-risk spans on site, set the order and budget, record the work and compare with next year.",
+   "used_by": [
+    "video/usecase-powerline-vegetation-satellite-risk-en"
+   ]
+  },
+  {
    "ref": "figures/usecase-powerline-vegetation-satellite-risk/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -4933,6 +5084,38 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/regional-growth-diagnosis.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-reservoir-water-quality-eomap/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/reservoir-water-quality-eomap.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-reservoir-water-quality-eomap/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/reservoir-water-quality-eomap.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-reservoir-water-quality-eomap/flow",
+   "type": "flow",
+   "alt": "衛星の水質図を水源の管理に入れる手順",
+   "used_by": [
+    "casebook/reservoir-water-quality-eomap.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-reservoir-water-quality-eomap/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/reservoir-water-quality-eomap.qmd"
    ]
   },
   {
@@ -5817,6 +6000,46 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/typhoon-intensity-dvorak.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-unep-mars-methane-alerts/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/unep-mars-methane-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-unep-mars-methane-alerts/response",
+   "type": "bar",
+   "alt": "MARSの通知に返答があった割合",
+   "used_by": [
+    "casebook/unep-mars-methane-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-unep-mars-methane-alerts/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/unep-mars-methane-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-unep-mars-methane-alerts/flow",
+   "type": "flow",
+   "alt": "通知を保全の手順に入れる流れ",
+   "used_by": [
+    "casebook/unep-mars-methane-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-unep-mars-methane-alerts/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/unep-mars-methane-alerts.qmd"
    ]
   },
   {
@@ -7204,6 +7427,38 @@
    ]
   },
   {
+   "ref": "note/2026-12-10-sar-data-volume/fig-1.png",
+   "type": "note",
+   "alt": "SAR衛星データの重さに2つの答え：1.5GBを「地上で約5分の1に縮める」か「宇宙でAIが先に読む」か——12月の発表で見る、宇宙業界のデータの仕事（fig-1）",
+   "used_by": [
+    "note/2026-12-10-sar-data-volume"
+   ]
+  },
+  {
+   "ref": "note/2026-12-10-sar-data-volume/fig-2.png",
+   "type": "note",
+   "alt": "SAR衛星データの重さに2つの答え：1.5GBを「地上で約5分の1に縮める」か「宇宙でAIが先に読む」か——12月の発表で見る、宇宙業界のデータの仕事（fig-2）",
+   "used_by": [
+    "note/2026-12-10-sar-data-volume"
+   ]
+  },
+  {
+   "ref": "note/2026-12-10-sar-data-volume/fig-actions.png",
+   "type": "note",
+   "alt": "SAR衛星データの重さに2つの答え：1.5GBを「地上で約5分の1に縮める」か「宇宙でAIが先に読む」か——12月の発表で見る、宇宙業界のデータの仕事（fig-actions）",
+   "used_by": [
+    "note/2026-12-10-sar-data-volume"
+   ]
+  },
+  {
+   "ref": "note/2026-12-10-sar-data-volume/fig-numbers.png",
+   "type": "note",
+   "alt": "SAR衛星データの重さに2つの答え：1.5GBを「地上で約5分の1に縮める」か「宇宙でAIが先に読む」か——12月の発表で見る、宇宙業界のデータの仕事（fig-numbers）",
+   "used_by": [
+    "note/2026-12-10-sar-data-volume"
+   ]
+  },
+  {
    "ref": "note/report-infra-cases-japan/fig-1.png",
    "type": "note",
    "alt": "実装が進んだ分野と、実証が中心の分野",
@@ -8212,6 +8467,22 @@
    ]
   },
   {
+   "ref": "note/usecase-nga-luno-commercial-analytics/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-nga-luno-commercial-analytics"
+   ]
+  },
+  {
+   "ref": "note/usecase-nga-luno-commercial-analytics/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-nga-luno-commercial-analytics"
+   ]
+  },
+  {
    "ref": "note/usecase-night-light-economic-activity/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -8497,6 +8768,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-regional-growth-diagnosis"
+   ]
+  },
+  {
+   "ref": "note/usecase-reservoir-water-quality-eomap/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-reservoir-water-quality-eomap"
+   ]
+  },
+  {
+   "ref": "note/usecase-reservoir-water-quality-eomap/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-reservoir-water-quality-eomap"
    ]
   },
   {
@@ -8897,6 +9184,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-typhoon-intensity-dvorak"
+   ]
+  },
+  {
+   "ref": "note/usecase-unep-mars-methane-alerts/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-unep-mars-methane-alerts"
+   ]
+  },
+  {
+   "ref": "note/usecase-unep-mars-methane-alerts/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-unep-mars-methane-alerts"
    ]
   },
   {
