@@ -8,6 +8,8 @@
 - 6月の見通しと実際の開通日がどれだけずれたか、公表されている数字
 - 衛星の海氷分布では分からないことと、配船の判断に残る確認
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-arctic-route-sea-ice&utm_content=top#quiz）
+
 ## どんな使い方か
 
 北極海航路は、東アジアと欧州を北極海経由で結ぶ航路です。国土交通省の資料では、マラッカ海峡とスエズ運河を通る南回りの約21,000kmに対し、約13,000kmと約6割の距離になります。海氷が減ったことで、夏の時期（6月後半から11月後半）に航行できるようになりました[6]。

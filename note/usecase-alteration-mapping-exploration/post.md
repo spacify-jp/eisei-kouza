@@ -6,6 +6,8 @@
 - 独立行政法人石油天然ガス・金属鉱物資源機構（JOGMEC）が公表している解析の手法と、チリの斑岩銅鉱床での例
 - データは無償で手に入る一方、鉱物を見分けるバンドは2008年4月以降の観測が使えないという、2026年時点の限界
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-alteration-mapping-exploration&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 金属の鉱床を探す探鉱は、段階を踏んで進みます。最初に広い範囲を概査して有望な地区を絞り、次に地質調査、地化学調査、物理探査で候補を詰め、最後にボーリングで鉱化を直接確かめます[1]。広い範囲を人が歩いて調べることはできないため、最初の絞り込みに衛星データが使われます。

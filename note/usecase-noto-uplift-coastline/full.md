@@ -8,6 +8,8 @@
 - 速報の衛星データが、現地測量とどの程度合っていたか（約4mの隆起に対して4.10m）[3]
 - 衛星データで決められることと、現地に行かないと分からないこと
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-noto-uplift-coastline&utm_content=top#quiz）
+
 ## どんな使い方か
 
 大きな地震が起きると、測量の機関、防災の機関、港や漁港の管理者は、まず被害の全体像を知りたくなります。従来は、電子基準点（GNSSの連続観測点）の変位と、現地に入った調査員の報告を組み合わせていました。電子基準点は精度が高い一方で、点の情報です。点と点の間で地盤がどう動いたか、海岸線がどこまで動いたかは、現地に行くまで分かりませんでした。道路が寸断されていれば、それも遅れます。

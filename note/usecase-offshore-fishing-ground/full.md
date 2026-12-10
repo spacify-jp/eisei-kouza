@@ -8,6 +8,8 @@
 - 公表されている効果の数字と、その数字の性質（利用者アンケート）
 - 雲、通信、沿岸、海の中という4つの限界
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-offshore-fishing-ground&utm_content=top#quiz）
+
 ## どんな使い方か
 
 魚は、種類ごとに好む水温や海の色の範囲があります。沖合の漁船は、その条件に合う海域を探して走ります[1]。水温図がなければ、漁場探しに時間と燃料がかかります[3]。

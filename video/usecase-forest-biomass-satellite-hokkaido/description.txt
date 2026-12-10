@@ -1,5 +1,8 @@
 衛星データで森林の材積を推定：北海道が光学4種とSAR2種を比べる実証
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=top#quiz
+
 ■ この動画の内容
 北海道の令和8年度の委託事業で、3社の共同体が衛星画像から森林の地上部バイオマス量を推定し、標準地調査をどこまで置き換えられるかを検証する実証（2026年8月開始）を解説します。林業の従事者が35年で約3分の1に減った背景、正解のデータが航空レーザーと地上調査に頼ること、結果がまだ出ていない段階で何が言えて何が言えないか、費用がどこにかかるかまで、7分で見ていきます。
 

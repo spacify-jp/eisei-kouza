@@ -1,5 +1,8 @@
 衛星データで浸水の面積を出す：Sentinel-1前後の比でAIが誤る4点
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-13-flood-mapping&utm_content=top#quiz
+
 ■ この動画の内容
 大雨の翌朝、Sentinel-1の災害前後の2枚から浸水の候補の範囲と地区ごとの面積を出す章。同じ軌道の2枚を真値σ0で比べ、後÷前で暗くなった場所を候補にし、普段の水面と傾斜地を除きます。日付だけで画像を選ぶ、dBどうしを割る（真値0.1→0.01は比0.1なのに2.0が出る）、傾斜の単位、画素10mの決めつけの4つの誤りと、「市街地に候補が出ない＝浸水なし」の読み違いを、AIの擬似コードと表から一緒に見つけます。宿題つき。
 

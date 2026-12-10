@@ -8,6 +8,8 @@
 - 「ミリ単位」と言われる精度が、どんな条件で成り立つか
 - 衛星では測れないことと、地上の計測が残る理由
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-tunnel-ground-insar&utm_content=top#quiz）
+
 ## どんな使い方か
 
 トンネルや地下の工事では、掘削の影響で周辺の地盤が沈んだり、わずかに持ち上がったりすることがあります。発注者と建設会社は、施工前の状態を記録し、施工中と施工後の変化を測って、周辺への影響がないことを確かめます。

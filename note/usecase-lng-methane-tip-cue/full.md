@@ -8,6 +8,8 @@
 - 2026年時点の限界。性能の検証はこれからで結果は未公表、分解能10kmと3kmで分かること、検出限界、そして衛星だけでは国際的な報告の枠組み（OGMP 2.0）の施設単位の測定とは認められないこと
 - LNGの買い手や金融機関の業務のどこに入れるか、受け取るデータで何を決めるか、費用はどこにかかるか
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-lng-methane-tip-cue&utm_content=top#quiz）
+
 ## どんな使い方か
 
 メタンは、火力発電の燃料であるLNG（液化天然ガス）の主成分で、二酸化炭素より温室効果が高い気体です[1]。LNGの供給網では、生産、液化、輸送の各段階で漏れが起きます。買い手は、調達先が申告する排出量を、売り手の自己申告だけでなく、別の方法で確かめたいと考えています[1]。

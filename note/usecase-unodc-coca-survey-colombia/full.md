@@ -8,6 +8,8 @@
 - 2011年の調査に使った画像は、Landsat 7が87枚、Landsat 5が5枚、SPOT 4が5枚。目視で判読し、14回・172時間の確認飛行で直した[1]。雲で画像が得られなかった約15%は、周りの増減の傾向から推計した[1]
 - 衛星で分かるのは「畑の面積」まで。0.25haより小さな畑は見落としやすく、補正している[1]。2024年の面積（約261,000ha）は、方法をめぐる政府との意見の違いで、公表が大きく遅れた[3][4]
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-unodc-coca-survey-colombia&utm_content=top#quiz）
+
 ## どんな使い方か
 
 コカは、コカインの原料の葉をとる低木です。コロンビア政府は、手作業の抜き取りや代わりの作物の支援を行い、その効果を「国全体でコカ畑が何ha増えたか、減ったか」で測ります。

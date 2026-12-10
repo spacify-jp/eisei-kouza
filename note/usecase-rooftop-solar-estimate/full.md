@@ -8,6 +8,8 @@
 - 画像の品質と対象地域で、使えるかどうかが決まる理由
 - 衛星や航空写真では分からず、現地確認が残ること
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-rooftop-solar-estimate&utm_content=top#quiz）
+
 ## どんな使い方か
 
 住宅や事業所に太陽光パネルを提案するとき、販売・施工会社は屋根の形、向き、傾き、周りの建物や木の影を調べて、設置できる枚数と発電量を見積もります。従来は営業担当者が現地に行き、屋根に上がるか、図面を取り寄せて計算していました。問い合わせの数が増えると、見込みの薄い案件にも同じ手間がかかります。

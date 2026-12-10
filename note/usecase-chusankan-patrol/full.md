@@ -8,6 +8,8 @@
 - 公表されている費用と効果、そして効果が出にくい条件
 - 同じ型を、ほかの業務に持ち込むときに確かめること
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-chusankan-patrol&utm_content=top#quiz）
+
 ## どんな使い方か
 
 中山間地域等直接支払は、条件の不利な農地で耕作を続ける集落を支える制度です。市町村は、対象の農用地が実際に耕作、管理されているかを確かめます【要確認】。対象が数千筆になると、職員がすべての農地を見て回る負担は大きくなります。

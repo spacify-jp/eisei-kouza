@@ -8,6 +8,8 @@
 - 要請から結果までの時間と、判読できる浸水の大きさの目安
 - 自治体や企業が同じ仕組みを使うときに、先に決めておくこと
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-extent-emergency&utm_content=top#quiz）
+
 ## どんな使い方か
 
 大きな水害は、夜間や雨の中で起こります。ヘリコプターや目視では、夜が明けて雨が上がるまで浸水の広がりが分かりません。その間に、排水ポンプ車をどこに送るか、朝一番のヘリをどの順に飛ばすかを決める必要があります。

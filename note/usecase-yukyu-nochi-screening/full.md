@@ -8,6 +8,8 @@
 - 公表されている実績と費用、そして資料に書かれていないこと
 - 衛星の判定に任せられる農地と、現地で見る農地の分かれ目
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-yukyu-nochi-screening&utm_content=top#quiz）
+
 ## どんな使い方か
 
 農業委員会は、農地法にもとづいて、区域内の農地の利用状況を調べます（利用状況調査、通称「農地パトロール」）。調査は毎年行います【要確認】。以前は、すべての農地を道路から目で見て確かめる方式でした[2]。

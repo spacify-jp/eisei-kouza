@@ -1,5 +1,8 @@
 衛星データで中高生が地域の変化を調べる：ESAの探究学習の型
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-climate-detectives-school&utm_content=top#quiz
+
 ■ この動画の内容
 欧州宇宙機関（ESA）の学校向けプロジェクト「Climate Detectives」をもとに、生徒が無償の衛星データで地域の環境の変化を調べる探究学習の型を解説します。授業のどこに入れ、衛星と生徒で何を分担し、何を決める材料になるか。10mの画素で見えないもの、雲の影響などの限界と、費用の考え方までを6分で見ていきます。
 

@@ -6,6 +6,8 @@
 - JAXAが公開している地図の仕様（10m、15分類、3時点）と、公表されている全体精度
 - 10mの分解能と15の分類で分からないこと、版が違う地図を比べるときの注意
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-landcover-natural-capital&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 自治体の環境基本計画や、企業の自然関連の開示では、まず「どこに、どれだけの森林や農地や湿地があり、それがどう変わっているか」を押さえます。環境省が企業向けに勉強会を開いているTNFD（自然関連財務情報開示タスクフォース）のLEAPアプローチも、最初の段階は「Locate（場所の特定）」です[3]。従来は、植生図や都市計画の資料、航空写真を集めて整理しますが、全域を同じ基準で、しかも複数の時点でそろえるには手間がかかります。

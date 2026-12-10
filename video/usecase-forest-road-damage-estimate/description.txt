@@ -1,5 +1,8 @@
 衛星データで山地災害の被害額をつかむ：SARで探し光学で測る林野庁の検証
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=top#quiz
+
 ■ この動画の内容
 豪雨や地震のあと、林道の被害額を早くつかむために衛星データをどう使うかを、林野庁の2022年度の調査で解説します。災害前後の光学画像の判読では林道の被害額との相関が0.72〜0.81あった一方、SARだけでは見逃しが7割を超え、被害額の推定に直接は使えませんでした。SARと光学の使い分け、2026年時点の限界、費用がかかる所、向き不向きまで、6分で見ていきます。
 

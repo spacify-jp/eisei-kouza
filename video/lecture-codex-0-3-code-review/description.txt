@@ -1,5 +1,8 @@
 衛星データ解析コードの読み方：5つの塊と12の観点で、書けなくても確かめる
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-0-3-code-review&utm_content=top#quiz
+
 ■ この動画の内容
 AIが書いた衛星データの解析コードを、コードを書けない人が確かめる型です。取る、選ぶ、計算する、まとめる、出すの5つの塊に区切り、塊の境目の行だけをAIに1行ずつ説明させ、12項目の観点で公式資料と突き合わせます。Sentinel-2のLevel-2AにLandsatの決まりが混ざった抜粋を、一緒にレビューして3つの誤りを見つけます。宿題つき。
 

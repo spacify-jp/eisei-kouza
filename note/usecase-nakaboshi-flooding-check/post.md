@@ -6,6 +6,8 @@
 - JAXAと民間企業が進める、合成開口レーダ（SAR）で水田の水張りを見分ける実証の中身
 - クレジット事業者や検証機関が、申請前の点検に衛星データを入れるときの手順と限界
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nakaboshi-flooding-check&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 中干しは、稲の生育の途中で水田の水を1〜2週間ほど抜き、田面を乾かす作業です[2]。J-クレジット制度の方法論「水稲栽培における中干し期間の延長」は、直近2か年以上の平均より7日間以上長く中干しをすると、メタンの削減量をクレジットとして認証する仕組みです[1]。削減率は方法論で一律30%と定められ、水田からのメタンは日本で最大の発生源とされています[1][3]。

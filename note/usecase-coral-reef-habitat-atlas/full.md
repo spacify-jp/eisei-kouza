@@ -8,6 +8,8 @@
 - 海洋保護区の区域案や沿岸開発の環境配慮で、地図をどの工程に入れるか
 - 地図は無料だが、費用はどこにかかるか。商用で使うときの利用条件
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coral-reef-habitat-atlas&utm_content=top#quiz）
+
 ## どんな使い方か
 
 海洋保護区を計画する政府の環境当局やNGO、沿岸の開発で環境への配慮を求められる事業者は、対象の海域にサンゴ礁がどこにどれだけあるかを知る必要があります。従来は、潜水や船からの目視、航空写真の判読で調べてきました。しかし、現地調査は費用と時間がかかり、調査の乏しい海域では、そもそも分布図がありません。国や地域で調べ方が違えば、隣の海域と比べることもできません。

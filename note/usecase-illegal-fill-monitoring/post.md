@@ -6,6 +6,8 @@
 - 国のガイドラインと自治体の検証で分かっている、見つけられる大きさと誤りの種類
 - 無償の画像で始められる範囲と、費用がかかる所
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-illegal-fill-monitoring&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 建設工事で出る土砂や、産業廃棄物から作った再生土の埋立ては、多くの都道府県や市町村が条例で許可や届出の対象にしています。違反の埋立ては人目につかない山林で短い期間に進みがちで、巡回や通報だけでは、気づいたときには土砂が積み上がっていることがあります。

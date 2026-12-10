@@ -156,3 +156,7 @@ h2 em{font-style:normal;color:var(--warm);}
 .ban.b2{background:var(--pale);color:var(--deep)} .ban.b2 .ic{background:#d3e0ef}
 .ban.b3{background:#fff7f2;color:var(--deep)} .ban.b3 .ic{background:var(--warm-pale)}
 .ban.b4{background:#0f0f10;color:#fff} .ban.b4 .ic{background:#1d1d20} .ban.b4 .tap{background:#ff0033;box-shadow:0 6px 0 #a1001f}
+/* 講座のサイト（spacify-jp.github.io/sdb-course）へのバナー。色は講座の紺・金（2026-12-10） */
+.ban.b5{background:#12314f;color:#fff} .ban.b5 .ic{background:#1f4a73} .ban.b5 .tap{background:#e0a21b;color:#12314f;box-shadow:0 6px 0 #a8770f}
+.ban.b5 .bk{color:#f4c65a;opacity:1}
+.ban .chip{display:inline-block;margin-left:10px;padding:2px 10px;border-radius:99px;background:#e0a21b;color:#12314f;font-size:15px;font-weight:900;vertical-align:6px;letter-spacing:0}

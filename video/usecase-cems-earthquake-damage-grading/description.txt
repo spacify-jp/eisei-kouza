@@ -1,5 +1,8 @@
 衛星データで地震の被害を地図に：トルコ地震、初動40時間、建物・街区4,042
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cems-earthquake-damage-grading&utm_content=top#quiz
+
 ■ この動画の内容
 2023年のトルコ地震で、欧州のコペルニクス緊急管理サービス（CEMS）が発動から40時間で最初の被害判読の地図を出し、4日で20地区・53枚、建物または街区4,042・道路72kmの被害を推定した事例。防災当局が救助隊と物資の配分の順番を決める材料にどう使うか、雲と真上からの視点の限界、無償の衛星でどこまでできるか、費用がどこにかかるかまでを6分で解説します。
 

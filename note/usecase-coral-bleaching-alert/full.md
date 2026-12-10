@@ -8,6 +8,8 @@
 - 世界のサンゴ礁の95%を5km格子で直接監視できる一方[1]、礁の中の水温差や、実際に白化したかどうかは分からないこと
 - 保全計画や観光業の運航判断に入れるときの工程と、お金がかかる所（データは無料、費用は調査と対策に残る）
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coral-bleaching-alert&utm_content=top#quiz）
+
 ## どんな使い方か
 
 サンゴは、夏の最高水温より1℃ほど高い状態が数週間続くと、共生する藻を失って白くなります。これが白化で、長く続くと死んでしまいます。白化の危険が高まった海域を早く知ることができれば、自然保護の当局は潜水調査を手配し、ダイビングや観光の事業者は利用の制限や案内の変更を準備できます。

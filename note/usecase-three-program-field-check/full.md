@@ -8,6 +8,8 @@
 - 導入の前に要った、台帳と地番図の表記統一と、過去の確認結果の提供
 - 衛星では直接判定できない畦畔やかんがい機能を、現場でどう扱っているか
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-three-program-field-check&utm_content=top#quiz）
+
 ## どんな使い方か
 
 市町村の農政部局は、複数の交付金で農地の現地確認を行います。多面的機能支払交付金、中山間地域等直接支払交付金、水田活用の直接支払交付金は、それぞれ担当が分かれ、同じ農地を別々の担当が見に行くことがあります【要確認】。筆数が数万になると、見回りの負担は大きく、しかも重複します。

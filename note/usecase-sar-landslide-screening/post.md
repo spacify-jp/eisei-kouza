@@ -6,6 +6,8 @@
 - 2023年度の15災害を判読した公表結果（適合率は70〜100%、再現率は6〜30%[1]）と、見逃しが増える条件
 - 「空振りは少ないが、見逃しは多い」という性質を前提に、第一報としてどう使い、何を決めるか
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-sar-landslide-screening&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 大雨や地震のあと、砂防部局が最初に知りたいのは「どこで、どれくらい斜面が崩れたか」です。崩壊の位置が分かれば、河道閉塞（崩れた土砂が川をせき止める状態）の恐れがある場所を先に確かめ、現地調査やヘリコプターの行き先を決められます。

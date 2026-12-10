@@ -6,6 +6,8 @@
 - 衛星画像をなぞって作る地図で分かることと、現地の人が足さないと分からないこと
 - 同じ型を、海外での調査や支援の事前準備に持ち込むときに確かめること
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-missing-maps-prep&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 災害や感染症の対応では、「どこに道があり、どこに家が集まっているか」が分からないと、支援を届ける計画が立てられません。援助団体が活動する地域には、使える地図がない、あるいは現地を訪れた人が紙に描いた地図しかない場所が少なくありません[3]。

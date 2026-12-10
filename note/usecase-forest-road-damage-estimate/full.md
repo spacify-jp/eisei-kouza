@@ -8,6 +8,8 @@
 - 2026年時点の限界。SARだけでは見逃しが多いこと、伐採跡地との誤読、地域ごとに推定式が変わること
 - 林野行政や都道府県の林務部局の災害対応のどこに入れるか、受け取るデータで何を決めるか、費用はどこにかかるか
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-forest-road-damage-estimate&utm_content=top#quiz）
+
 ## どんな使い方か
 
 大きな豪雨や地震のあと、林野庁は山地災害の被害額を早急にまとめて内閣府に報告します。この被害額は、激甚災害の指定を検討する根拠になります[1]。被害額を出すには、崩壊地と林道の被害を現地で確かめる必要がありますが、発災直後は道路が寸断され、雲でヘリも飛べず、調査員も足りません。

@@ -4,6 +4,8 @@
 
 欧州の地球観測計画コペルニクスのデータ配布サイト（Copernicus Data Space Ecosystem）が2026年11月12日に、Sentinel衛星の運用の基準となる文書「Sentinel High Level Operations Plan（HLOP）」の第4版（Issue 4.0）が公開された、と知らせました[1]。文書そのものの日付は2026年9月15日です[2]。HLOPは、Sentinel-1（レーダー）、Sentinel-2（光学）などの衛星ごとに、どの地域を、どのくらいの頻度で、どの観測モードで撮るかという「観測の方針」を定めた文書で、衛星の構成の変化や利用者の要望に合わせて更新されます[1]。
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-11-16-sentinel-hlop4&utm_content=top#quiz）
+
 第4版の中身は、2025年の見直しの結果として、Sentinel-1とSentinel-2の観測シナリオを更新したものです[2]。日本の読者にとって要点は1つです。Sentinel-1のレーダー観測は、欧州では6日ごとに上昇・下降の両方向で撮りますが、欧州以外の陸地では「2機のうち1機で、12日ごとの干渉SAR向けの再観測」が基本の目標とされています[2]。日本は後者に入ります。
 
 この記事では、無償のSentinel-1で地盤変位や災害の監視を頼む側、受け取る側の立場で、この文書をどう使うかを整理します。

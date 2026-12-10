@@ -6,6 +6,8 @@
 - 光の明るさを5段階に分けて船の種類を推測する見方と、そこに付けられた注記
 - 光点には航行中の船も混じり、雲と月明かりに左右されるという限界と、無償データで成り立つ理由
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-night-light-fishing-fleet&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 夜の海で、イカ釣り漁船は強い集魚灯をともして操業します。この光は、夜間に地球を撮る衛星のセンサーで捉えられます[5]。光の点を地図に落とすと、ある夜にどの海域に、どのくらいの明るさの船が集まっていたかが分かります。

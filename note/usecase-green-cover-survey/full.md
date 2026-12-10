@@ -8,6 +8,8 @@
 - 衛星画像と空中写真で、分解能と費用がどう違うか（国の手引きの数字）
 - 前回の調査と比べるときに、数字が合わなくなる条件
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-green-cover-survey&utm_content=top#quiz）
+
 ## どんな使い方か
 
 緑被率は、上空から見たときに緑が地表を覆う割合です。市区町村は、都市緑地法に基づく緑の基本計画を作り、改定するときに、現況の緑の量を測ります。国土交通省の手引きによると、緑の基本計画を持つ698市町村のうち44.7%（312市町村）が緑被率を算定しています[2]。

@@ -1,5 +1,8 @@
 衛星データのNDVI：Sentinel-2で雲を除いて区画ごとに平均、誤り4つ
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-7-vegetation-index&utm_content=top#quiz
+
 ■ この動画の内容
 衛星データ（Sentinel-2）の赤B4と近赤外B8からNDVIを計算し、雲と影を除いて区画ごとに平均し、生育診断や農地調査の表を作る章。NDVIの値の目安（森は0.6〜0.8、裸地は0.1以下）と、ずらし（−1000）を直さないと値が0に向かって縮むしくみ、分類の番号の取り違え、欠けの印の付け方、除いた画素を0にして平均する誤りの4つを、AIが返した擬似コードを一緒に点検して見つけます。できた表と地図を手元で確かめる練習と、宿題つき。
 

@@ -8,6 +8,8 @@
 - 予測図で分かることと、分からないこと
 - 無償の予測図を、自治体や事業者の業務にどう組み込むか
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-kosa-pm25-forecast&utm_content=top#quiz）
+
 ## どんな使い方か
 
 黄砂が飛来すると、視程が悪くなって交通に影響が出るほか、洗濯物や車が汚れ、呼吸器に不安のある人は外出を控える判断が要ります。自治体の注意喚起、学校の屋外活動、建設や物流の屋外作業は、飛来の前日までに分かると備えられます。

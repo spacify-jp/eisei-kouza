@@ -8,6 +8,8 @@
 - 分解能3〜5m、料金は10km²（1,000ha）ごと、申し込みは1週間前まで、雲が多ければ注文しない選択ができる、という公開された条件[1]
 - JAの営農指導の工程にスポットで入れるときの手順と、お金がかかる所
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-regional-growth-diagnosis&utm_content=top#quiz）
+
 ## どんな使い方か
 
 産地の営農指導では、追肥の時期や収穫の順番を決めるために、指導員が圃場を見回り、小麦なら穂の水分、水稲なら葉色や生育量を測ります。しかし、産地が数百haから数千haに及ぶと、全部の圃場を同じ時期に見ることはできません。見回れなかった圃場は、生産者の報告と経験に頼ることになります。

@@ -1,5 +1,8 @@
 衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=top#quiz
+
 ■ この動画の内容
 EUの国境警備機関Frontexは、2015年からコペルニクス計画の国境監視を担い、衛星画像と船の位置の信号（AIS）を照合して、加盟国の警備機関に巡視の行き先を決める材料を届けています。10年で8,759件の成果物、約270万km²という実績と、小さなゴムボートは無償のレーダー画像では1〜5画素にしか写らないという限界、費用がかかる所、向き不向きまで、6分で見ていきます。
 

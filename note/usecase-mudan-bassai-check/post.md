@@ -6,6 +6,8 @@
 - 無償で使える国の仕組みと、検出できる大きさや季節の限界
 - 衛星が示すのは「木がなくなった場所」までで、無断かどうかは人が決めること
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-mudan-bassai-check&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 森林の立木を伐採するときは、森林法にもとづいて市町村に伐採と伐採後の造林の届出を出します。届出のない伐採や、所有者に無断の伐採が起きると、市町村が後から把握するのは難しく、現場を見て回るパトロールに頼ってきました。林野庁は、都道府県、市町村、森林所有者、警察が連携した伐採現場のパトロールが重要だとしています[1]。

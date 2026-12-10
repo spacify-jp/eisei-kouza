@@ -6,6 +6,8 @@
 - 公表されている事例の中身と、公表されていない数字
 - 衛星で分かるのは面積と変化までで、炭素の量には現地調査が要ること
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nature-credit-siting&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 自然由来のカーボンクレジットは、森林や農地による二酸化炭素の吸収や排出の削減を認証し、取引できるようにしたものです[6]。主な型は3つあります。森林の伐採を防ぐ型（REDD+）、植林で吸収を増やす型（ARR）、水田の水管理でメタンを減らす型（AWD、間断かんがい）です[2]。

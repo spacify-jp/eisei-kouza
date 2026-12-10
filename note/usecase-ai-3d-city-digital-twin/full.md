@@ -8,6 +8,8 @@
 - 2026年時点の限界。精度や検証の数字が公表されていないこと[1][2]、建物の側面や材質はAIの推定であること[2]、15cm・30cmという高分解能の画像を使っていること[2]
 - 防災や映像制作の業務のどこに入れるか、受け取る3Dと模擬の映像で何を決めるか、費用はどこにかかるか
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-ai-3d-city-digital-twin&utm_content=top#quiz）
+
 ## どんな使い方か
 
 浸水の想定を住民や職員に伝えるとき、平面の地図では「自分の家がどうなるか」が伝わりにくいことがあります。3Dの街の上に水を重ねれば伝わりやすくなりますが、測量や航空写真から3Dの街を作るには時間と費用がかかり、途上国や小さな島の国では整備が進んでいません。

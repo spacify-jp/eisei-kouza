@@ -1,5 +1,8 @@
 衛星データの画素の値を反射率に直す：Sentinel-2の倍率10000とずらし
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-1-what-pixels-measure&utm_content=top#quiz
+
 ■ この動画の内容
 AIに書かせた衛星データの解析の、最初の1枚で確かめることです。画像のファイルに入っている整数の「画素の値」を、公式の決まりで反射率に直す倍率とずらし、波長帯の名前と画素の大きさの確かめ方、植物と水の見え方による「もっともらしさ」の確認を見たあと、AIが返した誤りを仕込んだコードを一緒にレビューして3つの誤りを見つけます。宿題つき。
 

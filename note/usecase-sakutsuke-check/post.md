@@ -6,6 +6,8 @@
 - 「乖離率」が示すものと、衛星だけでは決められないこと
 - 同じ型を自治体や協議会に提案するときに、先に確かめること
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-sakutsuke-check&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 水田活用の直接支払交付金や経営所得安定対策では、申請された農地に、申請どおりの作物が作付けされているかを確かめます。地域農業再生協議会は、生産年の9月30日時点までに確認した作付面積と作付状況を国に報告します[3]。支払いの前には、全申請者を対象にした確認と審査が行われます[4]。

@@ -8,6 +8,8 @@
 - 新居浜市の実装検証で公表された絞り込みの割合と、見つかった漏水の数
 - 衛星が示すのは「疑い」までで、現地の音聴調査が残る理由
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-water-leak-screening&utm_content=top#quiz）
+
 ## どんな使い方か
 
 水道管の漏水は、地面の下で起きるため目に見えません。従来の調査は、作業員が夜間に道路を歩き、弁や栓に音聴棒を当てて漏水の音を探します。市内の配水管をすべて歩くには、人手と時間と専門の技能が要ります[1]。

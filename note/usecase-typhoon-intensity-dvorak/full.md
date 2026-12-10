@@ -8,6 +8,8 @@
 - 同じ判定でも、航空機で測った中心気圧は10hPa程度以上ばらつくことなど、2026年時点の限界[4]
 - 企業や自治体が、操業の停止や体制の判断に使うときの工程と、お金がかかる所
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-typhoon-intensity-dvorak&utm_content=top#quiz）
+
 ## どんな使い方か
 
 台風の強さは、中心気圧と最大風速で表します。ところが、台風の多くは海の上にあり、中心の近くに観測点はありません。北西太平洋では、米軍が1987年に航空機の観測をやめてから、台風の中心付近を直接測る機会がほとんどなくなりました[5]。

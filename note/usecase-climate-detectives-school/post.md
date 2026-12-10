@@ -6,6 +6,8 @@
 - 無償の衛星データで見えるものと、校庭や1軒の家のように見えないもの
 - 日本の学校や教育委員会、科学館に同じ型を提案するときに確かめること
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-climate-detectives-school&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 高校の「総合的な探究の時間」や地理の授業では、生徒が身近な課題を自分で調べる単元があります。従来は、文献やアンケート、現地での観察が材料でした。地域の緑地や水辺が何年でどう変わったかを、生徒自身のデータで示すのは難しいことでした。

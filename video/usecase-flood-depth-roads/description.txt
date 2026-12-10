@@ -1,5 +1,8 @@
 SAR衛星で浸水の深さと冠水道路を推定する：阿武隈川25.7km²の例
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-flood-depth-roads&utm_content=top#quiz
+
 ■ この動画の内容
 SAR衛星で抜き出した浸水の範囲に標高データを重ね、浸水の深さと冠水した道路を推定する使い方を解説します。阿武隈川の解析例では浸水域25.72km²、浸水建物6,800棟以上と推計。救援の順番を決める材料にはなりますが、床上か床下かの境目は衛星だけでは決められません。無償衛星でどこまでできるか、有償画像の概算までを6分で。
 

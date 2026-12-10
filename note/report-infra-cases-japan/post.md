@@ -6,6 +6,8 @@
 - それぞれの事例が、実証の段階か、実装の段階か
 - 事例に共通する使い方の型
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=report-infra-cases-japan&utm_content=top#quiz>>
+
 ## 結論
 
 国内のインフラ分野では、衛星データの利用は「広い範囲から、詳しく調べる場所を絞り込む」使い方に集まっています。道路の斜面、ダム、埋立地、地盤沈下、水道管のいずれも同じ型です。

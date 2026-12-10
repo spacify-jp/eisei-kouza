@@ -1,5 +1,8 @@
 衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s2&utm_content=top#quiz
+
 ■ この動画の内容
 サテライトデータビジネス検定の第1章、ステップ2です。NASA、ESA、JAXAの成り立ちとお金の出どころ、そして「衛星をつくった機関」と「データを配る機関」は同じとは限らない、という実務の要点を解説します。ESAの分担金のしくみや、ランドサットのデータがUSGSから配られていることなど、試験で問われる所に絞っています。
 

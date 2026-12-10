@@ -1,5 +1,8 @@
 衛星データで港の夜間稼働を見分ける：東京港8ターミナルを夜の画像1枚で判定
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-container-terminal-night-light&utm_content=top#quiz
+
 ■ この動画の内容
 東京大学が東京港の8つのコンテナターミナルを、分解能5.1mの夜間の衛星画像1枚で「点灯」「消灯」に分けた研究の事例。船の位置情報（AIS）では分からない夜の稼働を照明の明るさから推定する方法と、画像1枚・港1つの検証という限界、無償の夜間光では足りない理由、費用の考え方を5分で解説します。
 

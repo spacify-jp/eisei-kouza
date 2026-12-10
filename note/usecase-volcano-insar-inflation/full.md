@@ -8,6 +8,8 @@
 - 衛星の解析結果が、噴火警戒レベルや立入規制の判断にどう使われているか
 - 国の枠組みの外で同じ監視をするとき、費用がかかる所
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-volcano-insar-inflation&utm_content=top#quiz）
+
 ## どんな使い方か
 
 火山の地下にマグマや熱水がたまると、山の表面がわずかに持ち上がります。山体膨張と呼びます。気象庁は、GNSS（衛星測位）や傾斜計などの地上観測でこの動きを追い、噴火警戒レベルの判断に使っています[4]。

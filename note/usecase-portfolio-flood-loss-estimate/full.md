@@ -8,6 +8,8 @@
 - 再保険ブローカーと衛星事業者が2021年に日本向けに発表した仕組みの中身と、「水位のピークから24時間以内」という数字の意味
 - 損害額の見込みが、浸水の深さの誤差と損害率の仮定に左右されるという限界と、提案で避ける言い方
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-portfolio-flood-loss-estimate&utm_content=top#quiz）
+
 ## どんな使い方か
 
 大規模な水害が起きると、損害保険会社は、まだ請求が届いていない段階で「保有契約全体でいくら払うことになるか」を見積もる必要があります。この見込み額は、支払備金（将来の支払いに備えて計上するお金）の初期計上、再保険会社への通知と回収の見込み、決算への影響の説明に使われます。

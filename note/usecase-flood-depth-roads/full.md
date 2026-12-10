@@ -8,6 +8,8 @@
 - 推定の精度を決めるのは衛星ではなく標高データと仮定だという点
 - 救援の順番決めには使えて、被害の確定や支払いの判定には使えない理由
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-depth-roads&utm_content=top#quiz）
+
 ## どんな使い方か
 
 大きな水害のあと、自治体や保険会社が最初に知りたいのは「どこが、どのくらい深く浸かり、どの道路が通れないか」です。従来は、職員の現地確認、ヘリの映像、住民からの通報を集めて把握します。夜間や雨の中では、全体像が分かるまで時間がかかります。

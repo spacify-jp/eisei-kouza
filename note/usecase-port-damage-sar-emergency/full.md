@@ -8,6 +8,8 @@
 - 東京都が無償のレーダー衛星の画像で検証して分かったこと（構造物の変状は見える）と、分からなかったこと（動いた向きと距離は測れない）
 - 観測の指示から結果が届くまでの時間と、災害のときだけ使う運用が成り立たない理由
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-port-damage-sar-emergency&utm_content=top#quiz）
+
 ## どんな使い方か
 
 大きな地震や台風の後、港湾は緊急支援物資の受け入れと、物流を止めないために、早く使える状態に戻す必要があります。しかし港湾は面として広く、被害の把握に時間がかかります。津波や高潮の警報が出ている間は現地の調査に着手できず、港への道路が寸断されることもあります[1][2]。

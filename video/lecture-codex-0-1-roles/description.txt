@@ -1,5 +1,8 @@
 衛星データ解析の役割分担：AIに任せる3つ、人が決める4つ、人が確かめる3つ
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-0-1-roles&utm_content=top#quiz
+
 ■ この動画の内容
 コードが書けなくても、AIに書かせれば衛星データの解析は進められます。ただし、問いと条件と合格の基準を決めることと、コードと結果を確かめることは、人の仕事として残ります。AIが自信のある口調で誤る例（Sentinel-2とLandsatの波長帯の混同）を、公式の表と突き合わせて見つけるところまで、一緒にやってみます。宿題つき。
 

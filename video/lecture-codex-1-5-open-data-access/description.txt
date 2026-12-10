@@ -1,5 +1,8 @@
 衛星データを無料で入手：Sentinel-2の検索でAIが誤る4点を見抜く
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-5-open-data-access&utm_content=top#quiz
+
 ■ この動画の内容
 無料の衛星データ（Sentinel-2、Landsat）を解析に使う前の「入手」の手順。場所と期間で探し、雲の割合で絞り、区画の端の切れを確かめ、利用の条件が求める出どころの表記を付けて保存するまでを、しくみから見ます。座標の順番（経度が先）、雲0%は「不明」を含む、区画の端で画像が途中まで、「© ESA」は利用の条件の文言ではない、という4つの誤りを、AIが返したコードを一緒にレビューして見つけます。検索に使った最初の点と候補の表を手元で確かめる練習と、宿題つき。
 
