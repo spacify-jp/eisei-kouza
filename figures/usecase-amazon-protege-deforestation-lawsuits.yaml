@@ -1,0 +1,90 @@
+# ユースケースの記事「違法伐採の責任を衛星データの伐採地図で裁判に問う：ブラジル連邦検察のアマゾン保護」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星の伐採地図が行う
+      items:
+        - 伐採された区画を示す
+        - 伐採の面積を測る
+        - 伐採の時期を年単位で示す
+    right:
+      title: 検察と人が行う
+      items:
+        - 公的な登録と重ねて持ち主を割り出す
+        - 訴える相手と求める賠償を決める
+        - 裁判で証拠として説明する
+    note: 衛星で分かるのは「どこで、どれだけ」。「誰が」は登録と調べで決める
+
+  - id: lawsuits
+    type: bar
+    alt: アマゾン保護の期ごとの提訴の件数
+    unit: 件
+    source: コロンビア大学 Sabin Center のブログ（2026年1月23日）。第4期は2024年末に提訴
+    items:
+      - label: 第1期（2017年）
+        value: 1125
+      - label: 第2期（2018年）
+        value: 1414
+      - label: 第3期（2020年）
+        value: 1023
+      - label: 第4期（2024年）
+        value: 193
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 誰が伐ったかは登録頼み
+        text: 衛星で分かるのは場所と面積
+        role: none
+      - title: 名義を借りた人しか訴えにくい
+        text: 首謀者や出資者は名前が出ない
+        role: none
+      - title: 78%は中身の判断前に退けられた
+        text: Imazonの2022年の調べ
+        role: none
+      - title: 伐採の時期は年単位
+        text: 月や日は別の画像が要る
+        role: none
+      - title: 対象は広い伐採
+        text: 小さな伐採は対象になりにくい
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の伐採地図を立件の業務に入れる手順
+    steps:
+      - title: 対象を選ぶ
+        text: 伐採地図から
+        who: satellite
+      - title: 登録と重ねる
+        text: 土地の登記
+        who: human
+      - title: 被告を決める
+        text: 名義貸しに注意
+        who: human
+      - title: 賠償を計算
+        text: 面積と排出から
+        who: human
+      - title: 訴状に付ける
+        text: 地図と画像
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 地図と登録がそろう
+        text: 公的なデータがある
+      - title: 広い伐採の場所と面積
+        text: 年単位で示せる
+      - title: 伐採の月や日
+        text: 別の画像が要る
+      - title: 名義を借りた首謀者
+        text: 衛星では分からない

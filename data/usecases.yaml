@@ -2468,6 +2468,7 @@ usecases:
   verified: true
 - 'no': 124
   name: 現金給付の対象地域の絞り込み
+  slug: togo-novissi-poverty-targeting
   theme: 公衆衛生・人道支援
   field: 人道支援・国際開発
   stage: 商用
@@ -2487,6 +2488,7 @@ usecases:
   verified: true
 - 'no': 125
   name: 違法伐採の民事訴訟の証拠
+  slug: amazon-protege-deforestation-lawsuits
   theme: 生活・文化・その他
   field: その他
   stage: 商用
@@ -2506,6 +2508,7 @@ usecases:
   verified: true
 - 'no': 126
   name: 果樹農家の天候指数保険
+  slug: longan-gsmap-drought-insurance
   theme: 農業・食料
   field: 農業
   stage: 商用

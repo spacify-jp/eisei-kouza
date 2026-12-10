@@ -1,0 +1,94 @@
+# ユースケースの記事「現金給付の対象地域を衛星データの貧困地図で選ぶ：トーゴ政府のNovissi」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星の富の推計が行う
+      items:
+        - 約2.4km四方ごとの豊かさを推計する
+        - 郡ごとに人口で重み付けした平均を出す
+        - 郡に貧しさの順位を付ける
+    right:
+      title: 政府と人が行う
+      items:
+        - 何郡を対象にするかを決める
+        - 個人を携帯電話の記録などで選ぶ
+        - 調査で推計と結果を確かめる
+    note: 衛星で選べるのは地域まで。世帯や個人は別のデータで選ぶ
+
+  - id: exclusion
+    type: bar
+    alt: 選び方ごとの、最貧層の取りこぼしの割合
+    unit: '%'
+    source: Aiken ほか（Nature, 2022）の表1。2020年の電話調査（8,915人）をもとにした試算。最貧層は全体の29%
+    items:
+      - label: 携帯電話の記録＋機械学習
+        value: 53
+      - label: 職業で選ぶ（最適な設計）
+        value: 59
+      - label: 県で選ぶ
+        value: 61
+      - label: 郡で選ぶ（衛星の貧困地図）
+        value: 67
+      - label: 無作為に選ぶ
+        value: 70
+      - label: 職業で選ぶ（実際の設計）
+        value: 78
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 分かるのは地域の平均
+        text: 世帯や個人の貧しさは分からない
+        role: none
+      - title: 郡の推計と調査の相関は0.57
+        text: 2018〜19年の家計調査との比較
+        role: none
+      - title: 近隣の国のデータで学習
+        text: その国の実情とずれが残る
+        role: none
+      - title: 携帯電話がないと届かない
+        text: 農村の女性の保有は33%
+        role: none
+      - title: 推計は古くなる
+        text: 更新の間隔を確かめて使う
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の貧困地図を給付の設計に入れる手順
+    steps:
+      - title: 推計を集める
+        text: 公開の富の推計
+        who: satellite
+      - title: 郡で平均する
+        text: 人口で重み付け
+        who: satellite
+      - title: 対象を決める
+        text: 予算と人数から
+        who: human
+      - title: 個人を選ぶ
+        text: 別のデータで
+        who: human
+      - title: 確かめる
+        text: 電話の調査
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 名簿も調査もない国
+        text: まず地域を選ぶ
+      - title: 緊急の給付
+        text: 早く配る地域を決める
+      - title: 地域の中の世帯
+        text: 別のデータが要る
+      - title: 個人の受給資格
+        text: 衛星では決められない
