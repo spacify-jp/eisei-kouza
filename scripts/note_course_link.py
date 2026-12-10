@@ -7,6 +7,7 @@
 - 入れる位置より前に講座のサイトの URL がもうあれば、何もしない（二重に入れない）。位置は最初の段落の後（無ければ2つ目の「## 」の前）
 - 対象は full.md（ユースケース集・市場レポートの note 版。notefull が作るときにも呼ぶ）か、無ければ article.md（時事解説）
 - バナーの画像は design/note/banners/ から写す
+- 2026-12-10 から、投稿のときに Mac の投稿の仕組み（run_queue.py の add_author）が、このバナーを「この記事を書いている人」（紹介文＋ban-author.png）に入れ替える。場面ごとのバナーは記事の最後に残る
 
 使い方: python scripts/note_course_link.py <noteのフォルダ名> [...]
 """
