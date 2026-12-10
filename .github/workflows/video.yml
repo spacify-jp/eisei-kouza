@@ -35,7 +35,7 @@ on:
         description: "動画のid（例：usecase-chusankan-patrol）"
         required: true
       privacy:
-        description: "unlisted（限定公開）、private、public"
+        description: "unlisted（限定公開）、private、public、none（作るだけで投稿しない。動画とサムネイルは成果物 videos に入る）"
         default: public
       channel:
         description: "投稿先：ja（日本語）または en（英語）"
@@ -275,6 +275,19 @@ jobs:
             sbv2
             ~/.cache/huggingface
           key: sbv2-v2-${{ hashFiles('video/voices.yaml') }}
+      - name: 絵を描く（図とサムネイル。2026-12-10 佐藤さん「動画を作る前に絵を生成する工程を挟む」）
+        if: steps.gate.outputs.go == 'yes'
+        shell: bash
+        run: |
+          # 図（figures/*.yaml）を SVG に描く。動画の図は type: illust（scripts/illust.py）の絵
+          python scripts/figures.py
+          # 箱と矢印だけの図が残っている未投稿の動画は、作らない（次の手順で飛ばす）
+          : > art_ng.txt
+          for p in ${{ steps.plan.outputs.pairs }}; do
+            vid=${p%%:*}
+            python scripts/verify_script.py --art "video/$vid/script.yaml" || echo "$vid" >> art_ng.txt
+          done
+          [ -s art_ng.txt ] && echo "::warning::絵の点検で止めた動画：$(cat art_ng.txt | xargs)" || true
       - name: 動画を作って投稿し、1本ごとに書き戻す
         if: steps.gate.outputs.go == 'yes'
         shell: bash
@@ -293,10 +306,17 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
-          python scripts/figures.py
           failed=""
           for p in ${{ steps.plan.outputs.pairs }}; do
             vid=${p%%:*}; rest=${p#*:}; ch=${rest%%:*}; priv=${rest#*:}
+            if grep -qx "$vid" art_ng.txt; then
+              failed="$failed $vid"; echo "::error::$vid は箱と矢印だけの図が残っているので作りません（figures の type: illust で絵を描く）"; continue
+            fi
+            if [ "$priv" = "none" ]; then   # 試しに作るだけ（投稿も書き戻しもしない）
+              echo "::group::$vid を作る（投稿しない）"
+              python scripts/video.py "$vid" || failed="$failed $vid"
+              echo "::endgroup::"; continue
+            fi
             echo "::group::$vid を作って投稿（$ch、$priv）"
             if python scripts/video.py "$vid" && python scripts/youtube_upload.py "$vid" --privacy "$priv" --channel "$ch"; then
               git add "video/$vid/youtube.json" "video/$vid/description.txt" "video/$vid/transcript.md" "video/$vid/thumbnail.png" 2>/dev/null || true
@@ -320,8 +340,11 @@ jobs:
           done
           [ -z "$failed" ] || { echo "失敗：$failed"; exit 1; }
       - uses: actions/upload-artifact@v4
-        if: steps.gate.outputs.go == 'yes'
+        if: always() && steps.gate.outputs.go == 'yes'
         with:
           name: videos
-          path: video/*/*.mp4
+          path: |
+            video/*/*.mp4
+            video/*/thumbnail.png
+            figures/*/*.svg
           retention-days: 7

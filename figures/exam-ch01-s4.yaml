@@ -1,45 +1,92 @@
 # 検定対策の動画「地球観測の実利用と、無償データの広がり」（exam-ch01-s4）の図。事実は台本と講座の第1章 s4 にあるものだけ。
+# 2026-12-10：箱と矢印の図をやめ、絵を描く型（illust）に描き直した（佐藤さんの決定）
 figures:
   - id: start
-    type: flow
-    legend: false
-    alt: 実利用の始まり。1972年にランドサット1号、1977年にひまわり打ち上げ、1978年にひまわりの本格観測、2015年にひまわり8号が観測を引き継ぎ日本付近を2.5分ごとに撮る
-    steps:
-      - title: 1972年
-        text: ランドサット1号
-      - title: 1977年
-        text: ひまわり打ち上げ
-      - title: 1978年
-        text: ひまわりが本格観測
-      - title: 2015年
-        text: 8号が2.5分ごとに観測
-        who: human
+    type: illust
+    alt: 実利用の始まりを3コマで。1972年、ランドサット1号が陸地を見守る初めての衛星として打ち上がる。1977年、静止気象衛星ひまわりが打ち上がり、1978年に本格観測。2015年、ひまわり8号が観測を引き継ぎ、日本付近を2.5分ごとに撮る
+    panels:
+      - bg: space
+        ground: none
+        caption: 1972年 ランドサット1号
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .62, size: .7}
+          - {a: satellite, x: .52, y: .26, size: 1.1}
+          - {a: light, from: [.52, .34], to: [.5, .7], size: .7}
+          - {a: rocket, x: .18, y: .5, size: .5, fly: true}
+          - {a: label, x: .5, y: .88, text: 陸地を見守る, color: green}
+      - bg: day
+        ground: sea
+        caption: 1977年 ひまわり打ち上げ
+        role: satellite
+        art:
+          - {a: satellite, x: .7, y: .16, size: .9}
+          - {a: cloud, x: .3, y: .38, size: .9}
+          - {a: cloud, x: .72, y: .5, size: .7, rain: true, dark: true}
+          - {a: boat, x: .3, y: .86, size: 1.2}
+          - {a: label, x: .3, y: .68, text: 1978年 本格観測, color: navy}
+      - bg: dusk
+        ground: city
+        caption: 2015年 ひまわり8号
+        role: human
+        art:
+          - {a: satellite, x: .78, y: .14, size: .8}
+          - {a: cloud, x: .3, y: .2, size: .6}
+          - {a: person, x: .28, y: .98, pose: hold, face: happy, shirt: "#2f6fb3", hair: long, size: 1.3}
+          - {a: big, x: .62, y: .46, text: "2.5", unit: 分ごと, size: 1.1}
 
   - id: price
-    type: bar
-    alt: ランドサットのデータが無償になる前と後で、保管庫から出ていくシーンの数は1日あたり53から5,775に増えた
-    title: ランドサットのデータが出ていく数（1日あたり）
-    unit: シーン/日
-    source: USGS「Free, Open Landsat Data Unleashed the Power of Remote Sensing a Decade Ago」
-    items:
-      - label: 有料のころ
-        value: 53
-      - label: 無償にしてから
-        value: 5775
+    type: illust
+    alt: ランドサットのデータの値段と使われ方。民間に運用を移した1980年代、1シーンの値段は650ドルから4,400ドルに上がり、研究に使いにくくなった。2008年に全アーカイブを無償にすると、保管庫から出ていくシーンの数は1日あたり53から5,775に増えた
+    between: →
+    note: 出どころ：USGS「Free, Open Landsat Data Unleashed the Power of Remote Sensing a Decade Ago」
+    panels:
+      - bg: office
+        ground: floor
+        caption: 有料のころ
+        role: none
+        art:
+          - {a: person, x: .3, y: .97, pose: think, face: worried, shirt: "#8a949c", say: 高くて手が出ない…}
+          - {a: coins, x: .78, y: .95, size: .9}
+          - {a: doc, x: .9, y: .32, size: .6}
+          - {a: label, x: .72, y: .66, text: "1シーン 650→4,400ドル", color: red}
+          - {a: big, x: .5, y: .2, text: "53", unit: シーン/日, size: .8, color: "#5b6673"}
+      - bg: day
+        ground: grass
+        caption: 2008年に無償に
+        role: human
+        art:
+          - {a: person, x: .2, y: .97, pose: cheer, face: happy, shirt: "#ff6b2c"}
+          - {a: person, x: .5, y: .99, pose: laptop, face: smile, shirt: "#2f6fb3", hair: bun, skin: 1}
+          - {a: person, x: .8, y: .97, pose: point, face: happy, shirt: "#3f8f4a", hair: long, skin: 2, flip: true}
+          - {a: big, x: .45, y: .22, text: "5,775", unit: シーン/日, size: .85}
+          - {a: satellite, x: .88, y: .45, size: .45}
+          - {a: books, x: .08, y: .6, size: .5}
 
   - id: disaster
-    type: split
-    alt: 災害のときの2つの枠組み。国際災害チャータは2000年から、加盟機関が要請に応じて無償でデータを出し合う。センチネルアジアは2006年から、アジア太平洋の約30か国・地域の130機関が参加し、事務局はJAXA
-    link: と
-    left:
-      title: 国際災害チャータ
-      role: satellite
-      items:
-        - 2000年に始まる（JAXAは2005年に加盟）
-        - 要請に応じ、加盟機関が無償で出し合う
-    right:
-      title: センチネルアジア
-      items:
-        - 2006年、APRSAFの取り組みで発足
-        - 約30か国・地域の130機関。事務局はJAXA
-    note: JAXAは、どちらでもだいち2号・4号で緊急観測
+    type: illust
+    alt: 災害のときに衛星データを出し合う2つの枠組み。国際災害チャータは2000年から、世界の宇宙機関が要請に応じて無償で出し合う（JAXAは2005年に加盟）。センチネルアジアは2006年から、アジア太平洋の約30か国・地域の130機関が参加し、事務局はJAXA
+    between: と
+    note: JAXAは、どちらでもだいち2号・4号で緊急観測。データが出るのは、防災機関などの要請を受けたとき
+    panels:
+      - bg: space
+        ground: none
+        caption: 国際災害チャータ（2000年〜）
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .55, size: .75}
+          - {a: satellite, x: .2, y: .22, size: .7}
+          - {a: satellite, x: .8, y: .2, size: .7, flip: true}
+          - {a: satellite, x: .5, y: .12, size: .6, kind: sar}
+          - {a: label, x: .5, y: .82, text: 世界の宇宙機関が無償で出し合う, color: navy}
+      - bg: day
+        ground: grass
+        caption: センチネルアジア（2006年〜）
+        role: human
+        art:
+          - {a: gov, x: .25, y: .8, size: .8}
+          - {a: office, x: .72, y: .8, size: .7, floors: 3}
+          - {a: flood, x: .5, y: .9, size: 1.6}
+          - {a: satellite, x: .5, y: .14, size: .7, kind: sar}
+          - {a: radar, from: [.5, .22], to: [.5, .7], size: .8}
+          - {a: label, x: .5, y: .47, text: 約30か国・地域の130機関, color: red}

@@ -423,40 +423,127 @@ def order_in_series(ctx, vid):
     return [r[2] for r in rows].index(vid)
 
 
-def pick_style(ctx, vid):
-    if ctx.get("thumb_style") in DRAW:
-        return ctx["thumb_style"]
-    n = order_in_series(ctx, vid)
-    # シリーズごとに始まりをずらす（同じ日に出る別シリーズの動画が同じ型にならないように）
-    shift = sum(map(ord, str(ctx.get("series", "")))) % len(STYLES)
-    a, b = split_thumb(ctx)
+TEXT_WEIGHT = 1      # 文字の型の出やすさ
+FIG_WEIGHT = 5       # 図解の型（その動画の図から描くもの）の出やすさ
+GENERIC_WEIGHT = 1   # 図解の型（軌道・虫めがね。図の仕様が無くても描けるもの）の出やすさ
+RECENT = 4           # 同じシリーズの直近この本数と、同じ型にしない
+PARTS = [["circle", "stamp"], ["circle"], ["stamp"], ["circle", "stamp"], ["circle"], []]
 
-    def ok(s):
-        if s == "chat":
-            return bool(ctx.get("thumb_chat"))
-        if s == "brush":
-            return len(b.rstrip("？?!！")) <= 4 and brush_has(b)
-        return True
-    i = n + shift
-    while not ok(STYLES[i % len(STYLES)]):   # 使えない型は、次の型にする
-        i += 1
-    return STYLES[i % len(STYLES)]
+
+def _ok_text(s, ctx):
+    a, b = split_thumb(ctx)
+    if s == "chat":
+        return bool(ctx.get("thumb_chat"))
+    if s == "brush":
+        return len(b.rstrip("？?!！")) <= 4 and _brush_has(b)
+    return True
+
+
+_BRUSH = {}
+
+
+def _brush_has(text):
+    if text not in _BRUSH:
+        _BRUSH[text] = brush_has(text)
+    return _BRUSH[text]
+
+
+def _seed(vid):
+    import hashlib
+    return int(hashlib.md5(("thumb:" + str(vid)).encode("utf-8")).hexdigest()[:8], 16)
+
+
+def _choose(ctx, vid, hist):
+    """1本分の組み合わせ（型・色・左右・部品）。hist は、それより前に公開する動画の組み合わせ"""
+    import thumb_figs
+    rng = random.Random(_seed(vid))
+    figs = thumb_figs.load_figs(ctx, vid)
+    ta, tb = split_thumb(ctx)
+    thumb_figs.THUMB["text"] = ta + tb
+    same = [h for h in hist if h["series"] == ctx.get("series")]
+    if ctx.get("thumb_style") in DRAW or ctx.get("thumb_style") in thumb_figs.DRAW:
+        style = ctx["thumb_style"]
+    else:
+        cand = {s: TEXT_WEIGHT for s in STYLES if _ok_text(s, ctx)}
+        for s in thumb_figs.FIG_STYLES:
+            if thumb_figs.can_draw(s, figs):
+                if s in ("orbit", "scope"):
+                    cand[s] = GENERIC_WEIGHT
+                elif s in thumb_figs.PICTURE_STYLES:   # 絵の図から描く型をいちばん出やすく。見出しと中身が重なる図ほど
+                    f = thumb_figs.best_illust({"figs": figs}, {"picture": None, "duo": 2, "koma3": 3}[s])
+                    rel = min(thumb_figs.relevance(f), 3)
+                    cand[s] = FIG_WEIGHT * 4 * (1 + rel) ** 2 if rel else FIG_WEIGHT
+                else:   # サムネイルの文と中身が重なる図（同じ数字・言葉）ほど選ばれやすく
+                    t = {"timeline": ("flow",), "bars": ("bar",), "tiles": ("cards",), "versus": ("split",), "koma": ("flow", "cards")}[s]
+                    f = thumb_figs.first(figs, *t, need=1)
+                    rel = min(thumb_figs.relevance(f) if f else 0, 3)
+                    cand[s] = FIG_WEIGHT * (1 + rel) ** 2 if rel else 2
+        recent = {h["style"] for h in same[-RECENT:]}
+        day = {h["style"] for h in hist if h["release"] and h["release"] == str(ctx.get("release") or "")}
+        pool = {s: w for s, w in cand.items() if s not in recent | day} or \
+               {s: w for s, w in cand.items() if not same or s != same[-1]["style"]} or cand
+        if any(k in thumb_figs.PICTURE_STYLES for k in pool):   # 絵の図がある動画は、箱っぽい型（付箋・左右の色分け）を使わない
+            pool = {k: w for k, w in pool.items() if k not in ("tiles", "versus", "koma")}
+        if sum(1 for k in pool if k in thumb_figs.FIG_STYLES and k not in ("orbit", "scope")) >= 2:
+            pool = {k: w for k, w in pool.items() if k not in ("orbit", "scope")}   # 図のある動画は、その図から描く
+        keys = sorted(pool, key=lambda k: (-pool[k], k))
+        style = rng.choices(keys, weights=[pool[k] for k in keys])[0]
+    pals = [k for k in thumb_figs.PALETTES if k not in {h["pal"] for h in same[-2:]}]
+    pal = rng.choice(pals)
+    prev_parts = same[-1]["parts"] if same else None
+    parts = ctx.get("thumb_parts")
+    if parts is None:
+        opts = [x for x in PARTS if x != prev_parts]
+        parts = rng.choice(opts)
+    return dict(series=ctx.get("series"), release=str(ctx.get("release") or ""), style=style, pal=pal,
+                flip=rng.random() < 0.5, parts=list(parts), figs=figs, seed=_seed(vid))
+
+
+def plan(ctx, vid):
+    """この動画のサムネイルの組み合わせ。日本語の動画を公開の順に並べ、1本ずつ、直近と被らないように決めていく"""
+    rows = []
+    for p in sorted((ROOT / "video").glob("*/script.yaml")):
+        if p.parent.name == vid:
+            continue
+        try:
+            c = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+        except Exception:
+            continue
+        if c.get("lang", "ja") != "ja" or not c.get("series"):
+            continue
+        rows.append((str(c.get("release") or "9999"), str(c.get("series")), int(c.get("number") or 0), p.parent.name, c))
+    rows.append((str(ctx.get("release") or "9999"), str(ctx.get("series")), int(ctx.get("number") or 0), vid, ctx))
+    rows.sort(key=lambda r: r[:4])
+    hist = []
+    for *_, v, c in rows:
+        ch = _choose(c, v, hist)
+        if v == vid:
+            return ch
+        hist.append(ch)
+
+
+def pick_style(ctx, vid):
+    return plan(ctx, vid)["style"]
 
 
 def make(ctx, vid, out_w=1920, out_h=1080):
     """サムネイルの SVG を返す"""
+    import thumb_figs
     a, b = split_thumb(ctx)
-    style = pick_style(ctx, vid)
+    pl = plan(ctx, vid)
+    style = pl["style"]
+    thumb_figs.THUMB["text"] = a + b
     c = dict(a=a, b=b, note=str(ctx.get("thumb_note") or ""), small=small_line(ctx), chat=ctx.get("thumb_chat") or [],
-             label=SERIES_LABEL.get(ctx.get("series"), ctx.get("series", "")), n=order_in_series(ctx, vid), ctx=ctx)
-    body = DRAW[style](c)
+             label=SERIES_LABEL.get(ctx.get("series"), ctx.get("series", "")), n=order_in_series(ctx, vid), ctx=ctx,
+             pal=thumb_figs.PALETTES[pl["pal"]], flip=pl["flip"], figs=pl["figs"], rng=random.Random(pl["seed"]))
+    body = (DRAW.get(style) or thumb_figs.DRAW[style])(c)
     an = c.get("anchors", {})
-    parts = ctx.get("thumb_parts")
-    if parts is None:   # 組み合わせ：ふだんは赤ペンの丸とハンコの両方。3本に1本は片方だけ
-        parts = [["circle", "stamp"], ["circle", "stamp"], ["stamp"] if c["n"] % 2 else ["circle"]][c["n"] % 3]
-    if "circle" in parts and an.get("box") and an.get("circle", True):
-        body += circle_box(an["box"], an.get("pen", RED), 9, an.get("filt", "rough"))
+    parts = pl["parts"]
+    if "circle" in parts:
+        box = c.get("hi_box") or an.get("box")   # 図解の型は、図の中の目立たせたい所を囲む
+        if box and an.get("circle", True):
+            body += circle_box(box, an.get("pen", RED), 9, an.get("filt", "rough"))
     if "stamp" in parts and an.get("stamp"):
         x, y, size = an["stamp"]
         body += hanko(x, y, ctx.get("thumb_stamp") or STAMP.get(ctx.get("series"), c["label"]), size)
-    return svg(body, out_w, out_h), style
+    return svg(body, out_w, out_h), style + "／" + pl["pal"] + ("／反転" if pl["flip"] else "") + "／" + ("+".join(parts) or "部品なし")
