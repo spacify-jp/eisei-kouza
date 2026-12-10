@@ -1,1 +1,104 @@
-[]
+[
+ {
+  "id": "2026-12-10-scene-2026-11-04-sentinel2b-geolocation",
+  "note_key": "nd8cdc2022b7c",
+  "folder": "2026-11-04-sentinel2b-geolocation",
+  "title": "衛星画像の位置は何mまでずれてよい？Sentinel-2Bの111件削除で学ぶ「位置の精度」｜衛星データ入門",
+  "hashtags": [
+   "#衛星データ",
+   "#衛星データ入門",
+   "#独学",
+   "#Sentinel2"
+  ],
+  "code": "A4"
+ },
+ {
+  "id": "2026-12-10-scene-2026-10-23-mlit-infra-management",
+  "note_key": "nb99e9b22fc1a",
+  "folder": "2026-10-23-mlit-infra-management",
+  "title": "衛星データのことを、社内で聞ける人がいない。自治体の約4分の1は技術職員ゼロ、国交省の答申が認めた「判断できる人」の壁",
+  "hashtags": [
+   "#衛星データ",
+   "#衛星データ入門",
+   "#自治体",
+   "#インフラ"
+  ],
+  "code": "A4"
+ },
+ {
+  "id": "2026-12-10-scene-2026-11-16-sentinel-hlop4",
+  "note_key": "n7bf872d3ccab",
+  "folder": "2026-11-16-sentinel-hlop4",
+  "title": "「12日に1回」の意味は？無償のSentinel-1の観測計画で学ぶ、衛星の撮影頻度｜衛星データ入門",
+  "hashtags": [
+   "#衛星データ",
+   "#衛星データ入門",
+   "#独学",
+   "#SAR"
+  ],
+  "code": "A4"
+ },
+ {
+  "id": "2026-12-10-scene-2026-10-27-alos2-wetland-inundation",
+  "note_key": "n76049c32fa51",
+  "folder": "2026-10-27-alos2-wetland-inundation",
+  "title": "全体精度91.3%でも見落とし41.5%。だいち2号の浸水地図で学ぶ、衛星データの精度の読み方｜衛星データ入門",
+  "hashtags": [
+   "#衛星データ",
+   "#衛星データ入門",
+   "#独学",
+   "#SAR"
+  ],
+  "code": "A4"
+ },
+ {
+  "id": "2026-12-10-scene-report-infra-cases-japan",
+  "note_key": "nef061366dd2b",
+  "folder": "report-infra-cases-japan",
+  "title": "衛星データの事例は「実証」か「実装」か。インフラの国内事例で学ぶ見分け方｜衛星データ入門",
+  "hashtags": [
+   "#衛星データ",
+   "#衛星データ入門",
+   "#インフラ"
+  ],
+  "code": "A4"
+ },
+ {
+  "id": "2026-12-10-scene-2026-10-15-sentinel3c-lst",
+  "note_key": "ndced2027f575",
+  "folder": "2026-10-15-sentinel3c-lst",
+  "title": "無償の衛星データ、1km・1日2回で何が分かる？Sentinel-3Cの地表面温度｜衛星データ入門",
+  "hashtags": [
+   "#衛星データ",
+   "#衛星データ入門",
+   "#独学",
+   "#地表面温度"
+  ],
+  "code": "A4"
+ },
+ {
+  "id": "2026-12-10-scene-2026-11-02-suomi-npp-end",
+  "note_key": "n10e1c82feebd",
+  "folder": "2026-11-02-suomi-npp-end",
+  "title": "衛星が止まると、無料のデータも止まる。Suomi NPPの配信終了と、火点情報FIRMSの切り替え｜衛星データ入門",
+  "hashtags": [
+   "#衛星データ",
+   "#衛星データ入門",
+   "#防災"
+  ],
+  "code": "A4"
+ },
+ {
+  "id": "2026-12-10-scene-2026-11-11-space-fund-overviews",
+  "note_key": "ne7fe03d7aa9d",
+  "folder": "2026-11-11-space-fund-overviews",
+  "title": "宇宙業界の仕事で言うと：宇宙戦略基金の採択17件に見る、衛星データの事業（盛土の検知・地盤変位・国産衛星の校正）",
+  "hashtags": [
+   "#衛星データ",
+   "#宇宙業界",
+   "#転職",
+   "#宇宙ビジネス"
+  ],
+  "code": "A4"
+ }
+]

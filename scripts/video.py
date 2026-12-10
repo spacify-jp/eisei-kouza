@@ -73,10 +73,10 @@ L = {
            "intro_heading": "Satellite to Decision とは",
            # 場面（patterns/persona.md）。決め台詞は「衛星を軸に。」、場面は読み手の困りごとの言い方で（2026-12-09）
            "intro_items": ["社内で聞ける人がいない：検定対策講座と練習問題", "研修がなく、ひとりで学ぶ：学ぶ順番と仕事の対応表", "学んだことを示したい：検定の準備と独自資格"],
-           "intro_sub": "noteはこちら（QRコードでも開けます）",
+           "intro_sub": "講座はこちら（QRコードでも開けます）",
            "intro_say": ("衛星を軸に。この動画を作っている Satellite to Decision は、"
                          "衛星データのことを社内で聞ける人がいないとき、転職でひとりで学ぶとき、学んだことを示したいときのために、講座と練習問題、検定の対策と資格を用意しています。"
-                         "noteのアドレスとQRコードは、画面のとおりです。"),
+                         "無料の講座のアドレスとQRコードは、画面のとおりです。"),
            "about_head": "■ Satellite to Decision について",
            "about_body": ["衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。",
                           "こんな方のために作っています：",
@@ -439,7 +439,12 @@ def promo_scene(ctx, vid):
     import hashlib
     kinds = ["senpai", "michi", "monosashi"]   # 3つの場面（patterns/persona.md）。古い種類は台本で指定したときだけ
     want = ctx.get("promo")
-    kind = want if want in kinds + ["rfp", "corporate", "cert", "market"] else kinds[int(hashlib.md5(vid.encode()).hexdigest(), 16) % len(kinds)]
+    if want in kinds + ["rfp", "corporate", "cert", "market"]:
+        kind = want
+    elif ctx.get("scene") in (1, 2, 3):   # 台本の場面に合わせる（2026-12-10）
+        kind = kinds[ctx["scene"] - 1]
+    else:
+        kind = kinds[int(hashlib.md5(vid.encode()).hexdigest(), 16) % len(kinds)]
     v = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8"))
     url = v.get("site", {}).get("url_en" if LANG == "en" else "url", "")
     if PROMOS[LANG][kind].get("url"):
@@ -516,19 +521,52 @@ SLIDES = {"cover": slide_cover, "bullets": slide_bullets, "figure": slide_figure
 def intro_scene(ctx):
     """Satellite to Decision の紹介の場面。_variables.yml の site から URL を取る。"""
     v = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8")).get("site", {})
-    # 日本語は note のアカウント（site.video_url。無ければ site.url）、英語はサイトの英語版
+    # 日本語は講座のサイト（site.video_url。無ければ site.url）、英語はサイトの英語版
     url = v.get("url_en", "") if LANG == "en" else (v.get("video_url") or v.get("url", ""))
     return {"kind": "intro", "heading": L[LANG]["intro_heading"], "items": L[LANG]["intro_items"], "sub": L[LANG]["intro_sub"],
             "url": url.replace("https://", "").rstrip("/"), "url_full": url, "qr": qr_data_uri(url) if url else "",
             "say": L[LANG]["intro_say"]}
 
 
+# 動画の最後の案内（日本語）。台本の scene（patterns/persona.md の3つの場面）で行き先を変える（2026-12-10）。
+# 場面1と、scene の無い台本は10問力試し、場面2は宇宙業界の仕事入門、場面3は検定の対策と独自資格。行き先はすべて講座のサイト
+END_CARDS = {
+    1: {"heading": "社内で聞ける人がいなくても", "items": ["無料の10問力試し（約5分）", "無料の第1〜2章"], "path": "learn/#quiz",
+        "sub": "何から・どの順に学ぶかは、概要欄のリンクから",
+        "say": "最後にお知らせです。衛星データのことを社内で聞ける人がいなくても、何から、どの順に学ぶかは講座にまとめてあります。まずは無料の10問力試しで、今の力を確かめてみてください。リンクは概要欄にあります。ご視聴ありがとうございました。",
+        "desc": "▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の非公式の対策講座、第1〜2章も無料"},
+    2: {"heading": "転職で、ひとりで学ぶなら", "items": ["宇宙業界の仕事入門（無料）", "今の経験と仕事の対応表"], "path": "career/",
+        "sub": "学ぶ順番は、概要欄のリンクから",
+        "say": "最後にお知らせです。宇宙業界への転職を考えていて、ひとりで学ぶしかない方へ。業界の仕事の入門と、今の経験が業界のどの仕事に当たるかの対応表を、無料でまとめました。リンクは概要欄にあります。ご視聴ありがとうございました。",
+        "desc": "▶ 宇宙業界で働きたい方へ：無料の「宇宙業界の仕事入門」と、今の経験と仕事の対応表"},
+    3: {"heading": "学んだことを、物差しで示す", "items": ["検定の対策講座（非公式）", "独自資格の案内"], "path": "exam/",
+        "sub": "試験の情報と勉強法は、概要欄のリンクから",
+        "say": "最後にお知らせです。学んだことを示す物差しとして、サテライトデータビジネス検定があります。この講座は、その非公式の対策講座です。試験の情報と勉強法、私たちの独自資格は、概要欄のリンクからどうぞ。ご視聴ありがとうございました。",
+        "desc": "▶ サテライトデータビジネス検定の試験情報と勉強法（非公式の対策講座）、独自資格の案内"},
+}
+
+
+def scene_of(ctx):
+    """台本の scene（1〜3）。無い・不正なら 1。"""
+    try:
+        n = int(ctx.get("scene") or 1)
+    except (TypeError, ValueError):
+        n = 1
+    return n if n in END_CARDS else 1
+
+
 def cert_scene(ctx):
-    """資格の案内の場面を作る。_variables.yml の cert から名前とアドレスを取る。"""
+    """動画の最後の案内の場面を作る。日本語は場面ごとの行き先（END_CARDS）、英語は _variables.yml の cert。"""
     v = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8")).get("cert", {})
     en = LANG == "en"
     a = v.get("analysis_en" if en else "analysis", "Satellite Data Analysis" if en else "衛星データ解析")
     b = v.get("business_en" if en else "business", "Satellite Data Business" if en else "衛星データビジネス")
+    if not en:
+        card = END_CARDS[scene_of(ctx)]
+        url = SDB + card["path"]
+        return {"kind": "cert", "heading": card["heading"], "items": card["items"], "sub": card["sub"],
+                "url": url.replace("https://", ""), "url_full": url, "qr": qr_data_uri(url, 8),
+                "say": card["say"], "_names": (a, b), "_desc": card["desc"]}
     url = v.get("url_en" if en else "url", "")
     return {"kind": "cert", "heading": L[LANG]["cert_heading"], "items": [a, b], "sub": L[LANG]["cert_sub"],
             "url": url.replace("https://", ""), "url_full": url, "qr": qr_data_uri(url, 8) if url else "",
@@ -1022,11 +1060,11 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
         cert_link = cert.get("url_full", "")
         if cert_link and "utm_" not in cert_link:
             cert_link += ("&" if "?" in cert_link else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=cert"
-        desc += [L[LANG]["cert_desc"](a, b), cert_link, ""]
+        desc += [cert.get("_desc") or L[LANG]["cert_desc"](a, b), cert_link, ""]
     site_url = site.get("url_en" if LANG == "en" else "url", "")
     desc += [L[LANG]["about_head"]] + L[LANG]["about_body"]
     desc += [L[LANG]["about_site"] + site_url + ("&" if "?" in site_url else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=about"]
-    if cert:
+    if cert and LANG == "en":
         desc += [L[LANG]["about_cert"] + cert.get("url_full", "")]
     desc += [""]
     desc += [L[LANG]["chapters"]] + chapters + [""]

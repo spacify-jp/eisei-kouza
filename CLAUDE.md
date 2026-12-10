@@ -190,6 +190,22 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 5. 別の目の点検：サブエージェントに台本と章のそのステップの本文・確認問題・出典だけを渡し、`patterns/outputs/video_review.md` で点検させる。A（事実）は全部直す
 6. ブランチ `learn/<日付>-exam` でプルリクエスト（自動マージの対象）。マージ後、release の日の見回りで日本語チャンネルに public で投稿される
 
+## 「今日の転職向けの動画を作って」と頼まれたら（週2回の自動実行も同じ。2026-12-10）
+
+場面2（会社の研修がないので、ひとりで学ぶしかない）と②転職検討者に向けた CAREER シリーズ。原稿の正本は sdb-course の `scripts/career_intro.py`（無料の「宇宙業界の仕事入門」6ステップ。数字は出典を確かめ済み）。手本は `video/career-s3/script.yaml` と `figures/career-s3.yaml`。
+
+1. `video/career-*/` を見て、まだ台本の無いステップを選ぶ（s3 → s1 → s2 → s4 → s5 → s6。s3 の対応表がいちばん「自分の経験は通用するか」（課題5）に答えるので先）。1回に1本。全部あれば作らず報告して終わる
+2. `patterns/outputs/video_learnings.md` を読む。そのステップの本文・練習問題・説明させる問い・出典を読む。**台本の事実はそこにあるものだけ**（数字・会社の名前・求人の数を足さない）
+3. `video/career-<ステップ>/script.yaml` を書く。決まり：
+   - `series: CAREER`、`kicker: 宇宙業界の仕事入門`、`scene: 2`、`issue:`（対応表のステップは 5、ほかは中身に合わせる）、`playlist: 宇宙業界の仕事入門（転職を考えている方へ・無料）`
+   - `release:` は、今ある career の台本のいちばん遅い release から3〜4日後（週2本。火曜と金曜）
+   - 題名（`yt_title`）は頭に「宇宙業界に転職」か「宇宙業界の仕事」。40字前後。`tags` に persona.md の場面2の SEO の言葉
+   - 場面：表紙（読み手の困りごとの問い）→ この動画で押さえること → 本文の要点（図2枚以上）→ 練習問題（そのステップの4択から1問）→ 正解と理由 → 宿題（そのステップの「自分の言葉で説明してください」）→ cta（`career/intro/<ステップ>/`）
+   - cta の credits の1行目は「表は目安です。転職や採用を約束するものではありません」。「転職できる」「採用される」「年収が上がる」は書かない。特定の会社を勧めない
+4. `python scripts/verify_script.py` と `python scripts/video.py career-<ステップ> --slides` で文字のはみ出しを見る
+5. 別の目の点検：サブエージェントに台本と、そのステップの本文・出典だけを渡し、`patterns/outputs/video_review.md` で点検させる。A（事実）は全部直す
+6. ブランチ `learn/<日付>-career` でプルリクエスト（自動マージの対象）。マージ後、release の日の見回りで日本語チャンネルに public で投稿される
+
 ## 「YouTube を改善して」と頼まれたら（毎週の自動実行「YouTube の改善」も同じ）
 
 数字は `data/youtube/stats.json`（毎朝 yt-stats が更新）と `history.jsonl`。打ち手の一覧と、どの数字のときにどれを打つかは `patterns/outputs/video_playbook.md`。打った手の記録は `data/youtube/actions.jsonl`（YouTube 側を直した記録は yt-update が `changes.jsonl` に残す）。
