@@ -27,3 +27,9 @@ usecase-flood-analysis-service
 usecase-flood-extent-emergency
 usecase-flood-forecast-nagano-cmap
 usecase-flood-insurance-payout
+
+# 2026-12-10 佐藤さんの決定：箱と矢印の図を、絵を描く図（type: illust）に描き直すまで止める。描き直しのPRで外す
+exam-ch01-s4
+exam-ch01-s5
+exam-ch01-s6
+career-s3
