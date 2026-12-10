@@ -1,5 +1,8 @@
 衛星データの使える枚数の数え方：Sentinel-2は2か月24回観測で晴天8回
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-3-resolution-revisit&utm_content=top#quiz
+
 ■ この動画の内容
 「分解能10m、5日に1回」という仕様の数字と、手元で実際に使える画像の枚数は、なぜ大きく違うのか。Sentinel-2とLandsatの分解能と撮影の間隔を押さえたあと、雲の割合の単位、範囲を一部しか覆わない区画、同じ日の2製品、季節の偏りという落とし穴を、AIが返した誤りを仕込んだコードを一緒にレビューして見つけます。幅30mの農道が何画素分に写るかを電卓で確かめる練習と、宿題つき。
 

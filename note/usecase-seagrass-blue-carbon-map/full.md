@@ -8,6 +8,8 @@
 - 水産庁の手引きで、衛星画像から藻場の境界を推察する方法がどう位置づけられているか
 - クレジット申請の資料づくりに入れるとき、潜水調査がどこまで減り、どこが残るか
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-seagrass-blue-carbon-map&utm_content=top#quiz）
+
 ## どんな使い方か
 
 藻場は、海草や海藻が茂る浅い海です。沿岸の生態系が蓄える炭素はブルーカーボンと呼ばれ、国内ではJブルークレジットとして認証する仕組みがあります[5]。申請には、藻場の面積と被度（海底をどれだけ覆っているか）の把握が要り、実勢の面積は「面積×平均被度」で算定します[5]。水産庁の手引きの例では、34haの磯場が被度を考えると26haになります[5]。

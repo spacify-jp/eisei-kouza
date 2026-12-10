@@ -8,6 +8,8 @@
 - 支払い基準の「浸水の高さ」を衛星だけで決められない理由
 - 同じ型を提案するときに、先に確かめること
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-insurance-payout&utm_content=top#quiz）
+
 ## どんな使い方か
 
 大きな水害が起きると、損害保険会社は契約者からの連絡を受け、損害の査定担当者や鑑定人が現地を調べます。支払いの可否、被害の状況、見積書にもとづく金額の算定を経るため、支払いまでに時間がかかります。被害が広い範囲に及ぶと、どの契約者が被災したかを把握しにくく、本人から連絡がなければ請求を案内することもできません[1]。

@@ -500,9 +500,11 @@ NOTE_IMG = re.compile(r"（ここに ([\w.-]+)\.png(?:｜(https?://[^\s）]+))?�
 # note の記事の最後の案内（図解のリッチ版で、noteready が自動で付ける。サイトの時事解説には載せない）
 NOTE_FOOTER_HEAD = "Satellite to Decision について"
 NOTE_FOOTER_LEAD = "衛星データを「使う側」の判断材料を、どの衛星会社にも解析会社にも属さない立場で発信しています。"
+# 最後のバナー。最初の2枚は講座のサイト（2026-12-10、佐藤さんの依頼「note に講座へのリンクを積極的に貼る」。前の ban-learn＝旧サイトの学習プログラムは外した）
 NOTE_BANNERS = [
+    ("ban-sdb-quiz", "https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_content=footer#quiz"),
+    ("ban-sdb-career", "https://spacify-jp.github.io/sdb-course/career/intro/?utm_source=note&utm_medium=article&utm_content=footer"),
     ("ban-casebook", "https://spacify-jp.github.io/eisei-kouza/casebook/index.html"),
-    ("ban-learn", "https://spacify-jp.github.io/eisei-kouza/learn/index.html"),
     ("ban-report", "https://spacify-jp.github.io/eisei-kouza/landscape/index.html"),
     ("ban-youtube", "https://www.youtube.com/@Satellite-to-Decision-JP"),
 ]
@@ -623,6 +625,9 @@ def notefull():
         dest = ROOT / "note" / folder
         dest.mkdir(parents=True, exist_ok=True)
         (dest / "full.md").write_text(doc.rstrip() + "\n", encoding="utf-8")
+        # 冒頭に講座のサイトへのバナー（2026-12-10。scripts/note_course_link.py）
+        import note_course_link
+        note_course_link.insert(dest)
         made.append(folder)
     print(f"note用の全文を {len(made)} 本作りました：" + "、".join(made))
 

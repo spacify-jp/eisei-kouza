@@ -8,6 +8,8 @@
 - 測量との差がRMSE約1cmという結果と、勾配の管理に要る4mmには届かない限界[1]
 - 3年に1回の実測を残し、その間の地盤沈下の管理を衛星に置き換える、段階的な導入の考え方
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-airport-pavement-insar-haneda&utm_content=top#quiz）
+
 ## どんな使い方か
 
 羽田空港（東京国際空港）では、滑走路や誘導路の舗装の路面を、水準測量で毎年測っています[1]。目的は2つあり、路面の勾配の管理（3年に1回）と、地盤沈下の管理（1年に1回）です。測る延長は約50kmで、半年程度（約5か月）かかります[1]。

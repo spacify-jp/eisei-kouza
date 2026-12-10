@@ -6,6 +6,8 @@
 - 公表されている仕様（メッシュ、間隔、届くまでの時間、予測の先行き）と、公表されていない精度
 - 積雪、急に湧く雲、夜間など、2026年時点で衛星の推定が弱い条件
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-solar-irradiance-himawari&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 太陽光発電の出力は、雲の量と動きで分単位に変わります。電力の需給を合わせる側（送配電会社、小売電気事業者）と、発電計画を出す側（発電事業者）は、いま各地の太陽光がどれだけ発電しているか、数時間先にどうなるかを知る必要があります。発電所ごとに日射計を置く方法では、設置のない場所の出力は分かりません。

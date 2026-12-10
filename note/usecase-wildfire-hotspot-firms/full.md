@@ -8,6 +8,8 @@
 - 火点の画素は375m〜1kmで、建物1棟の被害や焼けた面積の確定には使えないこと
 - 自治体、消防、損害保険の初動に入れるときの工程と、お金がかかる所（データは無料、費用は取り込みと後から買う画像に残る）
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-wildfire-hotspot-firms&utm_content=top#quiz）
+
 ## どんな使い方か
 
 林野火災が広がると、延焼の方向と範囲を知りたい人が一度に増えます。避難を判断する自治体、部隊を配置する消防、契約者の所在地を確かめたい損害保険会社、土砂の流出を心配する治山や砂防の担当です。しかし、燃えている山には立ち入れず、煙でヘリからも見えにくい時間が続きます。

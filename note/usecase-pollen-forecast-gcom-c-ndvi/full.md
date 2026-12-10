@@ -8,6 +8,8 @@
 - しきさいの植生指数と八王子の花粉飛散量の相関0.69を示した、JAXAの公募で優秀作品に選ばれた自由研究の中身と数字[1][2]
 - 1地点・6年分の検証、表年と裏年や気象の未対応といった限界と、無償データで成り立つ費用の考え方
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-pollen-forecast-gcom-c-ndvi&utm_content=top#quiz）
+
 ## どんな使い方か
 
 スギやヒノキの花粉がどれだけ飛ぶかは、前の年の夏に雄花がどれだけ育ったかと関係します[1]。翌春の飛散量を早めに見積もれれば、気象会社は長期の花粉予報に、自治体の保健部門は注意喚起の強弱に、薬やマスクを扱う会社は仕入れの計画に使えます。

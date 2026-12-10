@@ -1,5 +1,8 @@
 衛星データで星空保護区の光害を追う：98地域で上向きの光が年1.6%減
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-dark-sky-viirs-light-pollution&utm_content=top#quiz
+
 ■ この動画の内容
 星空保護区に認定された地域の周辺98か所で、衛星が測る上向きの光が年1.6%減ったという研究（VIIRS、2012〜2020年）を、自治体や観光協会の業務に置き換えて解説します。無償の夜間光データで何が決められ、約500mの格子では何が見えないのか、白色LEDへの更新で見かけ上減る落とし穴まで、6分で見ていきます。
 

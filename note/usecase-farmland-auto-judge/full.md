@@ -8,6 +8,8 @@
 - 舞鶴市の「約67,000筆から約1,500筆へ」[1]という数字の中身と、ほかの自治体にそのまま当てはめられない理由
 - 公表されている参考価格と、自治体の側に残る費用
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-farmland-auto-judge&utm_content=top#quiz）
+
 ## どんな使い方か
 
 市町村の農業委員会は、農地法にもとづいて、毎年、区域内の農地が耕作されているかを調べます。利用状況調査、通称「農地パトロール」です。以前は、すべての農地を道路から目で見て回る方式でした。農地が数万筆ある市では、調査員の時間の多くが移動と記録に消えます。筆（ひつ）は、登記上の土地の1区画のことです。

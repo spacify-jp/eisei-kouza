@@ -1,5 +1,8 @@
 衛星データの光学とSARを並べる3つの確認：日付・座標・dBの単位
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-2-optical-vs-radar-view&utm_content=top#quiz
+
 ■ この動画の内容
 光学のSentinel-2とレーダーのSentinel-1を同じ場所で並べる前に、人が確かめる3つのこと。観測の日付と時刻、範囲と座標、値の単位（真値とデシベル）です。雲の日の見え方と水面が暗く写る理由を見たあと、AIが返した誤りを仕込んだコードを一緒にレビューして4つの誤りを見つけ、平均の順番で値がどれだけ変わるかを電卓で確かめます。宿題つき。
 

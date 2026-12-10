@@ -95,10 +95,13 @@ note・YouTube（日本語）・X の題材選びと言葉づかい、毎週の�
 2. 話題ごとに、発表元の資料を読んで `note/<日付>-<話題>/article.md` を書く
 3. 同じフォルダに `figures.html` を書き、`python scripts/note_figs.py <フォルダ名>` で見出し画像・図・リンクの画像（PNG）を作る。作り方と決まり（見出し画像は場所・数字・対象の絵で具体的に、リンクは「ここをタップ！」の画像に）は `patterns/outputs/note_figures.md`、手本は `design/note/example.html`。先に `apt-get install -y fonts-noto-cjk` を入れる。できた画像を1枚ずつ見て、文字のはみ出しや切れ、数字の誤りがないか確かめる
 3-2. `patterns/outputs/note_learnings.md`（note の数字から分かったこと）を読み、題名と見出し画像に反映する
+3-3. `python scripts/note_course_link.py <フォルダ名>` で、冒頭（最初の段落の後）に講座のサイトへのバナーを入れる（場面は `sns.md` の1行目の `scene:`。場面1は10問力試し、場面2は宇宙業界の仕事入門、場面3は試験情報と勉強法）
 4. 「公開前の点検」の手順を行う（`python scripts/verify.py`、`sns.md` の作成）。結果の「印」の一覧をプルリクエストの説明欄に貼る
 4-2. `python scripts/build.py nav` を実行し、サイトの時事解説のページ（`news/`、自動で作られる）ができることを確かめる。`article.md` の形は `patterns/outputs/news.md` の「サイトへの掲載」に従う
 5. ブランチ `note/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、出典、要確認の件数を書く
 6. 最後に、作った本数と題名、プルリクエストの場所を短く報告する
+
+**講座のサイトへのリンクを積極的に貼る**（2026-12-10、佐藤さんの依頼）：note は冒頭に講座のバナー1枚（`scripts/note_course_link.py`。ユースケース集・市場レポートの full.md は `notefull` が自動で入れる）と、最後のバナーの先頭2枚（`build.py` の `NOTE_BANNERS`。10問力試しと宇宙業界の仕事入門）。YouTube は説明欄の題名のすぐ下に、場面に合う講座のページ（`video.py` の `TOP_LINKS`。投稿済みの分は `scripts/desc_top_link.py` で直した）。行き先は spacify-jp/sdb-course のページだけにし、utm を付ける。X は非公開のリポジトリの `ops/x/post.py`（`auto_link`）
 
 noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投稿」が行う（`note/<フォルダ>/article.md` と画像を使う。「（ここに 名前.png｜URL）」は押すと飛ぶ画像になり、figures.html のある記事には最後のバナーが付く。スクリプトは利用者の Mac の `Documents/note_autopost`）。Claudeはこの手順の中では投稿しない。プルリクエストが main に入ると、同じ記事がサイトの「時事解説」に公開される（要確認の節は載らない）。
 

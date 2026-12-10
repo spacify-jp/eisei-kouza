@@ -8,6 +8,8 @@
 - 公表されている契約金額と期間、そして公表されていないこと（衛星の数、撮影の頻度）
 - 同じ「画像の供給を長期契約で確保する」型を、ほかの発注者が検討するときに確かめること
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-defense-constellation-imagery&utm_content=top#quiz）
+
 ## どんな使い方か
 
 防衛の分野では、関心のある地域の画像を、途切れずに、短い間隔で手に入れることが求められます。従来は、国が自ら衛星を持つか、画像を必要なときに事業者から買うかのどちらかでした。前者は整備に時間と費用がかかり、後者は撮りたいときに撮れる保証がありません。

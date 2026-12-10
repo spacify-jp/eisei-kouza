@@ -1,5 +1,8 @@
 衛星データの処理段階：Sentinel-2の補正前後の値を比べ、誤り4つを見抜く
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-4-processing-levels&utm_content=top#quiz
+
 ■ この動画の内容
 AIが「Level-2Aは補正済みです」と言うとき、何が補正されていて、何が補正されていないのか。Sentinel-2のLevel-1C（大気上端の反射率）とLevel-2A（地表の反射率）、Landsatの段階と版ごとに違う倍率、レーダーのGRDに残る山の位置ずれを押さえたあと、ずらしの抜け、古い版の倍率、温度の帯の取り違え、地形の補正の抜けという4つの誤りを、AIが返したコードを一緒にレビューして見つけます。製品の名前と付属情報を手元で読む練習と、宿題つき。
 

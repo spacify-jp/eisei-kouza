@@ -1,5 +1,8 @@
 衛星データの変化検出：Sentinel-2の2枚でAIが誤る3点を見抜く
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-10-change-detection&utm_content=top#quiz
+
 ■ この動画の内容
 去年と今年の衛星画像（Sentinel-2、Landsat）を比べて、造成や伐採の候補を出す「変化検出」の章。同じ季節・同じ衛星・同じ処理の段階の2枚を選び、位置のずれの公式の仕様（Sentinel-2は5m未満、LandsatのTier 1は12m以下）を押さえ、前と後の両方で雲のない画素だけで差を出すまでを、しくみから見ます。月を見ずに雲の少なさだけで前の画像を選ぶ、後の画像の雲だけを除く、差の絶対値で増減を混ぜる、という3つの誤りを、AIが返したコードを一緒にレビューして見つけます。候補の地図と件数の表を手元で確かめる練習と、宿題つき。
 

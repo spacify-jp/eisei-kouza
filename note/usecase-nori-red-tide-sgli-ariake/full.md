@@ -8,6 +8,8 @@
 - 有明海の湾奥では、雲と濁りのせいで、衛星のクロロフィル画像がまだそのままでは使えない理由
 - 現場観測を減らすのではなく、観測の間と沖合を補う使い方として、何を決められるか
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nori-red-tide-sgli-ariake&utm_content=top#quiz）
+
 ## どんな使い方か
 
 ノリ養殖では、海の中の栄養分を植物プランクトンの赤潮が奪うと、ノリの色が抜ける「色落ち」が起きます[1]。佐賀県の資料は、色落ちを防ぐには赤潮を早く見つけ、色落ちが起きる前に摘み取ることが対策になるとしています[1]。

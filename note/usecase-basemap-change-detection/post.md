@@ -6,6 +6,8 @@
 - 公表されているAIの精度（建物の変化は適合率75.8%、道路の変化は46.4%）と、その読み方[2]
 - 衛星で分かるのは「変化がありそうな場所」までで、図化は人が行うという限界
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-basemap-change-detection&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 電子国土基本図は、国土地理院が2009年から整備しているデジタルの基本図で、カーナビや地図アプリ、ハザードマップの基礎になっています[3]。道路の新設や建物の建て替えがあれば、地図を直さなければなりません。

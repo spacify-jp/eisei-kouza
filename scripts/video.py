@@ -379,6 +379,27 @@ def slide_cta(s, ctx):
 
 # 動画の途中に1回入れる短い告知。種類は動画のidで回す（台本の promo: rfp|corporate|cert|market で固定、promo: false で外す）
 SDB = "https://spacify-jp.github.io/sdb-course/"
+# 説明欄のいちばん上（「もっと見る」を押す前に見える所）に置く、講座のサイトへのリンク（日本語の動画だけ。2026-12-10）。
+# 台本の scene（patterns/persona.md の3つの場面）で行き先を変える。scene の無い台本は場面1
+TOP_LINKS = {
+    1: ("▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章", "learn/#quiz"),
+    2: ("▶ 宇宙業界で働きたい方へ：無料の「宇宙業界の仕事入門」と、今の経験と仕事の対応表", "career/"),
+    3: ("▶ サテライトデータビジネス検定の試験情報と勉強法（非公式の対策講座。第1〜2章は無料）", "exam/"),
+}
+
+
+def top_link(ctx, vid):
+    """説明欄の題名のすぐ下に入れる2行（案内と URL）。英語の動画と、台本の top_link: false では入れない"""
+    if ctx.get("lang", "ja") != "ja" or ctx.get("top_link") is False:
+        return []
+    try:
+        n = int(ctx.get("scene") or 1)
+    except (TypeError, ValueError):
+        n = 1
+    label, path = TOP_LINKS.get(n, TOP_LINKS[1])
+    base, _, frag = path.partition("#")
+    url = SDB + base + f"?utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=top" + (("#" + frag) if frag else "")
+    return [label, url]
 PROMOS = {
     "ja": {
         "kicker": "お知らせ",
@@ -1044,6 +1065,8 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
     yt_title = seo_title(ctx, vid)
     cert = next((sc for sc in scenes if sc["kind"] == "cert"), None)
     desc = [yt_title, ""]
+    if top_link(ctx, vid):
+        desc += top_link(ctx, vid) + [""]
     if ctx.get("summary"):
         desc += [L[LANG]["summary_head"], ctx["summary"], ""]
     if cta.get("action"):

@@ -8,6 +8,8 @@
 - 候補地の検出精度が約75%[1]という数字の中身と、小さな区画や未検証の地域で残る限界
 - 営業計画の工程に入れるときの手順、受け取るデータで決められること、高分解能データの費用がどこに効くか
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-parking-space-detection&utm_content=top#quiz）
+
 ## どんな使い方か
 
 駐車場シェアは、契約されていない月極駐車場、個人宅の車庫、空き地などを、空いている時間だけ予約して使えるようにするサービスです[1]。供給を増やすには、貸せる土地を見つけて持ち主に声をかける営業が要ります。

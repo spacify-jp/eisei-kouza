@@ -1,5 +1,8 @@
 衛星データのNDWI・NDSI：Sentinel-2で浸水と積雪の面積、誤り4つ
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-8-water-snow-index&utm_content=top#quiz
+
 ■ この動画の内容
 衛星データ（Sentinel-2）の緑B3、近赤外B8、短波長赤外B11から、水を取り出すNDWIとMNDWI、雪を取り出すNDSIを計算し、基準を超えた画素を数えて、浸水や積雪の面積を災害データにする章。同じ「NDWI」の名前で2つの別の式があること、基準の値（0.4、0.35、0）は製品ごとに違い出どころが要ること、MNDWIとNDSIが同じ帯域の組で湖が雪になること、緯度経度のまま画素を数えると面積の桁が狂うことを、AIが返した擬似コードと面積の表を一緒に点検して見つけます。手元で数分でできる地図と表の確かめ方と、宿題つき。
 

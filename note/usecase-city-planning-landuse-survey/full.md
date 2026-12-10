@@ -8,6 +8,8 @@
 - 衛星で絞れるのは「前回から変わった疑いのある区画」までで、用途の確定や低未利用地の認定は現地と台帳で行うという限界
 - 都道府県と市町村の調査の工程に入れるときの手順、受け取るデータで決められること、商用画像が前提になる費用の考え方
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-city-planning-landuse-survey&utm_content=top#quiz）
+
 ## どんな使い方か
 
 都市計画基礎調査は、都市計画法第6条にもとづき、都道府県が都市計画区域についておおむね5年ごとに、人口、産業、市街地の面積、土地利用、交通量などの現況と将来の見通しを調べる調査です[4]。調査の項目や内容の目安は、国土交通省都市局の「都市計画基礎調査実施要領」に定められています[2][3]。

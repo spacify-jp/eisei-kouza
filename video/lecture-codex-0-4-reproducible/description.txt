@@ -1,5 +1,8 @@
 衛星データ解析を再現する記録8項目：半年後も同じ地図を作る版の固定
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-0-4-reproducible&utm_content=top#quiz
+
 ■ この動画の内容
 AIに書かせた衛星データの解析を、半年後や後任者が同じ結果で作り直せるように残す型です。同じコードで値が変わる3つの原因（データの処理の版、道具の版、「最新の1枚」）、記録に残す8項目、報告に「AIが書き、人が何を確かめたか」を書く型を見たあと、AIが残した記録と抜粋を一緒にレビューして4つの誤りを見つけます。宿題つき。
 

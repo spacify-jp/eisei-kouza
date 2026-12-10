@@ -6,6 +6,8 @@
 - 環境省のマニュアルが示す精度の目安と、導入した県の変化
 - データの価格と、費用の試算が公開されている範囲
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-subsidence-wide-area&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 地盤沈下は、地下水のくみ上げなどで粘土の層が縮んで起こり、一度沈むと元に戻りません[2]。都道府県や市の環境部局は、地域に置いた水準点の高さを測量で測り、毎年の沈下量を調べています。水準測量は精度が高い反面、測る距離が延びるほど費用がかかり、水準点のない場所の動きは分かりません[3]。

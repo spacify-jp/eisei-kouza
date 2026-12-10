@@ -1,5 +1,8 @@
 衛星データで湖の水質を見る：Sentinel-2の帯域比と岸の高い帯
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-20-water-quality&utm_content=top#quiz
+
 ■ この動画の内容
 Sentinel-2の705nm（B5）と665nm（B4）の反射率の比で、湖やダム湖の植物プランクトンの目安の地図を作る章。湖の縁が全部高く出る「岸に沿った高い帯」は、混ざった画素、隣接効果、湖底が原因で、植物プランクトンではないことが多いこと、水面だけを取り出して岸から縮め、比のまま現地の値と突き合わせることを押さえます。AIが返した誤りのあるコードを一緒に読み、帯域、岸、係数、単位の4つの誤りを見つけます。宿題つき。
 

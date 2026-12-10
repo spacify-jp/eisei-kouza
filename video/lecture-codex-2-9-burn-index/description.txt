@@ -1,5 +1,8 @@
 衛星データのNBRとdNBR：Sentinel-2で焼損面積を出す、誤り3つ
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-9-burn-index&utm_content=top#quiz
+
 ■ この動画の内容
 衛星データ（Sentinel-2、Landsat）の近赤外と短波長赤外から焼け跡を見る指数NBRを火災の前後で計算し、その差dNBRを段階に分けて、林野火災の焼損面積を災害データにする章。短波長赤外が2つあって波長の長いほう（B12、Band 7）を使うこと、差は前から後を引くこと、段階の区切り（0.1、0.27、0.44、0.66）はUSGSの手引きの目安で出どころを書くこと、刈り取った畑・水面・煙を除くこと、公的な記録は速報から確定へ変わることを、AIが返した擬似コードと段階の地図を一緒に点検して見つけます。手元で数分でできる確かめ方と、宿題つき。
 

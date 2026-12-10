@@ -6,6 +6,8 @@
 - 元データの格子の粗さから来る限界と、現場の計測と組み合わせる理由
 - 無償の公的データの上に有償サービスが成り立つ構造と、費用の見方
 
+<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-aquaculture-ocean-data&utm_content=top#quiz>>
+
 ## どんな使い方か
 
 魚類、貝類、海藻の養殖は、海の環境がそのまま生産に響きます。高水温が続けば魚が弱り、赤潮が近づけば出荷を早めるか、給餌を止めるかの判断を迫られます。従来は、現場で測定器を海に下ろして水温や溶存酸素を測り、日報に書き写してきました[4]。測れるのは自分のいけすの周りだけで、湾の外から何が近づいているかは分かりません。

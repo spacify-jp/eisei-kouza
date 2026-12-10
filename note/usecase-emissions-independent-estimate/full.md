@@ -8,6 +8,8 @@
 - 衛星がCO2を直接測っているのではなく、稼働の様子からAIで推計した値であること、施設ごとの誤差は大きく、外部の研究と食い違う例があることなど、2026年時点の限界
 - 投融資先の気候リスクの評価や、自治体の排出源の把握に入れるときの工程と、費用がかかる所（データは無料、費用は名寄せと分析の人件費）
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-emissions-independent-estimate&utm_content=top#quiz）
+
 ## どんな使い方か
 
 企業の温室効果ガスの排出量は、原則として企業自身が計算して開示します。投資家や金融機関、自治体がその値を確かめようとしても、相手の計算の中身は見えません。開示をしていない施設や、国ごとに報告の方法が違う海外の施設になると、比べる物差しもありません。

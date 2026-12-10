@@ -1,5 +1,8 @@
 衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-21-atmospheric-gas&utm_content=top#quiz
+
 ■ この動画の内容
 Sentinel-5Pの無償の二酸化窒素の製品で、市の月平均の地図を作る章。雲の多い月の「平均」は晴れた数日だけの平均かもしれないこと、品質の値（qa_value）0.75の線、格子ごとの有効な日数、画素（5.5km×3.5km）より細かい補間、柱の量（mol/m²）と地上の濃度（ppm）の違いを押さえます。AIが返した誤りのあるコードを一緒に読み、4つの誤りを見つけます。宿題つき。
 

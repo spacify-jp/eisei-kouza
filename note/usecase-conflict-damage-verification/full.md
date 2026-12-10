@@ -8,6 +8,8 @@
 - 広い範囲を安価な画像で見て、要所だけ高分解能の画像を買う考え方
 - 画像から分かること（どこが、いつごろ変わったか）と、分からないこと（なぜ変わったか）
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-conflict-damage-verification&utm_content=top#quiz）
+
 ## どんな使い方か
 
 紛争地の報道では、記者が現地に入れないことがあります。ミャンマーでは、2021年2月のクーデターの後、軍の緊急事態宣言で国際線が着陸できなくなり、放送局は記者やディレクターを派遣できませんでした[4]。手元に届くのは、現地の市民がスマートフォンで撮り、SNSで発信した動画や写真です[4]。番組にするには、その証言や映像が本当か、被害がどの範囲に及ぶかを別の方法で確かめる必要があります。

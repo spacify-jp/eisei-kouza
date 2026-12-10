@@ -8,6 +8,8 @@
 - 東京都八王子市の森林で進む、衛星データとAI補正で成長量を測る実証の中身と、中間報告に書かれた課題
 - 小さな森林でクレジットを作るときの費用の構造と、公開されている金額の目安
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-small-forest-jcredit-satellite&utm_content=top#quiz）
+
 ## どんな使い方か
 
 森林由来のJ-クレジットは、森林経営計画にもとづく間伐などの管理で増えたCO2の吸収量を、クレジットとして認証する仕組みです[4]。吸収量を算定するには、樹種、林齢、面積に加えて、樹高から決める「地位」が要ります。林野庁のマニュアルでは、樹高の計測は地上での計測か、1m²あたり4点以上の航空レーザ計測に限られます[4]。地上計測は、樹種ごとに30haにつき1か所以上のプロットを設け、測高器で測ります[4]。

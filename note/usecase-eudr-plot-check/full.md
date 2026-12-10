@@ -8,6 +8,8 @@
 - 区画の位置情報と公開の森林減少データを照合するサービスの、公表されている条件と年額
 - 衛星の地図では見分けられない農園があり、現地の確認が残る理由
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-eudr-plot-check&utm_content=top#quiz）
+
 ## どんな使い方か
 
 EUの森林減少防止規則（EUDR、規則(EU) 2023/1115）は、牛、カカオ、コーヒー、パーム油、ゴム、大豆、木材と、それらから作る製品を対象にします。EUで売る、またはEUから輸出するには、原料が2020年12月31日より後に森林減少のあった土地で生産されていないことを示す必要があります[3]。

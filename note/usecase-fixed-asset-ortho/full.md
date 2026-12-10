@@ -8,6 +8,8 @@
 - 公表されている画像の仕様と、画像提供の費用の例
 - 画像を買っただけでは終わらない理由（異動の抽出と現地確認は残る）
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-fixed-asset-ortho&utm_content=top#quiz）
+
 ## どんな使い方か
 
 市町村は、固定資産税を適正に課すため、土地と家屋の現況を調べます。地方税法第408条にもとづく現況調査で、総務省の2024年4月の通知は、航空写真が約9割の市町村で使われているとしています[1]。多くの自治体は数年に1度、航空写真を撮り、写真の判読を委託して家屋の新築や取り壊し、土地の利用の変化（地目の変化）を拾います。

@@ -8,6 +8,8 @@
 - 推定の精度の数字は公表されていないこと。生物については「いる」ことの確認ではなく、生息しやすさの推定であることなど、2026年時点の限界[1][4]
 - 自然に関する開示（TNFD）の作業のどこに入れるか、受け取る成果物、公表されている価格
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nature-capital-site-monitoring&utm_content=top#quiz）
+
 ## どんな使い方か
 
 企業が自然との関わりを開示する動きが広がっています。自然関連財務情報開示タスクフォース（TNFD）は、LEAPと呼ぶ進め方を勧めています。最初の段階（Locate）では、事業の拠点がどこで自然と接しているかを調べ、生態学的に影響を受けやすい場所にある拠点を、リストや地図にまとめます[5]。

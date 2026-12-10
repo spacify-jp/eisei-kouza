@@ -8,6 +8,8 @@
 - 首都圏の500m格子で、飲食店の時短命令の効き目を夜間光で測った研究の中身と数字[1][3]
 - 土地被覆で光が観測されにくい地域、1店ごとは見えない格子といった限界と、無償データで成り立つ費用の考え方
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-night-light-economic-activity&utm_content=top#quiz）
+
 ## どんな使い方か
 
 地域の経済の動きは、公的な統計で把握するのが基本です。しかし統計は集計に時間がかかり、市町村より細かな単位では出ないことがあります。開発途上国では、統計そのものが粗いこともあります。

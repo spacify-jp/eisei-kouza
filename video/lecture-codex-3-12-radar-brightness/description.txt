@@ -1,5 +1,8 @@
 衛星データのSAR解析入門：Sentinel-1の明るさでAIが誤る3点
 
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-12-radar-brightness&utm_content=top#quiz
+
 ■ この動画の内容
 Sentinel-1のレーダー画像で、水面、森、畑、市街地、斜面の明るさを偏波ごとに表にする「SAR解析の入口」の章。画素の値は較正の表で真値（σ0）に直してから使うこと、平均は真値でとって最後にdBに直すこと（0.01と0.1の平均は真値で−12.6dB、dBで平均すると−15dB）、VVとVHは別の基準で見ること、斜面の明るさは土地の種類ではなく向きで決まることを、しくみから見ます。較正せずにdBにする、dBで平均する、出どころのない基準をVHに当てる、という3つの誤りを、AIが返した擬似コードを一緒に点検して見つけます。表と地図を手元で確かめる練習と、宿題つき。
 

@@ -8,6 +8,8 @@
 - 見たのは、産業活動の75%超が集まる海の15%余りの範囲（主に沿岸）。15mより大きい物体はおおむね捉えるが、25m未満の船は検出の率が急に下がる[1]
 - AISを使う義務は国や船の大きさで違う。信号を出していない船が、そのまま違法の船というわけではない[1]。結果の地図は無償で公開されている[2][4]
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-gfw-untracked-fishing-sar&utm_content=top#quiz）
+
 ## どんな使い方か
 
 海の上の船を監視する手がかりの中心は、船舶自動識別装置（AIS）です。船が自分の位置や名前を電波で発信し、陸上の局や衛星が受け取ります。公開の追跡サービスや研究は、この信号を集めて船の動きを地図にしています。

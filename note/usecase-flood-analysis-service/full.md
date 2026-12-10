@@ -8,6 +8,8 @@
 - 発表文に書かれていること、書かれていないこと（提供までの時間、分解能、精度、金額）
 - 都市部の浸水や浸水の深さなど、2026年時点で衛星の解析だけでは決められないこと
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-analysis-service&utm_content=top#quiz）
+
 ## どんな使い方か
 
 大きな水害の直後、損害保険会社は、どこで、どれだけの契約者が被災したかを早くつかむ必要があります。被害の全体像が分からないと、応援要員の派遣先、事故受付の体制、支払い準備金の規模を決められません。契約者からの連絡を待つ方法では、全体像がそろうまでに時間がかかります。

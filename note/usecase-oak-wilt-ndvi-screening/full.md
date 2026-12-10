@@ -8,6 +8,8 @@
 - 森林総合研究所が示した方法（2年分のNDVIの差、しきい値0.2）と、分解能ごとの使い分け
 - 林分までしか分からない、伐採や風倒と区別がつかない、といった限界と、業務に入れるときの手順
 
+（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-oak-wilt-ndvi-screening&utm_content=top#quiz）
+
 ## どんな使い方か
 
 ナラ枯れは、ミズナラ、コナラ、シイ・カシ類などの高木が枯れる被害です[1]。被害地の特定は、これまで車や徒歩による地上からの踏査と、航空機やヘリコプターからの観察で行われてきました。森林総合研究所の報告は、広い森林では発生地の特定に手間と人手がかかり、航空機やヘリコプターの利用には高額な費用がかかるとしています[1]。
