@@ -478,14 +478,16 @@ def _choose(ctx, vid, hist):
                     f = thumb_figs.first(figs, *t, need=1)
                     rel = min(thumb_figs.relevance(f) if f else 0, 3)
                     cand[s] = FIG_WEIGHT * (1 + rel) ** 2 if rel else 2
-        recent = {h["style"] for h in same[-RECENT:]}
-        day = {h["style"] for h in hist if h["release"] and h["release"] == str(ctx.get("release") or "")}
-        pool = {s: w for s, w in cand.items() if s not in recent | day} or \
-               {s: w for s, w in cand.items() if not same or s != same[-1]["style"]} or cand
-        if any(k in thumb_figs.PICTURE_STYLES for k in pool):   # 絵の図がある動画は、箱っぽい型（付箋・左右の色分け）を使わない
-            pool = {k: w for k, w in pool.items() if k not in ("tiles", "versus", "koma")}
-        if sum(1 for k in pool if k in thumb_figs.FIG_STYLES and k not in ("orbit", "scope")) >= 2:
-            pool = {k: w for k, w in pool.items() if k not in ("orbit", "scope")}   # 図のある動画は、その図から描く
+        pic = [k for k in cand if k in thumb_figs.PICTURE_STYLES]
+        if pic:   # 絵の図がある動画は、いつも絵から描く（2026-12-10 佐藤さん「図解リッチに」）。直前と同じ型だけ避け、色・左右・部品・絵の中身で変える
+            pool = {k: cand[k] for k in pic if not same or k != same[-1]["style"]} or {k: cand[k] for k in pic}
+        else:
+            recent = {h["style"] for h in same[-RECENT:]}
+            day = {h["style"] for h in hist if h["release"] and h["release"] == str(ctx.get("release") or "")}
+            pool = {s: w for s, w in cand.items() if s not in recent | day} or \
+                   {s: w for s, w in cand.items() if not same or s != same[-1]["style"]} or cand
+            if sum(1 for k in pool if k in thumb_figs.FIG_STYLES and k not in ("orbit", "scope")) >= 2:
+                pool = {k: w for k, w in pool.items() if k not in ("orbit", "scope")}   # 図のある動画は、その図から描く
         keys = sorted(pool, key=lambda k: (-pool[k], k))
         style = rng.choices(keys, weights=[pool[k] for k in keys])[0]
     pals = [k for k in thumb_figs.PALETTES if k not in {h["pal"] for h in same[-2:]}]

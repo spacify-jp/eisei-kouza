@@ -11,7 +11,7 @@ figures/<id>.yaml の書き方：
     alt: 図を文で説明（必須）
     between: VS                    # 2枚のあいだの丸（省略可）
     note: 出典：…                   # 数字を描いた図は必ず
-    panels:                        # 1〜3枚。3枚はコマ割り（左から順に読む）
+    panels:                        # 1〜4枚。3枚はコマ割り（左から順に読む）、4枚は 2×2（cols で列の数。nobadge: true で番号を消す）
       - bg: day                    # 空：day / dusk / night / space / office / plain
         ground: farm               # 地面：grass / sand / sea / city / farm / forest / snow / floor / none
         caption: 光学衛星は、太陽の光で撮る   # 下の帯（1行、20字まで）
@@ -604,29 +604,34 @@ def fig_illust(spec, W=640):
     """figures.py の型 illust。(高さ, 中身の SVG) を返す"""
     panels = spec["panels"]
     n = len(panels)
+    cols = int(spec.get("cols", n if n <= 3 else 2))   # 4コマは 2×2 に並べる
+    rows = -(-n // cols)
     pad, gap = 16, (34 if spec.get("between") and n == 2 else 12)
-    pw = (W - pad * 2 - gap * (n - 1)) / n
-    ah = spec.get("height", 300 if n == 1 else (270 if n == 2 else 230))
-    cap_h = 44
+    pw = (W - pad * 2 - gap * (cols - 1)) / cols
+    ah = spec.get("height", 300 if cols == 1 else (270 if cols == 2 and rows == 1 else (190 if rows > 1 else 230)))
+    cap_h = 44 if any(p.get("caption") for p in panels) else 0
+    row_h = ah + cap_h + gap
     out = []
     for k, p in enumerate(panels):
-        x0 = pad + k * (pw + gap)
-        out.append(f'<rect x="{x0 - 2:.1f}" y="{pad - 2}" width="{pw + 4:.1f}" height="{ah + cap_h + 4}" rx="16" fill="{INK}"/>')
-        out.append(panel_svg(p, x0, pad, pw, ah, f'{spec.get("id", "f")}{k}', k + 1))
+        x0 = pad + (k % cols) * (pw + gap)
+        y0 = pad + (k // cols) * row_h
+        out.append(f'<rect x="{x0 - 2:.1f}" y="{y0 - 2}" width="{pw + 4:.1f}" height="{ah + cap_h + 4}" rx="16" fill="{INK}"/>')
+        out.append(panel_svg(p, x0, y0, pw, ah, f'{spec.get("id", "f")}{k}', k + 1))
         if p.get("caption"):
             bg, fg = ROLE.get(p.get("role", "satellite"), ROLE["satellite"])
             cap = str(p["caption"])
             fs = min(19, (pw - 20) / max(units(cap), 1))
-            out.append(f'<path d="M{x0:.1f} {pad + ah} H{x0 + pw:.1f} V{pad + ah + cap_h - 14} Q{x0 + pw:.1f} {pad + ah + cap_h} {x0 + pw - 14:.1f} {pad + ah + cap_h} '
-                       f'H{x0 + 14:.1f} Q{x0:.1f} {pad + ah + cap_h} {x0:.1f} {pad + ah + cap_h - 14} Z" fill="{bg}"/>')
-            out.append(T(x0 + pw / 2, pad + ah + cap_h / 2 + fs * 0.36, cap, fs, fg, 800))
-        if n == 3:
-            out.append(f'<circle cx="{x0 + 22:.1f}" cy="{pad + 22}" r="15" fill="{WARM}" stroke="#ffffff" stroke-width="3"/>' + T(x0 + 22, pad + 29, str(k + 1), 18, "#ffffff", 900))
+            out.append(f'<path d="M{x0:.1f} {y0 + ah} H{x0 + pw:.1f} V{y0 + ah + cap_h - 14} Q{x0 + pw:.1f} {y0 + ah + cap_h} {x0 + pw - 14:.1f} {y0 + ah + cap_h} '
+                       f'H{x0 + 14:.1f} Q{x0:.1f} {y0 + ah + cap_h} {x0:.1f} {y0 + ah + cap_h - 14} Z" fill="{bg}"/>')
+            out.append(T(x0 + pw / 2, y0 + ah + cap_h / 2 + fs * 0.36, cap, fs, fg, 800))
+        if n >= 3 and not spec.get("nobadge"):
+            out.append(f'<circle cx="{x0 + 22:.1f}" cy="{y0 + 22}" r="15" fill="{WARM}" stroke="#ffffff" stroke-width="3"/>' + T(x0 + 22, y0 + 29, str(k + 1), 18, "#ffffff", 900))
     if spec.get("between") and n == 2:
         cx = pad + pw + gap / 2
         b = str(spec["between"])
         out.append(f'<circle cx="{cx:.1f}" cy="{pad + ah / 2:.1f}" r="30" fill="{SUN}" stroke="{INK}" stroke-width="4"/>' + T(cx, pad + ah / 2 + 8, b, 22 if len(b) <= 2 else 16, INK, 900))
-    y = pad + ah + (cap_h if any(p.get("caption") for p in panels) else 0) + 10
+    pad_y = pad + (rows - 1) * row_h
+    y = pad_y + ah + cap_h + 10
     if spec.get("note"):
         for line in wrap(spec["note"], (W - pad * 2) / 13):
             y += 18

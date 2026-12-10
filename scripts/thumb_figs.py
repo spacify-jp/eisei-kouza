@@ -96,7 +96,7 @@ def can_draw(style, figs):
     ill = [f for f in figs if f.get("type") == "illust" and f.get("panels")]
     return {
         "picture": bool(ill),
-        "duo": any(len(f["panels"]) == 2 for f in ill),
+        "duo": any(len(f["panels"]) >= 2 for f in ill),
         "koma3": any(len(f["panels"]) >= 3 for f in ill),
         "timeline": first(figs, "flow", need=3) is not None,
         "bars": bool((f := first(figs, "bar")) and all(isinstance(i.get("value"), (int, float)) for i in f["items"][:3])),
@@ -528,11 +528,9 @@ def st_scope(c):
 
 def best_illust(c, n_panels=None):
     figs = [f for f in c["figs"] if f.get("type") == "illust" and f.get("panels")]
-    if n_panels == 2:
-        figs = [f for f in figs if len(f["panels"]) == 2]
-    elif n_panels == 3:
-        figs = [f for f in figs if len(f["panels"]) >= 3]
-    return sorted(figs, key=lambda f: -relevance(f))[0]
+    if n_panels in (2, 3):   # 2枚の型は、4コマの図の先頭2枚でもよい。見出しと中身が重なる図を先に
+        figs = [f for f in figs if len(f["panels"]) >= n_panels]
+    return sorted(figs, key=lambda f: (-relevance(f), len(f["panels"]) != (n_panels or len(f["panels"]))))[0]
 
 
 def _panel(p, x, y, w, h, uid, seed):
@@ -550,7 +548,7 @@ def st_picture(c):
     flip = c["flip"]
     o = f'<rect width="{W}" height="{H}" fill="{p["bg"]}"/>'
     if units(c["b"]) * 150 > 560:   # 見出しが長いときは、上に横いっぱいに置き、絵を下に（絵の縦横の比はそのまま）
-        if any(f.get("type") == "illust" and len(f.get("panels") or []) == 2 for f in c["figs"]):
+        if len(panels) >= 2:
             return st_duo(c)
         h, y = headline(c, 40, 16, 1200, "start", 130, bottom=260)
         top = max(int(y) + 30, 240)
@@ -586,6 +584,13 @@ def st_duo(c):
     top = max(int(y) + 30, 230)
     ph = H - top - 30
     o += _panel(a_, 36, top, 585, ph, "da", 2) + _panel(b_, 659, top, 585, ph, "db", 3)
+    for q, x in ((a_, 36), (b_, 659)):   # 何の絵かが分かるよう、コマの名前を下に
+        cap = str(q.get("caption") or "")
+        if cap:
+            fs = min(34, 540 / max(units(cap), 1))
+            cw = units(cap) * fs + 36
+            o += (f'<rect x="{x + 292 - cw / 2:.0f}" y="{top + ph - fs - 30:.0f}" width="{cw:.0f}" height="{fs + 22:.0f}" rx="12" fill="{INK}"/>'
+                  + T(x + 292, top + ph - 26, cap, fs, "#ffffff", GOTHIC, 800, "middle"))
     link = str(f.get("between") or "VS")
     o += (f'<g filter="url(#shadow)"><circle cx="640" cy="{top + ph / 2:.0f}" r="56" fill="{p["acc"]}" stroke="{INK}" stroke-width="8"/></g>'
           + T(640, top + ph / 2 + 22, link, 60 if len(link) <= 2 else 36, INK if p["acc"] not in ("#d9261c",) else "#ffffff", GOTHIC, 900, "middle"))

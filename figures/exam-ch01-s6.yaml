@@ -1,64 +1,157 @@
 # 検定対策の動画「日本の宇宙政策と法律、官民連携の仕組み」（exam-ch01-s6）の図。事実は台本と講座の第1章 s6 にあるものだけ。
+# 2026-12-10：箱と矢印の図をやめ、絵を描く型（illust）に描き直した（佐藤さんの決定）
 figures:
   - id: policy
-    type: flow
-    legend: false
-    alt: 日本の宇宙政策の歩み。2003年に情報収集衛星を打ち上げ、2008年に宇宙基本法が成立して開発中心から利用中心へ、2009年に最初の宇宙基本計画、2016年に宇宙活動法と衛星リモセン法、2023年に第5次の宇宙基本計画、2026年に宇宙活動法の改正法が公布された
-    steps:
-      - title: 2003年
-        text: 情報収集衛星を打ち上げ
-      - title: 2008年
-        text: 宇宙基本法。開発から利用へ
-        who: human
-      - title: 2009年
-        text: 最初の宇宙基本計画
-      - title: 2016年
-        text: 宇宙活動法と衛星リモセン法
-      - title: 2023年
-        text: 第5次の宇宙基本計画
-      - title: 2026年
-        text: 宇宙活動法の改正法を公布
+    type: illust
+    alt: 日本の宇宙政策の歩みを3コマで。2003年に情報収集衛星を打ち上げた。2008年の宇宙基本法で、開発中心から利用中心へ向きが変わった（宇宙基本計画は2009年に最初につくられ、2023年の第5次まで）。2016年に宇宙活動法と衛星リモセン法ができ、宇宙ビジネスの環境が整った
+    note: 宇宙基本計画は2009年に最初につくられ、2023年6月の第5次まで改められている
+    panels:
+      - bg: space
+        ground: none
+        caption: "2003年 情報収集衛星"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .78, size: 0.98}
+          - {a: rocket, x: .25, y: .42, size: 0.78, fly: true}
+          - {a: satellite, x: .7, y: .26, size: 1.04, kind: sar}
+          - {a: radar, from: [.7, .32], to: [.6, .62], size: 0.78}
+          - {a: stars, x: .5, y: .2}
+      - bg: day
+        ground: city
+        caption: "2008年 宇宙基本法"
+        role: human
+        art:
+          - {a: gov, x: .3, y: .92, size: 0.91}
+          - {a: law, x: .28, y: .38, size: 0.65}
+          - {a: satellite, x: .78, y: .18, size: 0.72}
+          - {a: person, x: .72, y: .98, pose: laptop, face: smile, shirt: "#2f6fb3", size: 1.17}
+          - {a: label, x: .62, y: .5, text: "開発から利用へ", color: warm}
+      - bg: dusk
+        ground: sand
+        caption: "2016年 宇宙活動法など"
+        role: gold
+        art:
+          - {a: rocket, x: .25, y: .95, size: 1.1}
+          - {a: doc, x: .62, y: .62, size: 0.72, stamp: true, title: 許可}
+          - {a: satellite, x: .78, y: .2, size: 0.72}
+          - {a: person, x: .86, y: .98, pose: cheer, face: happy, shirt: "#ff6b2c", hair: long, size: 1.04, flip: true}
+          - {a: label, x: .55, y: .38, text: "宇宙ビジネスの環境", color: navy}
 
   - id: market
-    type: bar
+    type: illust
     alt: 国内の宇宙機器と宇宙ソリューションの市場。2020年に4.0兆円。2023年6月の宇宙基本計画は、2030年代の早い時期に8.0兆円へ倍にする目標を掲げた
-    title: 国内の宇宙市場と、国の目標
-    unit: 兆円
-    source: 内閣府 宇宙開発戦略推進事務局「宇宙政策基礎資料」（2026年2月）
-    items:
-      - label: 2020年（実績）
-        value: 4.0
-      - label: 2030年代の早い時期（目標）
-        value: 8.0
+    between: "×2"
+    note: 出どころ：内閣府 宇宙開発戦略推進事務局「宇宙政策基礎資料」（2026年2月）
+    panels:
+      - bg: day
+        ground: grass
+        caption: "2020年（実績）"
+        role: satellite
+        art:
+          - {a: big, x: .5, y: .22, text: "4.0", unit: 兆円, size: 1}
+          - {a: satellite, x: .2, y: .45, size: 0.72}
+          - {a: office, x: .7, y: .92, size: 0.8, floors: 3}
+          - {a: person, x: .32, y: .98, pose: stand, face: smile, shirt: "#2f6fb3", size: 1.16}
+      - bg: dusk
+        ground: city
+        caption: "2030年代の早い時期（目標）"
+        role: gold
+        art:
+          - {a: big, x: .5, y: .22, text: "8.0", unit: 兆円, size: 1.2, color: "#ff6b2c"}
+          - {a: satellite, x: .15, y: .42, size: 0.65}
+          - {a: satellite, x: .85, y: .42, size: 0.65, kind: sar}
+          - {a: rocket, x: .5, y: .55, size: 0.65, fly: true}
+          - {a: person, x: .25, y: .98, pose: cheer, face: happy, shirt: "#ff6b2c", size: 1.16}
+          - {a: person, x: .75, y: .98, pose: point, face: happy, shirt: "#3f8f4a", hair: bun, skin: 1, size: 1.16, flip: true}
 
   - id: laws
-    type: cards
-    alt: 名前の似た条約と法律の区別。宇宙条約は1967年発効で、民間の活動にも国が責任を負う国際的な原則。宇宙基本法は2008年で、日本の宇宙政策の基本。宇宙活動法は2016年で、打ち上げの許可、ロケットの型式認定、人工衛星の管理の許可など。衛星リモセン法は2016年で、高分解能の観測装置を使う許可とデータを扱う者の認定
-    columns: 2
-    items:
-      - title: 宇宙条約（1967年発効）
-        text: 国際的な原則。民間の活動も国が責任
-      - title: 宇宙基本法（2008年）
-        text: 日本の宇宙政策の基本。戦略本部と基本計画
-      - title: 宇宙活動法（2016年）
-        text: 打ち上げの許可、型式認定、衛星の管理の許可
-        role: satellite
-      - title: 衛星リモセン法（2016年）
-        text: 高分解能の観測装置の許可、データを扱う者の認定
+    type: illust
+    cols: 2
+    nobadge: true
+    height: 210
+    alt: 名前の似た条約と法律の区別。宇宙条約は1967年発効で、民間の活動にも国が責任を負う国際的な原則。宇宙基本法は2008年で、日本の宇宙政策の基本（戦略本部と基本計画）。宇宙活動法は2016年で、打ち上げの許可、ロケットの型式認定、人工衛星の管理の許可など。衛星リモセン法は2016年で、高分解能の観測装置を使う許可とデータを扱う者の認定
+    panels:
+      - bg: space
+        ground: none
+        caption: "宇宙条約（1967年発効）"
+        role: none
+        art:
+          - {a: earth, x: .3, y: .7, size: 1.08}
+          - {a: flag, x: .3, y: .38, size: 0.81}
+          - {a: satellite, x: .75, y: .3, size: 0.9}
+          - {a: label, x: .7, y: .74, text: "民間の活動も国が責任", color: navy}
+      - bg: office
+        ground: floor
+        caption: "宇宙基本法（2008年）"
         role: human
+        art:
+          - {a: gov, x: .25, y: .9, size: 0.99}
+          - {a: books, x: .5, y: .9, size: 0.72}
+          - {a: person, x: .78, y: .98, pose: point, face: smile, shirt: "#12314f", size: 1.35, flip: true}
+          - {a: label, x: .45, y: .3, text: "政策の基本", color: warm}
+      - bg: day
+        ground: sand
+        caption: "宇宙活動法（2016年）"
+        role: satellite
+        art:
+          - {a: rocket, x: .2, y: .95, size: 1.17}
+          - {a: doc, x: .5, y: .7, size: 0.81, stamp: true, title: 許可}
+          - {a: satellite, x: .8, y: .25, size: 0.81}
+          - {a: label, x: .45, y: .2, text: "打ち上げの許可", color: navy}
+      - bg: day
+        ground: city
+        caption: "衛星リモセン法（2016年）"
+        role: gold
+        art:
+          - {a: satellite, x: .22, y: .22, size: 0.9}
+          - {a: light, from: [.22, .3], to: [.3, .75], size: 0.9}
+          - {a: lock, x: .62, y: .6, size: 0.81}
+          - {a: person, x: .85, y: .98, pose: hold, face: flat, shirt: "#3f8f4a", size: 1.26, flip: true}
+          - {a: label, x: .62, y: .3, text: "渡す相手を認定", color: red}
 
   - id: ppp
-    type: cards
+    type: illust
+    cols: 2
+    nobadge: true
+    height: 210
     alt: 国と民間が組む仕組み。J-SPARCは2018年にJAXAが始めた共同の事業化プログラム。宇宙戦略基金は最大10年、技術開発から商業化まで支える。国は民間の衛星データを関係省庁で積極的に買う方針。防衛の衛星コンステレーションは民間が衛星を持って動かすPFIの事業
-    columns: 2
-    items:
-      - title: J-SPARC（2018年）
-        text: JAXAと企業が一緒に、事業化をめざす
-      - title: 宇宙戦略基金
-        text: 開発から商業化まで、最大10年支える
-      - title: データを買う
-        text: 民間の衛星データを、関係省庁で積極的に
-        role: human
-      - title: 防衛のPFI事業
-        text: 民間が衛星を持って動かし、防衛省が使う
+    panels:
+      - bg: day
+        ground: grass
+        caption: "J-SPARC（2018年）"
         role: satellite
+        art:
+          - {a: person, x: .25, y: .98, pose: wave, face: smile, shirt: "#12314f", size: 1.35}
+          - {a: handshake, x: .5, y: .5, size: 0.9}
+          - {a: person, x: .75, y: .98, pose: wave, face: happy, shirt: "#ff6b2c", hair: long, skin: 1, size: 1.35, flip: true}
+          - {a: bulb, x: .5, y: .2, size: 0.72}
+      - bg: dusk
+        ground: grass
+        caption: "宇宙戦略基金"
+        role: gold
+        art:
+          - {a: coins, x: .25, y: .92, size: 1.26}
+          - {a: rocket, x: .6, y: .9, size: 1.08}
+          - {a: calendar, x: .82, y: .35, size: 0.81, text: "10年"}
+          - {a: tree, x: .9, y: .92, size: 0.81}
+          - {a: label, x: .45, y: .3, text: "開発から商業化まで", color: navy}
+      - bg: office
+        ground: floor
+        caption: "データを買う"
+        role: human
+        art:
+          - {a: gov, x: .25, y: .9, size: 0.9}
+          - {a: coins, x: .5, y: .92, size: 0.81}
+          - {a: laptop, x: .78, y: .88, size: 0.9}
+          - {a: satellite, x: .75, y: .3, size: 0.72}
+          - {a: label, x: .4, y: .3, text: "国が客になる", color: warm}
+      - bg: space
+        ground: none
+        caption: "防衛のPFI事業"
+        role: none
+        art:
+          - {a: earth, x: .5, y: .85, size: 1.26}
+          - {a: satellite, x: .2, y: .3, size: 0.72}
+          - {a: satellite, x: .5, y: .2, size: 0.72, kind: sar}
+          - {a: satellite, x: .8, y: .3, size: 0.72}
+          - {a: label, x: .5, y: .5, text: "民間が衛星を持つ", color: navy}
