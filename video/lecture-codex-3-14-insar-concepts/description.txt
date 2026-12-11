@@ -1,7 +1,7 @@
 衛星データの干渉SAR（InSAR）：縞1周2.8cmでAIが誤る4点
 
-▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
-https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-14-insar-concepts&utm_content=top#quiz
+▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）
+https://spacify-jp.github.io/sdb-course/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-14-insar-concepts&utm_content=top
 
 ■ この動画の内容
 公開されている干渉SAR（InSAR）の結果を開き、縞の色の変化を周りと比べて数え、干渉性（コヒーレンス）の低い森と水面を除き、衛星に近づくか遠ざかるかの向きを確かめて、地盤変位の候補を出す章。色が1周すると距離が半波長（Sentinel-1でおよそ2.8cm）変わること、測れるのは視線方向の1次元だけであること、大気の誤差が変位と同じ色で現れることを、しくみから見ます。1周を別の衛星の12cmにする、折り返した位相をそのまま変位にする、干渉性の値の範囲を確かめずに除いた画素を0で埋める、符号の向きを決めつける、という4つの誤りを、AIが返したコードと説明を一緒にレビューして見つけます。地図を手元で確かめる練習と、宿題つき。
@@ -9,19 +9,19 @@ https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=vid
 ▶ 出典、指示文の例、ケース問題2問は章のページで
 https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-3-14-insar-concepts.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-14-insar-concepts
 
-🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://spacify-jp.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-14-insar-concepts&utm_content=cert
+🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
+https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-14-insar-concepts&utm_content=cert
+※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
 
 ■ Satellite to Decision について
-Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
-提供しているもの：
-・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）
-・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）
-・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
-・資格試験：衛星データマーケッター／衛星データ解析エンジニア
-・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-14-insar-concepts&utm_content=about
-資格：https://spacify-jp.github.io/eisei-kouza/cert.html
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-14-insar-concepts&utm_content=about
 
 ■ 章立て
 0:00 干渉SARの縞：半波長、干渉性、向き

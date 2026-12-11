@@ -1,6 +1,6 @@
 衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②
 
-▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
 https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s2&utm_content=top#quiz
 
 ■ この動画の内容
@@ -18,11 +18,12 @@ https://spacify-jp.github.io/sdb-course/book/?utm_source=youtube&utm_medium=vide
 ■ Satellite to Decision について
 衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
 こんな方のために作っています：
-・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
 ・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
-・学んだことを示したい方 → 検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
 LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
-サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s2&utm_content=about
+サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s2&utm_content=about
 
 ■ 章立て
 0:00 各国の宇宙機関と、データを配る機関
@@ -36,7 +37,6 @@ LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hr
 4:35 答え合わせは、無料の講座で
 
 ■ 出典と表記
-この講座はサテライトデータビジネス検定の非公式の対策講座です。検定の主催者とは関係ありません
 出典：ESA「Key dates 1960-2026」、ESA「ESA facts」、ESA「Free access to Copernicus Sentinel satellite data」
 出典：USGS「Fifty Years of Exploration and Innovation: How Landsat Launched the Remote Sensing Era」、気象庁「気象衛星のあゆみ」
 出典：NASA「65 Years Ago: The National Aeronautics and Space Act of 1958 Creates NASA」、JAXA ファン!ファン!JAXA!「JAXAとは何の略称ですか？」
