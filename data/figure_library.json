@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1157,
+ "count": 1190,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -1312,6 +1312,38 @@
    ]
   },
   {
+   "ref": "figures/lecture-codex-6-23-maps-and-tables/aggregate",
+   "type": "illust",
+   "alt": "区画の中の画素を1つの数にするまとめ方は、問いで決まる。1コマ目は平均で、畑の生育のような面の状態を知りたいとき。2コマ目は最大で、道路ののり面の地盤変位のように、1か所でも危ない変状を知りたいとき。3コマ目は割合で、浸水した町のように、区画のどれだけの部分かを知りたいとき",
+   "used_by": [
+    "video/lecture-codex-6-23-maps-and-tables"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-23-maps-and-tables/errors",
+   "type": "illust",
+   "alt": "AIのコードにある4つの誤りを絵で。左上は座標系をそろえていないこと。筆ポリゴンは経緯度、画像はUTMで、位置が合わない。右上は縁の画素を入れて最大を取ること。隣の道路や家の画素が、筆の最大になる。左下は雲で欠けた筆を0で埋めること。0は耕作されている側の値なので、最低の段階に塗られる。右下は去年のIDで、両方にある行だけを残す結合。形が同じ筆でも結合できず、落ちた行が消える",
+   "used_by": [
+    "video/lecture-codex-6-23-maps-and-tables"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-23-maps-and-tables/join",
+   "type": "illust",
+   "alt": "台帳800筆と解析の結果を番号で突き合わせた結果を、3つの件数で数える。両方にある行は210筆、台帳にだけある行は590筆、解析の結果にだけある行は604筆。両方を残す結合なら、表の行は800に604を足した1404行になる。AIが返した表は、両方にある210行だけだった",
+   "used_by": [
+    "video/lecture-codex-6-23-maps-and-tables"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-23-maps-and-tables/classes",
+   "type": "illust",
+   "alt": "同じ800筆を、2つの塗り方で色分けした地図。左は最大値を等間隔の5段階で自動に分けた地図。最大値0.98の1筆が幅を決め、798筆が最低の段階に入って、ほぼ全部が同じ薄い色になる。右は業務の基準で境界を0.3、0.5、0.7に固定し、平均で塗り直した地図。0.5以上の筆は63筆で、3つの地区に分かれて見える",
+   "used_by": [
+    "video/lecture-codex-6-23-maps-and-tables"
+   ]
+  },
+  {
    "ref": "figures/marketer-accuracy-field-check/conditions",
    "type": "cards",
    "alt": "精度を決める3つの条件",
@@ -2279,6 +2311,78 @@
    ]
   },
   {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/lawsuits",
+   "type": "bar",
+   "alt": "アマゾン保護の期ごとの提訴の件数",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/flow",
+   "type": "flow",
+   "alt": "衛星の伐採地図を立件の業務に入れる手順",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/v-scheme",
+   "type": "illust",
+   "alt": "アマゾン保護の仕組みを3コマで。1、国立宇宙研究所の衛星の伐採地図（PRODES）で、伐られた区画の場所と面積を示す。2、農村の土地の登録や登記と重ねて、土地の持ち主を割り出す。3、現地に行く前に、数百件の民事の訴訟をまとめて起こす",
+   "used_by": [
+    "video/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/v-phases",
+   "type": "illust",
+   "alt": "提訴の件数と結果。第1〜3期（2017〜2020年）に1,125件、1,414件、1,023件、合わせて3,500件超を提訴。2024年までに、伐採者の責任を認める確定判決が700件を超えた。第4期は2024年末に193件で、2020〜2022年の伐採が対象。一審で審理中",
+   "used_by": [
+    "video/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/v-split",
+   "type": "illust",
+   "alt": "衛星と人の分担。左、衛星の伐採地図が示すのは、伐られた区画の場所と面積、伐採の時期を年単位で。右、検察と人が行うのは、公的な登録と重ねて持ち主を割り出し、訴える相手と求める賠償を決め、裁判で証拠として説明すること",
+   "used_by": [
+    "video/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、名義を貸しただけの人が被告になり、資金を出した人や首謀者は名前が出ないことがある。2、Imazonの2022年の調べで、訴訟の78%が中身の判断に入らずに退けられた。3、伐採地図は年1回で、何月に伐ったかは示せない。4、一定の広さを超える伐採が対象で、小さな伐採は対象になりにくい",
+   "used_by": [
+    "video/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
    "ref": "figures/usecase-aquaculture-ocean-data/split",
    "type": "split",
    "alt": "衛星と海洋モデルに任せることと、養殖事業者が行うこと",
@@ -2425,6 +2529,38 @@
    "alt": "衛星による出荷予測が効く条件から、効きにくい条件まで",
    "used_by": [
     "casebook/cabbage-forecast-ad-timing.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cems-earthquake-damage-grading-en/timeline",
+   "type": "illust",
+   "alt": "Three panels in time order. At 01:17 UTC on 6 February 2023 a magnitude 7.8 earthquake strikes south-east Türkiye at night. At 04:43 UTC, under four hours later, the European Commission activates the Copernicus Emergency Management Service on behalf of the Turkish disaster agency AFAD. Forty hours after activation, the first damage grading map is delivered, for the Afşin area.",
+   "used_by": [
+    "video/usecase-cems-earthquake-damage-grading-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cems-earthquake-damage-grading-en/results",
+   "type": "illust",
+   "alt": "Three panels showing the results as of 10 February 2023. 53 maps were delivered in four days, covering 20 areas. About 4,042 buildings or building blocks were estimated as possibly damaged or destroyed. 72 kilometres of road were estimated as possibly damaged or destroyed.",
+   "used_by": [
+    "video/usecase-cems-earthquake-damage-grading-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cems-earthquake-damage-grading-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite side - very high resolution optical satellites image the damaged area from above, and analysts read the images by eye and map damaged buildings and roads. On the right, the people on the ground - the disaster agency decides which districts get rescue teams and supplies first, and field teams confirm the damage on site.",
+   "used_by": [
+    "video/usecase-cems-earthquake-damage-grading-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cems-earthquake-damage-grading-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. Clouds block the view, so many images had to be ordered. The satellite looks from above, so facade and internal damage are not seen. Moderate and heavy damage look alike and are often confused. Only some areas could be assessed building by building.",
+   "used_by": [
+    "video/usecase-cems-earthquake-damage-grading-en"
    ]
   },
   {
@@ -4239,6 +4375,46 @@
    ]
   },
   {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/payout",
+   "type": "bar",
+   "alt": "干ばつの程度に応じた保険金の3段階",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/flow",
+   "type": "flow",
+   "alt": "衛星の雨量を保険の設計と支払いに入れる手順",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-missing-maps-prep/split",
    "type": "split",
    "alt": "衛星画像とボランティアに任せることと、現地の人が行うこと",
@@ -5931,6 +6107,46 @@
    ]
   },
   {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/exclusion",
+   "type": "bar",
+   "alt": "選び方ごとの、最貧層の取りこぼしの割合",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/flow",
+   "type": "flow",
+   "alt": "衛星の貧困地図を給付の設計に入れる手順",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-tsunami-inundation-tracking/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -7555,6 +7771,22 @@
    ]
   },
   {
+   "ref": "note/usecase-amazon-protege-deforestation-lawsuits/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "note/usecase-amazon-protege-deforestation-lawsuits/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
    "ref": "note/usecase-aquaculture-ocean-data/fig-1.png",
    "type": "note",
    "alt": "衛星と海洋モデルに任せることと、養殖事業者が行うこと",
@@ -8403,6 +8635,22 @@
    ]
   },
   {
+   "ref": "note/usecase-longan-gsmap-drought-insurance/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-longan-gsmap-drought-insurance"
+   ]
+  },
+  {
+   "ref": "note/usecase-longan-gsmap-drought-insurance/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-longan-gsmap-drought-insurance"
+   ]
+  },
+  {
    "ref": "note/usecase-missing-maps-prep/fig-1.png",
    "type": "note",
    "alt": "衛星画像とボランティアに任せることと、現地の人が行うこと",
@@ -9168,6 +9416,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-todays-earth-flood-forecast"
+   ]
+  },
+  {
+   "ref": "note/usecase-togo-novissi-poverty-targeting/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-togo-novissi-poverty-targeting"
+   ]
+  },
+  {
+   "ref": "note/usecase-togo-novissi-poverty-targeting/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-togo-novissi-poverty-targeting"
    ]
   },
   {
