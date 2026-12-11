@@ -1,0 +1,51 @@
+衛星データ入門：ブラジル検察が違法伐採で3,500件超を訴えた仕組み
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-amazon-protege-deforestation-lawsuits&utm_content=top#quiz
+
+■ この動画の内容
+ブラジル連邦検察は2017年から、国立宇宙研究所の衛星の伐採地図（PRODES）と土地の公的な登録を突き合わせ、違法伐採の土地の持ち主を一斉に民事で訴えています。第1〜3期で3,500件超を提訴し、2024年までに700件超の確定判決。一方で78%の訴訟が中身の判断前に退けられたという限界、費用のかかる所、向き不向きまで、6分で見ていきます。
+
+▶ 無料の10問力試しで、今の理解を確かめる
+https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-amazon-protege-deforestation-lawsuits#quiz
+
+▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の対策講座、第1〜2章も無料
+https://spacify-jp.github.io/sdb-course/learn/#quiz?utm_source=youtube&utm_medium=video&utm_campaign=usecase-amazon-protege-deforestation-lawsuits&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-amazon-protege-deforestation-lawsuits&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-amazon-protege-deforestation-lawsuits&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-amazon-protege-deforestation-lawsuits&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-amazon-protege-deforestation-lawsuits&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-amazon-protege-deforestation-lawsuits&utm_content=about
+
+■ 章立て
+0:00 違法伐採を、衛星の地図で裁判に問う
+0:36 Satellite to Decision とは
+1:03 どこで、誰が、何のために
+1:45 業務の流れの、どこに入るか
+2:30 何件訴え、どうなったか
+3:24 衛星に任せることと、人が行うこと
+4:06 何を決める材料になるか
+4:46 2026年時点の限界
+5:52 社内で聞ける人がいなくても
+6:10 無償のデータで、どこまでできるか
+6:43 費用がかかる所（概算の考え方）
+7:41 向いている条件、向いていない条件
+8:21 別の事例と並べると、共通の原理が見える
+9:01 検定の範囲で、力試しを
+9:30 社内で聞ける人がいなくても
+
+■ 出典と表記
+出典：Julião、Cirne「Amazon Protects: Phase 4 of the Public Prosecutors Project…」Sabin Center ブログ（2026年1月23日）
+出典：ブラジル国立宇宙研究所（INPE）TerraBrasilis「PRODES」、ブラジル国家司法評議会（CNJ）「Recomendação nº 99/2021」
+第1〜3期の「3,500件超」は、期ごとの件数（1,125件、1,414件、1,023件）を足した3,562件による
+比較の事例：農林水産省「衛星画像活用の動きが広がっています！」（伊万里市）
+費用：公開された金額は無く、概算の金額は置いていない（仮定は前提の条件だけ）
+音声：小春音アミ（あみたろの声素材工房）/ Style-Bert-VITS2　案内役：小春音アミ
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
