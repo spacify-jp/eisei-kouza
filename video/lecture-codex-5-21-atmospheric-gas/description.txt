@@ -1,7 +1,7 @@
 衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か
 
-▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
-https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-21-atmospheric-gas&utm_content=top#quiz
+▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）
+https://spacify-jp.github.io/sdb-course/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-21-atmospheric-gas&utm_content=top
 
 ■ この動画の内容
 Sentinel-5Pの無償の二酸化窒素の製品で、市の月平均の地図を作る章。雲の多い月の「平均」は晴れた数日だけの平均かもしれないこと、品質の値（qa_value）0.75の線、格子ごとの有効な日数、画素（5.5km×3.5km）より細かい補間、柱の量（mol/m²）と地上の濃度（ppm）の違いを押さえます。AIが返した誤りのあるコードを一緒に読み、4つの誤りを見つけます。宿題つき。
@@ -9,18 +9,19 @@ Sentinel-5Pの無償の二酸化窒素の製品で、市の月平均の地図を
 ▶ 7項目の指示文の例とケース問題の解説は、章のページで
 https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-5-21-atmospheric-gas.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-21-atmospheric-gas
 
-🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://note.com/s_to_decision?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-21-atmospheric-gas&utm_content=cert
+🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
+https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-21-atmospheric-gas&utm_content=cert
+※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
 
 ■ Satellite to Decision について
 衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
 こんな方のために作っています：
-・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（非公式。第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
 ・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
-・学んだことを示したい方 → 検定の勉強法と、独自資格（衛星データマーケッター／衛星データ解析エンジニア） https://spacify-jp.github.io/sdb-course/exam/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
 LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
-サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-21-atmospheric-gas&utm_content=about
-資格：https://note.com/s_to_decision
+サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-5-21-atmospheric-gas&utm_content=about
 
 ■ 章立て
 0:00 衛星データで都市の二酸化窒素を見る

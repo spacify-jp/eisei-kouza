@@ -1,7 +1,7 @@
 衛星データの画素の値を反射率に直す：Sentinel-2の倍率10000とずらし
 
-▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座（非公式）の10問力試しと第1〜2章
-https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-1-what-pixels-measure&utm_content=top#quiz
+▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）
+https://spacify-jp.github.io/sdb-course/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-1-what-pixels-measure&utm_content=top
 
 ■ この動画の内容
 AIに書かせた衛星データの解析の、最初の1枚で確かめることです。画像のファイルに入っている整数の「画素の値」を、公式の決まりで反射率に直す倍率とずらし、波長帯の名前と画素の大きさの確かめ方、植物と水の見え方による「もっともらしさ」の確認を見たあと、AIが返した誤りを仕込んだコードを一緒にレビューして3つの誤りを見つけます。宿題つき。
@@ -9,19 +9,19 @@ AIに書かせた衛星データの解析の、最初の1枚で確かめるこ�
 ▶ 公式の決まりの出典、指示文の例、誤りを仕込んだ抜粋の解説、ケース問題2問は、章のページで
 https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-1-1-what-pixels-measure.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-1-what-pixels-measure
 
-🎓 衛星データ解析エンジニア・衛星データマーケッターの2つの資格を取得できます
-https://spacify-jp.github.io/eisei-kouza/cert.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-1-what-pixels-measure&utm_content=cert
+🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
+https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-1-what-pixels-measure&utm_content=cert
+※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
 
 ■ Satellite to Decision について
-Satellite to Decision は、衛星データを仕事の判断に使うための知識を、使う側の立場で整理するサイトです。どの衛星会社にも解析会社にも属しません。
-提供しているもの：
-・衛星データ 市場レポート（分野ごとの市場規模、プレイヤー、海外事例、普及の壁）
-・衛星データ 活用事例（ユースケース集：業務のどこに入り、何を決める材料になるか、費用の概算）
-・衛星データ 解析と活用の学習プログラム（講座、解析教材、ケース問題）
-・資格試験：衛星データマーケッター／衛星データ解析エンジニア
-・法人向け：RFPの作成と相見積もりの支援、研修
-サイト：https://spacify-jp.github.io/eisei-kouza/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-1-what-pixels-measure&utm_content=about
-資格：https://spacify-jp.github.io/eisei-kouza/cert.html
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-1-1-what-pixels-measure&utm_content=about
 
 ■ 章立て
 0:00 画素の値は何を測っているか：反射率に直す倍率とずらし
