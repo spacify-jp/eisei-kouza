@@ -51,6 +51,8 @@ site:
   note: "https://note.com/s_to_decision"
   # 動画の冒頭の紹介（QRコードとアドレス）に出すアドレス（日本語）。2026-12-10 に note から講座のサイトへ（読者を講座に直接連れていく）。英語の動画はサイトの url_en のまま
   video_url: "https://spacify-jp.github.io/sdb-course/"
+  # 英語の動画の冒頭の紹介（QR とアドレス）。2026-12-11 に旧サイトの英語版から講座のサイトの英語版へ
+  video_url_en: "https://spacify-jp.github.io/sdb-course/en/"
   # 運営者。プライバシーポリシーと「このサイトについて」に出る
   operator: Spacify合同会社
   address: 東京都台東区下谷2-10-1

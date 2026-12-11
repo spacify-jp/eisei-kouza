@@ -514,6 +514,14 @@ def promo_scene(ctx, vid):
     return {"kind": "promo", "kicker": PROMOS[LANG]["kicker"], "heading": pr["heading"], "lines": pr["lines"],
             "url": url.replace("https://", ""), "url_full": url, "say": pr["say"], "_kind": kind}
 
+def yt_tag(url, vid, content):
+    """講座のサイト（sdb-course）へのリンクに、どの動画のどこからかの印（utm）を付ける。QR は参照元が残らないので、印が無いと経路を数えられない（2026-12-11）"""
+    if not url or "sdb-course" not in url or "utm_" in url:
+        return url
+    base, _, frag = url.partition("#")
+    return base + ("&" if "?" in base else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content={content}" + (("#" + frag) if frag else "")
+
+
 def qr_data_uri(url, box=10):
     """QRコードを PNG にして data URI で返す（SVG の <image> に埋め込む）。"""
     import base64, io
@@ -571,13 +579,14 @@ SLIDES = {"cover": slide_cover, "bullets": slide_bullets, "figure": slide_figure
 
 
 
-def intro_scene(ctx):
+def intro_scene(ctx, vid=""):
     """Satellite to Decision の紹介の場面。_variables.yml の site から URL を取る。"""
     v = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8")).get("site", {})
     # 日本語は講座のサイト（site.video_url。無ければ site.url）、英語はサイトの英語版
-    url = v.get("url_en", "") if LANG == "en" else (v.get("video_url") or v.get("url", ""))
+    # 英語は講座のサイトの英語版（site.video_url_en。2026-12-11 に旧サイトの英語版から変更）
+    url = (v.get("video_url_en") or v.get("url_en", "")) if LANG == "en" else (v.get("video_url") or v.get("url", ""))
     return {"kind": "intro", "heading": L[LANG]["intro_heading"], "items": L[LANG]["intro_items"], "sub": L[LANG]["intro_sub"],
-            "url": url.replace("https://", "").rstrip("/"), "url_full": url, "qr": qr_data_uri(url) if url else "",
+            "url": url.replace("https://", "").rstrip("/"), "url_full": url, "qr": qr_data_uri(yt_tag(url, vid, "qr-intro")) if url else "",
             "say": L[LANG]["intro_say"]}
 
 
@@ -613,7 +622,7 @@ def scene_of(ctx):
     return route_of(ctx)
 
 
-def cert_scene(ctx):
+def cert_scene(ctx, vid=""):
     """動画の最後の案内の場面を作る。日本語は場面ごとの行き先（END_CARDS）、英語は _variables.yml の cert。"""
     v = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8")).get("cert", {})
     en = LANG == "en"
@@ -626,11 +635,11 @@ def cert_scene(ctx):
             card = dict(card, items=[f"{name}の活用事例", f"{name}の市場と事業者"], desc=f"▶ {name}の活用事例と市場：業界のページ（無料の事例集つき）")
         url = SDB + path
         return {"kind": "cert", "heading": card["heading"], "items": card["items"], "sub": card["sub"],
-                "url": url.replace("https://", ""), "url_full": url, "qr": qr_data_uri(url, 8),
+                "url": url.replace("https://", ""), "url_full": url, "qr": qr_data_uri(yt_tag(url, vid, "qr-end"), 8),
                 "say": card["say"], "_names": (a, b), "_desc": card["desc"]}
     url = v.get("url_en" if en else "url", "")
     return {"kind": "cert", "heading": L[LANG]["cert_heading"], "items": [a, b], "sub": L[LANG]["cert_sub"],
-            "url": url.replace("https://", ""), "url_full": url, "qr": qr_data_uri(url, 8) if url else "",
+            "url": url.replace("https://", ""), "url_full": url, "qr": qr_data_uri(yt_tag(url, vid, "qr-end"), 8) if url else "",
             "say": L[LANG]["cert_say"](a, b), "_names": (a, b)}
 
 
@@ -976,7 +985,7 @@ def build(vid, slides_only=False):
     # 資格の案内を、必ず最後に入れる（台本に無くても自動で足す。cert: false で外せる）
     if ctx.get("intro", True) and not any(sc["kind"] == "intro" for sc in scenes):
         pos = 0 if ctx.get("intro_first") else (1 if scenes and scenes[0]["kind"] == "cover" else 0)
-        scenes.insert(pos, intro_scene(ctx))
+        scenes.insert(pos, intro_scene(ctx, vid))
     if ctx.get("promo", True) is not False and not any(sc["kind"] == "promo" for sc in scenes):
         mid = [i for i, sc in enumerate(scenes) if sc["kind"] not in ("cover", "cta", "cert", "intro")]
         if len(mid) >= 4:   # 本編が短い動画には入れない
@@ -985,7 +994,7 @@ def build(vid, slides_only=False):
         for sc in scenes:   # 締めの「ご視聴ありがとうございました」は、資格の案内の側で言う（二重に言わない）
             if sc["kind"] == "cta" and sc.get("say"):
                 sc["say"] = re.sub(r"\s*(ご視聴ありがとうございました[。！]?|Thanks for watching[.!]?)\s*$", "", sc["say"].strip())
-        scenes.append(cert_scene(ctx))
+        scenes.append(cert_scene(ctx, vid))
     body_idx = [i for i, sc in enumerate(scenes) if sc["kind"] not in ("cover", "cta", "cert", "intro", "promo")]
     agenda = [sc.get("heading", "") for i, sc in enumerate(scenes) if i in body_idx]
     for i, s in enumerate(scenes):
@@ -1125,7 +1134,10 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
             cert_link += ("&" if "?" in cert_link else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=cert"
         desc += [cert.get("_desc") or L[LANG]["cert_desc"](a, b), cert_link, ""]
     site_url = site.get("url_en", "") if LANG == "en" else (site.get("video_url") or site.get("url", ""))
-    desc += [L[LANG]["about_head"]] + L[LANG]["about_body"]
+    # 「について」の各行の講座のサイトのリンクにも印を付ける（about-1 から順に）
+    about = [re.sub(r"https://spacify-jp\.github\.io/sdb-course/\S*", lambda m, i=i: yt_tag(m.group(0), vid, f"about-{i}"), ln)
+             for i, ln in enumerate(L[LANG]["about_body"], 1)]
+    desc += [L[LANG]["about_head"]] + about
     desc += [L[LANG]["about_site"] + site_url + ("&" if "?" in site_url else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=about"]
     if cert and LANG == "en":
         desc += [L[LANG]["about_cert"] + cert.get("url_full", "")]
