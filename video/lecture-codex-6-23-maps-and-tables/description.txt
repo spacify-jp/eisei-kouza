@@ -1,0 +1,56 @@
+衛星データを台帳の表と地図に：800筆が210筆に減る落とし穴
+
+▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）
+https://spacify-jp.github.io/sdb-course/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-23-maps-and-tables&utm_content=top
+
+■ この動画の内容
+衛星データの解析で出た画素ごとの結果を、農地の区画や道路の路線の単位にまとめ、台帳の番号つきの表と色分けの地図にする章。平均・最大・割合のまとめ方の選び方、筆ポリゴンのIDが毎年付け直されるために台帳800筆のうち210筆しか表に載らない誤り、等間隔の5段階で798筆が同じ色になる地図を、行の数と段階ごとの件数から一緒に確かめます。宿題つき。
+
+▶ AIへの指示文の例とケース問題の解説は、章のページで
+https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-6-23-maps-and-tables.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-23-maps-and-tables
+
+▶ 衛星データ解析エンジニア講座（AIに書かせて、人が確かめる）と、当社の独自資格 SD認定 衛星データ解析実技
+https://spacify-jp.github.io/sdb-course/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-23-maps-and-tables&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-23-maps-and-tables&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-23-maps-and-tables&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-23-maps-and-tables&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-23-maps-and-tables&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-23-maps-and-tables&utm_content=about
+
+■ 章立て
+0:00 衛星データの結果を、区画の表と地図にする
+0:34 Satellite to Decision とは
+0:58 できるようになること
+1:38 業務の場面：表と地図で何を答えるか
+2:38 しくみ：10mの画素は、区画にまたがる
+3:33 まとめ方は、問いで決まる
+4:29 番号の突き合わせと、色分けの段階
+5:20 一緒に：AIのコードを読む
+6:00 一緒に：誤りを判定する
+7:10 衛星データの独自資格
+7:26 一緒にやってみよう：行の数を足して確かめる
+8:32 色分けの地図：段階ごとの件数を見る
+9:31 言えること、言えないこと
+10:17 手順のまとめ
+11:01 宿題：ケース問題 問2（短答）
+11:44 宿題を解いたら、章のページで答え合わせ
+11:58 解析を、AIと進めるなら
+
+■ 出典と表記
+出典：USGS EROS「USGS EROS Archive - Sentinel-2」（Band 4・Band 8は10m）
+出典：農林水産省「筆ポリゴンデータの仕様変更（ID等の属性情報、座標系等）について」（2022年4月。IDは毎年付与、前年筆ポリゴンID、経緯度座標系）
+出典：農林水産省「地理情報共通管理システム（eMAFF地図）説明資料」（ひも付け率 全国平均81%。時点の記載なし）
+出典：総務省統計局「地図で見る統計（jSTAT MAP）操作説明書」第2.7版（令和8年7月。等間隔分類など）
+出典：十勝農業試験場「衛星画像を用いた秋まき小麦『きたほなみ』の茎数推定・起生期無追肥判定の実施マニュアル」（2023年3月。圃場ごとの平均）
+800筆・210筆・590筆・604筆・798筆・63筆・0.98・境界0.3／0.5／0.7・のり面300か所・幅20mは、章の作例です
+計算（章の作例から）：210＋590＝800（台帳の筆数）、210＋604＝814（解析の区画の数）、800＋604＝1,404（残すべき行の数）
+計算：1,404−210＝1,194、798÷800＝99.75%、10m×10m＝100m²＝1a
+音声：AivisSpeech: 阿井田 茂（ACML 1.0）/ Style-Bert-VITS2　案内役：阿井田茂
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
