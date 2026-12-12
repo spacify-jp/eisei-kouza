@@ -1,0 +1,92 @@
+# 検定対策の動画「打ち上げコストと、打ち上げの遅れや失敗」（exam-ch01-s8）の図。事実は台本と講座の第1章 s8 にあるものだけ。
+# 動画の図は絵で描く（illust。2026-12-10 佐藤さんの決定）
+figures:
+  - id: cost
+    type: illust
+    between: →
+    alt: 低い軌道へ1kgを運ぶ費用の比較。NASAの研究者の2018年の論文によると、スペースシャトルは27,500kgを約15億ドルで、1kgあたり約54,500ドル。スペースX社のファルコン9は公表で22,800kgを6,200万ドルで、1kgあたり約2,720ドル。商業の打ち上げで、およそ20分の1になった。どちらも当時の公表価格をもとにした計算
+    note: 出どころ：Harry W. Jones（NASA Ames Research Center）「The Recent Large Reduction in Space Launch Cost」（2018年）。当時の公表価格をもとにした計算
+    panels:
+      - bg: day
+        ground: sand
+        caption: "スペースシャトル"
+        role: none
+        art:
+          - {a: rocket, x: .22, y: .95, size: 1.2}
+          - {a: coins, x: .78, y: .95, size: 1.1}
+          - {a: person, x: .5, y: .98, pose: think, face: worried, shirt: "#8a949c", size: 1.0}
+          - {a: big, x: .6, y: .42, text: "約54,500", unit: ドル/kg, size: .75, color: "#5b6673"}
+          - {a: label, x: .6, y: .12, text: "低い軌道へ1kg", color: navy}
+      - bg: dusk
+        ground: sand
+        caption: "商業のロケット（ファルコン9）"
+        role: satellite
+        art:
+          - {a: rocket, x: .22, y: .62, size: 1.0, fly: true}
+          - {a: satellite, x: .82, y: .2, size: .5}
+          - {a: satellite, x: .62, y: .14, size: .5}
+          - {a: big, x: .62, y: .5, text: "約2,720", unit: ドル/kg, size: .8}
+          - {a: label, x: .62, y: .82, text: "およそ20分の1に", color: warm}
+
+  - id: site
+    type: illust
+    between: ＋
+    alt: 射場の場所の理由。地球は西から東へ自転しているので、東向きに打ち上げると自転の速度を上乗せでき、種子島のあたりではその速さが秒速約400m。打ち上げる方向に民家や定期の航空路、航路がないことも射場を選ぶ条件
+    note: 出どころ：JAXA ファン!ファン!JAXA!「なぜ種子島や内之浦で打ち上げるのですか？」
+    panels:
+      - bg: space
+        ground: none
+        caption: "東向きなら、自転を上乗せ"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .62, size: 1.0}
+          - {a: arrow, from: [.25, .56], to: [.78, .56], size: .8, color: "#e0a21b"}
+          - {a: rocket, x: .7, y: .42, size: .6, fly: true}
+          - {a: sun, x: .12, y: .14, size: .6}
+          - {a: big, x: .5, y: .25, text: "秒速約400", unit: m, size: .7}
+          - {a: label, x: .5, y: .9, text: "種子島のあたり", color: navy}
+      - bg: day
+        ground: sea
+        caption: "打ち上げる方向に、民家や航路がない"
+        role: none
+        art:
+          - {a: rocket, x: .2, y: .9, size: 1.0}
+          - {a: cloud, x: .45, y: .3, size: .6}
+          - {a: check, x: .75, y: .55, size: .9}
+          - {a: label, x: .66, y: .14, text: "民家・航路なし", color: navy}
+
+  - id: h3
+    type: illust
+    between: →
+    alt: H3ロケットの打ち上げと衛星への影響を3コマで。2023年3月7日の試験機1号機は第2段エンジンが点火せず、だいち3号が失われた。2024年2月17日の試験機2号機で計画どおりの飛行に成功。2025年12月22日の8号機は第2段エンジンの2回目の燃焼が正しく始まらず、みちびき5号機を予定の軌道に入れられなかった
+    note: 出どころ：JAXA の打上げ結果の発表（2023年3月7日、2024年2月17日、2025年12月22日）
+    panels:
+      - bg: dusk
+        ground: sand
+        caption: "2023年3月 試験機1号機"
+        role: none
+        art:
+          - {a: rocket, x: .3, y: .62, size: .9, fly: true}
+          - {a: check, x: .74, y: .42, size: .9, ok: false}
+          - {a: station, x: .14, y: .97, size: .7}
+          - {a: person, x: .86, y: .98, pose: think, face: worried, shirt: "#2f6fb3", size: .9, flip: true}
+          - {a: label, x: .6, y: .14, text: "だいち3号を失う", color: red}
+      - bg: day
+        ground: sand
+        caption: "2024年2月 試験機2号機"
+        role: satellite
+        art:
+          - {a: rocket, x: .3, y: .62, size: .9, fly: true}
+          - {a: check, x: .74, y: .42, size: .9}
+          - {a: station, x: .14, y: .97, size: .7}
+          - {a: person, x: .86, y: .98, pose: cheer, face: happy, shirt: "#ff6b2c", size: .9, flip: true}
+          - {a: label, x: .6, y: .14, text: "計画どおり成功", color: green}
+      - bg: night
+        ground: sand
+        caption: "2025年12月 8号機"
+        role: none
+        art:
+          - {a: rocket, x: .3, y: .62, size: .9, fly: true}
+          - {a: satellite, x: .75, y: .3, size: .5}
+          - {a: question, x: .75, y: .5, size: 1.2}
+          - {a: label, x: .6, y: .8, text: "予定の軌道に入れず", color: red}
