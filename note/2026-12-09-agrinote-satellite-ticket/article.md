@@ -47,7 +47,7 @@
 
 ## もっと詳しく
 
-（ここに link-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/#quiz）
+（ここに link-quiz.png｜https://satellite-to-decision.com/learn/#quiz）
 
 （ここに link-case1.png｜https://spacify-jp.github.io/eisei-kouza/casebook/rice-variable-rate-fertilizer.html）
 

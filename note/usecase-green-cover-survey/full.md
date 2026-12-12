@@ -8,7 +8,7 @@
 - 衛星画像と空中写真で、分解能と費用がどう違うか（国の手引きの数字）
 - 前回の調査と比べるときに、数字が合わなくなる条件
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-green-cover-survey&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-green-cover-survey&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -8,7 +8,7 @@
 - 衛星が見るのは地表の反射で、土の中の炭素量ではない。Verraが2025年8月に出した「デジタル土壌図」のツール（VT0014）も、遠隔観測のデータでモデルを作り、地上のデータで較正と検証を行い、不確かさを見積もる仕組みと説明されている[3][4]。学習と検証のための土壌採取はなくならない
 - 土壌炭素の測り方は方法論ごとに違う。2022年の環境NPO（EDF）の調査では、農地の12の方法論で測定・報告・検証の方法が大きく異なり[5]、2021年の別の調査では、14の方法論のうち、発行の根拠に実測を求めるのは3つだけだった[6]。買い手が比べにくく、貯留が続くかの扱いもまちまちである
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-soil-carbon-credit-remote-sensing&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-soil-carbon-credit-remote-sensing&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -8,7 +8,7 @@
 - 再保険ブローカーと衛星事業者が2021年に日本向けに発表した仕組みの中身と、「水位のピークから24時間以内」という数字の意味
 - 損害額の見込みが、浸水の深さの誤差と損害率の仮定に左右されるという限界と、提案で避ける言い方
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-portfolio-flood-loss-estimate&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-portfolio-flood-loss-estimate&utm_content=top#quiz）
 
 ## どんな使い方か
 

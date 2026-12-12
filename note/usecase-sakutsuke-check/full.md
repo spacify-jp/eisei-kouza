@@ -8,7 +8,7 @@
 - 「乖離率」が示すものと、衛星だけでは決められないこと
 - 同じ型を自治体や協議会に提案するときに、先に確かめること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-sakutsuke-check&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-sakutsuke-check&utm_content=top#quiz）
 
 ## どんな使い方か
 

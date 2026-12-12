@@ -8,7 +8,7 @@
 - 有明海の湾奥では、雲と濁りのせいで、衛星のクロロフィル画像がまだそのままでは使えない理由
 - 現場観測を減らすのではなく、観測の間と沖合を補う使い方として、何を決められるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nori-red-tide-sgli-ariake&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nori-red-tide-sgli-ariake&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -6,7 +6,7 @@
 - 環境省のマニュアルが示す精度の目安と、導入した県の変化
 - データの価格と、費用の試算が公開されている範囲
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-subsidence-wide-area&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-subsidence-wide-area&utm_content=top#quiz>>
 
 ## どんな使い方か
 

@@ -8,7 +8,7 @@
 - 衛星がCO2を直接測っているのではなく、稼働の様子からAIで推計した値であること、施設ごとの誤差は大きく、外部の研究と食い違う例があることなど、2026年時点の限界
 - 投融資先の気候リスクの評価や、自治体の排出源の把握に入れるときの工程と、費用がかかる所（データは無料、費用は名寄せと分析の人件費）
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-emissions-independent-estimate&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-emissions-independent-estimate&utm_content=top#quiz）
 
 ## どんな使い方か
 

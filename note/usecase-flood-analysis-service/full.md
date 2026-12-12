@@ -8,7 +8,7 @@
 - 発表文に書かれていること、書かれていないこと（提供までの時間、分解能、精度、金額）
 - 都市部の浸水や浸水の深さなど、2026年時点で衛星の解析だけでは決められないこと
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-analysis-service&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-analysis-service&utm_content=top#quiz）
 
 ## どんな使い方か
 

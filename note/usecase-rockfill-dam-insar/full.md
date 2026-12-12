@@ -8,7 +8,7 @@
 - 2026年時点の限界。精度が確かめられたのはロックフィルダムの堤体だけ[1][3]、電波の向きと堤体の斜面の関係、植生、積雪、洪水吐の強い反射で誤差が出る[2][3]、国の方針での段階は「実証」[5]
 - ダム管理者や支援する測量・コンサルタント会社の業務のどこに入れるか、受け取る沈下の分布図で何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-rockfill-dam-insar&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-rockfill-dam-insar&utm_content=top#quiz）
 
 ## どんな使い方か
 

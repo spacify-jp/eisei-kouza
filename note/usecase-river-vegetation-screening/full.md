@@ -8,7 +8,7 @@
 - 木曽川での検討で分かった条件：0.5〜1m分解能、年1回以上の撮影、人の判読との一致8割以上、冬季の画像は対象外[2]
 - 河川の維持管理の工程に入れるときの手順、受け取るデータで決められること、衛星では分からない樹高と河床の扱い
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-river-vegetation-screening&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-river-vegetation-screening&utm_content=top#quiz）
 
 ## どんな使い方か
 

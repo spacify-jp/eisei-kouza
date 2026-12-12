@@ -8,7 +8,7 @@
 - 公表されているAIの精度（建物の変化は適合率75.8%、道路の変化は46.4%）と、その読み方[2]
 - 衛星で分かるのは「変化がありそうな場所」までで、図化は人が行うという限界
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-basemap-change-detection&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-basemap-change-detection&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -6,7 +6,7 @@
 - JAXAと民間企業が進める、合成開口レーダ（SAR）で水田の水張りを見分ける実証の中身
 - クレジット事業者や検証機関が、申請前の点検に衛星データを入れるときの手順と限界
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nakaboshi-flooding-check&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nakaboshi-flooding-check&utm_content=top#quiz>>
 
 ## どんな使い方か
 

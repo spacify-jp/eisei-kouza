@@ -8,7 +8,7 @@
 - 第1〜3期（2017〜2020年）で1,125件、1,414件、1,023件を提訴し、2024年までに伐採者の責任を認める確定判決が700件を超えた[1]。第4期（2024年末）は193件で、2020〜2022年の伐採が対象[1]
 - 一方で、研究機関Imazonの調べでは、訴訟の78%が中身の判断に入らずに退けられた[1]。衛星は「どこで、どれだけ伐られたか」を示せるが、「誰が伐ったか」は登録頼みになる
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-amazon-protege-deforestation-lawsuits&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-amazon-protege-deforestation-lawsuits&utm_content=top#quiz）
 
 ## どんな使い方か
 

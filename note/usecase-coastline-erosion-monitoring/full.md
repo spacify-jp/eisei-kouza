@@ -8,7 +8,7 @@
 - 無償の約10mの画像で何が捉えられ、高分解能の画像にしても測量の精度に届かない理由
 - 国の工程表で、この方法が今どの段階にあり、全国での調査と情報提供がいつ予定されているか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coastline-erosion-monitoring&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coastline-erosion-monitoring&utm_content=top#quiz）
 
 ## どんな使い方か
 

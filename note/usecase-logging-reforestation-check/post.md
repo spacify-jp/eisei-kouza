@@ -6,7 +6,7 @@
 - 有償の高分解能サービスと、林野庁が無償で配る仕組みの、検出できる大きさと更新の間隔の違い
 - 2時期の比較で分かること（どこが変わったか）と、分からないこと（いつ、誰が、植えたか）
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-logging-reforestation-check&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-logging-reforestation-check&utm_content=top#quiz>>
 
 ## どんな使い方か
 

@@ -8,7 +8,7 @@
 - 国の提言が求める「損傷リスク」と「社会的影響」による点検の重点化に、この診断がどうつながるか
 - 2026年時点で公表されていないこと（精度、衛星名、金額）と、提案で避けたい言い方
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-sewer-pipe-priority-diagnosis&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-sewer-pipe-priority-diagnosis&utm_content=top#quiz）
 
 ## どんな使い方か
 

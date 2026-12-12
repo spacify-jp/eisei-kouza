@@ -8,7 +8,7 @@
 - 森林総合研究所が示した方法（2年分のNDVIの差、しきい値0.2）と、分解能ごとの使い分け
 - 林分までしか分からない、伐採や風倒と区別がつかない、といった限界と、業務に入れるときの手順
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-oak-wilt-ndvi-screening&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-oak-wilt-ndvi-screening&utm_content=top#quiz）
 
 ## どんな使い方か
 

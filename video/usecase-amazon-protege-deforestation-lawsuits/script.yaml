@@ -122,8 +122,8 @@ scenes:
   - kind: cta
     heading: 検定の範囲で、力試しを
     action: 無料の10問力試しで、今の理解を確かめる
-    url: spacify-jp.github.io/sdb-course/learn/#quiz
-    url_full: https://spacify-jp.github.io/sdb-course/learn/#quiz
+    url: satellite-to-decision.com/learn/#quiz
+    url_full: https://satellite-to-decision.com/learn/#quiz
     credits:
       - "出典：Julião、Cirne「Amazon Protects: Phase 4 of the Public Prosecutors Project…」Sabin Center ブログ（2026年1月23日）"
       - "出典：ブラジル国立宇宙研究所（INPE）TerraBrasilis「PRODES」、ブラジル国家司法評議会（CNJ）「Recomendação nº 99/2021」"

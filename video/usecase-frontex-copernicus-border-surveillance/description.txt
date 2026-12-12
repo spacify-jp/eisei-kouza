@@ -1,27 +1,27 @@
 衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²
 
 ▶ 国・自治体（公務）の活用事例と市場：業界のページ（無料の事例集つき）
-https://spacify-jp.github.io/sdb-course/articles/industry/public/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=top
+https://satellite-to-decision.com/articles/industry/public/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=top
 
 ■ この動画の内容
 EUの国境警備機関Frontexは、2015年からコペルニクス計画の国境監視を担い、衛星画像と船の位置の信号（AIS）を照合して、加盟国の警備機関に巡視の行き先を決める材料を届けています。10年で8,759件の成果物、約270万km²という実績と、小さなゴムボートは無償のレーダー画像では1〜5画素にしか写らないという限界、費用がかかる所、向き不向きまで、6分で見ていきます。
 
 ▶ 無料の10問力試しで、今の理解を確かめる
-https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance#quiz
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance#quiz
 
 🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
-https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=cert
+https://satellite-to-decision.com/courses/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=cert
 ※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
 
 ■ Satellite to Decision について
 衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
 こんな方のために作っています：
-・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
-・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
-・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
-・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/
 LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
-サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=about
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=about
 
 ■ 章立て
 0:00 国境と沿岸の監視に、衛星データ

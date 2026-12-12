@@ -8,7 +8,7 @@
 - 雲のかかった日は面積が「0」と同じ扱いになる、2時期のレーダー画像の比較には補正が要る、といった出典に書かれた限界
 - 排水ポンプの配置と農地の復旧計画に入れるときの工程と、国の衛星の緊急対応では利用機関の費用負担の記載がないこと
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-tsunami-inundation-tracking&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-tsunami-inundation-tracking&utm_content=top#quiz）
 
 ## どんな使い方か
 

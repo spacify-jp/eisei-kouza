@@ -8,7 +8,7 @@
 - 公表されている契約金額と期間、そして公表されていないこと（衛星の数、撮影の頻度）
 - 同じ「画像の供給を長期契約で確保する」型を、ほかの発注者が検討するときに確かめること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-defense-constellation-imagery&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-defense-constellation-imagery&utm_content=top#quiz）
 
 ## どんな使い方か
 

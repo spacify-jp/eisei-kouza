@@ -8,7 +8,7 @@
 - 公表されている効果の数字と、その数字の性質（利用者アンケート）
 - 雲、通信、沿岸、海の中という4つの限界
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-offshore-fishing-ground&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-offshore-fishing-ground&utm_content=top#quiz）
 
 ## どんな使い方か
 

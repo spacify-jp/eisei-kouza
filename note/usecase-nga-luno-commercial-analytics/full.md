@@ -8,7 +8,7 @@
 - 買うのは画像ではなく、世界の経済、環境、軍事の動きを表す「数と変化」の情報。2025年7月には、指定した場所の航空機、船、地上の機材、鉄道の貨車とその変化を見つける発注（2,440万ドル）が出ている[3]
 - 契約の上限は使う額ではない。2025年7月までの発注は、後続の契約Luno Bと合わせて6件、計7,080万ドルだった[3]。屋内の活動や、相手の意図は衛星では分からない
 
-（ここに ban-sdb-career.png｜https://spacify-jp.github.io/sdb-course/career/intro/?utm_source=note&utm_medium=article&utm_campaign=usecase-nga-luno-commercial-analytics&utm_content=top）
+（ここに ban-sdb-career.png｜https://satellite-to-decision.com/career/intro/?utm_source=note&utm_medium=article&utm_campaign=usecase-nga-luno-commercial-analytics&utm_content=top）
 
 ## どんな使い方か
 

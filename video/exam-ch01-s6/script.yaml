@@ -18,9 +18,9 @@ summary: サテライトデータビジネス検定の第1章、ステップ6で
 tags: [サテライトデータビジネス検定, 宇宙基本法, 宇宙活動法, 衛星リモセン法, 官民連携, 検定対策]
 links:
   - label: 無料の講座のトップ（第1〜2章と10問の力試し）
-    url: https://spacify-jp.github.io/sdb-course/
+    url: https://satellite-to-decision.com/
   - label: Kindle 版の教科書（1,980円）
-    url: https://spacify-jp.github.io/sdb-course/book/
+    url: https://satellite-to-decision.com/book/
 figure_plan:  # 何を図解するか（patterns/outputs/video.md の「図解の設計」）
   - 日本の宇宙政策の歩み：2003年→2026年（年表の流れ）
   - 国内の宇宙市場：2020年の4.0兆円と、8.0兆円の目標（棒グラフ）
@@ -103,8 +103,8 @@ scenes:
   - kind: cta
     heading: 答え合わせは、無料の講座で
     action: 宿題の答えと本文・出典は、無料の講座の第1章で（ログイン不要）
-    url: spacify-jp.github.io/sdb-course/
-    url_full: https://spacify-jp.github.io/sdb-course/learn/#ch01/s6
+    url: satellite-to-decision.com/
+    url_full: https://satellite-to-decision.com/learn/#ch01/s6
     credits:
       - "出典：内閣府 宇宙開発戦略推進事務局「宇宙政策基礎資料」（2026年2月）、JAXA「沿革 宇宙開発事業団（NASDA）」"
       - "出典：UNOOSA「Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space（Outer Space Treaty）」"

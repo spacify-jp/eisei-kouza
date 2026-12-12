@@ -8,7 +8,7 @@
 - 2026年時点の限界。結果はまだ公表されていない。正解のデータは航空レーザー計測と地上調査に頼り、衛星では林内の幹の情報は取れない[1][2]
 - 森林経営計画や立木の売買の前の資源把握のどこに入れるか、受け取る推定図で何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -147,6 +147,6 @@ cover、bullets、figure、table、code、prompt、steps、cta。項目は `scri
 - 台本は `video/usecase-<slug>/script.yaml`。`series: CASEBOOK`、`kicker: ユースケース解説`。声は書かない（`video/voices.yaml` の日本語の声から、動画の id で自動で選ばれる）
 - 中身は記事と同じ事実。数字は記事にあるものだけ。費用の概算は「仮定：」を付け、公開価格の出どころと日付を `credits` に書く。限界（2026年時点）を必ず入れる
 - 図は3枚以上（「図解の設計」）。記事の図（`figures/usecase-<slug>.yaml`）と在庫を先に使い、足りない分を `figures/<動画のid>.yaml` に作る
-- 締め（`cta`）は、検定対策講座の無料の範囲（10問力試し `https://spacify-jp.github.io/sdb-course/learn/#quiz`）。「この事例は検定の科目○の範囲です」と添える。呼びかけは1つ（2026-12-09 から。発信の読者は検定受検者と転職検討者。`patterns/persona.md`）
+- 締め（`cta`）は、検定対策講座の無料の範囲（10問力試し `https://satellite-to-decision.com/learn/#quiz`）。「この事例は検定の科目○の範囲です」と添える。呼びかけは1つ（2026-12-09 から。発信の読者は検定受検者と転職検討者。`patterns/persona.md`）
 - 課題1（事例を応用につなげる）のため、最後の要点の場面で、**別の分野の事例を1つ並べて共通の原理を1文で言う**（並べる事例も公開済みの記事にあるものだけ）
 - 手本：`video/usecase-chusankan-patrol/script.yaml`

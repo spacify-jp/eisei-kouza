@@ -8,7 +8,7 @@
 - 2026年時点の限界。観測の間隔、南北方向の動き、大きな変位、そして前兆のない崩壊は衛星では分からないこと
 - 道路管理者の点検の流れのどこに入れるか、受け取るデータで何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-road-slope-insar-screening&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-road-slope-insar-screening&utm_content=top#quiz）
 
 ## どんな使い方か
 

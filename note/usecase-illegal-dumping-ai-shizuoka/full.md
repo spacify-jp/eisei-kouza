@@ -8,7 +8,7 @@
 - 2026年時点の限界。衛星が拾うのは「植生から裸地への変化」で、投棄かどうかは現地で確かめる。衛星名、分解能、検出できる大きさは公表されていない[1]
 - 都道府県や市の廃棄物対策の業務のどこに入れるか、受け取る地図で何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-illegal-dumping-ai-shizuoka&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-illegal-dumping-ai-shizuoka&utm_content=top#quiz）
 
 ## どんな使い方か
 

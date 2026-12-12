@@ -8,7 +8,7 @@
 - 発動できるのは登録された国の防災機関などに限られ、対象は災害の緊急対応の段階だけ、という制度上の限界[3]
 - 利用者に費用はかからないが[3]、届いた画像と図を現場に届ける体制は自前で用意する必要があること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-disaster-charter-activation&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-disaster-charter-activation&utm_content=top#quiz）
 
 ## どんな使い方か
 

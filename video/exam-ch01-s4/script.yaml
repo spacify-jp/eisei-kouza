@@ -18,9 +18,9 @@ summary: サテライトデータビジネス検定の第1章、ステップ4で
 tags: [サテライトデータビジネス検定, ランドサット, ひまわり, 国際災害チャータ, センチネルアジア, 検定対策]
 links:
   - label: 無料の講座のトップ（第1〜2章と10問の力試し）
-    url: https://spacify-jp.github.io/sdb-course/
+    url: https://satellite-to-decision.com/
   - label: Kindle 版の教科書（1,980円）
-    url: https://spacify-jp.github.io/sdb-course/book/
+    url: https://satellite-to-decision.com/book/
 figure_plan:  # 何を図解するか（patterns/outputs/video.md の「図解の設計」）
   - 実利用の始まり：1972年→2015年（年表の流れ）
   - 無償化で、出ていくシーンが1日53→5,775（棒グラフ）
@@ -108,8 +108,8 @@ scenes:
   - kind: cta
     heading: 答え合わせは、無料の講座で
     action: 宿題の答えと本文・出典は、無料の講座の第1章で（ログイン不要）
-    url: spacify-jp.github.io/sdb-course/
-    url_full: https://spacify-jp.github.io/sdb-course/learn/#ch01/s4
+    url: satellite-to-decision.com/
+    url_full: https://satellite-to-decision.com/learn/#ch01/s4
     credits:
       - "出典：NASA Science「Landsat 1」、気象庁「気象衛星のあゆみ」、USGS「Free, Open Landsat Data Unleashed the Power of Remote Sensing a Decade Ago」"
       - "出典：USGS「Fifty Years of Exploration and Innovation: How Landsat Launched the Remote Sensing Era」"

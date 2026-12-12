@@ -8,7 +8,7 @@
 - 予測図で分かることと、分からないこと
 - 無償の予測図を、自治体や事業者の業務にどう組み込むか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-kosa-pm25-forecast&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-kosa-pm25-forecast&utm_content=top#quiz）
 
 ## どんな使い方か
 

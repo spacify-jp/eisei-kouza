@@ -8,7 +8,7 @@
 - しきさいの植生指数と八王子の花粉飛散量の相関0.69を示した、JAXAの公募で優秀作品に選ばれた自由研究の中身と数字[1][2]
 - 1地点・6年分の検証、表年と裏年や気象の未対応といった限界と、無償データで成り立つ費用の考え方
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-pollen-forecast-gcom-c-ndvi&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-pollen-forecast-gcom-c-ndvi&utm_content=top#quiz）
 
 ## どんな使い方か
 

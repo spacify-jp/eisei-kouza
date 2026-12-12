@@ -6,7 +6,7 @@
 - 公表されている実績と費用、そして資料に書かれていないこと
 - 衛星の判定に任せられる農地と、現地で見る農地の分かれ目
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-yukyu-nochi-screening&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-yukyu-nochi-screening&utm_content=top#quiz>>
 
 ## どんな使い方か
 

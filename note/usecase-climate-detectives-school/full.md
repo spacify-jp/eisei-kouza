@@ -8,7 +8,7 @@
 - 無償の衛星データで見えるものと、校庭や1軒の家のように見えないもの
 - 日本の学校や教育委員会、科学館に同じ型を提案するときに確かめること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-climate-detectives-school&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-climate-detectives-school&utm_content=top#quiz）
 
 ## どんな使い方か
 

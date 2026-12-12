@@ -8,7 +8,7 @@
 - 地震の10日後の画像で、コヒーレンスが下がった範囲が昭和初期の埋立地と概ね一致した結果と、的中率の数字がない限界[1]
 - 自治体の被害把握に入れるなら、どの工程で、何を決める材料になるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-liquefaction-sar-coherence-noto&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-liquefaction-sar-coherence-noto&utm_content=top#quiz）
 
 ## どんな使い方か
 

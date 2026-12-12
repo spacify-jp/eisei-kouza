@@ -8,7 +8,7 @@
 - 結果は、画像の取得から約8週間で届く。航空レーザー（ライダー）の調査では結果まで18か月超かかっていた。解析は年1回で、年2回に増やすことを検討している[1][2]
 - 衛星は、導線からの距離による接近と、倒れたら線に当たる木を示し、1〜2年先に規制の離隔の空間に入りそうな植生も予測する。木の健康（根の浮き、病気）は技術者が毎年現地で見る。使った衛星や分解能は公表されていない[1][2]。停電50%減は提供側の公表値で、第三者の検証はない
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-powerline-vegetation-satellite-risk&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-powerline-vegetation-satellite-risk&utm_content=top#quiz）
 
 ## どんな使い方か
 

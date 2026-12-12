@@ -8,7 +8,7 @@
 - 2018年12月から2021年1月まで、現地の保険会社と農業開発銀行とともにパイロット事業を行い、技術支援をした[3]。公表資料に、加入者数、保険料、支払いの実績はない[1][3]。同じ会社がタイで2010年から売る雨量の保険は、気象局の観測値を使い、2012年の干ばつで加入者の80%超に保険金を払った[2]
 - GSMaPは全球をおよそ0.1度（約10km）の格子で1時間ごとに推定し、観測の約4時間後に配られる[4]。格子の中の降り方の違いは表せず、指標と実際の減収がずれる「ベーシスリスク」は残る[4]。データは無償で、費用は商品の設計と販売網にかかる
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-gsmap-weather-index-insurance&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-gsmap-weather-index-insurance&utm_content=top#quiz）
 
 ## どんな使い方か
 

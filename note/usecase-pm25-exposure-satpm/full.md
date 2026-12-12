@@ -8,7 +8,7 @@
 - 衛星が直接測るのはAODという大気全体の濁りで、地上の濃度ではない。地上の濃度は化学輸送モデルで換算し、地上の測定局で較正する[1][2]。約1km格子でも「格子の細かさで表せるほどの濃淡は解像できない」と公開元が注記し、大規模な研究を主な用途としている[1]
 - 測定局の少ない国や、過去にさかのぼる長期の曝露の推計に向く。一方で、個人の曝露量や道路沿いの差は出ない。データは無償で、費用は健康データとの突き合わせと統計解析の人件費にかかる
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-pm25-exposure-satpm&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-pm25-exposure-satpm&utm_content=top#quiz）
 
 ## どんな使い方か
 

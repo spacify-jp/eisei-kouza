@@ -8,7 +8,7 @@
 - 保険金は、干ばつの程度に応じて1単位あたり900、1,200、2,100バーツの3段階。保険の期間は3月1日〜4月30日、対象の目標は約10万ライ（ライはタイの面積の単位）だった[1]
 - 損害の査定に人が行かずに払える一方、指標は雨量だけで、園地ごとの雨の違いや、雨以外の被害は表せない。加入者数と支払いの実績は公表されていない[1][3]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-longan-gsmap-drought-insurance&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-longan-gsmap-drought-insurance&utm_content=top#quiz）
 
 ## どんな使い方か
 

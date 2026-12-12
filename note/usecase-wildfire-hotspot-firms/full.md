@@ -8,7 +8,7 @@
 - 火点の画素は375m〜1kmで、建物1棟の被害や焼けた面積の確定には使えないこと
 - 自治体、消防、損害保険の初動に入れるときの工程と、お金がかかる所（データは無料、費用は取り込みと後から買う画像に残る）
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-wildfire-hotspot-firms&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-wildfire-hotspot-firms&utm_content=top#quiz）
 
 ## どんな使い方か
 

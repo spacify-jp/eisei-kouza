@@ -8,7 +8,7 @@
 - 返答の割合は、2025年には約12%に上がった[1]。アルゼンチンでは、毎時4.2トンの漏れを通知した後、事業者が油井の設備を直し、2025年1月に衛星で止まったことを確かめた[4]
 - 衛星で分かるのは、大きな漏れの場所と規模まで。どの設備の、なぜの漏れかを突き止め、直すのは現地の仕事。通知を受けても動かなければ、何も変わらない
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-unep-mars-methane-alerts&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-unep-mars-methane-alerts&utm_content=top#quiz）
 
 ## どんな使い方か
 

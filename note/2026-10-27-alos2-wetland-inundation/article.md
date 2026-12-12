@@ -4,7 +4,7 @@
 
 宇宙航空研究開発機構（JAXA）が、2026年10月26日に「熱帯湿地湛水域データセット（2015-2025年）」を公開しました[1][2]。陸域観測技術衛星2号「だいち2号」（ALOS-2）のレーダーで、南米北部と中央アフリカの森林の湿地が、いつ、どのくらいの期間、水に浸かっていたかを、2015年から2025年までの11年分、地図にしたものです[2]。誰でも、出所を示せば無償で使えます[2]。
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-10-27-alos2-wetland-inundation&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-10-27-alos2-wetland-inundation&utm_content=top#quiz）
 
 対象は熱帯の湿地なので、日本の現場で直接使うデータではありません。それでも、この記事で取り上げるのは、公開ページに「精度の数字」と「見落としの傾向」がはっきり書かれているからです[2]。浸水の範囲を衛星でつかむ仕事に、同じ衛星、同じ考え方が使われます。発注する側が、衛星の浸水図に何を期待し、何を期待してはいけないかを読み取る材料として整理します。
 

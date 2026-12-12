@@ -80,10 +80,10 @@ L = {
            "about_head": "■ Satellite to Decision について",
            "about_body": ["衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。",
                           "こんな方のために作っています：",
-                          "・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/",
-                          "・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/",
-                          "・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/",
-                          "・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/",
+                          "・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/",
+                          "・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/",
+                          "・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/",
+                          "・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/",
                           "LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei"],
            "about_site": "サイト：", "about_cert": "資格：", "summary_head": "■ この動画の内容",
            "cert_heading": "2つの資格が取得できます",
@@ -108,7 +108,7 @@ L = {
            "about_head": "About Satellite to Decision",
            "about_body": ["Satellites at the core. Satellite to Decision is independent of any satellite operator or analytics company.",
                           "Made for:",
-                          "- People with no one at work to teach them satellite data -> free introductory chapters and practice questions https://spacify-jp.github.io/sdb-course/en/",
+                          "- People with no one at work to teach them satellite data -> free introductory chapters and practice questions https://satellite-to-decision.com/en/",
                           "- People changing careers into the space industry -> a self-study path you can follow on your own",
                           "- Anyone who needs a yardstick to show what they can do -> certifications: Satellite Data Marketer / Satellite Data Analysis Engineer"],
            "about_site": "Website: ", "about_cert": "Certifications: ", "summary_head": "What this video covers",
@@ -379,7 +379,7 @@ def slide_cta(s, ctx):
 
 
 # 動画の途中に1回入れる短い告知。種類は動画のidで回す（台本の promo: rfp|corporate|cert|market で固定、promo: false で外す）
-SDB = "https://spacify-jp.github.io/sdb-course/"
+SDB = "https://satellite-to-decision.com/"
 # 説明欄のいちばん上（「もっと見る」を押す前に見える所）に置く、講座のサイトへのリンク（日本語の動画だけ。2026-12-10）。
 # 台本の scene（patterns/persona.md の4つの場面）で行き先を変える。scene の無い台本は場面1。
 # 場面4は台本の industry（sdb-course の data/industries.json の id）があれば、その業界のページへ（2026-12-11）。
@@ -516,7 +516,7 @@ def promo_scene(ctx, vid):
 
 def yt_tag(url, vid, content):
     """講座のサイト（sdb-course）へのリンクに、どの動画のどこからかの印（utm）を付ける。QR は参照元が残らないので、印が無いと経路を数えられない（2026-12-11）"""
-    if not url or "sdb-course" not in url or "utm_" in url:
+    if not url or not ("satellite-to-decision.com" in url or "sdb-course" in url) or "utm_" in url:
         return url
     base, _, frag = url.partition("#")
     return base + ("&" if "?" in base else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content={content}" + (("#" + frag) if frag else "")
@@ -1135,7 +1135,7 @@ def write_companions(vid, vdir, ctx, scenes, starts, body_idx, agenda, work):
         desc += [cert.get("_desc") or L[LANG]["cert_desc"](a, b), cert_link, ""]
     site_url = site.get("url_en", "") if LANG == "en" else (site.get("video_url") or site.get("url", ""))
     # 「について」の各行の講座のサイトのリンクにも印を付ける（about-1 から順に）
-    about = [re.sub(r"https://spacify-jp\.github\.io/sdb-course/\S*", lambda m, i=i: yt_tag(m.group(0), vid, f"about-{i}"), ln)
+    about = [re.sub(r"https://(?:satellite-to-decision\.com|spacify-jp\.github\.io/sdb-course)/\S*", lambda m, i=i: yt_tag(m.group(0), vid, f"about-{i}"), ln)
              for i, ln in enumerate(L[LANG]["about_body"], 1)]
     desc += [L[LANG]["about_head"]] + about
     desc += [L[LANG]["about_site"] + site_url + ("&" if "?" in site_url else "?") + f"utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=about"]

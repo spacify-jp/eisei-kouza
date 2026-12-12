@@ -1,7 +1,7 @@
 衛星データで農地の見回りを絞る：自治体の仕様書7つの手順
 
 ▶ 農業・林業の活用事例と市場：業界のページ（無料の事例集つき）
-https://spacify-jp.github.io/sdb-course/articles/industry/agri/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-municipal-spec&utm_content=top
+https://satellite-to-decision.com/articles/industry/agri/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-municipal-spec&utm_content=top
 
 ■ この動画の内容
 農地の利用状況調査や交付金の現地確認に衛星サービスを入れるとき、仕様書に何を書くか。衛星の役割を「判定」ではなく「見に行く筆の絞り込み」と位置づけ、精度は数字で保証させず区分ごとに検証させる。国の資料と自治体の公開事例から7つの手順を組み立て、悪い例の仕様書を良い例に直すところまで一緒にやってみます。宿題つき。
@@ -10,18 +10,18 @@ https://spacify-jp.github.io/sdb-course/articles/industry/agri/?utm_source=youtu
 https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-municipal-spec.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-municipal-spec
 
 🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
-https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-municipal-spec&utm_content=cert
+https://satellite-to-decision.com/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-municipal-spec&utm_content=cert
 ※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
 
 ■ Satellite to Decision について
 衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
 こんな方のために作っています：
-・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
-・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
-・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
-・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/
 LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
-サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-municipal-spec&utm_content=about
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-municipal-spec&utm_content=about
 
 ■ 章立て
 0:00 自治体が衛星サービスを導入するときの仕様書

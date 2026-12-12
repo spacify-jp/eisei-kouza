@@ -116,8 +116,8 @@ scenes:
   - kind: cta
     heading: 検定の範囲で、力試しを
     action: 無料の10問力試しで、今の理解を確かめる
-    url: spacify-jp.github.io/sdb-course/learn/#quiz
-    url_full: https://spacify-jp.github.io/sdb-course/learn/#quiz
+    url: satellite-to-decision.com/learn/#quiz
+    url_full: https://satellite-to-decision.com/learn/#quiz
     credits:
       - "出典：林野庁 令和4年度 陸域観測技術衛星を活用した災害対応手法等検討調査 報告書（2023年3月） https://www.rinya.maff.go.jp/j/gyoumu/saigai/attach/pdf/index-1.pdf"
       - "出典：JAXA「H3ロケット試験機1号機の打上げ失敗について」（2023年3月8日） https://www.mext.go.jp/content/20230308-mxt_uchukai01-000028254_1.pdf"

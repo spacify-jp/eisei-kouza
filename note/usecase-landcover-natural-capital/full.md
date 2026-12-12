@@ -8,7 +8,7 @@
 - JAXAが公開している地図の仕様（10m、15分類、3時点）と、公表されている全体精度
 - 10mの分解能と15の分類で分からないこと、版が違う地図を比べるときの注意
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-landcover-natural-capital&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-landcover-natural-capital&utm_content=top#quiz）
 
 ## どんな使い方か
 

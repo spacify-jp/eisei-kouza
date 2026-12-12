@@ -8,7 +8,7 @@
 - 光の明るさを5段階に分けて船の種類を推測する見方と、そこに付けられた注記
 - 光点には航行中の船も混じり、雲と月明かりに左右されるという限界と、無償データで成り立つ理由
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-night-light-fishing-fleet&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-night-light-fishing-fleet&utm_content=top#quiz）
 
 ## どんな使い方か
 

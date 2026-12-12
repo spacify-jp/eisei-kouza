@@ -8,7 +8,7 @@
 - 分解能3〜5m、料金は10km²（1,000ha）ごと、申し込みは1週間前まで、雲が多ければ注文しない選択ができる、という公開された条件[1]
 - JAの営農指導の工程にスポットで入れるときの手順と、お金がかかる所
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-regional-growth-diagnosis&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-regional-growth-diagnosis&utm_content=top#quiz）
 
 ## どんな使い方か
 

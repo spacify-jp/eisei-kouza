@@ -8,7 +8,7 @@
 - 光学衛星は雲で海面が見えず、合成開口レーダ（SAR）のだいち2号（ALOS-2）でも写らない氷があること
 - 流氷観光船や漁船の運航判断に入れるときの工程と、お金がかかる所（速報は無料、費用は自社の判断の仕組みに残る）
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-ryuhyo-daily-bulletin&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-ryuhyo-daily-bulletin&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -1,7 +1,7 @@
 衛星データで農地パトロールの筆を約50%減らす：農業委員会の5つの手順と限界
 
 ▶ 農業・林業の活用事例と市場：業界のページ（無料の事例集つき）
-https://spacify-jp.github.io/sdb-course/articles/industry/agri/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=top
+https://satellite-to-decision.com/articles/industry/agri/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=top
 
 ■ この動画の内容
 農業委員会の農地利用状況調査（農地パトロール）に衛星データを入れると、見回る筆を減らせます。伊万里市は約4,000筆、約50%の削減でした。ただし衛星が出すのは「おそれの推定」で、遊休農地の判定は現地で一筆ごとに行います。5つの限界、5つの手順、費用の3つの分け方、1年目の実証で何を測るかを、章の内容に沿って一緒にやってみます。宿題つき。
@@ -10,18 +10,18 @@ https://spacify-jp.github.io/sdb-course/articles/industry/agri/?utm_source=youtu
 https://spacify-jp.github.io/eisei-kouza/learn/agri/agri-abandoned-farmland.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland
 
 🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
-https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=cert
+https://satellite-to-decision.com/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=cert
 ※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
 
 ■ Satellite to Decision について
 衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
 こんな方のために作っています：
-・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
-・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
-・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
-・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/
 LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
-サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=about
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-agri-abandoned-farmland&utm_content=about
 
 ■ 章立て
 0:00 農地利用状況調査：荒廃農地の候補を先に絞る

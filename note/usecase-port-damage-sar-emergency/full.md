@@ -8,7 +8,7 @@
 - 東京都が無償のレーダー衛星の画像で検証して分かったこと（構造物の変状は見える）と、分からなかったこと（動いた向きと距離は測れない）
 - 観測の指示から結果が届くまでの時間と、災害のときだけ使う運用が成り立たない理由
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-port-damage-sar-emergency&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-port-damage-sar-emergency&utm_content=top#quiz）
 
 ## どんな使い方か
 

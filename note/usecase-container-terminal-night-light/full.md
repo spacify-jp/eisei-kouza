@@ -8,7 +8,7 @@
 - 東京港の8ターミナルを、分解能5.1mの夜間画像1枚で判定した研究の方法と数字[1]
 - 画像1枚・港1つの検証、照明と荷役は別、無償の夜間光では粗すぎる、といった限界と、費用の考え方
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-container-terminal-night-light&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-container-terminal-night-light&utm_content=top#quiz）
 
 ## どんな使い方か
 

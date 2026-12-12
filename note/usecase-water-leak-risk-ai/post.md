@@ -6,7 +6,7 @@
 - 事業者が公表している数字（分析した管路の延長、特定したリスク箇所、調査の効率の変化）と、その出どころ
 - 出るのは「漏れやすさ」で、いまの漏水ではないという限界と、音聴調査が残る理由
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-water-leak-risk-ai&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-water-leak-risk-ai&utm_content=top#quiz>>
 
 ## どんな使い方か
 

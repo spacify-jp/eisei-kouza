@@ -6,7 +6,7 @@
 - 支払い基準の「浸水の高さ」を衛星だけで決められない理由
 - 同じ型を提案するときに、先に確かめること
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-insurance-payout&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-insurance-payout&utm_content=top#quiz>>
 
 ## どんな使い方か
 

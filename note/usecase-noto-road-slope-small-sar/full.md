@@ -8,7 +8,7 @@
 - 照射方向と反対側の斜面、局所的で正対しない崩壊、樹木や家屋のそばは判読が難しい。路面の崩壊や段差は未検証で、通れるかどうかは直接分からない[1]
 - 2025年10月に国土交通省道路局とJAXAが協定を結び、災害時に要請に基づいてだいち2号と4号の画像が提供される体制ができた。衛星は夜間・悪天候の初動で調査箇所を絞る役で、確定は夜明け後のヘリやドローン、現地が担う[3]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-noto-road-slope-small-sar&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-noto-road-slope-small-sar&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -8,7 +8,7 @@
 - 佐賀市約431km²の実証で公表された数字（151か所の抽出、17か所中15か所の再現）[1]と、見落とした変化の種類
 - 「従来の調査より50%超の費用減」が見積もりである理由と、提案で確かめること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-embankment-change-screening-saga&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-embankment-change-screening-saga&utm_content=top#quiz）
 
 ## どんな使い方か
 

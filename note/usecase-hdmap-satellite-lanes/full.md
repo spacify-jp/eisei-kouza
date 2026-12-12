@@ -8,7 +8,7 @@
 - 「相対精度25cm程度」に付いている注釈の意味と、衛星画像では写らないもの
 - 衛星とドライブレコーダーを組み合わせる考え方と、費用が「大幅な削減が期待」にとどまる理由
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-hdmap-satellite-lanes&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-hdmap-satellite-lanes&utm_content=top#quiz）
 
 ## どんな使い方か
 

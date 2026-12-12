@@ -8,7 +8,7 @@
 - 県の試験では、可変施肥と均一な施肥で収量に差が出なかった例があること（563kgと561kg、10aあたり）[4]。対応する田植機、雲、圃場の条件など、2026年時点の限界
 - 基肥の設計のどこに入れるか、受け取るデータ、公表されている利用料と機械の価格
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-rice-variable-rate-fertilizer&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-rice-variable-rate-fertilizer&utm_content=top#quiz）
 
 ## どんな使い方か
 

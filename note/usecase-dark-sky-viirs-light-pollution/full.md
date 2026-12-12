@@ -8,7 +8,7 @@
 - 星空保護区に認定された地域の周辺98か所で、衛星が測る上向きの光が年1.6%減ったという研究の中身と数字[1][2]
 - 約500mの格子で街灯1本は見えない、衛星は上に漏れる光しか測れず地上の夜空の明るさではない、といった限界と、無償データで成り立つ費用の考え方
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-dark-sky-viirs-light-pollution&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-dark-sky-viirs-light-pollution&utm_content=top#quiz）
 
 ## どんな使い方か
 

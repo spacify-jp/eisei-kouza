@@ -6,7 +6,7 @@
 - 公表されている画像の仕様と、画像提供の費用の例
 - 画像を買っただけでは終わらない理由（異動の抽出と現地確認は残る）
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-fixed-asset-ortho&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-fixed-asset-ortho&utm_content=top#quiz>>
 
 ## どんな使い方か
 

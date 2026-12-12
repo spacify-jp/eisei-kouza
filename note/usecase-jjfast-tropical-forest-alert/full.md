@@ -8,7 +8,7 @@
 - 約5年で約300万件の森林減少を検出し、その3分の1以上がブラジルだった。ブラジルでは国の研究所が疑わしい場所を絞り、環境当局が警察と取り締まる流れにつながっている[2]
 - 独立した研究では、スマトラ島（2021年）でJJ-FASTの旧版が捉えた森林の攪乱は全体の約29%で、見逃しが多かった（誤りの検出は少ない）[5]。2024年4月からは、対象をブラジルに絞って運用している[1]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-jjfast-tropical-forest-alert&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-jjfast-tropical-forest-alert&utm_content=top#quiz）
 
 ## どんな使い方か
 

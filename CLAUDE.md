@@ -189,7 +189,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
    - `series: EXAM`、`kicker: サテライトデータビジネス検定 対策講座`、`number`（通し番号）、`total: 106`、`intro: false`、`promo: false`、`cert: false`
    - `playlist: サテライトデータビジネス検定 対策講座（第1〜2章・無料）`
    - `release:` は、今ある exam の台本のいちばん遅い release の翌日（毎日1本ずつ出る。その日の朝の見回りで作って投稿）
-   - `links:` に無料の講座のトップ（`https://spacify-jp.github.io/sdb-course/`。そのステップへのリンクは cta に書く）と Kindle 版（`https://spacify-jp.github.io/sdb-course/book/`）。題名は「〜｜サテライトデータビジネス検定 第N章①」の形（`yt_title`）
+   - `links:` に無料の講座のトップ（`https://satellite-to-decision.com/`。そのステップへのリンクは cta に書く）と Kindle 版（`https://satellite-to-decision.com/book/`）。題名は「〜｜サテライトデータビジネス検定 第N章①」の形（`yt_title`）
    - **図解（絵を描く工程）**：`patterns/outputs/video.md` の「図解の設計」に従う。台本の先頭に `figure_plan:`、本文の要点は図を2〜3枚。図は**絵で描く**（`type: illust`。年表は3コマ、対比は2コマ、4つの区別は2×2、数字は大きな数字＋絵。箱と矢印の flow・cards・split は使わない）。`figures/exam-<章>-<ステップ>.yaml` に書き、`python scripts/figures.py exam-<章>-<ステップ>` で作って1枚ずつ見て直し、`python scripts/verify_script.py --art video/exam-<章>-<ステップ>/script.yaml` を通す。手本：`figures/exam-ch01-s4.yaml`・`exam-ch01-s6.yaml`
    - 場面：表紙（問いと答え）→ この動画で押さえること → 本文の要点2〜4場面（図を中心に。表・箇条書きは図にしにくいものだけ）→ 練習問題（checks から1問、ア〜エ、正解の位置は前の動画と変える）→ 正解と理由 → 宿題（別の1問。答えは言わず無料の講座へ）→ cta（無料の講座のそのステップ）
    - credits は出典名（章の sources のとおり）。「非公式」「主催者とは関係ありません」の注意書きは入れない（2026-12-10 佐藤さんの決定）

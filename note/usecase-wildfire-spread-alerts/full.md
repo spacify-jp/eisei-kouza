@@ -8,7 +8,7 @@
 - 画素は375m（VIIRS）と1km（MODIS）で、火の正確な位置と大きさは分からない。雲、濃い煙、樹冠の下の火は検知できず、観測の合間に始まって消えた火は写らない[1][2]
 - 火災専用の衛星網FireSatは、2026年7月に最初の3機が打ち上がり、9月に初画像を公表した。5m四方の火の検知を目標にするが、本格的な観測の頻度は2029年以降の計画[4][6]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-wildfire-spread-alerts&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-wildfire-spread-alerts&utm_content=top#quiz）
 
 ## どんな使い方か
 

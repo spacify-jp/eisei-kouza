@@ -8,7 +8,7 @@
 - 6月の見通しと実際の開通日がどれだけずれたか、公表されている数字
 - 衛星の海氷分布では分からないことと、配船の判断に残る確認
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-arctic-route-sea-ice&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-arctic-route-sea-ice&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -8,7 +8,7 @@
 - 格子は約5.5km（0.05度）か約11km（0.1度）で、更新は半月か月ごと。分かるのは気象と植生の平年との偏りで、収量と品質は出ない[1]
 - 農林水産省は、米国農務省などの海外機関の情報を確かめる用途で使ってきた。2018年のオーストラリアの干ばつでは、日本が輸入する西部の小麦は生育が順調と読み分けた[4]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-jasmai-grain-weather-watch&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-jasmai-grain-weather-watch&utm_content=top#quiz）
 
 ## どんな使い方か
 

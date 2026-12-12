@@ -8,7 +8,7 @@
 - 区画の位置情報と公開の森林減少データを照合するサービスの、公表されている条件と年額
 - 衛星の地図では見分けられない農園があり、現地の確認が残る理由
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-eudr-plot-check&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-eudr-plot-check&utm_content=top#quiz）
 
 ## どんな使い方か
 

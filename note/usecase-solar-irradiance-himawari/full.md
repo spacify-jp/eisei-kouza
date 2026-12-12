@@ -8,7 +8,7 @@
 - 公表されている仕様（メッシュ、間隔、届くまでの時間、予測の先行き）と、公表されていない精度
 - 積雪、急に湧く雲、夜間など、2026年時点で衛星の推定が弱い条件
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-solar-irradiance-himawari&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-solar-irradiance-himawari&utm_content=top#quiz）
 
 ## どんな使い方か
 

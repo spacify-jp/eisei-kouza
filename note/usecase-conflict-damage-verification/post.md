@@ -6,7 +6,7 @@
 - 広い範囲を安価な画像で見て、要所だけ高分解能の画像を買う考え方
 - 画像から分かること（どこが、いつごろ変わったか）と、分からないこと（なぜ変わったか）
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-conflict-damage-verification&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-conflict-damage-verification&utm_content=top#quiz>>
 
 ## どんな使い方か
 

@@ -8,7 +8,7 @@
 - AISと対応づけられなかった光の3分の2超は東アジアと東南アジアにある。南東太平洋のイカ漁船団では光の約70%がAISと一致し、残り30%が「暗い船団」、北西インド洋の高海のイカ漁船団ではAISの利用が約25%にとどまった[1]
 - 1画素は750mで、近くの船が1つに数えられる。雲と月明かりで見えない夜がある。分かるのは光の有無と明るさで、船の種類や違法かどうかは分からない[1]。照合の結果は無償の地図で公開されている[1][3]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-viirs-ais-dark-fleet-matching&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-viirs-ais-dark-fleet-matching&utm_content=top#quiz）
 
 ## どんな使い方か
 

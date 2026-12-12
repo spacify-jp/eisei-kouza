@@ -6,7 +6,7 @@
 - 水産庁の手引きで、衛星画像から藻場の境界を推察する方法がどう位置づけられているか
 - クレジット申請の資料づくりに入れるとき、潜水調査がどこまで減り、どこが残るか
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-seagrass-blue-carbon-map&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-seagrass-blue-carbon-map&utm_content=top#quiz>>
 
 ## どんな使い方か
 

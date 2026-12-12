@@ -8,7 +8,7 @@
 - 2026年時点の限界。予測の精度は「実績と高い相関」で数字は公表されていない[2]。雲による光学衛星のデータの欠損と、予測を売り場に反映する流通・販売体制との連携の難しさが、課題として挙げられている[2]
 - 広告会社、食品メーカー、産地の業務のどこに入れるか、受け取る予測で何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-cabbage-forecast-ad-timing&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-cabbage-forecast-ad-timing&utm_content=top#quiz）
 
 ## どんな使い方か
 

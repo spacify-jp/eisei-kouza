@@ -8,7 +8,7 @@
 - 同じ方法の判読を2023年から繰り返し、被害の割合は2024年1月の約30%から、2024年12月の約69%、2025年10月の約81%へと増えた[2][3][5]。判読の結果は、がれきの量の推計（約5,350万トン）にも使われた[7]
 - UNOSAT自身が、どの判読にも「予備的な分析で、現地では確かめていない」と書いている[2][5]。「被害の可能性あり」は、着弾の跡や壊れた建物の近くにあることから推定した区分で、画像で直接見えた被害ではない[6]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-unosat-gaza-building-damage&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-unosat-gaza-building-damage&utm_content=top#quiz）
 
 ## どんな使い方か
 

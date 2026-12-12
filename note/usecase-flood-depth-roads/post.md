@@ -6,7 +6,7 @@
 - 推定の精度を決めるのは衛星ではなく標高データと仮定だという点
 - 救援の順番決めには使えて、被害の確定や支払いの判定には使えない理由
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-depth-roads&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-depth-roads&utm_content=top#quiz>>
 
 ## どんな使い方か
 
