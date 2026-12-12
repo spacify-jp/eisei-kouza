@@ -1,7 +1,7 @@
 衛星データの地盤変位の時系列：速度と累積、AIが誤る4点
 
 ▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）
-https://spacify-jp.github.io/sdb-course/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series&utm_content=top
+https://satellite-to-decision.com/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series&utm_content=top
 
 ■ この動画の内容
 公開されている干渉SAR時系列解析の変位データ（欧州のEGMS、国土地理院の成果）を開き、年あたりの速度（mm/年）の地図と、1点の累積の変位（mm）の推移のグラフを出す章。速度は時系列に直線を当てはめた傾き、累積は期間の最初の観測を0とした履歴で、どちらも基準の点と期間に対する相対の値であること、上りと下りの軌道は別のデータであること、測点の無い場所は「動いていない」ではなく「測れていない」であることを、しくみから見ます。上りと下りを混ぜる、負の値を沈下と決めつける、速度に年数を掛けて累積を作る、測点の無い場所を補間で塗りつぶす、という4つの誤りを、AIが返したコードと説明を一緒にレビューして見つけます。地図とグラフを手元で確かめる練習と、宿題つき。
@@ -10,18 +10,18 @@ https://spacify-jp.github.io/sdb-course/courses/analysis/?utm_source=youtube&utm
 https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-3-15-displacement-series.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series
 
 🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
-https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series&utm_content=cert
+https://satellite-to-decision.com/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series&utm_content=cert
 ※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
 
 ■ Satellite to Decision について
 衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
 こんな方のために作っています：
-・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
-・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
-・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
-・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/
 LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
-サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series&utm_content=about
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-15-displacement-series&utm_content=about
 
 ■ 章立て
 0:00 変位の時系列：速度、累積、基準の点

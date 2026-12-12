@@ -6,7 +6,7 @@
 - 画像の品質と対象地域で、使えるかどうかが決まる理由
 - 衛星や航空写真では分からず、現地確認が残ること
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-rooftop-solar-estimate&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-rooftop-solar-estimate&utm_content=top#quiz>>
 
 ## どんな使い方か
 

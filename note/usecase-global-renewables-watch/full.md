@@ -8,7 +8,7 @@
 - 国ごとの容量に集計すると、国際再生可能エネルギー機関（IRENA）の2023年の統計との決定係数は太陽光で0.96、陸上風力で0.93。ただし世界の太陽光の容量は574.5GW少なく出る[1]
 - 対象は1万m²を超える太陽光と、ローター径47m以上の陸上の風車で、屋根置きと洋上風力は入らない。容量は面積と基数からの粗い換算で、検証用データに対する個々の設備の再現率は19.6%と低い[1]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-global-renewables-watch&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-global-renewables-watch&utm_content=top#quiz）
 
 ## どんな使い方か
 

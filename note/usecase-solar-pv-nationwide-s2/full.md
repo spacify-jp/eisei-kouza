@@ -8,7 +8,7 @@
 - メガワット級の設備は森林に建つものが最も多く、ゴルフ場や埋立地なども使われている。小規模の設備は農地（とくに水田）と建物にも多い[1]
 - 50kW未満（約600m²）の設備は検出の限界を下回り得る。薄膜型のパネルや、間隔の広い配置は見逃す。地図は2022年秋の1時点で、元の土地利用は2009年の地図との比較[1]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-solar-pv-nationwide-s2&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-solar-pv-nationwide-s2&utm_content=top#quiz）
 
 ## どんな使い方か
 

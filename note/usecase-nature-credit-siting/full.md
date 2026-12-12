@@ -8,7 +8,7 @@
 - 公表されている事例の中身と、公表されていない数字
 - 衛星で分かるのは面積と変化までで、炭素の量には現地調査が要ること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nature-credit-siting&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nature-credit-siting&utm_content=top#quiz）
 
 ## どんな使い方か
 

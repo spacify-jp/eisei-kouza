@@ -8,7 +8,7 @@
 - 衛星の推計を郡ごとにまとめた値と、現地の家計調査の消費額の相関は0.57だった[1]。衛星で分かるのは地域の平均で、世帯や個人は選べない
 - 富の推計は公開データで、画像を買わずに使えた[1][3]。お金がかかるのは、給付そのもの（農村の給付の予算は約400万ドル）と、推計を確かめる調査や電話の聞き取りである[1]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-togo-novissi-poverty-targeting&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-togo-novissi-poverty-targeting&utm_content=top#quiz）
 
 ## どんな使い方か
 

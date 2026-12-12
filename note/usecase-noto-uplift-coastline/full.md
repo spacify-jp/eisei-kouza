@@ -8,7 +8,7 @@
 - 速報の衛星データが、現地測量とどの程度合っていたか（約4mの隆起に対して4.10m）[3]
 - 衛星データで決められることと、現地に行かないと分からないこと
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-noto-uplift-coastline&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-noto-uplift-coastline&utm_content=top#quiz）
 
 ## どんな使い方か
 

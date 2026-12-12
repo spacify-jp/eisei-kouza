@@ -502,8 +502,8 @@ NOTE_FOOTER_HEAD = "Satellite to Decision について"
 NOTE_FOOTER_LEAD = "衛星データを「使う側」の判断材料を、どの衛星会社にも解析会社にも属さない立場で発信しています。"
 # 最後のバナー。最初の2枚は講座のサイト（2026-12-10、佐藤さんの依頼「note に講座へのリンクを積極的に貼る」。前の ban-learn＝旧サイトの学習プログラムは外した）
 NOTE_BANNERS = [
-    ("ban-sdb-quiz", "https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_content=footer#quiz"),
-    ("ban-sdb-career", "https://spacify-jp.github.io/sdb-course/career/intro/?utm_source=note&utm_medium=article&utm_content=footer"),
+    ("ban-sdb-quiz", "https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_content=footer#quiz"),
+    ("ban-sdb-career", "https://satellite-to-decision.com/career/intro/?utm_source=note&utm_medium=article&utm_content=footer"),
     ("ban-casebook", "https://spacify-jp.github.io/eisei-kouza/casebook/index.html"),
     ("ban-report", "https://spacify-jp.github.io/eisei-kouza/landscape/index.html"),
     ("ban-youtube", "https://www.youtube.com/@Satellite-to-Decision-JP"),

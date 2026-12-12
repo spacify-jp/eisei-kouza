@@ -8,7 +8,7 @@
 - 2026年時点の限界。衛星の通過より早くは撮れない、観測後3時間以内の解析提供は目標、24時間365日の対応は将来の目標、利用者が対価を払う仕組みだが金額は公開されていない[1][3][4]
 - 災害対策本部のどの工程に入れるか、受け取る被災状況のデータで何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-japan-disaster-charter&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-japan-disaster-charter&utm_content=top#quiz）
 
 ## どんな使い方か
 

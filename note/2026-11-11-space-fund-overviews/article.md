@@ -4,7 +4,7 @@
 
 JAXAの宇宙戦略基金が、2026年11月9日に「衛星データ利用システム実装加速化事業」の「技術開発課題の概要」を公表しました[1]。採択されたのは、国内向けの開発・実証（補助）が10件、海外での開発・実証と社会実装の基盤整備（委託）が6件、開発・実証の環境整備（委託）が1件の、合わせて17件です[2]。このうち5件の概要は「契約締結・交付決定後に公表」とされ、今の時点では読めません[2]。
 
-（ここに ban-sdb-career.png｜https://spacify-jp.github.io/sdb-course/career/intro/?utm_source=note&utm_medium=article&utm_campaign=2026-11-11-space-fund-overviews&utm_content=top）
+（ここに ban-sdb-career.png｜https://satellite-to-decision.com/career/intro/?utm_source=note&utm_medium=article&utm_campaign=2026-11-11-space-fund-overviews&utm_content=top）
 
 採択の結果そのものは、この事業の追加公募を取り上げた10月の時事解説で触れています。今回公表されたのは、課題ごとの目的、想定する利用者、目指す時期を書いた概要です[2]。インフラを管理する組織、自治体、建設コンサルにとっては、数年後に「衛星データで、これができます」と提案されるものの中身が、先に読める資料になります。この記事では、発注する側の仕事に近い課題を選んで、何が書かれていて、何がまだ分からないかを整理します。
 

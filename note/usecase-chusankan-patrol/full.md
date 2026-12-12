@@ -8,7 +8,7 @@
 - 公表されている費用と効果、そして効果が出にくい条件
 - 同じ型を、ほかの業務に持ち込むときに確かめること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-chusankan-patrol&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-chusankan-patrol&utm_content=top#quiz）
 
 ## どんな使い方か
 

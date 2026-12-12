@@ -8,7 +8,7 @@
 - 2026年時点の限界。検出精度88.3%[1]の意味、撮影角度による誤認、必要な解像度、そして課税の判断は衛星では分からないこと
 - 市町村の資産税課の業務のどこに入れるか、受け取るデータで何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-fixed-asset-change-ai-nagano&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-fixed-asset-change-ai-nagano&utm_content=top#quiz）
 
 ## どんな使い方か
 

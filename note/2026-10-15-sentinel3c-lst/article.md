@@ -4,7 +4,7 @@
 
 欧州の地球観測計画コペルニクスの衛星 Sentinel-3C が、打ち上げ後の最初の画像と計測結果を送ってきました。2026年10月13日に、コペルニクスの公式サイトで公開されています[1]。
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-10-15-sentinel3c-lst&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-10-15-sentinel3c-lst&utm_content=top#quiz）
 
 Sentinel-3Cは、2026年9月14日（現地時間）に南米の仏領ギアナからVega Cロケットで打ち上げられた、Sentinel-3シリーズの3機目の衛星です[2]。Sentinel-3は、海と陸の色、海面と地表の温度、海面の高さを測る衛星で、データは無償で公開されています[2]。
 

@@ -8,7 +8,7 @@
 - 舞鶴市の「約67,000筆から約1,500筆へ」[1]という数字の中身と、ほかの自治体にそのまま当てはめられない理由
 - 公表されている参考価格と、自治体の側に残る費用
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-farmland-auto-judge&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-farmland-auto-judge&utm_content=top#quiz）
 
 ## どんな使い方か
 

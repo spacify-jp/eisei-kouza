@@ -8,7 +8,7 @@
 - TSMは有機物だけでなく無機物も含む指標で、現地の有機物の濃度と直接は照合されていない。TSMが高い場所をそのままブルーカーボンの多い場所とはみなせない[1][2]
 - この研究の使いどころは、採水や堆積物の調査の地点を選ぶ「計画の段階」で、炭素量の算定ではない。衛星のデータは公開されており、費用は現地の測定にかかる
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coastal-tsm-blue-carbon&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coastal-tsm-blue-carbon&utm_content=top#quiz）
 
 ## どんな使い方か
 

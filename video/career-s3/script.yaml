@@ -21,9 +21,9 @@ summary: 宇宙業界への転職を考えている方へ。法人営業、企�
 tags: [宇宙業界 転職, 宇宙ビジネス 転職 未経験, 衛星データ 仕事, 宇宙 仕事 種類, 宇宙業界 勉強]
 links:
   - label: 無料の「宇宙業界の仕事入門」（6ステップ。この動画の対応表の全体はステップ3）
-    url: https://spacify-jp.github.io/sdb-course/career/intro/
+    url: https://satellite-to-decision.com/career/intro/
   - label: 宇宙業界で働きたい方へ（学ぶ順番と、検定の位置づけ）
-    url: https://spacify-jp.github.io/sdb-course/career/
+    url: https://satellite-to-decision.com/career/
 figure_plan:  # 何を図解するか（patterns/outputs/video.md の「図解の設計」）
   - 今の経験と、近い衛星データの仕事の対応（カード）
   - 対応表の見方：今の経験で話せること／自分で学ぶこと（左右の対比）
@@ -104,8 +104,8 @@ scenes:
   - kind: cta
     heading: 対応表の全体は、無料の仕事入門で
     action: 対応表の全体と練習問題は、無料の「宇宙業界の仕事入門」のステップ3で（ログイン不要）
-    url: spacify-jp.github.io/sdb-course/career/intro/
-    url_full: https://spacify-jp.github.io/sdb-course/career/intro/s3/
+    url: satellite-to-decision.com/career/intro/
+    url_full: https://satellite-to-decision.com/career/intro/s3/
     credits:
       - "表は目安です。転職や採用を約束するものではありません。会社や職種によって、仕事の中身も求められることも違います"
     say: 対応表の全体と練習問題は、無料の、宇宙業界の仕事入門のステップ3にあります。業界の地図、仕事の種類、できないこと、学ぶ順番まで、6つのステップで、ログインしなくても読めます。説明欄のリンクから開いてみてください。

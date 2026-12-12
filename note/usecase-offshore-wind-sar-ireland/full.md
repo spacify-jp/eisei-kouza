@@ -8,7 +8,7 @@
 - 2年分の衛星データを気象ブイと比べた結果、風速は平均で約0.4m/s低く出るが、長期の統計にすると平均風力密度の誤差は約10%と約5%に収まった[1]
 - 観測が朝夕の決まった時刻に限られ、出るのは高さ10mの風である限界と、区域選定のどの工程に入るか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-offshore-wind-sar-ireland&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-offshore-wind-sar-ireland&utm_content=top#quiz）
 
 ## どんな使い方か
 

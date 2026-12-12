@@ -8,7 +8,7 @@
 - 2026年時点の限界。日本域版の格子は約1km[3]、洪水予測の適中率は約25%で捕捉率は約90%[4]。予報値は気象業務法により一般に公開されず、共同研究の相手に限られる[2][3]
 - 自治体の防災の業務のどこに入れるか、受け取る危険度の地図で何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-todays-earth-flood-forecast&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-todays-earth-flood-forecast&utm_content=top#quiz）
 
 ## どんな使い方か
 

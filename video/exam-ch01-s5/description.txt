@@ -1,29 +1,29 @@
 NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤
 
 ▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
-https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=top#quiz
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=top#quiz
 
 ■ この動画の内容
 サテライトデータビジネス検定の第1章、ステップ5です。NASAがISSへの物資と宇宙飛行士の輸送を民間から買う形に移した流れ、節目ごとに払う開発支援（COTS）の進め方、1980年代のランドサットの民営化と今の違い、そして日本のH-IIAとH3の打ち上げが三菱重工業へ段階的に移っていることを、章の要点に絞って解説します。
 
 ▶ 宿題の答えと本文・出典は、無料の講座の第1章で（ログイン不要）
-https://spacify-jp.github.io/sdb-course/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5#ch01/s5
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5#ch01/s5
 
 ▶ 無料の講座のトップ（第1〜2章と10問の力試し）
-https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5
+https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5
 
 ▶ Kindle 版の教科書（1,980円）
-https://spacify-jp.github.io/sdb-course/book/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5
+https://satellite-to-decision.com/book/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5
 
 ■ Satellite to Decision について
 衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
 こんな方のために作っています：
-・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about-3
-・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about-4
-・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about-5
-・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about-6
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about-6
 LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
-サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s5&utm_content=about
 
 ■ 章立て
 0:00 国が民間からサービスを買う時代へ

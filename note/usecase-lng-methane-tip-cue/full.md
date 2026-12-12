@@ -8,7 +8,7 @@
 - 2026年時点の限界。性能の検証はこれからで結果は未公表、分解能10kmと3kmで分かること、検出限界、そして衛星だけでは国際的な報告の枠組み（OGMP 2.0）の施設単位の測定とは認められないこと
 - LNGの買い手や金融機関の業務のどこに入れるか、受け取るデータで何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-lng-methane-tip-cue&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-lng-methane-tip-cue&utm_content=top#quiz）
 
 ## どんな使い方か
 

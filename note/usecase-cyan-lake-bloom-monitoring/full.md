@@ -8,7 +8,7 @@
 - 州の注意報と照らした検証では、87の湖で一致率73%、注意報の69%を衛星が捉えた[8]。ユタ湖の2017年の例では、現地の検査で見つからなかったアオコを衛星が先に捉え、注意報を早めたことで約37万ドルの健康被害を避けたと試算された[10]
 - 測れるのは、幅が3画素（300m四方の画素3つ）以上ある湖の水面近くの藍藻の量だけで、毒素の量は測れない[4][8]。冬は約7割の湖でデータが欠ける[5]。衛星は「どの湖で採水するか」を決める材料で、注意報の根拠は採水の結果になる
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-cyan-lake-bloom-monitoring&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-cyan-lake-bloom-monitoring&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -8,7 +8,7 @@
 - 保険料は政府が全額出し、1世帯あたり牛5頭分（5熱帯家畜単位）を保険にかける[2][3]。政府の資料では、3年間の保険料4.6億ケニア・シリングに対し、支払いは合計7.05億シリングだった[2]
 - 支払いは地域の指数で決まるので、個々の世帯の損害とはずれる（ベーシスリスク）[3]。世界銀行の調査では、指数を信頼できると答えた人は半分をわずかに超える程度で、登録の仕組みが分からないという声が多かった[3]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-klip-pastoral-drought-insurance&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-klip-pastoral-drought-insurance&utm_content=top#quiz）
 
 ## どんな使い方か
 

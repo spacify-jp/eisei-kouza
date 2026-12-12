@@ -8,7 +8,7 @@
 - 国内の0.5MW以上の8,725施設の改変面積は229.211km²で、自然保護区の中にも1,027施設（約35km²）があった結果[1]
 - 施設の範囲は画像から人が描いており、小さな施設は対象外という限界と、業務のどの工程に入るか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-solar-siting-ecosystem-nies&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-solar-siting-ecosystem-nies&utm_content=top#quiz）
 
 ## どんな使い方か
 

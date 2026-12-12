@@ -8,7 +8,7 @@
 - 2015〜2025年の10年で、8,759件の成果物を届け、1万6,000枚以上の衛星画像を処理し、約270万km²を対象にした[4]。2015〜2020年の事業費として、欧州委員会は4,760万ユーロをFrontexに出すと発表した[5]
 - 小さなゴムボートは、無償のSentinel-1のレーダー画像では1〜5画素にしか写らず、穏やかな水面でしか見つけられなかったという実験がある[8]。衛星は巡視の行き先を決める材料で、救助や摘発は現場の部隊が行う
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-frontex-copernicus-border-surveillance&utm_content=top#quiz）
 
 ## どんな使い方か
 

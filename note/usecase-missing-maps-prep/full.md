@@ -8,7 +8,7 @@
 - 衛星画像をなぞって作る地図で分かることと、現地の人が足さないと分からないこと
 - 同じ型を、海外での調査や支援の事前準備に持ち込むときに確かめること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-missing-maps-prep&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-missing-maps-prep&utm_content=top#quiz）
 
 ## どんな使い方か
 

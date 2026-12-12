@@ -8,7 +8,7 @@
 - 2026年時点の限界。予測を職員にしか配信できない法の制約[1]、約1km格子[4]の予測で分かること・分からないこと、予測の空振り
 - 保険会社や自治体の業務のどこに入れるか、受け取るデータで何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-forecast-nagano-cmap&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-forecast-nagano-cmap&utm_content=top#quiz）
 
 ## どんな使い方か
 

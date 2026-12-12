@@ -8,7 +8,7 @@
 - オランダのOrbital Eyeは、欧州の無償のレーダ衛星Sentinel-1で管路の沿線の変化を見つけ、巡回員のタブレットに知らせる仕組みを、2015年に2社で試行した[1][2]。2026年の同社の説明では、約20か国の40を超える顧客が使っている[5]
 - 観測は数日から12日おきで、その日の工事は止められない。農地や港の無害な変化を除く工夫と、現地の確認が欠かせない。検出できる大きさと誤報の率は公表されていない[1][3][4]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-pipeline-third-party-sar&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-pipeline-third-party-sar&utm_content=top#quiz）
 
 ## どんな使い方か
 

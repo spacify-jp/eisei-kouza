@@ -8,7 +8,7 @@
 - 海洋保護区の区域案や沿岸開発の環境配慮で、地図をどの工程に入れるか
 - 地図は無料だが、費用はどこにかかるか。商用で使うときの利用条件
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coral-reef-habitat-atlas&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coral-reef-habitat-atlas&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -8,7 +8,7 @@
 - 要請から結果までの時間と、判読できる浸水の大きさの目安
 - 自治体や企業が同じ仕組みを使うときに、先に決めておくこと
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-extent-emergency&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-flood-extent-emergency&utm_content=top#quiz）
 
 ## どんな使い方か
 

@@ -6,7 +6,7 @@
 - 元データの格子の粗さから来る限界と、現場の計測と組み合わせる理由
 - 無償の公的データの上に有償サービスが成り立つ構造と、費用の見方
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-aquaculture-ocean-data&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-aquaculture-ocean-data&utm_content=top#quiz>>
 
 ## どんな使い方か
 

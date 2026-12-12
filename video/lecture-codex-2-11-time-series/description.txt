@@ -1,7 +1,7 @@
 衛星データの時系列解析：Sentinel-2の1年分でAIが誤る3点を見抜く
 
 ▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）
-https://spacify-jp.github.io/sdb-course/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-11-time-series&utm_content=top
+https://satellite-to-decision.com/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-11-time-series&utm_content=top
 
 ■ この動画の内容
 Sentinel-2の1年分の画像から、農地の区画（筆）ごとに植生の指数の推移を並べ、作物の暦と照らす「時系列解析」の章。2機で5日ごとの撮影から雲の日を除くと残る日は偏ること、筆の縁の画素を外すこと、欠けた日を線でつながないことを、しくみから見ます。画像全体の雲の割合で日を選ぶ、縁の画素を平均に混ぜる、欠けた期間を直線で補う、という3つの誤りを、AIが返したコードを一緒にレビューして見つけます。推移のグラフと表を手元で確かめる練習と、宿題つき。
@@ -10,18 +10,18 @@ Sentinel-2の1年分の画像から、農地の区画（筆）ごとに植生の
 https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-2-11-time-series.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-11-time-series
 
 🎓 当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技 基礎級。サテライトデータビジネス検定とは別のものです）
-https://spacify-jp.github.io/sdb-course/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-11-time-series&utm_content=cert
+https://satellite-to-decision.com/courses/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-11-time-series&utm_content=cert
 ※ 動画の中の資格名「衛星データマーケッター」は旧名です（2026年12月に「衛星データビジネス活用」へ改名しました）
 
 ■ Satellite to Decision について
 衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
 こんな方のために作っています：
-・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://spacify-jp.github.io/sdb-course/
-・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://spacify-jp.github.io/sdb-course/career/
-・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://spacify-jp.github.io/sdb-course/exam/
-・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://spacify-jp.github.io/sdb-course/articles/
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/
 LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
-サイト：https://spacify-jp.github.io/sdb-course/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-11-time-series&utm_content=about
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-2-11-time-series&utm_content=about
 
 ■ 章立て
 0:00 時系列解析：1年分の推移を筆ごとに並べる

@@ -8,7 +8,7 @@
 - カリフォルニア州は2023年に、サクラメント・サンホアキン・デルタ（約75万エーカー、約30万ha）の各取水口に流量計の設置を義務づけたが、数千の取水口があって負担が大きかった。代替の制度（Delta ACP）で、農家はOpenETの値で消費量を推定して報告でき、2024年の記事の時点で農家の70%超がこの方法を選んだ[1]
 - 精度の検証（2024年、学術誌Nature Water）では、米国の152か所の地上観測と比べて、農地での6モデルの平均の誤差は月15.8mm（観測の17%）、相関係数の二乗は0.9。低木地と森林では精度が落ちる[2]。日本の小区画への適用、雲の多い地域、消費量と取水量の違いには注意が要る
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-openet-irrigation-water-use&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-openet-irrigation-water-use&utm_content=top#quiz）
 
 ## どんな使い方か
 

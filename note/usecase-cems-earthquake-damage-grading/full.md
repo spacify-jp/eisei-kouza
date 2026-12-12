@@ -8,7 +8,7 @@
 - 使ったのは、地震の翌日から3日間に撮った1m未満の光学画像で、人が目で判読した。雲のために多くの画像を手配し直し、全20地区の解析が終わったのは地震の3日後だった[1][5]。建物単位で判読できたのは20地区のうち10地区で、残りは被害を受けた市街地の面積（ha）で示された[1]
 - 真上からの画像では、外壁や内部の損傷は見えない[6]。トルコの防災当局（AFAD）が地震の翌日に発表した倒壊建物の確認数6,444棟に対し[5]、衛星の推定は数え方が違い、そのまま比べられない。地図とデータは誰でも閲覧・ダウンロードできるが、作成を依頼できるのは各国の決められた窓口だけである[1][4]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-cems-earthquake-damage-grading&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-cems-earthquake-damage-grading&utm_content=top#quiz）
 
 ## どんな使い方か
 

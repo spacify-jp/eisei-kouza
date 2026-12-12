@@ -8,7 +8,7 @@
 - 新居浜市の実装検証で公表された絞り込みの割合と、見つかった漏水の数
 - 衛星が示すのは「疑い」までで、現地の音聴調査が残る理由
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-water-leak-screening&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-water-leak-screening&utm_content=top#quiz）
 
 ## どんな使い方か
 

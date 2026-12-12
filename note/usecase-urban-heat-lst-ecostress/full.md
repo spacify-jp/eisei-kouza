@@ -8,7 +8,7 @@
 - 衛星が測るのは地面の温度で、気温ではない。夜は地面の温度と気温が近いが、昼は地面の方が気温より高くなる[1]。画素は約69m×38mで、雲があると観測できず、観測の時刻は日によって変わる[2][3]
 - 都市の中で「どの地区が暑いか」の偏りを面で見るのに向く。一方で、熱中症の患者がどこで出るかは衛星では分からず、保健の統計と重ねる作業は人が行う。データは無償で、費用は解析と照合の人件費にかかる[3]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-urban-heat-lst-ecostress&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-urban-heat-lst-ecostress&utm_content=top#quiz）
 
 ## どんな使い方か
 

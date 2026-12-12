@@ -8,7 +8,7 @@
 - 対象の期間は2002〜2016年分で、格子は5〜25km。地表面温度、NDVI、エアロゾルは雲があると欠ける。家や集落の単位の解析はできない[1]
 - JAXAの2022年の検討では、公衆衛生分野の研究事例は多いが、現場のリスク評価や対策に使う社会実装にはさらなる研究の蓄積が要るとされた。衛星が測るのはエアロゾルや地表面温度で、疫学で使うPM2.5濃度や気温とは別の量[2]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-jpmap-epidemiology-env-data&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-jpmap-epidemiology-env-data&utm_content=top#quiz）
 
 ## どんな使い方か
 

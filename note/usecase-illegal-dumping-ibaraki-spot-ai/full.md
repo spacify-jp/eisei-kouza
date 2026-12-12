@@ -8,7 +8,7 @@
 - 2026年時点の限界。衛星が拾うのは地表の変化で、投棄か正規の工事かは台帳と現地で決まる。実証の精度の数字は、確かめた範囲では公表されていない[1][6]
 - 都道府県の廃棄物対策の業務のどこに入れるか、受け取る地図で何を決めるか、費用はどこにかかるか。神奈川県が2026年度に支援する同じ型の実証の金額[3][4][5]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-illegal-dumping-ibaraki-spot-ai&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-illegal-dumping-ibaraki-spot-ai&utm_content=top#quiz）
 
 ## どんな使い方か
 

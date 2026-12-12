@@ -8,7 +8,7 @@
 - 国のガイドラインと自治体の検証で分かっている、見つけられる大きさと誤りの種類
 - 無償の画像で始められる範囲と、費用がかかる所
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-illegal-fill-monitoring&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-illegal-fill-monitoring&utm_content=top#quiz）
 
 ## どんな使い方か
 

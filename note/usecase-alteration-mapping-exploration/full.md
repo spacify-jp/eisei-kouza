@@ -8,7 +8,7 @@
 - 独立行政法人石油天然ガス・金属鉱物資源機構（JOGMEC）が公表している解析の手法と、チリの斑岩銅鉱床での例
 - データは無償で手に入る一方、鉱物を見分けるバンドは2008年4月以降の観測が使えないという、2026年時点の限界
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-alteration-mapping-exploration&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-alteration-mapping-exploration&utm_content=top#quiz）
 
 ## どんな使い方か
 

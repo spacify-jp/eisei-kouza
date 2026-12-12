@@ -8,7 +8,7 @@
 - 2026年時点の限界。SARだけでは見逃しが多いこと、伐採跡地との誤読、地域ごとに推定式が変わること
 - 林野行政や都道府県の林務部局の災害対応のどこに入れるか、受け取るデータで何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-forest-road-damage-estimate&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-forest-road-damage-estimate&utm_content=top#quiz）
 
 ## どんな使い方か
 

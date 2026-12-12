@@ -8,7 +8,7 @@
 - 衛星の解析結果が、噴火警戒レベルや立入規制の判断にどう使われているか
 - 国の枠組みの外で同じ監視をするとき、費用がかかる所
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-volcano-insar-inflation&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-volcano-insar-inflation&utm_content=top#quiz）
 
 ## どんな使い方か
 

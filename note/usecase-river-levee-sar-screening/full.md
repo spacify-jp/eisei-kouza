@@ -8,7 +8,7 @@
 - 2026年時点の限界。分解能は3m四方のメッシュ、観測は年2〜3回、精度は10mm単位。過去に護岸が洗掘された箇所や高水敷の陥没は、直接は拾えませんでした[1][2]
 - 巡視の前のスクリーニングとして業務に入れるなら、どの工程に置き、受け取る時系列で何を決め、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-river-levee-sar-screening&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-river-levee-sar-screening&utm_content=top#quiz）
 
 ## どんな使い方か
 

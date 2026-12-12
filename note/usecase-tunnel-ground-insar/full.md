@@ -8,7 +8,7 @@
 - 「ミリ単位」と言われる精度が、どんな条件で成り立つか
 - 衛星では測れないことと、地上の計測が残る理由
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-tunnel-ground-insar&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-tunnel-ground-insar&utm_content=top#quiz）
 
 ## どんな使い方か
 

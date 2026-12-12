@@ -8,7 +8,7 @@
 - 世界のサンゴ礁の95%を5km格子で直接監視できる一方[1]、礁の中の水温差や、実際に白化したかどうかは分からないこと
 - 保全計画や観光業の運航判断に入れるときの工程と、お金がかかる所（データは無料、費用は調査と対策に残る）
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coral-bleaching-alert&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coral-bleaching-alert&utm_content=top#quiz）
 
 ## どんな使い方か
 

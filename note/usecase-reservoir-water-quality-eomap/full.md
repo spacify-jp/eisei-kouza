@@ -8,7 +8,7 @@
 - モザンビークの長さ270kmのカオラバッサ湖では、EOMAPとダムの運営会社が共同で、土砂の多い水の流れと、藻の発生を衛星で追った（2024年の報告）[2]。イタリアとギリシャの2つの貯水池では、2013〜2018年の雲のない画像400枚で水質の変化を描き、現地の測定23組との比べで、クロロフィルの相関は0.88以上だった[3]
 - 測れる水面は、Sentinel-2で50m四方以上。岸から1〜2画素は使わない[1]。アオコの目安は濃度ではなく、定性的な指標[1]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-reservoir-water-quality-eomap&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-reservoir-water-quality-eomap&utm_content=top#quiz）
 
 ## どんな使い方か
 

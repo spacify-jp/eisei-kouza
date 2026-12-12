@@ -6,7 +6,7 @@
 - 2023年度の15災害を判読した公表結果（適合率は70〜100%、再現率は6〜30%[1]）と、見逃しが増える条件
 - 「空振りは少ないが、見逃しは多い」という性質を前提に、第一報としてどう使い、何を決めるか
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-sar-landslide-screening&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-sar-landslide-screening&utm_content=top#quiz>>
 
 ## どんな使い方か
 

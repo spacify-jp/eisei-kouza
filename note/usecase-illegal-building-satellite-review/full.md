@@ -8,7 +8,7 @@
 - 2025年12月の整理リストには「違法建築の監視」の項目がなく、本格運用に進んだ記録はない。同じ国土交通省の「不法盛土の監視」はガイドラインが出て衛星が使われ、「都市計画基礎調査の土地利用現況調査」は実施要領に衛星画像が補助資料として書かれた[1][2]
 - 衛星で分かるのは「建物らしい形が増えた」ことまで。建築確認の記録との照合と、特定行政庁（建築主事を置く自治体）による現地の確認がなければ、違反かどうかは決まらない[3]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-illegal-building-satellite-review&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-illegal-building-satellite-review&utm_content=top#quiz）
 
 ## どんな使い方か
 

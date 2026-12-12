@@ -8,7 +8,7 @@
 - 導入の前に要った、台帳と地番図の表記統一と、過去の確認結果の提供
 - 衛星では直接判定できない畦畔やかんがい機能を、現場でどう扱っているか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-three-program-field-check&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-three-program-field-check&utm_content=top#quiz）
 
 ## どんな使い方か
 

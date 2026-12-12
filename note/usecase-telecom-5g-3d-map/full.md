@@ -8,7 +8,7 @@
 - 公開されている価格の例（25km²で55万円、7日間）[3]と、お金がかかる所
 - 水平2m・高さ1〜2mの地図[2]で分かることと、現地でしか分からないこと
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-telecom-5g-3d-map&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-telecom-5g-3d-map&utm_content=top#quiz）
 
 ## どんな使い方か
 

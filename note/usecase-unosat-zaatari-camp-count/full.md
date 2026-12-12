@@ -8,7 +8,7 @@
 - 解析は、国連難民高等弁務官事務所（UNHCR）の求めで毎月更新され、支援機関が活動の計画と見直しに使った[1]。2013年8月から9月で住居は約643棟（2.4%）減っていた[1]
 - 画像で数えられるのは建物の数と増減まで。キャンプの人数（約8万人とされる）は、画像の解析とは別の数字として書かれている[2]。人数や暮らしの状態は、現地の登録や調査で決まる
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-unosat-zaatari-camp-count&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-unosat-zaatari-camp-count&utm_content=top#quiz）
 
 ## どんな使い方か
 

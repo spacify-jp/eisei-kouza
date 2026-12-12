@@ -8,7 +8,7 @@
 - 2026年時点の限界。載せられるのは提供元が公開した画像だけで、地点の特定は手作業。画像は撮影時点の姿で、いつ誰が壊したかは別の情報が要る[1][3]
 - 報道機関、博物館、教育機関の特設サイトや教材の制作工程のどこに入れるか、受け取るものは何か、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-war-damage-satellite-map-archive&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-war-damage-satellite-map-archive&utm_content=top#quiz）
 
 ## どんな使い方か
 

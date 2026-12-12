@@ -8,7 +8,7 @@
 - 2026年時点の限界。使えた観測は14地点・23日分[2]、対象はエネルギー部門だけ、雲の多い国では観測点が少ない[1]、後継のいぶきGWはデータの検証がこれから
 - 環境当局やそれを支援するコンサルタントが、国の排出量の目録を作る工程のどこに入れるか、受け取るデータで何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-national-inventory-gosat&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-national-inventory-gosat&utm_content=top#quiz）
 
 ## どんな使い方か
 

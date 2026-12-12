@@ -8,7 +8,7 @@
 - 衛星で絞れるのは「前回から変わった疑いのある区画」までで、用途の確定や低未利用地の認定は現地と台帳で行うという限界
 - 都道府県と市町村の調査の工程に入れるときの手順、受け取るデータで決められること、商用画像が前提になる費用の考え方
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-city-planning-landuse-survey&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-city-planning-landuse-survey&utm_content=top#quiz）
 
 ## どんな使い方か
 

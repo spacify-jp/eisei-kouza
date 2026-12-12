@@ -8,7 +8,7 @@
 - 出穂後の限られた時期に雲のない画像が要ること、小さな圃場は欠測になることなど、2026年時点の限界
 - JAや県の営農指導に入れるときの工程、受け取るデータで決められること、費用がかかる所
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-rice-harvest-timing-map&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-rice-harvest-timing-map&utm_content=top#quiz）
 
 ## どんな使い方か
 

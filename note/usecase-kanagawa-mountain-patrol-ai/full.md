@@ -8,7 +8,7 @@
 - 2026年時点の限界。実証は始まったばかりで結果はなく、検知の精度、画像の取得の頻度と費用、通知から現地確認までの業務設計が課題とされています[3]
 - 自治体の見回りのどの工程に入れるか、受け取る変化の一覧で何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-kanagawa-mountain-patrol-ai&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-kanagawa-mountain-patrol-ai&utm_content=top#quiz）
 
 ## どんな使い方か
 

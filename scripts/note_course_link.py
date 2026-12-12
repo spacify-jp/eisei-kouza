@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SDB = "https://spacify-jp.github.io/sdb-course/"
+SDB = "https://satellite-to-decision.com/"
 BANNERS = ROOT / "design" / "note" / "banners"
 # 場面 → (バナー, 行き先)
 DEST = {1: ("ban-sdb-quiz", "learn/#quiz"), 2: ("ban-sdb-career", "career/intro/"), 3: ("ban-sdb-exam", "exam/")}
