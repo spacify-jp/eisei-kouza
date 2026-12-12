@@ -1,33 +1,33 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "channels": {
   "ja": {
    "name": "Satellite to Decision JP",
    "subscribers": 83,
-   "views": 358,
-   "videos": 57,
+   "views": 368,
+   "videos": 59,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "RELATED_VIDEO",
-     "views": 153,
-     "minutes": 193
+     "views": 163,
+     "minutes": 210
     },
     {
      "source": "SUBSCRIBER",
-     "views": 80,
+     "views": 87,
      "minutes": 7
     },
     {
      "source": "YT_CHANNEL",
-     "views": 27,
+     "views": 28,
      "minutes": 91
     },
     {
      "source": "YT_SEARCH",
-     "views": 25,
-     "minutes": 5
+     "views": 28,
+     "minutes": 6
     },
     {
      "source": "NO_LINK_OTHER",
@@ -51,10 +51,10 @@
     }
    ],
    "last_28d": {
-    "views": 306,
+    "views": 327,
     "subscribersGained": 5,
     "subscribersLost": 0,
-    "averageViewPercentage": 10.94
+    "averageViewPercentage": 11
    },
    "search_terms_28d": [
     {
@@ -79,7 +79,7 @@
   "en": {
    "name": "Satellite to Decision ",
    "subscribers": 0,
-   "views": 206,
+   "views": 210,
    "videos": 46,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
@@ -91,7 +91,7 @@
     },
     {
      "source": "YT_SEARCH",
-     "views": 60,
+     "views": 64,
      "minutes": 25
     },
     {
@@ -126,10 +126,10 @@
     }
    ],
    "last_28d": {
-    "views": 160,
+    "views": 164,
     "subscribersGained": 0,
     "subscribersLost": 0,
-    "averageViewPercentage": 15.17
+    "averageViewPercentage": 14.66
    },
    "search_terms_28d": [
     {
@@ -194,8 +194,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 2,
-   "avg_view_sec": 50,
-   "avg_view_pct": 11.6,
+   "avg_view_sec": 37,
+   "avg_view_pct": 8.6,
    "subs_gained": 0,
    "subs_lost": 0,
    "retention": {}
@@ -430,8 +430,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 15,
-   "avg_view_sec": 231,
-   "avg_view_pct": 29.0,
+   "avg_view_sec": 118,
+   "avg_view_pct": 14.8,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -446,7 +446,12 @@
    "duration": "PT13M33S",
    "views": 12,
    "likes": 1,
-   "comments": 0
+   "comments": 0,
+   "minutes": 6,
+   "avg_view_sec": 199,
+   "avg_view_pct": 24.5,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-codex-0-4-reproducible",
@@ -521,6 +526,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-night-light-economic-activity-en",
+   "id": "h1FV2V13Gww",
+   "title": "Reading local economic activity from satellite night lights",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-28",
+   "yt_title": "Reading local economic activity from satellite night lights",
+   "duration": "PT6M51S",
+   "views": 9,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 6,
+   "avg_view_pct": 1.5,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "report-infra-players-en",
    "id": "HqBEtYBKOpM",
    "title": "The satellite data market: who's who",
@@ -571,24 +594,6 @@
    "minutes": 12,
    "avg_view_sec": 187,
    "avg_view_pct": 31.1,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "usecase-night-light-economic-activity-en",
-   "id": "h1FV2V13Gww",
-   "title": "Reading local economic activity from satellite night lights",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-28",
-   "yt_title": "Reading local economic activity from satellite night lights",
-   "duration": "PT6M51S",
-   "views": 8,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 6,
-   "avg_view_pct": 1.5,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -701,6 +706,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "lecture-codex-5-21-atmospheric-gas",
+   "id": "Ku0xHd0Dflo",
+   "title": "衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-08",
+   "yt_title": "衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か",
+   "duration": "PT12M29S",
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 4,
+   "avg_view_pct": 0.6,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "usecase-coral-bleaching-alert-en",
    "id": "rF_X71o7z6U",
    "title": "Satellite data for daily coral bleaching alerts, free from NOAA",
@@ -748,9 +771,9 @@
    "views": 5,
    "likes": 0,
    "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 1,
-   "avg_view_pct": 0.2,
+   "minutes": 10,
+   "avg_view_sec": 302,
+   "avg_view_pct": 49.3,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -785,8 +808,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 7,
-   "avg_view_pct": 2.0,
+   "avg_view_sec": 13,
+   "avg_view_pct": 3.4,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -879,19 +902,6 @@
    "avg_view_pct": 50.1,
    "subs_gained": 0,
    "subs_lost": 0
-  },
-  {
-   "vid": "lecture-codex-5-21-atmospheric-gas",
-   "id": "Ku0xHd0Dflo",
-   "title": "衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-08",
-   "yt_title": "衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か",
-   "duration": "PT12M29S",
-   "views": 4,
-   "likes": 0,
-   "comments": 0
   },
   {
    "vid": "report-infra-world-market-en",
@@ -998,6 +1008,24 @@
    "minutes": 1,
    "avg_view_sec": 43,
    "avg_view_pct": 11.5,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "usecase-lng-methane-tip-cue-en",
+   "id": "kJKzdXbPIV4",
+   "title": "Satellite data to verify methane in the LNG supply chain",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-28",
+   "yt_title": "Satellite data to verify methane in the LNG supply chain",
+   "duration": "PT7M35S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 2,
+   "avg_view_pct": 0.4,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1128,6 +1156,19 @@
    "subs_lost": 0
   },
   {
+   "vid": "lecture-codex-6-23-maps-and-tables",
+   "id": "THICQW8Uz6Y",
+   "title": "衛星データを台帳の表と地図に：800筆が210筆に減る落とし穴",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-11",
+   "yt_title": "衛星データを台帳の表と地図に：800筆が210筆に減る落とし穴",
+   "duration": "PT12M17S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "usecase-ai-3d-city-digital-twin-en",
    "id": "SBBhF5Lb8o8",
    "title": "Building 3D cities from satellites to show flood risk to residents",
@@ -1218,20 +1259,20 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-lng-methane-tip-cue-en",
-   "id": "kJKzdXbPIV4",
-   "title": "Satellite data to verify methane in the LNG supply chain",
-   "channel": "en",
+   "vid": "usecase-frontex-copernicus-border-surveillance",
+   "id": "L4M0xr3YNhw",
+   "title": "衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²",
+   "channel": "ja",
    "kind": "usecase",
-   "published": "2026-11-28",
-   "yt_title": "Satellite data to verify methane in the LNG supply chain",
-   "duration": "PT7M35S",
+   "published": "2026-12-09",
+   "yt_title": "衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²",
+   "duration": "PT8M38S",
    "views": 3,
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 2,
-   "avg_view_pct": 0.4,
+   "avg_view_sec": 1,
+   "avg_view_pct": 0.3,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1264,7 +1305,12 @@
    "duration": "PT4M54S",
    "views": 2,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 10,
+   "avg_view_pct": 3.4,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-agri-municipal-spec",
@@ -1373,19 +1419,6 @@
    "avg_view_pct": 12.7,
    "subs_gained": 0,
    "subs_lost": 0
-  },
-  {
-   "vid": "usecase-frontex-copernicus-border-surveillance",
-   "id": "L4M0xr3YNhw",
-   "title": "衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²",
-   "channel": "ja",
-   "kind": "usecase",
-   "published": "2026-12-09",
-   "yt_title": "衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²",
-   "duration": "PT8M38S",
-   "views": 2,
-   "likes": 0,
-   "comments": 0
   },
   {
    "vid": "usecase-nakaboshi-flooding-check-en",
@@ -1656,6 +1689,19 @@
    "comments": 0
   },
   {
+   "vid": "exam-ch01-s5",
+   "id": "Cm0tQhDWdB4",
+   "title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-12",
+   "yt_title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
+   "duration": "PT6M50S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "lecture-codex-4-18-ml-classification",
    "id": "E1SrDnL0c3A",
    "title": "衛星データの機械学習による分類：確認用で99.8%が出たら、答えが漏れている",
@@ -1664,19 +1710,6 @@
    "published": "2026-12-04",
    "yt_title": "衛星データの機械学習による分類：確認用で99.8%が出たら、答えが漏れている",
    "duration": "PT21M31S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "lecture-codex-6-23-maps-and-tables",
-   "id": "THICQW8Uz6Y",
-   "title": "衛星データを台帳の表と地図に：800筆が210筆に減る落とし穴",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-11",
-   "yt_title": "衛星データを台帳の表と地図に：800筆が210筆に減る落とし穴",
-   "duration": "PT12M17S",
    "views": 0,
    "likes": 0,
    "comments": 0
