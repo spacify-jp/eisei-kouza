@@ -1,0 +1,52 @@
+宇宙基本法・宇宙活動法・リモセン法の違い｜サテライトデータビジネス検定 第1章⑥
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s6&utm_content=top#quiz
+
+■ この動画の内容
+サテライトデータビジネス検定の第1章、ステップ6です。2008年の宇宙基本法で日本の宇宙政策が開発中心から利用中心へ向きを変えた流れ、名前の似た宇宙条約・宇宙基本法・宇宙活動法・衛星リモセン法の区別、そしてJ-SPARCや宇宙戦略基金、防衛の衛星コンステレーションのPFI事業といった国と民間が組む仕組みを、章の要点に絞って解説します。
+
+▶ 宿題の答えと本文・出典は、無料の講座の第1章で（ログイン不要）
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s6#ch01/s6
+
+▶ 無料の講座のトップ（第1〜2章と10問の力試し）
+https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s6
+
+▶ Kindle 版の教科書（1,980円）
+https://satellite-to-decision.com/book/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s6
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s6&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s6&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s6&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s6&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch01-s6&utm_content=about
+
+■ 章立て
+0:00 似た名前の法律、何が違う？
+0:30 この動画で押さえること
+0:54 日本の宇宙政策の歩み
+1:51 国内の宇宙市場を、倍に
+2:19 何を決めているかで、区別する
+3:18 高分解能のデータは、誰にでも渡せるわけではない
+4:01 国と民間が組む仕組み
+5:05 練習問題
+5:33 正解はウ
+6:12 宿題
+6:36 答え合わせは、無料の講座で
+
+■ 出典と表記
+出典：内閣府 宇宙開発戦略推進事務局「宇宙政策基礎資料」（2026年2月）、JAXA「沿革 宇宙開発事業団（NASDA）」
+出典：UNOOSA「Treaty on Principles Governing the Activities of States in the Exploration and Use of Outer Space（Outer Space Treaty）」
+出典：内閣府 宇宙政策委員会資料「衛星リモートセンシング記録の適正な取扱いの確保に関する法律（通称 衛星リモセン法）」、内閣府 宇宙政策「許認可の申請手続き」
+出典：衆議院「人工衛星等の打上げ及び人工衛星の管理に関する法律等の一部を改正する法律」（令和8年法律第39号、2026年6月17日公布）
+出典：JAXA「新たな事業を共創する研究開発プログラム『宇宙イノベーションパートナーシップ（J-SPARC）』の開始について」（2018年5月）、文部科学省「宇宙戦略基金」
+出典：防衛省「入札公告 衛星コンステレーションの整備・運営等事業」（2025年7月8日）
+出典：防衛省「衛星コンステレーションの整備・運営等事業に関する実施方針に対する質問回答」
+音声：AivisSpeech: Lux（ACML 1.0）/ Style-Bert-VITS2　案内役：Lux
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
