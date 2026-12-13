@@ -1,0 +1,39 @@
+# note記事「作物保険の保険金を、坪刈りと衛星データなどの収量推定で決める：インドのYES-TECH」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星などの技術に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星などの技術が行う
+    items:
+    - 地区ごとの収量を推定する
+    - 坪刈りの地点を選ぶ
+    - 損害の広がりを示す
+  right:
+    title: 州政府と保険会社が行う
+    items:
+    - 坪刈りで収量を量る
+    - 技術と坪刈りの重みを決める
+    - 地区の収量を確定して払う
+  note: 衛星が測るのは生育の様子で、実の重さではない
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 坪刈りと大きく食い違う地区
+    text: 州の担当者が指摘
+    role: none
+  - title: 農家の不満の報告
+    text: 支払いの遅れと額
+    role: none
+  - title: 衛星の名前と精度が非公表
+    text: 外から良し悪しを測れない
+    role: none
+  - title: 雨季は雲が多い
+    text: 光学では見えない日が続く
+    role: none
+  - title: 小さな畑は画素に混ざる
+    text: 作物を分けにくい
+    role: none

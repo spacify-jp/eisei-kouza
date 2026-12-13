@@ -1,0 +1,39 @@
+# note記事「約2万8,000km²の開発地の工事を、高分解能の衛星データで毎月確かめる」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星の画像が行う
+    items:
+    - 開発区域を毎月撮る
+    - 位置とゆがみを直す
+    - 前の月との違いを見せる
+  right:
+    title: 開発会社が行う
+    items:
+    - 計画図を重ねて進み具合を確かめる
+    - ずれや環境の変化を現地で確かめる
+    - 月ごとの報告と工事の手配に使う
+  note: 写るのは上から見える外形で、建物の中は見えない
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 日々の工程は追えない
+    text: 撮影は月1回
+    role: none
+  - title: 建物の中は見えない
+    text: 設備や配管の進み具合は不明
+    role: none
+  - title: 雲の日と夜は撮れない
+    text: 光学の衛星の性質
+    role: none
+  - title: 計画図の位置合わせに頼る
+    text: 座標の付いた図面が要る
+    role: none
+  - title: 成果は公表されていない
+    text: 契約額と期間も非公開
+    role: none
