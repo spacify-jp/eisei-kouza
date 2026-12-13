@@ -1,0 +1,94 @@
+# 検定対策の動画「よくある誤解を見抜く」（exam-ch01-tf）の図。事実は台本と講座の第1章 tf（と、その元の s3・s5・s7）にあるものだけ。
+# 動画の図は絵で描く（illust。2026-12-10 佐藤さんの決定）
+figures:
+  - id: iss
+    type: illust
+    between: VS
+    alt: ISSは米国が単独でつくったという思い込みは誤り。1998年に15か国の政府がISSの政府間協定に署名し、各国が分担して建設と運用をしている。日本は実験棟「きぼう」を担当している
+    note: "出どころ：NASA「20 Years Ago: Station Partners Sign Intergovernmental Agreement (IGA)」／JAXA 宇宙情報センター「国際宇宙ステーション計画」"
+    panels:
+      - bg: space
+        ground: none
+        caption: "思い込み：米国が単独でつくった"
+        role: none
+        art:
+          - {a: iss, x: .5, y: .3, size: .8}
+          - {a: flag, x: .3, y: .9, size: 1.0, color: blue}
+          - {a: person, x: .72, y: .98, pose: think, face: worried, shirt: "#8a949c", size: .9}
+          - {a: check, x: .5, y: .62, size: 1.1, ok: false}
+      - bg: space
+        ground: none
+        caption: "実際：15か国の政府が分担"
+        role: satellite
+        art:
+          - {a: iss, x: .5, y: .28, size: .8}
+          - {a: flag, x: .12, y: .95, size: .7, color: blue}
+          - {a: flag, x: .26, y: .95, size: .7, color: red}
+          - {a: flag, x: .4, y: .95, size: .7, color: green}
+          - {a: flag, x: .54, y: .95, size: .7, color: gold}
+          - {a: handshake, x: .8, y: .85, size: .7}
+          - {a: big, x: .5, y: .62, text: "15", unit: か国, size: .8}
+          - {a: label, x: .72, y: .08, text: "日本は「きぼう」", color: warm}
+
+  - id: constellation
+    type: illust
+    between: VS
+    alt: 衛星コンステレーションを、大型の静止衛星1機で地球全体を常に観測する仕組みと考えるのは誤り。多数の衛星を組み合わせて動かす仕組みで、最近の商業のものは比較的小さな衛星を低い軌道（高度2,000km以内）に数多く並べ、撮る回数を増やす
+    note: "出どころ：内閣府「宇宙政策基礎資料」（2026年2月）。低い軌道は高度2,000km以内"
+    panels:
+      - bg: space
+        ground: none
+        caption: "思い込み：大きな衛星1機で常に"
+        role: none
+        art:
+          - {a: earth, x: .5, y: .72, size: .9}
+          - {a: satellite, x: .5, y: .16, size: 1.2}
+          - {a: check, x: .82, y: .4, size: 1.0, ok: false}
+          - {a: question, x: .2, y: .4, size: 1.0}
+      - bg: space
+        ground: none
+        caption: "実際：多数の衛星を組み合わせる"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .72, size: .9}
+          - {a: orbit, x: .5, y: .6, size: .9}
+          - {a: satellite, x: .14, y: .5, size: .45}
+          - {a: satellite, x: .34, y: .4, size: .45}
+          - {a: satellite, x: .62, y: .38, size: .45}
+          - {a: satellite, x: .86, y: .48, size: .45}
+          - {a: check, x: .86, y: .16, size: .9}
+          - {a: label, x: .42, y: .12, text: "撮る回数が増える", color: warm}
+
+  - id: nasa
+    type: illust
+    alt: NASAがISSへの輸送を民間から買う形に移した流れを3コマで。2008年に物資輸送の最初の契約を民間と結んだ。2012年から民間の補給船が物資を運んでいる。宇宙飛行士はシャトルの引退後しばらくロシアのソユーズで運ばれ、2020年にスペースX社の宇宙船が認定を受けてから民間の輸送を使うようになった
+    note: "出どころ：NASA Office of Inspector General（商業の乗員・物資輸送の計画についての報告）"
+    panels:
+      - bg: day
+        ground: city
+        caption: "2008年 物資輸送の契約"
+        role: human
+        art:
+          - {a: person, x: .2, y: .98, pose: point, face: smile, shirt: "#2f6fb3", size: .85}
+          - {a: office, x: .78, y: .92, size: .8}
+          - {a: handshake, x: .5, y: .5, size: .8}
+          - {a: doc, x: .5, y: .22, size: .55, stamp: true, title: 契約}
+      - bg: space
+        ground: none
+        caption: "2012年 民間の補給船"
+        role: satellite
+        art:
+          - {a: iss, x: .62, y: .26, size: .55}
+          - {a: rocket, x: .3, y: .62, size: .8, fly: true}
+          - {a: earth, x: .5, y: .86, size: .7}
+          - {a: label, x: .62, y: .5, text: "物資を運ぶ", color: navy}
+      - bg: space
+        ground: none
+        caption: "2020年 民間の宇宙船を認定"
+        role: gold
+        art:
+          - {a: iss, x: .66, y: .24, size: .55}
+          - {a: rocket, x: .26, y: .38, size: .7, fly: true}
+          - {a: person, x: .82, y: .98, pose: cheer, face: happy, shirt: "#ff6b2c", size: .8, flip: true}
+          - {a: check, x: .2, y: .82, size: .7}
+          - {a: label, x: .66, y: .58, text: "宇宙飛行士も民間で", color: warm}
