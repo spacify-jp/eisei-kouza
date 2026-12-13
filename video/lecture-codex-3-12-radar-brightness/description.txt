@@ -1,5 +1,7 @@
 衛星データのSAR解析入門：Sentinel-1の明るさでAIが誤る3点
 
+▶ まず無料の10問力試し（約5分・登録なし）：サテライトデータビジネス検定 対策講座
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-12-radar-brightness&utm_content=quiz#quiz
 ▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）
 https://satellite-to-decision.com/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-3-12-radar-brightness&utm_content=top
 

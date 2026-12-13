@@ -80,7 +80,9 @@ def refresh(vid, text, ctx):
     lines = text.rstrip("\n").split("\n")
     title, rest = lines[0], lines[1:]
     # 1. 題名のすぐ下のリンク（前の版の2行を外して、今の行き先に）
-    if len(rest) >= 3 and rest[0] == "" and rest[1].startswith("▶") and "utm_content=top" in rest[2]:
+    if len(rest) >= 5 and rest[0] == "" and rest[1].startswith("▶") and "utm_content=quiz" in rest[2] and "utm_content=top" in rest[4]:
+        rest = rest[5:]   # 力試しの行つき（2026-12-13 から）
+    elif len(rest) >= 3 and rest[0] == "" and rest[1].startswith("▶") and "utm_content=top" in rest[2]:
         rest = rest[3:]
     body = "\n".join(rest)
     # 2. 資格の行
