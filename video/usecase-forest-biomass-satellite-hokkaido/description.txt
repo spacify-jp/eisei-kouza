@@ -1,5 +1,7 @@
 衛星データで森林の材積を推定：北海道が光学4種とSAR2種を比べる実証
 
+▶ まず無料の10問力試し（約5分・登録なし）：サテライトデータビジネス検定 対策講座
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=quiz#quiz
 ▶ 農業・林業の活用事例と市場：業界のページ（無料の事例集つき）
 https://satellite-to-decision.com/articles/industry/agri/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-biomass-satellite-hokkaido&utm_content=top
 
