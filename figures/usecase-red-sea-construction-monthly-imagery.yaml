@@ -1,0 +1,75 @@
+# ユースケースの記事「約2万8,000km²の開発地の工事を、高分解能の衛星データで毎月確かめる：サウジアラビアの紅海」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星の画像が行う
+      items:
+        - 開発区域を毎月撮る
+        - 位置とゆがみを直す
+        - 前の月との違いを見せる
+    right:
+      title: 開発会社が行う
+      items:
+        - 計画図を重ねて進み具合を確かめる
+        - ずれや環境の変化を現地で確かめる
+        - 月ごとの報告と工事の手配に使う
+    note: 写るのは上から見える外形で、建物の中は見えない
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 日々の工程は追えない
+        text: 撮影は月1回
+        role: none
+      - title: 建物の中は見えない
+        text: 設備や配管の進み具合は不明
+        role: none
+      - title: 雲の日と夜は撮れない
+        text: 光学の衛星の性質
+        role: none
+      - title: 計画図の位置合わせに頼る
+        text: 座標の付いた図面が要る
+        role: none
+      - title: 成果は公表されていない
+        text: 契約額と期間も非公開
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 月ごとの衛星画像を工事の管理に入れる手順
+    steps:
+      - title: 区域を決める
+        text: 工事と自然環境
+        who: human
+      - title: 毎月撮る
+        text: 位置とゆがみを補正
+        who: satellite
+      - title: 計画図と重ねる
+        text: GISとBIM
+        who: satellite
+      - title: 現地で確認
+        text: ずれと変化の所だけ
+        who: human
+      - title: 月報と手配
+        text: 遅れた区域を見直す
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 広くて回りにくい事業地
+        text: 約2万8,000km²
+      - title: 造成や外形の進み具合
+        text: 上から見える
+      - title: 雲の多い季節が長い
+        text: 撮れない月が出る
+      - title: 建物の中や設備の工事
+        text: 衛星では見えない

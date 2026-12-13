@@ -2389,6 +2389,7 @@ usecases:
   verified: true
 - 'no': 120
   name: 牧草指数による家畜保険
+  slug: ibli-livestock-insurance-ndvi
   theme: 保険・金融
   field: 保険
   stage: 商用
@@ -2547,6 +2548,7 @@ usecases:
   verified: true
 - 'no': 128
   name: 大規模開発の工事進捗の月次確認
+  slug: red-sea-construction-monthly-imagery
   theme: インフラ・建設
   field: 建設・土木
   stage: 商用
@@ -2566,6 +2568,7 @@ usecases:
   verified: true
 - 'no': 129
   name: 作物保険の収量推定
+  slug: india-pmfby-yes-tech-yield
   theme: 保険・金融
   field: 保険
   stage: 商用

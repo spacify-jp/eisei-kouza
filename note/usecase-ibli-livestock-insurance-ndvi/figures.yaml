@@ -1,0 +1,39 @@
+# note記事「牧草の不足を衛星データで測り、家畜を調べずに保険金を払う：IBLI」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星の植生指数が行う
+    items:
+    - 地域の牧草の状態を測る
+    - 過去の記録と比べられる
+    - 干ばつの深さを数字にする
+  right:
+    title: 保険会社と研究機関が行う
+    items:
+    - 指数と家畜の死の関係を確かめる
+    - 牧畜民に売り、仕組みを説明する
+    - 基準を下回った地域に払う
+  note: 衛星が測るのは牧草の緑で、家畜ではない
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 個々の群れの損害とずれる
+    text: 支払いは地域の指数で決まる
+    role: none
+  - title: 雲の多い時期は測りにくい
+    text: 植生指数は光学の値
+    role: none
+  - title: 灌木と牧草を分けにくい
+    text: 広域の画素は数百m級
+    role: none
+  - title: 家畜の状態は写らない
+    text: 病気や盗難は指数に出ない
+    role: none
+  - title: 数字は2015年ごろまで
+    text: 今の規模は語れない
+    role: none
