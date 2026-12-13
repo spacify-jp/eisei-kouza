@@ -1,47 +1,47 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "channels": {
   "ja": {
    "name": "Satellite to Decision JP",
    "subscribers": 83,
-   "views": 368,
-   "videos": 59,
+   "views": 377,
+   "videos": 60,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "RELATED_VIDEO",
-     "views": 163,
-     "minutes": 210
+     "views": 171,
+     "minutes": 213
     },
     {
      "source": "SUBSCRIBER",
-     "views": 87,
+     "views": 88,
      "minutes": 7
     },
     {
      "source": "YT_CHANNEL",
-     "views": 28,
-     "minutes": 91
+     "views": 31,
+     "minutes": 94
     },
     {
      "source": "YT_SEARCH",
-     "views": 28,
-     "minutes": 6
+     "views": 30,
+     "minutes": 12
     },
     {
      "source": "NO_LINK_OTHER",
-     "views": 12,
-     "minutes": 24
+     "views": 18,
+     "minutes": 48
     },
     {
      "source": "EXT_URL",
-     "views": 5,
-     "minutes": 0
+     "views": 6,
+     "minutes": 2
     },
     {
      "source": "YT_OTHER_PAGE",
-     "views": 3,
+     "views": 5,
      "minutes": 10
     },
     {
@@ -51,10 +51,10 @@
     }
    ],
    "last_28d": {
-    "views": 327,
+    "views": 350,
     "subscribersGained": 5,
     "subscribersLost": 0,
-    "averageViewPercentage": 11
+    "averageViewPercentage": 11.32
    },
    "search_terms_28d": [
     {
@@ -79,7 +79,7 @@
   "en": {
    "name": "Satellite to Decision ",
    "subscribers": 0,
-   "views": 210,
+   "views": 214,
    "videos": 46,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
@@ -91,18 +91,18 @@
     },
     {
      "source": "YT_SEARCH",
-     "views": 64,
-     "minutes": 25
+     "views": 73,
+     "minutes": 26
+    },
+    {
+     "source": "NO_LINK_OTHER",
+     "views": 8,
+     "minutes": 6
     },
     {
      "source": "EXT_URL",
      "views": 7,
      "minutes": 8
-    },
-    {
-     "source": "NO_LINK_OTHER",
-     "views": 6,
-     "minutes": 2
     },
     {
      "source": "SUBSCRIBER",
@@ -126,10 +126,10 @@
     }
    ],
    "last_28d": {
-    "views": 164,
+    "views": 175,
     "subscribersGained": 0,
     "subscribersLost": 0,
-    "averageViewPercentage": 14.66
+    "averageViewPercentage": 14.93
    },
    "search_terms_28d": [
     {
@@ -157,27 +157,27 @@
    "views": 51,
    "likes": 0,
    "comments": 0,
-   "minutes": 39,
-   "avg_view_sec": 82,
-   "avg_view_pct": 9.1,
+   "minutes": 54,
+   "avg_view_sec": 107,
+   "avg_view_pct": 11.8,
    "subs_gained": 0,
    "subs_lost": 0,
    "retention": {
     "0.05": [
-     0.536,
-     0.336
+     0.533,
+     0.333
     ],
     "0.25": [
-     0.107,
-     0.382
+     0.133,
+     0.396
     ],
     "0.5": [
-     0.071,
-     0.449
+     0.1,
+     0.453
     ],
     "0.95": [
-     0.071,
-     0.376
+     0.1,
+     0.424
     ]
    }
   },
@@ -193,9 +193,9 @@
    "views": 40,
    "likes": 0,
    "comments": 0,
-   "minutes": 2,
-   "avg_view_sec": 37,
-   "avg_view_pct": 8.6,
+   "minutes": 5,
+   "avg_view_sec": 63,
+   "avg_view_pct": 14.5,
    "subs_gained": 0,
    "subs_lost": 0,
    "retention": {}
@@ -248,7 +248,7 @@
    "views": 20,
    "likes": 0,
    "comments": 0,
-   "minutes": 2,
+   "minutes": 3,
    "avg_view_sec": 24,
    "avg_view_pct": 7.2,
    "subs_gained": 0,
@@ -292,6 +292,42 @@
    "subs_lost": 0
   },
   {
+   "vid": "lecture-codex-6-22-field-check-combo",
+   "id": "Vha6Xd08bx4",
+   "title": "衛星データの現地確認：抜き取り20件で「見逃し0%」は本当か",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-09",
+   "yt_title": "衛星データの現地確認：抜き取り20件で「見逃し0%」は本当か",
+   "duration": "PT13M33S",
+   "views": 16,
+   "likes": 1,
+   "comments": 0,
+   "minutes": 9,
+   "avg_view_sec": 52,
+   "avg_view_pct": 6.4,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "usecase-conflict-damage-verification-en",
+   "id": "-d72-Il8TOY",
+   "title": "Verifying conflict damage with satellite data and AI",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-27",
+   "yt_title": "Verifying conflict damage with satellite data and AI",
+   "duration": "PT6M7S",
+   "views": 16,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 9,
+   "avg_view_pct": 2.6,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-codex-3-12-radar-brightness",
    "id": "PkCvQu1b5s8",
    "title": "衛星データのSAR解析入門：Sentinel-1の明るさでAIが誤る3点",
@@ -307,24 +343,6 @@
    "avg_view_sec": 177,
    "avg_view_pct": 14.1,
    "subs_gained": 1,
-   "subs_lost": 0
-  },
-  {
-   "vid": "usecase-conflict-damage-verification-en",
-   "id": "-d72-Il8TOY",
-   "title": "Verifying conflict damage with satellite data and AI",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-27",
-   "yt_title": "Verifying conflict damage with satellite data and AI",
-   "duration": "PT6M7S",
-   "views": 14,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 1,
-   "avg_view_sec": 9,
-   "avg_view_pct": 2.6,
-   "subs_gained": 0,
    "subs_lost": 0
   },
   {
@@ -432,24 +450,6 @@
    "minutes": 15,
    "avg_view_sec": 118,
    "avg_view_pct": 14.8,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "lecture-codex-6-22-field-check-combo",
-   "id": "Vha6Xd08bx4",
-   "title": "衛星データの現地確認：抜き取り20件で「見逃し0%」は本当か",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-09",
-   "yt_title": "衛星データの現地確認：抜き取り20件で「見逃し0%」は本当か",
-   "duration": "PT13M33S",
-   "views": 12,
-   "likes": 1,
-   "comments": 0,
-   "minutes": 6,
-   "avg_view_sec": 199,
-   "avg_view_pct": 24.5,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -609,9 +609,9 @@
    "views": 7,
    "likes": 0,
    "comments": 0,
-   "minutes": 2,
-   "avg_view_sec": 41,
-   "avg_view_pct": 3.7,
+   "minutes": 9,
+   "avg_view_sec": 110,
+   "avg_view_pct": 9.9,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -645,9 +645,9 @@
    "views": 6,
    "likes": 0,
    "comments": 0,
-   "minutes": 9,
-   "avg_view_sec": 198,
-   "avg_view_pct": 30.2,
+   "minutes": 11,
+   "avg_view_sec": 131,
+   "avg_view_pct": 20.0,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -987,9 +987,9 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "minutes": 3,
-   "avg_view_sec": 98,
-   "avg_view_pct": 15.9,
+   "minutes": 4,
+   "avg_view_sec": 88,
+   "avg_view_pct": 14.2,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1102,6 +1102,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "lecture-agri-variable-fertilizer",
+   "id": "Tx_slzI3_8I",
+   "title": "衛星データで可変施肥：小麦の収量6〜18%増に要る3つの条件",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-11-15",
+   "yt_title": "衛星データで可変施肥：小麦の収量6〜18%増に要る3つの条件",
+   "duration": "PT12M43S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 21,
+   "avg_view_pct": 2.8,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-codex-1-1-what-pixels-measure",
    "id": "6QRi9Ue4Cj4",
    "title": "衛星データの画素の値を反射率に直す：Sentinel-2の倍率10000とずらし",
@@ -1169,6 +1187,24 @@
    "comments": 0
   },
   {
+   "vid": "report-forest-players-en",
+   "id": "Kow0OfgI9n4",
+   "title": "Forest carbon from space - who sells it, who verifies it, who buys it | Satellite Data",
+   "channel": "en",
+   "kind": "report",
+   "published": "2026-11-26",
+   "yt_title": "Forest carbon from space - who sells it, who verifies it, who buys it | Satellite Data",
+   "duration": "PT7M21S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 5,
+   "avg_view_pct": 1.3,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "usecase-ai-3d-city-digital-twin-en",
    "id": "SBBhF5Lb8o8",
    "title": "Building 3D cities from satellites to show flood risk to residents",
@@ -1198,9 +1234,9 @@
    "views": 3,
    "likes": 0,
    "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 2,
-   "avg_view_pct": 0.5,
+   "minutes": 7,
+   "avg_view_sec": 152,
+   "avg_view_pct": 33.9,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1271,8 +1307,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 1,
-   "avg_view_pct": 0.3,
+   "avg_view_sec": 25,
+   "avg_view_pct": 4.9,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1308,7 +1344,7 @@
    "comments": 0,
    "minutes": 0,
    "avg_view_sec": 10,
-   "avg_view_pct": 3.4,
+   "avg_view_pct": 3.6,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1331,24 +1367,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "lecture-agri-variable-fertilizer",
-   "id": "Tx_slzI3_8I",
-   "title": "衛星データで可変施肥：小麦の収量6〜18%増に要る3つの条件",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-11-15",
-   "yt_title": "衛星データで可変施肥：小麦の収量6〜18%増に要る3つの条件",
-   "duration": "PT12M43S",
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 21,
-   "avg_view_pct": 2.8,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
    "vid": "report-forest-cases-overseas-en",
    "id": "kb_10uDLGyE",
    "title": "How the world monitors forests and carbon from orbit | Satellite Data",
@@ -1363,24 +1381,6 @@
    "minutes": 0,
    "avg_view_sec": 0,
    "avg_view_pct": 0,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "report-forest-players-en",
-   "id": "Kow0OfgI9n4",
-   "title": "Forest carbon from space - who sells it, who verifies it, who buys it | Satellite Data",
-   "channel": "en",
-   "kind": "report",
-   "published": "2026-11-26",
-   "yt_title": "Forest carbon from space - who sells it, who verifies it, who buys it | Satellite Data",
-   "duration": "PT7M21S",
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 5,
-   "avg_view_pct": 1.3,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1467,7 +1467,12 @@
    "duration": "PT6M15S",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 95,
+   "avg_view_pct": 25.3,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-agri-service-selection",
@@ -1655,7 +1660,12 @@
    "duration": "PT7M42S",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-wildfire-hotspot-firms-en",
@@ -1697,6 +1707,19 @@
    "published": "2026-12-12",
    "yt_title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
    "duration": "PT6M50S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "vid": "exam-ch01-s6",
+   "id": "Io_XeuvxvWc",
+   "title": "宇宙基本法・宇宙活動法・リモセン法の違い｜サテライトデータビジネス検定 第1章⑥",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-12",
+   "yt_title": "宇宙基本法・宇宙活動法・リモセン法の違い｜サテライトデータビジネス検定 第1章⑥",
+   "duration": "PT6M57S",
    "views": 0,
    "likes": 0,
    "comments": 0
