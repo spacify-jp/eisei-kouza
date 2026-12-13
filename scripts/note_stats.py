@@ -6,7 +6,9 @@
 2026-12-13：note のプレミアムで、Mac の note_dashboard.py がダッシュボードの数字も pv.json に入れる。
   notes{key: 全期間の閲覧}（前からの形）に加えて、detail[key].{all,d28,d7}.{pv,imp,likes,comments,sales}、
   periods.{all,d28,d7}.total、referrers.{all,d28,d7}（note の流入元）、sales.{this_month_yen,unpaid_yen}、membership.plans。
-  記事ごとに pv_7d・pv_28d・sales を、全体に periods（期間の合計）・sales（売上）・referrers・membership を載せる。
+  記事ごとに pv_7d・pv_28d を、全体に periods（期間の合計）・referrers を載せる。
+  売上（sales）とメンバーシップは公開のこのリポジトリに載せない（2026-12-13 佐藤さん）。Mac は売上を非公開の
+  spacify-jp/sdb-course-private の ops/metrics/note_sales.json に送る。pv.json に混ざっていても、ここで捨てる。
   どれも無ければ載せない（null）。前の形の pv.json でもそのまま動く。
 
 出力：
@@ -85,7 +87,7 @@ def totals(periods):
         if isinstance(t, (int, float)):
             t = {"pv": t}
         if isinstance(t, dict):
-            out[span] = {k: v for k, v in t.items() if isinstance(v, (int, float))}
+            out[span] = {k: v for k, v in t.items() if isinstance(v, (int, float)) and k != "sales"}
     return out or None
 
 
@@ -121,7 +123,6 @@ def main():
             "pv": pv.get(key),
             "pv_7d": period(detail, key, "d7", "pv"),
             "pv_28d": period(detail, key, "d28", "pv"),
-            "sales": period(detail, key, "all", "sales"),
             "hashtags": [h.get("hashtag", {}).get("name") for h in n.get("hashtags") or []],
             "images": n.get("imageCount"),
         })
@@ -130,9 +131,7 @@ def main():
              "note_count": creator.get("noteCount"), "pv_source": "pv.json" if pv else "なし（Mac の投稿スクリプトが入れる）",
              "pv_updated": pvj.get("updated"),
              "periods": totals(pvj.get("periods")),
-             "sales": pvj.get("sales") if isinstance(pvj.get("sales"), dict) else None,
              "referrers": pvj.get("referrers") if isinstance(pvj.get("referrers"), dict) else None,
-             "membership": pvj.get("membership") if isinstance(pvj.get("membership"), dict) else None,
              "notes": rows}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
