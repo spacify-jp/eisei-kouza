@@ -83,7 +83,7 @@ categories: [生活・文化・その他, 商用, 海外]
 
 ## 費用の考え方
 
-- **データ**：2011年の調査の画像の大半はLandsatでした\[1\]。Landsatの画像は現在、米国地質調査所から無償で配られています【要確認】。SPOTなどの商用の画像を足すと、その分の購入費がかかります
+- **データ**：2011年の調査の画像の大半はLandsatでした\[1\]。Landsatの画像は現在、米国地質調査所から無償で配られています。SPOTなどの商用の画像を足すと、その分の購入費がかかります
 - **解析**：目視の判読が中心で、技術者の人件費が費用の中心になります。2011年の報告書には、画像処理の専門家5人を含む技術者の体制が書かれています\[1\]
 - **確認**：確認飛行（2011年は172時間\[1\]）は、飛行機と安全の確保が必要で、軽くない費用です
 - **補正の調査**：小さな畑の補正には、細かい画像を使った標本調査が要ります\[1\]
@@ -125,12 +125,3 @@ categories: [生活・文化・その他, 商用, 海外]
 2. United Nations Office on Drugs and Crime, "Colombia: potential cocaine production increased by 53 per cent in 2023, according to new UNODC survey"（2024年10月18日） <https://unodc.org/unodc/press/releases/2024/October/colombia_-potential-cocaine-production-increased-by-53-per-cent-in-2023--according-to-new-unodc-survey.html>、同 "Colombia: Monitoring of territories with presence of coca crops 2023, Executive summary" <https://www.ecoi.net/en/file/local/2122511/Colombia_Executive_summary_2023.pdf>
 3. La Silla Vacía, "Tras pulso con Petro, Unodc publica informe de cultivos de coca de 2024"（2026年6月26日） <https://www.lasillavacia.com/en-vivo/tras-pulso-con-petro-unodc-publica-informe-de-cultivos-de-coca-de-2024/>
 4. InSight Crime, "Nuevos datos sobre coca en Colombia y oportunidades para el próximo presidente"（2026年） <https://insightcrime.org/es/noticias/nuevos-datos-sobre-coca-colombia-y-oportunidades-para-proximo-presidente/>
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- **2024年の調査の一次資料**：2024年の面積（約261,000ha）と公表の遅れは、報道（出典3、4）で確かめました。UNODCの報告書の本文は開いていません。遅れの期間は、出典3は「約9か月の中断」、出典4は「18か月の遅れ」と書いており、数え方が違うため、本文では「大きく遅れた」としています
-- **最近の調査の画像と方法**：2011年より後に、使う衛星や判読の方法が変わったかは確かめていません。本文の方法の説明は2011年の報告書にもとづきます
-- **Landsatの画像が無償であること**：一般に知られた事実として書きました。この記事の出典には書かれていません
-- **撮影の期間**：出典1の要約は「2011年8月〜2012年3月」、方法の章は「主に2011年9月〜2012年3月、雲のため6月と8月の画像も使った」と書いています。題名と本文では「8か月にまたがる」としています

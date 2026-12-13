@@ -42,7 +42,7 @@ Allen Coral Atlasは、米国のVulcan社の出資で始まり、アリゾナ州
 
 **濁った海と、緯度30度より極側は対象外。** 地図は澄んだ浅い海が対象で、濁りの強い海域と深い海域は礁の範囲から除かれています\[2\]。北緯30度から南緯30度の外にある冷水のサンゴも対象外です\[2\]。日本の本州沿岸の多くは、この範囲の外になります。
 
-**画像は2018〜2020年で、最新の状態ではない。** 地図のもとになった画像は2018〜2020年のものです\[3\]。その後の白化、台風、埋立てによる変化は反映されていません。地図を作る方法は繰り返せるため、定期的な更新が可能だとされていますが\[5\]、更新の予定は確かめられませんでした【要確認】。
+**画像は2018〜2020年で、最新の状態ではない。** 地図のもとになった画像は2018〜2020年のものです\[3\]。その後の白化、台風、埋立てによる変化は反映されていません。地図を作る方法は繰り返せるため、定期的な更新が可能だとされていますが\[5\]、更新の予定は確かめられませんでした。
 
 ## （仮）自社の業務に入れるなら
 
@@ -118,14 +118,3 @@ Allen Coral Atlasは、米国のVulcan社の出資で始まり、アリゾナ州
 6. Khaled bin Sultan Living Oceans Foundation「Evaluation of the Allen Coral Atlas benthic habitat map product for New Caledonia」（Andréfouët et al. 2024, Coral Reefs） <https://www.livingoceansfoundation.org/publication/evaluation-of-the-allen-coral-atlas-benthic-habitat-map-product-for-new-caledonia-using-representative-habitat-observations-from-a-multi%E2%80%91species-fishery-assessment>
 7. Allen Coral Atlas「Terms of Use」（2026年11月閲覧） <https://allencoralatlas.org/tou>
 8. ICRI（国際サンゴ礁イニシアティブ）「The Allen Coral Atlas and how you can help」（2021年4月7日） <https://icriforum.org/the-allen-coral-atlas-and-how-you-can-help/>
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- **下調べの出典（FAQ）のアドレス**：下調べに挙がっていた `allencoralatlas.org/faq/` は、FAQがResourcesページに含まれているため、出典1はResourcesページとしています
-- **地図の更新の予定**：出典5は方法が繰り返せるため定期的な更新が可能だとしていますが、次の更新の予定は確かめられませんでした
-- **地形の区分の数**：出典3の一覧では11区分です。2021年の紹介資料では12区分と書かれているものもあり、版によって違う可能性があります
-- **スリランカとモザンビークの利用例**：出典4（運営元の2021年の紹介資料）の記述で、各国政府の一次資料は確かめていません
-- **利用条件**：出典1（CC BY 4.0）と出典7（個人の非商用に限る）の記述が一致しないため、記事では両方を併記し、商用利用は運営元に確かめるよう書いています
-- **日本の海域が範囲外**：緯度の範囲（出典2）から書いています。沖縄など北緯30度より南の海域は範囲に入ります

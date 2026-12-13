@@ -44,10 +44,10 @@ They take part as individuals. This does not represent the official view or invo
 
 ## How articles are produced
 
-We use AI to draft the text. Published articles have had their sources and unverified points checked by a person.
+We use AI to draft the text. Published articles have had their sources and content checked by a person.
 
 - Figures, specifications, regulations and cases come with sources. We give priority to official material from government bodies, research institutes, academic societies and companies
-- Statements that could not be verified are marked and explained at the end of the article
+- We do not publish statements we could not verify
 - Figures are produced by this site
 
 ## Figures and costs

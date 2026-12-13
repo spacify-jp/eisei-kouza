@@ -52,17 +52,3 @@ Sentinel-1 で見られるユースケースと、無償データの入手の仕
 
 1. ESA Sentinel Online「Copernicus Sentinel-1 L1 and L2 Products: New Processing Baseline」（2026年10月21日） https://sentinels.copernicus.eu/web/sentinel/-/copernicus-sentinel-1-l1-and-l2-products-new-processing-baseline-21-10-26
 2. ESA Sentinel Online「Sentinel-1 SAR User Guide — Acquisition Modes」 https://sentinels.copernicus.eu/web/sentinel/user-guides/sentinel-1-sar/acquisition-modes
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- 運用に入った日（2026年10月21日）と、バージョン 4.1.1 は、出典1の英文（The new processing baseline was deployed on 21st of October 2026 / tag version 4.1.1 of the operational processor）によります
-- 「SM製品の距離方向の位置のずれの修正」は、出典1の Correction of range geolocation anomaly on stripmap (SM) products の訳です。ずれの大きさは書かれていません
-- 「標高データの種類」「軌道情報の品質を示す印」が付属情報（manifest）に記録される、は出典1の記述の訳です
-- 「混信（RFI）の可能性のある範囲は、印を付けたうえで計測値が提供される」は、出典1の Areas potentially impacted by RFI are now only flagged and the measurement is provided の訳です。「これまで計測値が外されていた」は、この文からの読みで、原文にそのままの記述はありません
-- 「陸域の標準の観測モードは IW、SM は小さな島と特別な要請のときだけ」は、出典2の The primary conflict-free modes are IW ... over land / SM mode is only used for small islands and on request for extraordinary events の訳です
-- 「日本の陸域で普段使われる製品は、今回の位置の修正の対象ではない」「版の境目で結果に段差が出ていないか確かめる」「過去の製品は古い版のまま」は、出典の記述からの読みです。出典にそのままの記述はありません
-- 題名の「無償」は、本編（データの入手方法と費用の考え方）の記述によります。今回の出典1と2には、費用の記述はありません
-- 「レベル1」「レベル2」の説明（画像の形にした製品、海上の風や波の製品）は、分かりやすさのために簡略にしています。原文の製品の名前（OWI、OSW など）は本文で省いています
-- この下書きは、原文を機械で読み取った内容をもとに書いています。数字と言い回しを原文で確かめてください

@@ -56,19 +56,3 @@
 1. NOAA NESDIS「Update #2 - Cessation of Suomi National Polar-orbiting Partnership (S-NPP) data to users on November 02, 2026 1300 UTC and Decommissioning」（2026年10月19日） https://www.nesdis.noaa.gov/news/update-2-cessation-of-suomi-national-polar-orbiting-partnership-s-npp-data-users-november-02-2026-1300-utc-and-decommissioning-issued-october-19-2026-1400-utc
 2. NASA Earthdata（FIRMS Team）「Transitioning from Suomi NPP VIIRS & OMPS: What FIRMS Users Need to Know」（2026年10月27日） https://www.earthdata.nasa.gov/news/blog/transitioning-from-suomi-npp-viirs-omps-what-firms-users-need-know
 3. NASA Earthdata「Suomi NPP」（打ち上げ日と観測装置の一覧） https://www.earthdata.nasa.gov/data/platforms/space-based-platforms/suomi-npp
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- 配信の終了の時刻「2026年11月2日13時（世界時）」は出典1と2の記述です。日本時間では同じ日の22時に当たりますが、本文では換算した時刻を書いていません。入れる場合は換算を確かめてください
-- 「12月1日から高度を段階的に下げ、南太平洋の上空で再突入」は出典1の記述（starting December 1, 2026 ... lowered incrementally through about December 12 / reenter over the South Pacific Ocean）の訳です。12日ごろまで、という期間は本文で省いています
-- 配信を止める理由について、出典1は「軌道上の資産を責任をもって管理するため」とだけ書いています。燃料や予算の記述はないため、本文では理由を書いていません
-- 「5つの観測装置」は出典3の一覧（ATMS、CERES、CrIS、OMPS、VIIRS）によります。出典1では、CrIS は2025年12月23日に先に運用を終えたとされ、11月2日に止まるのは残りの装置のデータです
-- 「火点の画素の大きさは同じ375m」「軌道面が同じで、およそ50分の間隔」は出典2の記述（identical VIIRS sensor / same 375 m / same orbital plane, about 50 minutes apart）の訳です
-- 「夜間の光の画像（Black Marble）は NOAA-20 のものが公開されている」は、出典2の一覧の読みです。NOAA-21 の夜間の光の画像については記述がありません
-- 「静止衛星の火点は10〜15分おき、画素は2km程度」は出典2の記述（GOES と ひまわり の例）によります
-- 「2011年から15年分」は、出典3の打ち上げ日（2011年10月28日）からの計算です
-- 「通過の時刻が約50分ずれるので、時刻の前提を見直す」「どの衛星のデータか事業者に聞く」「衛星が変わった年を報告書に記録してもらう」は出典の記述からの読みです。出典にそのままの記述はありません
-- 自動で取り込む仕組みの衛星の指定の値（`VIIRS_SNPP_NRT` など）は出典2の表記をそのまま書いています。製品の種類（NRT と SP）で値が違うので、使っている側で確かめてください
-- この下書きは、原文を機械で読み取った内容をもとに書いています。数字と言い回しを原文で確かめてください

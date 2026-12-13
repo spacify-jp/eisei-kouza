@@ -49,7 +49,7 @@ categories: [公衆衛生・人道支援, 商用, 海外]
 
 ![選び方ごとの、最貧層の取りこぼしの割合](../figures/usecase-togo-novissi-poverty-targeting/exclusion.svg){fig-alt="横棒グラフ。最貧層の取りこぼしの割合は、携帯電話の記録と機械学習で53%、職業で選ぶ最適な設計で59%、県で選ぶと61%、郡で選ぶ（衛星の貧困地図）と67%、無作為で70%、職業で選ぶ実際の設計で78%。"}
 
-- **推計は古くなる**。携帯電話のモデルでは、データが約18か月古いと、精度が数ポイント下がると示されています\[1\]。衛星の推計の更新の間隔は、論文に書かれていません【要確認】
+- **推計は古くなる**。携帯電話のモデルでは、データが約18か月古いと、精度が数ポイント下がると示されています\[1\]。衛星の推計の更新の間隔は、論文に書かれていません
 
 **物理的に衛星では分からないこと**
 
@@ -119,13 +119,3 @@ categories: [公衆衛生・人道支援, 商用, 海外]
 1. Aiken, E., Bellue, S., Karlan, D., Udry, C., Blumenstock, J. E.「Machine learning and phone data can improve targeting of humanitarian aid」Nature 603, 864–870（2022年3月16日） <https://www.nature.com/articles/s41586-022-04484-9>（全文：<https://pmc.ncbi.nlm.nih.gov/articles/PMC8967719>）
 2. Chi, G., Fang, H., Chatterjee, S., Blumenstock, J. E.「Micro-estimates of wealth for all low- and middle-income countries」PNAS 119, e2113658119（2022年） <https://doi.org/10.1073/pnas.2113658119>
 3. Humanitarian Data Exchange「Relative Wealth Index」 <https://data.humdata.org/dataset/relative-wealth-index>
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- **出典2と3**：出典1の本文と参考文献で名前とデータの置き場所を確かめましたが、出典2の論文と出典3のページは開いていません。約2.4km四方という大きさと、学習に使った調査の説明は、出典1の記述にもとづいています
-- **衛星の推計の更新の間隔**：出典1に書かれていないため、【要確認】としています
-- **取りこぼしの数字（33%、53%、67%）**：出典1の表1の、2020年の電話調査をもとにした試算です。実際の給付の結果そのものではありません
-- **携帯電話の保有率**：出典1は、本文で「成人の65%」、方法の節で「個人の65%」と書いています。2018〜19年の調査の値です
-- **給付の期間と回数**：出典1は「2週ごとに2回、3か月」と書いており、支払いの回数の読み方に幅があります。本文では月額と期間だけを書いています
