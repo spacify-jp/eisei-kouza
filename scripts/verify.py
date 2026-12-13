@@ -191,16 +191,15 @@ def check(path, links=False):
     m_stop, m_mark = marketing(path, sections, body)
     stop += m_stop
     mark += m_mark
+    # --- 要確認（2026-12-13 佐藤さんの決定：印と節は公開する記事に置かない。確かめきれない記述は書かない） ---
+    n_flag = body.count("【要確認】")
+    if n_flag:
+        stop.append(f"本文に【要確認】の印が{n_flag}か所あります。確かめて印を外すか、確かめられない記述は書かないでください（確かめきれなかった点はプルリクエストの説明欄へ）")
+    if "要確認" in sections or "To be verified" in sections:
+        stop.append("「要確認」の節があります。公開する記事には置きません（確かめきれなかった点はプルリクエストの説明欄へ）")
+
     if sources is None:
         return stop, mark
-
-    # --- 要確認 ---
-    n_flag = body.count("【要確認】")
-    if n_flag and "要確認" not in sections:
-        mark.append("本文に【要確認】がありますが、理由を書く「要確認」の節がありません")
-    if "要確認" in sections:
-        items = [l for l in sections["要確認"].splitlines() if l.lstrip().startswith("- ")]
-        mark.append(f"要確認が{len(items)}件あります（本文中の印は{n_flag}か所）")
 
     # --- 書きかけ ---
     if not is_note:
@@ -226,7 +225,7 @@ def check(path, links=False):
             continue
         # 箇条書きは、直前の文（「資料には次のように書かれています[1]」など）の番号も見る
         near = para + ("\n" + before if para.lstrip().startswith(("-", "1.")) else "")
-        if NUMBER.search(para) and not CITE.search(near) and "仮定：" not in para and "【要確認】" not in para:
+        if NUMBER.search(para) and not CITE.search(near) and "仮定：" not in para:
             first = NUMBER.search(para)
             snippet = para.strip().replace("\n", " ")
             start = max(0, snippet.find(first.group(0)) - 25)

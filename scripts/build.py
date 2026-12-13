@@ -282,11 +282,8 @@ def sentinel_page(series, cases_done):
             total += 1
         b += ["", ': {tbl-colwidths="[36,40,10,14]"}']
     b += ["", "## 出典", ""] + [f"{i}. {x}" for i, x in enumerate(doc["sources"], 1)]
-    b += ["", "各ユースケースの出典は、[" + series["casebook"]["short"] + "](../casebook/index.qmd)の個別の記事に載せています。", "",
-          "## 要確認", "",
-          "- 番号のない「解析の流れ」と「苦手なこと」は、一般的な手順と、各ユースケースの下調べをもとにまとめたものです。個別の記事を公開するときに、出典と照らし合わせます",
-          "- ユースケースの一覧は下調べの段階のものを含みます。リンクのあるものが、記事として公開済みです",
-          "- 衛星の機数や撮影の間隔は、運用の状況で変わります"]
+    b += ["", "各ユースケースの出典は、[" + series["casebook"]["short"] + "](../casebook/index.qmd)の個別の記事に載せています。",
+          "ユースケースの一覧のうち、リンクのあるものが、記事として公開済みです。衛星の機数や撮影の間隔は、運用の状況で変わります。"]
     write_page("learn/sentinel.qmd", "Sentinelで見られるユースケースと解析手法",
                "ユースケース別に、使う衛星と解析の流れを早見表で", "\n".join(b),
                "toc-depth: 2\npaywall: true\npaywall-sections: 1\n")
@@ -344,10 +341,7 @@ def english_pages(series, cases_done):
             total += 1
         b += ["", ': {tbl-colwidths="[36,40,10,14]"}']
     b += ["", "## Sources", ""] + [f"{i}. {x}" for i, x in enumerate(en["sources"], 1)]
-    b += ["", "## To be verified", "",
-          "- Steps and limitations without a source number are summaries based on common practice and on our background research for each use case. They will be checked against the sources when each article is published",
-          "- The list includes use cases that are still at the research-note stage. Linked items have a published article (in Japanese)",
-          "- The number of satellites in operation and the revisit interval change over time"]
+    b += ["", "Linked use cases have a published article (in Japanese). The number of satellites in operation and the revisit interval change over time."]
     write_page("en/learn/sentinel.qmd", "Use Cases and Analysis Methods with Sentinel",
                "Which satellite and which method, by use case", "\n".join(b),
                EN_HEAD + "toc-depth: 2\npaywall: true\npaywall-sections: 1\nfilters:\n  - ../../design/paywall.lua\n")

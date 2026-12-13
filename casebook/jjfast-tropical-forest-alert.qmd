@@ -128,13 +128,3 @@ JJ-FASTの事業費は公開されていません。
 4. 宇宙航空研究開発機構 第一宇宙技術部門「JJ-FASTがブラジルでの違法森林伐採を阻止！」（2018年4月17日） <https://www.satnavi.jaxa.jp/ja/news/2018/04/17/301/index.html>
 5. Balling, J. ほか, "ALOS-2 PALSAR-2 ScanSAR and Sentinel-1 data for timely tropical forest disturbance mapping: A case study for Sumatra, Indonesia", International Journal of Applied Earth Observation and Geoinformation 132, 103994, 2024年 <https://edepot.wur.nl/662576>
 6. Hoekman, D. ほか, "Wide-Area Near-Real-Time Monitoring of Tropical Forest Degradation and Deforestation Using Sentinel-1", Remote Sensing 12, 3263, 2020年 <https://edepot.wur.nl/533812>
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- **運用の開始の時期**：出典1は運用期間を「2016年4月から」、出典3は公開を2016年11月としています。本文は両方を書いています
-- **JAXAのJJ-FASTのページ**：この記事を書いた時点（2026年12月8日）で、JAXAの地球観測研究センターのサイトが一時的に使えず、JJ-FASTのページと技術資料（2026年4月の第11版とされるもの）を開けませんでした。新しい版の最小の大きさ（1ha）は、出典5の記述によります
-- **正しかった割合66.7%**：出典6が、JAXAの2020年の発表資料を引いて書いている数字です。元の発表資料は開いていません
-- **抜き切りの扱い**：「JJ-FASTは森林の消失を対象にしている」は、出典6の比較の書き方から読み取ったもので、JJ-FASTの公式の説明では確かめていません
-- **利用料**：JJ-FASTの結果が無償で見られることは、ウェブで公開されているという出典の記述から書いたもので、利用条件のページは開いていません

@@ -158,14 +158,3 @@ AIが出した段階の地図と面積の表、コードの抜粋から、問題
 12. ESA「S2 Products」SentiWiki（Level-2AはUTM/WGS84の座標で110km四方の区画。処理の版04.00（2022年1月25日）以降、反射率は（画素の値＋BOA_ADD_OFFSET）÷QUANTIFICATION_VALUE。分類（SCL）は20m用と60m用のフォルダにある） <https://sentiwiki.copernicus.eu/web/s2-products>
 13. NASA Earth Observatory「Why is that Forest Red and that Cloud Blue? How to Interpret a False-Color Satellite Image」（植物は近赤外を強く反射する。水は近赤外と短波赤外を吸収して暗く写る） <https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/>
 14. 米国地質調査所（USGS）「Landsat Normalized Burn Ratio 2」（NBR2＝（短波赤外1−短波赤外2）÷（短波赤外1＋短波赤外2）。Landsat 8と9はBand 6とBand 7。植物の水分への感度を強め、火災後の回復の研究に使える） <https://www.usgs.gov/landsat-missions/landsat-normalized-burn-ratio-2>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **出典4の段階の区切りの値**：USGSの手引き（出典2）の原本の表（Table LA-3）は、この章では文章の形で確かめられませんでした（読んだ複製では表が画像でした）。区切りの数字は、出典4（大学の授業資料）と、出典3（国連の手引き。「USGSが提案した表」と述べるが数字は画像）で確かめています。原本の表と照らしてください
-- **「B11とB8の組では焼けた場所の変化が弱く、差が小さく出る」**：出典2は、火災で近赤外が下がり短波赤外（Band 7、2µm帯）が上がると述べています。短波赤外1（1.6µm帯）での変化の大きさは、この章では出典で数字を確かめていません。「例2」の説明は、この推論で書いています
-- **「刈り取りで葉が減って近赤外が下がり、土が出て短波赤外が上がる」「水面は分母が小さく値が安定しない」**：出典2の「乾湿と生産の周期で自然に値が変わる」と、出典13の植物と水の反射の性質から推し量って書いています。畑と水面のdNBRの値そのものは、出典で確かめていません
-- **「1件あたりでは1ヘクタール未満が多く」**：出典8の年の件数と焼損面積の平均（約1,167件、約752ha）からの計算で、1件ごとの分布は出典で確かめていません
-- **指示文の例の「前後2週間」「SCLの3、6、8、9、10を除く」**：この章で例として置いた条件で、出典はありません
-- **「20m画素を400平方メートル」**：出典6の画素の大きさからの計算で、Level-2Aの画素がUTMの座標で正方形である（出典12）ことを前提にしています

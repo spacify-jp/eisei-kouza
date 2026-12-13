@@ -71,20 +71,3 @@
 6. ESA SentiWiki「S2 Products」（製品名の規則） https://sentiwiki.copernicus.eu/web/s2-products
 7. Copernicus Data Space Ecosystem「Sentinel High Level Operations Plan updated to version 4.0」（2026年11月12日） https://dataspace.copernicus.eu/news/2026-11-12-sentinel-high-level-operations-plan-updated-version-40
 8. Copernicus Data Space Ecosystem「Temporary Geolocation Issue Affecting Sentinel-2B Products」（2026年11月3日） https://dataspace.copernicus.eu/news/2026-11-3-temporary-geolocation-issue-affecting-sentinel-2b-products
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- **続報の有無**：この下書きは2026年11月18日（日本時間）早朝の時点の通知に基づいています。公開前に、出典1・2のページと Sentinel Online の新着に、復旧の通知や更新（原因、復旧日時、影響を受けた撮影の一覧）が出ていないか確かめてください。出ていれば、冒頭と「変わらないこと」の「原因と期間は、わかっていません」を書き換えてください
-- 「11月17日08時25分（世界時）以降に取得したすべてのデータの、取り戻せない損失」「異常が続く間は、さらなる観測も影響を受けることがある」「軽減の措置を実施中」「復旧後にあらためて知らせる」「影響を受けた撮影は運用ダッシュボードのEventsに載る」は、出典1・2の英文（unrecoverable loss of all data acquired since 17 November 2026 at 08:25 UTC／Further acquisitions may be affected while the anomaly persists／Mitigation measures are being implemented）の、この記事での訳です
-- 日本時間「同日17時25分」は、世界時08時25分からこの記事で換算しました（＋9時間）
-- 「2機で赤道5日、1機で10日の再訪」「180度離れて並ぶ」は出典3・4の記載です。日本（中緯度）の実際の再訪は軌道の重なりで短くなり、出典4は中緯度で2〜3日と書いています。本文の「5日から10日に伸びる」は、設計上の数字で書いています
-- 「2Cは2024年9月5日打ち上げ、2025年1月21日に2Aと入れ替わって運用」「2Aは2Bから36度離れた位置」「追加観測で再訪を増やす対象は欧州とアフリカ・南米の熱帯域」は出典3の記載です。2Aの追加観測が日本をどれだけ撮っているかは、この記事では確かめていません。「観測計画で確かめる必要がある」と書いています
-- 「2Aの追加観測は2027年末まで」は出典5の記載です
-- 「製品名は衛星名で始まる（S2A_、S2B_）」は出典6の記載です。出典6の例示には S2C はありませんが、同じ規則で「S2C_」が付きます。原文の表記を確かめてください
-- 「HLOPは観測の方針を定めるもので、欠測時の代わりの撮影を約束するものではない」は、出典7の記載からの、この記事での読みです。原文にそのままの文はありません
-- 「2Bの10月20〜22日の位置ずれ」は出典8の記載です
-- 「秋の遊休農地の判定、作付け確認の後期の照合、麦の出芽の確認」「待ち時間を1〜2週間ほど見直す」は、読者の業務に当てはめたこの記事での補足で、出典にはありません。1〜2週間は、再訪が5日から10日に伸びることと雲の影響を踏まえた目安です
-- 「Sentinel-1Dで10月に起きた欠測と同じく」は、この記事の過去回（2026年10月30日）を指しています
-- この下書きは、原文を機械で読み取った内容をもとに書いています。数字と言い回しを原文で確かめてください

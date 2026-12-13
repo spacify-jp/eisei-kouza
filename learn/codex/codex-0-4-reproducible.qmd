@@ -161,11 +161,3 @@ AIが残した記録のファイルと報告の文から、再現できない箇
 3. ESA「Sentinel-2 MSI User Guide: Naming Convention」（製品の名前はMMM_MSIL1C_YYYYMMDDHHMMSS_Nxxyy_ROOO_Txxxxx_<Product Discriminator>.SAFE。Nxxyyが処理の版の番号（例：N0204）、ROOOが軌道の番号（R001〜R143）、Txxxxxが区画の番号。例：S2A_MSIL1C_20170105T013442_N0204_R031_T53NMJ_20170105T013443.SAFE） <https://sentinel.esa.int/web/sentinel/user-guides/sentinel-2-msi/naming-convention>
 4. 米国地質調査所（USGS）「Landsat Collection 1 datasets to be removed December 30, 2022」（Collection 1の全データと派生製品は2022年12月30日に利用できなくなる。Collection 2への移行を促し、同じ作業の中で1と2を混ぜて使わないよう注意） <https://www.usgs.gov/landsat-missions/news/landsat-collection-1-datasets-be-removed-december-30-2022>
 5. 米国地質調査所（USGS）「Landsat Collection 2 Surface Reflectance」（Collection 2 Level-2の欠けを示す値と倍率はCollection 1と異なる。地表反射率は画素の値×0.0000275−0.2。欠けを示す値は0） <https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-reflectance>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **製品の名前の形式の出典**：出典3はLevel-1Cの名前の形式を説明した頁です。Level-2Aも同じ形式（MSIL2A）であることは出典1の記述から書いています。Level-2Aの名前の例を載せた公式の頁があれば、差し替えてください
-- **「半年後に値が一律に下がる」の例1**：処理の版が変わった製品に置き換わる、という筋道で書いています。配布元がどの範囲の過去の製品を作り直しているかは、この章では確かめていません
-- **道具の版の固定のやり方**：特定の言語や道具に依存しないよう、「名前と版の番号の一覧を残す」とだけ書いています。読者の環境で具体的にどう固定するかは、本文では示していません

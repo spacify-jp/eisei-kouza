@@ -154,12 +154,3 @@ AIが出した候補の表と、コードの抜粋から、問題を見つける
 8. ESA、Copernicus Data Space Ecosystem「OData」（範囲の検索はOData.CSC.Intersectsに、SRID=4326のPOLYGONを「経度 緯度」の組で与える。例の多角形は最初と最後の点が同じ。観測の日時はContentDate/Startで絞る） <https://documentation.dataspace.copernicus.eu/APIs/OData.html>
 9. ESA、Copernicus Data Space Ecosystem「OpenSearch」（cloudCoverは光学の製品の多くに付く。param=[最小,最大]の形で範囲を指定でき、「10%以下」のように絞れる。雲の割合が分からない製品は0か−1の値で、cloudCover=0はあいまい。範囲はbox=西,南,東,北、またはgeometryにWKT） <https://documentation.dataspace.copernicus.eu/APIs/OpenSearch.html>
 10. ESA、Copernicus Data Space Ecosystem「New and improved features available in the Copernicus Browser」（Copernicus Browserで、雲の割合の上限を決めて、期間の検索でも絞れる。製品の中の個別のファイルだけを選んで取得できる）（2023年7月18日） <https://dataspace.copernicus.eu/node/619>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **出典8の座標の順番**：OData の公式ページは、多角形の例（12.65 47.44 …）を示していますが、「経度が先」とは明記していません。例の値が欧州の経度と緯度に当たることから、本文では「経度 緯度」の組と書いています。文章での明記は、ページの別の節か、OpenSearch の説明（出典9の lon、lat の順）で補っています
-- **Landsatの表記の文言**：出典2は「データの出どころを明記する」と求めていますが、文言の例は別のページ（EROS Data Citation）にあり、この章では開いていません。本文では文言を示していません
-- **Copernicus Browserでの雲の割合の意味**：出典10は「雲の割合の上限で絞れる」と書いていますが、その割合が製品1枚の値か、画面の範囲の値かは、明記されていません。本文の「区画ごとの値」は、検索の属性（出典9）の説明に基づきます
-- **区画の重なりの幅**：出典3は「110km四方の区画が100km間隔に並ぶ」と書いていますが、重なりの幅の数字は書いていません。本文では「隣と重なりを持つ」とだけ書いています

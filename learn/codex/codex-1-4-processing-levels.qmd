@@ -159,12 +159,3 @@ AIが出した補正の前後の差の表と、コードの抜粋から、問題
 7. ESA「Sentinel-1 SAR User Guide: Level-1」（GRDは、検出し、マルチルックし、WGS84のような地球の楕円モデルで地上の距離に投影したデータ。標高は付属情報の値で、レンジ方向には一定。位相の情報は失われる） <https://sentinel.esa.int/web/sentinel/user-guides/sentinel-1-sar/product-types-processing-levels/level-1>
 8. NASA Earthdata「SAR Image Interpretation」（どの斜面も幾何学的なゆがみを生む。レイオーバーでは山が衛星の側に倒れて見える。急な斜面の影の側は電波が返らず真っ暗になる。幾何学的なゆがみは地形の補正で直す） <https://earthdata.nasa.gov/learn/earth-observation-data-basics/sar/image-interpretation>
 9. NASA Earth Observatory「Crepuscular Rays and Light Scattering」（大気は、短い青の波長を、長い橙や赤の波長より多く散乱する） <https://science.nasa.gov/earth/earth-observatory/crepuscular-rays-and-light-scattering-150090/>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **Level-2Aの地形の補正が、運用の製品で常にかかっているか**：出典2は「地形の影響はDEMで補正できる」と書き、出典1は「影の部分に強い地形の補正がかかることがある」「雲の画素にはかけない」と書いています。運用のLevel-2Aで地形の補正が常に有効かどうかは、確かめられていません。本文では「かかることがある」という書き方にしています
-- **巻雲の除去とかすみの除去の扱い**：出典2には「巻雲の検出と除去が基本の処理で、かすみの除去は代わりに選べる」とありますが、この記述がLevel-2Aの運用の処理（Sen2Cor）の説明か、別の大気補正の処理の説明かは、ページの構成からは確かめきれていません。本文の「基本の処理として行います」は、この点の確認が要ります
-- **Landsatの地表の温度の単位**：出典5は倍率とずらし（×0.00341802＋149）を書いていますが、直した値の単位（ケルビンなど）は、この章では確かめていません。本文では単位を書いていません
-- **「青の差が赤や近赤外より大きい」**：出典9は大気が短い波長を多く散乱することを示していますが、Level-1CとLevel-2Aの差が波長帯ごとにどの程度かは、実際の画像で確かめていません。本文では「自然です」という書き方にしています

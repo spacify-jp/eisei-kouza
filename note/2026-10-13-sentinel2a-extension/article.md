@@ -47,16 +47,3 @@ Sentinel-2Aは、後継機と交代したあとも、臨時の措置として観
 3. Copernicus Data Space Ecosystem「Sentinel-2A: Exceptional temporary extension campaign starting in March 2025」（2025年1月27日） https://dataspace.copernicus.eu/news/2025-1-27-sentinel-2a-exceptional-temporary-extension-campaign-starting-march-2025
 4. Copernicus Data Space Ecosystem「Sentinel-2A Extension Campaign Prolonged Until the End of 2026」（2026年5月15日） https://dataspace.copernicus.eu/news/2026-5-15-sentinel-2a-extension-campaign-prolonged-until-end-2026
 5. Copernicus Data Space Ecosystem「Sentinel-2」（解説ページ） https://documentation.dataspace.copernicus.eu/Data/SentinelMissions/Sentinel2.html
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- 発表日（2026年10月9日）と、期限（2027年12月31日）
-- 「日本は、欧州ほどには増えないと読めます」。根拠は出典2（3機がそろうのは欧州、熱帯で頻度を上げる）と出典3（欧州は10日ごと、世界全体は20日ごと）です。出典3は運用が始まる前の発表で、今も同じ計画かは今回の発表に書かれていません。日本の上空で2Aがどれだけ撮っているかは、観測の計画（出典2からリンクされているページ）で確かめてください
-- 2Aが2Cと交代した日（2025年1月21日）と、観測に戻った日（2025年3月13日）。本文では月までにしています
-- 延長の経緯。確認できたのは、2026年5月の発表（2026年末まで）と今回の発表です。当初の1年間（2026年3月まで）から5月までの間に、別の延長の発表があったかは確かめていません
-- 「画像は無償で公開され」「生育診断などのサービスに広く使われています」は、出典1〜5に書かれていません。一般に知られたことですが、出典を付けるなら追加してください
-- 「雲があると地表が写らない」は、出典2の「熱帯は雲に覆われることが多い」からの補いです。出典には、写らないとまでは書かれていません
-- 観測の間隔（1機で10日、2機で5日、赤道の場合）と、細かさ（10m）。サイトの `_variables.yml` にSentinel-2の項目がないため、本文に直接書いています
-- この下書きは、原文を機械で読み取った内容をもとに書いています。数字と言い回しを原文で確かめてください

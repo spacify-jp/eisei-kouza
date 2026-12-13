@@ -143,10 +143,3 @@ AIが自信のある口調で返したコードと説明から、誤りを見つ
 3. 農研機構 農村工学研究部門「Sentinel-2衛星データを用いた水田の取水開始時期の把握手法」（2019年8月。2018年4月8日〜6月7日に24回の観測、うち晴天8回） <https://www.naro.go.jp/publicity_report/publication/files/Sentinel-2_man_2.pdf>
 4. ESA「S2 Products」SentiWiki（Level-1Cは大気上端の反射率、Level-2Aは大気補正した地表の反射率） <https://sentiwiki.copernicus.eu/web/s2-products>
 5. ESA「S2 Processing」SentiWiki（Level-2Aのシーン分類の区分の表） <https://sentiwiki.copernicus.eu/web/s2-processing>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **波長帯の中心波長**：出典1の表は衛星（2A、2B、2C）ごとに少し違う値を載せています。本文の約665nm、約704nm、約833nmは2A号機の値を丸めたものです。表記をそろえるか確認してください
-- **AIの誤り方の説明**：「次に来そうな言葉を学んだ道具」「それらしく埋める」は、一般的な説明として書いています。資格の教材として、より正確な言い回しが必要なら直してください

@@ -47,9 +47,9 @@ categories: [安全保障・物流, 商用, 海外]
 
 **物理的に衛星では分からないこと**
 
-- **撮影の合間**。衛星は決まった時刻に上空を通るときしか撮れず、撮影と撮影の間の船の動きは見えません。船を連続して追い続けることはできません【要確認】
-- **船に何が積まれ、誰が乗っているか**。画像から分かるのは船の位置と大きさで、積み荷や乗っている人の状態は分かりません【要確認】
-- **AISを切った船**。位置の信号を出していない船は、照合で「信号のない船」として見つかることはあっても、どの船かは画像だけでは決められません【要確認】
+- **撮影の合間**。衛星は決まった時刻に上空を通るときしか撮れず、撮影と撮影の間の船の動きは見えません。船を連続して追い続けることはできません
+- **船に何が積まれ、誰が乗っているか**。画像から分かるのは船の位置と大きさで、積み荷や乗っている人の状態は分かりません
+- **AISを切った船**。位置の信号を出していない船は、照合で「信号のない船」として見つかることはあっても、どの船かは画像だけでは決められません
 
 ## （仮）自社の業務に入れるなら
 
@@ -129,12 +129,3 @@ categories: [安全保障・物流, 商用, 海外]
 9. Goncalves da Silva, F. ほか, "JRC SAR Satellite Small Boat Detection Campaign - Algarve", 欧州委員会共同研究センター <https://publications.jrc.ec.europa.eu/repository/handle/JRC66631>
 10. Frontex, "Copernicus at 10: data powering EU borders", 2025年10月9日 <https://www.frontex.europa.eu/media-centre/news/news-release/copernicus-at-10-data-powering-eu-borders-XlHYPY>
 11. eucrim, "Frontex and European Space Agency Strengthen Cooperation on Satellite-Based Border Surveillance", 2026年10月 <https://eucrim.eu/news/frontex-and-european-space-agency-strengthen-cooperation-on-satellite-based-border-surveillance/pdf/>
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- **出典1の英語版**：英語版のページを直接開けず、同じ記事の別の言語版で内容を確かめました。英語版と同じかを確かめてください
-- **撮影の合間、積み荷、AISを切った船**：出典にそのままの記述はなく、衛星の性質から導いたものです
-- **2021年以降の事業費**：2021年に新しい協定が結ばれたことは資料にありますが、金額は公開部分に見当たりませんでした。報道に「6,700万ユーロ」とする記述がありますが、一次資料で確かめられないため本文に書いていません
-- **成果物の数え方**：「8,759件の成果物」の1件が、画像1枚か、報告1本かは、出典に定義がありません

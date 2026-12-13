@@ -132,13 +132,3 @@ Climate TRACEのデータは無料で、商用を含めて利用できます\[2\
 5. Climate TRACE「Terms of Use」（2026年11月閲覧） <https://climatetrace.org/terms>
 6. Northern Arizona University「Climate scientist finds large errors in Al Gore-founded Climate TRACE, a global climate pollution database」（2026年。Gurneyらの研究、Environmental Research Letters掲載） <https://in.nau.edu/news/gurney-2026/>
 7. Gizmodo「This AI-Powered Carbon Emissions Database Has an Embarrassing Error, Study Claims」（2026年5月6日、5月11日更新。Climate TRACE側の反論を含む） <https://gizmodo.com/this-ai-powered-carbon-emissions-database-has-an-embarrassing-error-study-claims-2000755050>
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- **排出源の数**：出典1と2の冒頭には「2,765,771 emissions sources」とありますが、同じページの本文には「more than 745 million sources」という別の単位の記述もあります。記事では「排出源」を約276万か所として書いています
-- **外部の研究（出典6、7）**：論文の題名とDOIは、大学の発表記事に書かれていません。論文そのものを確かめてください。Climate TRACE側の反論は、報道（出典7）にもとづいています
-- **「どの部門が施設ごとに出ているか」**：発電、製鉄、セメント、油ガス、海運は、出典4の協力例から挙げたものです。部門の一覧は、Climate TRACEのSectorsのページで確かめてください
-- **費用の仮定**：「数週間」の規模感は記事の仮定で、公開された数字ではありません
-- **出典の読み取り**：ウェブページの内容は要約をもとに書いています。数字と表現を原文と照合してください

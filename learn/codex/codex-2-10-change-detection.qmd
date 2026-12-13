@@ -156,15 +156,3 @@ AIが出した候補の地図と件数の表、コードの抜粋から、問題
 9. 米国地質調査所（USGS）EROS「Comparison of Sentinel-2 and Landsat」（Sentinel-2AのLevel-1CはLandsat 8と同程度の幾何の精度。絶対の位置の誤差は地上基準点なしで20m、ありで12.5m（2σ）。別の日の画像どうしのずれは地形の補正を含めて0.3画素（2σ）） <https://www.usgs.gov/centers/eros/science/usgs-eros-archive-sentinel-2-comparison-sentinel-2-and-landsat>
 10. NASA Earth Observatory「Why is that Forest Red and that Cloud Blue? How to Interpret a False-Color Satellite Image」（植物は近赤外を強く反射する。水は近赤外と短波赤外を吸収して暗く写る） <https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/>
 11. 米国地質調査所（USGS）「Landsat Normalized Difference Vegetation Index」（NDVI＝（近赤外−赤）÷（近赤外＋赤）。Landsat 8と9はBand 5とBand 4、Landsat 4〜7はBand 4とBand 3） <https://www.usgs.gov/land-resources/nli/landsat/landsat-normalized-difference-vegetation-index-ndvi>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **「半画素のずれで縁に差が出る」「幅1画素の線の候補は位置のずれ」**：出典1と9は位置のずれの仕様（5m未満、0.3画素）を示しています。ずれが地物の縁で差を生むことは、値が急に変わる場所の性質からの推論で、出典で数字を確かめていません
-- **「雲の縁は分類が雲にならないのに明るさが変わっている薄い帯」**：出典3がLandsatで「雲を広げた範囲」の印を別に持つことから、縁の扱いが必要だと推し量って書いています。Sentinel-2の分類（出典4）で雲の縁がどう扱われるかは、この章では確かめていません。「3画素分広げる」は例として置いた値です
-- **「雲は近赤外と赤の両方で明るく、植生の指数は0の近く」**：出典10の色の合成の説明からの推論で、雲の指数の値そのものは出典で確かめていません
-- **「処理の段階が違うと地形の補正や区画の切り方が違うことがあり、位置が半画素ずれる」（例2）**：Level-1CとLevel-2Aの区画と座標は同じ（出典7）です。例2は、前後で段階が違うときに起きうる不一致を、ずれの仕様（出典1）と合わせて例として書いています。段階の違いだけでずれが出るかは、確かめていません
-- **出典6の適合率「75.8%」**：資料の表は列の並びが崩れて読めたため、3つの値（74.8、75.8、46.4）のどれがどの条件かは、原文の表で確かめてください。本文では、ユースケース集の記事と同じ75.8%を使っています
-- **指示文の例の「雲と影が1割未満」「基準0.3」「3画素以上」「前後2週間」**：この章で例として置いた値で、出典はありません。基準は届出のある造成の値で見直す手順にしています
-- **区画の番号「T54SUE」**：指示文の例の書き方を示すための例で、町の場所とは対応していません
