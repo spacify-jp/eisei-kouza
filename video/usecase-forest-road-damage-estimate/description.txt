@@ -1,5 +1,7 @@
 衛星データで山地災害の被害額をつかむ：SARで探し光学で測る林野庁の検証
 
+▶ まず無料の10問力試し（約5分・登録なし）：サテライトデータビジネス検定 対策講座
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=quiz#quiz
 ▶ 農業・林業の活用事例と市場：業界のページ（無料の事例集つき）
 https://satellite-to-decision.com/articles/industry/agri/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-forest-road-damage-estimate&utm_content=top
 

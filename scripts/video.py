@@ -418,16 +418,24 @@ def route_link(ctx, table):
     return item, path
 
 
+# 場面1以外の動画でも、題名のすぐ下に10問力試しの入口を1つ置く（2026-12-13 佐藤さんの決定。全動画に力試しの行）。
+# 力試しの行（utm_content=quiz）を先に、場面ごとの行き先（utm_content=top）を後に。場面1の動画は行き先が力試しなので1つだけ
+QUIZ_LINK = "▶ まず無料の10問力試し（約5分・登録なし）：サテライトデータビジネス検定 対策講座"
+
+
 def top_link(ctx, vid):
-    """説明欄の題名のすぐ下に入れる2行（案内と URL）。英語の動画と、台本の top_link: false では入れない"""
+    """説明欄の題名のすぐ下に入れる行（案内と URL の組）。英語の動画と、台本の top_link: false では入れない"""
     if ctx.get("lang", "ja") != "ja" or ctx.get("top_link") is False:
         return []
     (label, _), path = route_link(ctx, TOP_LINKS)
     if route_of(ctx) == 4 and ctx.get("industry") in INDUSTRY_NAMES:
         label = f"▶ {INDUSTRY_NAMES[ctx['industry']]}の活用事例と市場：業界のページ（無料の事例集つき）"
     base, _, frag = path.partition("#")
-    url = SDB + base + f"?utm_source=youtube&utm_medium=video&utm_campaign={vid}&utm_content=top" + (("#" + frag) if frag else "")
-    return [label, url]
+    utm = f"?utm_source=youtube&utm_medium=video&utm_campaign={vid}"
+    url = SDB + base + utm + "&utm_content=top" + (("#" + frag) if frag else "")
+    if route_of(ctx) == 1:
+        return [label, url]
+    return [QUIZ_LINK, SDB + "learn/" + utm + "&utm_content=quiz#quiz", label, url]
 PROMOS = {
     "ja": {
         "kicker": "お知らせ",
