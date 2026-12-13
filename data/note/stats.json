@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "creator": "s_to_decision",
  "followers": 4,
  "note_count": 61,
@@ -695,8 +695,8 @@
     "#リモートセンシング",
     "#sar",
     "#Sentinel2",
-    "#衛星データ入門",
-    "#農地調査"
+    "#農地調査",
+    "#衛星データ入門"
    ],
    "images": 5
   },
