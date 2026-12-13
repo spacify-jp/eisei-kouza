@@ -1,0 +1,58 @@
+衛星データの報告文：AIの「変状なし280か所」に45か所の欠け
+
+▶ まず無料の10問力試し（約5分・登録なし）：サテライトデータビジネス検定 対策講座
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-24-what-can-be-said&utm_content=quiz#quiz
+▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）
+https://satellite-to-decision.com/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-24-what-can-be-said&utm_content=top
+
+■ この動画の内容
+衛星データの解析結果から、報告の文の下書きをAIに作らせ、人が確かめる章。干渉SARで測れるのは視線方向の1次元の変化で、「沈下」は仮定を置いた換算であること、計測できない区画を「変状なし」に数えてはいけないこと、AIが結果に無い原因を書き足す癖を、のり面300か所の作例で一緒に確かめます。宿題つき。
+
+▶ AIへの指示文の例とケース問題の解説は、章のページで
+https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-6-24-what-can-be-said.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-24-what-can-be-said
+
+▶ 衛星データ解析エンジニア講座（AIに書かせて、人が確かめる）と、当社の独自資格 SD認定 衛星データ解析実技
+https://satellite-to-decision.com/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-24-what-can-be-said&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-24-what-can-be-said&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-24-what-can-be-said&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-24-what-can-be-said&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-24-what-can-be-said&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-24-what-can-be-said&utm_content=about
+
+■ 章立て
+0:00 衛星データの解析結果から、報告の文を書く
+0:36 Satellite to Decision とは
+1:03 できるようになること
+1:56 業務の場面：報告の文で何を伝えるか
+2:48 しくみ：報告の文の根拠は3つの層
+4:02 「異常なし」と「検出されなかった」は別の区分
+5:24 条件と限界：1組の画像は「確認」ではなく「候補」
+6:18 一緒に：AIのコードを読む
+7:05 一緒に：誤りを判定する
+8:13 衛星データの独自資格
+8:31 一緒にやってみよう：下書きの文を3つに分ける
+9:34 一緒にやってみよう：3つの件数を足して確かめる
+10:36 もう1つの例：候補の上位を、別の期間と比べる
+11:25 言えること、言えないこと
+12:13 手順のまとめ
+13:04 宿題：ケース問題 問2（短答）
+13:54 宿題を解いたら、章のページで答え合わせ
+14:10 解析を、AIと進めるなら
+
+■ 出典と表記
+出典：国土地理院「旧干渉SARのQ&A」（視線方向の1次元、沈下は水平成分ゼロの仮定、非干渉では計測できない）
+出典：国土地理院「干渉SARの誤差と補正」（水蒸気による数cm程度の見掛けの位相変化）
+出典：国土地理院「干渉SARのQ&A Q4」（夏場は10cmを超えることがある、同じ向きなら地表の変動の可能性が高い）
+出典：Copernicus EMS「Global Flood Monitoring Product Definition Document」v4.0（2025年10月）
+出典：農林水産省「衛星画像の活用にあたって…Q&A」（令和8年8月）、「衛星リモートセンシングデータ利用タスクフォース大臣会合 施策概要」（令和6年3月）
+のり面300か所・しきい値 年10mm・20／235／45か所・年32mm／8mmは、章の作例です
+計算（章の作例から）：20＋235＋45＝300（のり面の数）、235＋45＝280（AIの「変状なし」）
+音声：小春音アミ（あみたろの声素材工房）/ Style-Bert-VITS2　案内役：小春音アミ
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
