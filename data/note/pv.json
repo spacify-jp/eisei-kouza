@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:49+09:00",
+ "updated": "2026-12-13T23:54+09:00",
  "source": "note のダッシュボード（note の集計）",
  "notes": {
   "nf5c66b771ebf": 0,
@@ -1275,8 +1275,7 @@
     "pv": 305,
     "likes": 29,
     "comments": 1
-   },
-   "notes_n": 61
+   }
   },
   "d28": {
    "label": "過去28日間",
@@ -1286,8 +1285,7 @@
     "pv": 259,
     "likes": 29,
     "comments": 1
-   },
-   "notes_n": 61
+   }
   },
   "d7": {
    "label": "過去7日間",
@@ -1297,8 +1295,7 @@
     "pv": 49,
     "likes": 1,
     "comments": 0
-   },
-   "notes_n": 57
+   }
   }
  },
  "referrers": {
