@@ -1,0 +1,163 @@
+# 講義動画「衛星データの解析を外に頼むときの依頼文」（video/lecture-codex-6-25-briefing-vendors）の図。
+# 2026-12-10 の決定に従い、絵を描く型（illust）で描く。章の図（figures/codex-6-25-briefing-vendors.yaml の mapping・checks）は箱の図なので、中身を絵に描き直した。
+# 事実と数字は章（learn/codex/codex-6-25-briefing-vendors.qmd）とケース問題にあるものだけ。
+# 要求水準を示し、手順は受注者の検討事項／較差の標準偏差0.5cm：環境省「地盤沈下観測等における衛星活用マニュアル」令和8年3月改訂版（章の出典2）。
+# 検査は給付を終了した旨の通知から10日以内（工事は14日）、地方公共団体に準用：政府契約の支払遅延防止等に関する法律 第5条・第14条（章の出典3）。
+# 不一致は受託者の負担で補足修正：川崎市の仕様書 第8条（章の出典1）。
+# 区画300か所・250か所、A社95%・B社90%・C社0.6cm は章の作例（例1・例2、ケース問題 問2）。
+
+figures:
+  - id: mapping
+    type: illust
+    between: 直す
+    alt: 同じ7つの要素を、違う粒度で書く。左はAIへの指示文で、パソコンの前の担当者がAIに、関数の名前や計算の順番まで手順を書く。右は事業者への依頼文で、役所が事業者と握手し、手順は書かずに、許せる誤りと検収の方法、つまり要求水準を書く
+    note: 要求水準を示し、手順は受注者の検討事項：環境省「地盤沈下観測等における衛星活用マニュアル」（令和8年3月改訂版）
+    panels:
+      - bg: office
+        ground: floor
+        caption: "指示文（AIへ）：手順を書く"
+        role: satellite
+        art:
+          - {a: laptop, x: .26, y: .92, size: 1.1}
+          - {a: person, x: .62, y: .98, pose: laptop, face: smile, shirt: "#2f6fb3", size: 1.15}
+          - {a: books, x: .88, y: .9, size: .8}
+          - {a: say, x: .38, y: .2, text: 計算の順番まで, tail: [.4, 1]}
+      - bg: day
+        ground: city
+        caption: "依頼文（事業者へ）：要求水準"
+        role: human
+        art:
+          - {a: gov, x: .24, y: .92, size: .85}
+          - {a: handshake, x: .62, y: .6, size: .9}
+          - {a: doc, x: .84, y: .5, size: .8, stamp: true}
+          - {a: label, x: .6, y: .18, text: 許せる誤りと検収, color: warm}
+
+  - id: proposals
+    type: illust
+    alt: 依頼文の許せる誤りを「精度95%以上」とだけ書いたら、3社の提案が比べられなかった。1コマ目はA社で95%、2コマ目はB社で90%、どちらも母数を自分で決めて書いた。3コマ目はC社で、較差の標準偏差0.6cmと指標で答えた。何と何の差を、どの点で数えたかがそろっていない
+    note: 章の作例（例1、ケース問題 問2）。A社・B社・C社は架空
+    panels:
+      - bg: office
+        ground: floor
+        caption: "A社の提案"
+        role: none
+        art:
+          - {a: doc, x: .2, y: .55, size: .9}
+          - {a: person, x: .82, y: .98, pose: hold, face: smile, shirt: "#3f8f4a", size: 1, flip: true}
+          - {a: office, x: .55, y: .94, size: .6}
+          - {a: big, x: .45, y: .26, text: "95", unit: "%"}
+      - bg: office
+        ground: floor
+        caption: "B社の提案"
+        role: none
+        art:
+          - {a: doc, x: .2, y: .55, size: .9}
+          - {a: person, x: .82, y: .98, pose: point, face: flat, shirt: "#e0a21b", hair: long, size: 1, flip: true}
+          - {a: factory, x: .55, y: .94, size: .55}
+          - {a: big, x: .45, y: .26, text: "90", unit: "%"}
+      - bg: dusk
+        ground: sand
+        caption: "C社の提案"
+        role: satellite
+        art:
+          - {a: magnifier, x: .2, y: .6, size: .8}
+          - {a: satellite, x: .82, y: .16, size: .7, kind: sar}
+          - {a: person, x: .82, y: .98, pose: think, face: worried, shirt: "#2f6fb3", size: 1, flip: true}
+          - {a: big, x: .42, y: .3, text: "0.6", unit: cm}
+
+  - id: ten-days
+    type: illust
+    between: VS
+    alt: 検収で見ることと、検収で見ないこと。左は納品から10日以内の検収で、事務所で納品物の形式と属性、精度検証の表と照査の記録を確かめる。右は現地の確認で、10日では終わらないので検収の条件にせず、見つかった不一致は契約不適合の条文で、受託者の負担による補足修正として扱う
+    note: 検査は給付を終了した旨の通知から10日以内（工事は14日）、地方公共団体に準用：政府契約の支払遅延防止等に関する法律。補足修正は受託者の負担：川崎市の仕様書
+    panels:
+      - bg: office
+        ground: floor
+        caption: "検収：10日で見るもの"
+        role: satellite
+        art:
+          - {a: calendar, x: .22, y: .36, size: 1.1, text: 10日}
+          - {a: laptop, x: .5, y: .92, size: .9}
+          - {a: person, x: .82, y: .98, pose: laptop, face: smile, shirt: "#ff6b2c", hair: bun, size: 1.1, flip: true}
+          - {a: label, x: .62, y: .16, text: 形式・属性・検証の表, color: navy}
+      - bg: day
+        ground: grass
+        caption: "現地の確認：別の条文で"
+        role: human
+        art:
+          - {a: mountain, x: .5, y: .9, size: 1, snow: false}
+          - {a: person, x: .18, y: .98, pose: point, face: flat, shirt: "#2f6fb3", size: 1}
+          - {a: magnifier, x: .8, y: .5, size: .7}
+          - {a: label, x: .6, y: .16, text: 契約不適合で直す, color: warm}
+
+  - id: errors
+    type: illust
+    cols: 2
+    nobadge: true
+    height: 200
+    alt: AIが作った依頼文の下書きの4つの誤りを絵で。左上は4行目で、最新のデータを3年分とだけ書き、シーン数の下限と同一の衛星の条件が無い。右上は5行目で、指示文の手順をそのまま要求事項にしている。左下は6行目で、精度95%以上に指標と母数が無い。右下は8行目で、検収を納品から30日以内とし、現地確認の結果との照合を条件にしている。法律は10日以内
+    note: 章の誤りを仕込んだ抜粋。シーン数36以上・同一の衛星：川崎市の仕様書。10日以内：政府契約の支払遅延防止等に関する法律
+    panels:
+      - bg: space
+        ground: none
+        caption: "4行目 シーン数と衛星の条件が無い"
+        role: none
+        art:
+          - {a: satellite, x: .25, y: .3, size: .9, kind: sar}
+          - {a: satellite, x: .7, y: .25, size: .7, kind: sar}
+          - {a: earth, x: .5, y: .86, size: .8}
+          - {a: label, x: .5, y: .58, text: 途中で衛星が変わる？, color: red}
+      - bg: office
+        ground: floor
+        caption: "5行目 手順を写している"
+        role: satellite
+        art:
+          - {a: doc, x: .2, y: .55, size: .8}
+          - {a: doc, x: .4, y: .6, size: .8}
+          - {a: person, x: .8, y: .98, pose: think, face: worried, shirt: "#2f6fb3", size: 1.15, flip: true}
+          - {a: say, x: .4, y: .18, text: 手順は事業者が, tail: [.5, 1]}
+      - bg: office
+        ground: floor
+        caption: "6行目 95%は何の95%？"
+        role: human
+        art:
+          - {a: board, x: .3, y: .5, size: 1, kind: bar}
+          - {a: question, x: .62, y: .3, size: .9}
+          - {a: person, x: .84, y: .98, pose: think, face: worried, shirt: "#ff6b2c", hair: long, size: 1.1, flip: true}
+          - {a: label, x: .3, y: .12, text: 精度95%以上, color: red}
+      - bg: dusk
+        ground: floor
+        caption: "8行目 30日は法律の枠の外"
+        role: gold
+        art:
+          - {a: calendar, x: .25, y: .4, size: 1.1, text: 30日}
+          - {a: law, x: .55, y: .42, size: .7}
+          - {a: person, x: .84, y: .98, pose: point, face: surprised, shirt: "#3f8f4a", size: 1.1, flip: true}
+          - {a: label, x: .45, y: .12, text: 法律は10日以内, color: red}
+
+  - id: missing
+    type: illust
+    between: VS
+    alt: 区画300か所のうち、納品物の計測点は250か所にしか無かった。左は計測点のある250か所で、衛星の電波が返ってくる斜面。右は計測点の無い50か所で、植生や造成で干渉せず、どの事業者でも計測点が出ない。成果物の別表に欠ける場所の一覧が無いと、納品漏れか仕様どおりかを検収で決められない
+    note: 章の作例（例2）。300−250＝50
+    panels:
+      - bg: day
+        ground: grass
+        caption: "計測点のある区画"
+        role: satellite
+        art:
+          - {a: satellite, x: .8, y: .16, size: .7, kind: sar}
+          - {a: radar, from: [.76, .24], to: [.55, .72], size: .7}
+          - {a: mountain, x: .5, y: .9, size: .9, snow: false}
+          - {a: pin, x: .3, y: .7, size: .6, color: "#2f6fb3"}
+          - {a: big, x: .3, y: .32, text: "250", unit: か所}
+      - bg: dusk
+        ground: forest
+        caption: "計測点の無い区画"
+        role: none
+        art:
+          - {a: tree, x: .3, y: .92, size: .9}
+          - {a: tree, x: .5, y: .94, size: .8}
+          - {a: car, x: .8, y: .95, size: .6, color: "#e0a21b"}
+          - {a: map, x: .78, y: .5, size: .6}
+          - {a: big, x: .38, y: .3, text: "50", unit: か所}
