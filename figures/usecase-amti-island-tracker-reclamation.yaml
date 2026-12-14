@@ -1,0 +1,86 @@
+# ユースケースの記事「係争海域の埋立てと拠点の増設を衛星データで記録する：米CSISのAMTI」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星画像で分かる
+      items:
+        - 埋立ての広がり
+        - 港や滑走路の形
+        - 建物やアンテナの増減
+        - 変化があった時期の幅
+    right:
+      title: 人が行う
+      items:
+        - 施設の用途を推定する
+        - ほかの情報で裏付ける
+        - 何を公表するかを決める
+    note: 画像が示すのは形と変化まで。用途は推定で、裏付けが要る
+
+  - id: outposts
+    type: bar
+    alt: AMTIの記録にある、拠点の数
+    unit: 拠点
+    source: CSIS AMTI「Island Tracker」（中国・ベトナムのページ）。全体では5つの国と地域で90を超える
+    items:
+      - label: 中国
+        value: 27
+        note: 西沙諸島20、南沙諸島7
+      - label: ベトナム
+        value: 49
+        note: 49〜51
+
+  - id: limits
+    type: cards
+    alt: この使い方の4つの限界
+    columns: 2
+    items:
+      - title: 装備の見分けは難しい
+        text: 分かるのは形まで
+        role: none
+      - title: 覆いの下は見えない
+        text: 迷彩の覆いで隠れる
+        role: none
+      - title: 用途は推定
+        text: 「可能性が高い」まで
+        role: none
+      - title: 撮れる日が限られる
+        text: 雲の多い熱帯の海域
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 調査の報告に、衛星画像の比較を入れる流れ
+    steps:
+      - title: 拠点を決める
+        text: 顧客の航路の近く
+        who: human
+      - title: 画像を集める
+        text: 公開の記録から
+        who: satellite
+      - title: 前回と比べる
+        text: 地形、港、施設
+        who: satellite
+      - title: 用途を推定
+        text: ほかの情報で裏付け
+        who: human
+      - title: 報告に書く
+        text: 推定と事実を分ける
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 埋立てや港
+        text: 大きな地形の変化
+      - title: 建物やアンテナ
+        text: 高分解能の画像で
+      - title: 施設の用途
+        text: 推定になる
+      - title: 覆いの下や中
+        text: 見えない
