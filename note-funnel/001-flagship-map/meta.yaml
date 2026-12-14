@@ -4,6 +4,7 @@ scene: 1
 issue: 2
 metric: followers
 keyword: 衛星データ 入門
+format: text
 site: quiz
 next: {title: "衛星データの担当になったら、最初の1週間で押さえること　現場の目線で、まちがえない始め方", url: "https://note.com/s_to_decision/n/n3456db0b7634"}
 sources:

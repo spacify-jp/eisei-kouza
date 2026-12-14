@@ -5,6 +5,7 @@
   python scripts/note_funnel.py status            本数と段階、投稿を待つ本数
   python scripts/note_funnel.py next              今日書く記事（plan の番号・型・題名案）と、使った検索の言葉
   python scripts/note_funnel.py check <フォルダ>   1本ずつ点検（止める所があれば終わりのコードが1）
+  python scripts/note_funnel.py ab                  形式の比べ（text と lp。同じ型・公開から7日以上）
   python scripts/note_funnel.py check --changed   main と比べて変わった記事を点検（check.yml）
 
 フォルダの名前は <3けたの番号>-<英字>。番号は plan の n と同じにする。
@@ -97,6 +98,16 @@ def next_items():
             mm = yaml.safe_load(m.read_text(encoding="utf-8")) or {}
             used.append(f"{f.name}: type {mm.get('type')} / {mm.get('keyword') or mm.get('series') or ''}")
     n = max(0, min(room, c.get("per_day", 3)))
+    # 形式の比べ：同じ型の中で、本数の少ない形式を当てる（同じなら lp）
+    fmts = (c.get("ab") or {}).get("formats") or ["text"]
+    cnt = {}
+    for f in folders():
+        mm = yaml.safe_load((f / "meta.yaml").read_text(encoding="utf-8")) if (f / "meta.yaml").exists() else {}
+        mm = mm or {}
+        cnt[(mm.get("type"), mm.get("format", "text"))] = cnt.get((mm.get("type"), mm.get("format", "text")), 0) + 1
+    for it in todo[:n]:
+        it["format"] = min(reversed(fmts), key=lambda fm: cnt.get((it["type"], fm), 0))
+        cnt[(it["type"], it["format"])] = cnt.get((it["type"], it["format"]), 0) + 1
     out = {"phase": c.get("phase"), "waiting": st["waiting"], "write_now": n,
            "items": todo[:n], "plan_left": len(todo), "used": used}
     if n and len(todo) < n:
@@ -161,6 +172,19 @@ def check(folder: Path, c, pub_keys):
     nx = meta.get("next") or {}
     if not nx.get("url"):
         stop.append("meta.yaml の next（title と url）が無い")
+    # 形式（A/B）
+    fmts = (c.get("ab") or {}).get("formats") or ["text", "lp"]
+    fm = meta.get("format")
+    if fm not in fmts:
+        stop.append(f"meta.yaml の format は {' か '.join(fmts)}（next が決めた形式）")
+    if fm == "lp":
+        pans = [p for p in folder.glob("*.png") if p.stem != "thumbnail" and not p.stem.startswith(("ban-", "link"))]
+        if len(pans) < 5:
+            stop.append(f"LP の型は図（パネル）を5枚以上（今 {len(pans)} 枚。scripts/note_panels.py で panels.yaml から作る）")
+        figs = meta.get("figures") or {}
+        miss = [p.stem for p in pans if p.stem not in figs]
+        if miss:
+            stop.append(f"meta.yaml の figures に図の説明が無い：{', '.join(miss)}（図の在庫に載せるため）")
     # サイトへの導線
     bans = BANNER.findall(text)
     if not bans:
@@ -207,8 +231,44 @@ def changed():
     return sorted(p for p in out if (p / "article.md").exists())
 
 
+def ab():
+    """形式の比べ：同じ型の中で、text と lp の見る数字を並べる（公開から min_days 日以上の記事だけ）。"""
+    import statistics
+    from datetime import datetime, timedelta, timezone
+    c = conf(); a = c.get("ab") or {}
+    md, me = a.get("min_days", 7), a.get("min_each", 3)
+    notes = {re.sub(r"\s", "", n.get("title", "")): n for n in json.loads(STATS.read_text(encoding="utf-8")).get("notes", [])} if STATS.exists() else {}
+    now = datetime.now(timezone.utc)
+    rows = {}
+    for f in folders():
+        mm = yaml.safe_load((f / "meta.yaml").read_text(encoding="utf-8")) or {}
+        n = notes.get(re.sub(r"\s", "", title_of(f)))
+        if not n or not n.get("published"):
+            continue
+        if now - datetime.fromisoformat(n["published"]) < timedelta(days=md):
+            continue
+        metric = c["types"][mm.get("type")]["metric"]
+        val = {"pv": n.get("pv_7d"), "likes": n.get("likes"), "likes_comments": (n.get("likes") or 0) + (n.get("comments") or 0)}.get(metric)
+        rows.setdefault(mm.get("type"), {}).setdefault(mm.get("format", "text"), []).append((f.name, metric, val))
+    out = []
+    for t, by in sorted(rows.items()):
+        line = {"type": t, "name": c["types"][t]["name"]}
+        for fm, xs in by.items():
+            vals = [v for _, _, v in xs if isinstance(v, (int, float))]
+            line[fm] = {"n": len(xs), "metric": xs[0][1], "median": statistics.median(vals) if vals else None, "articles": [x[0] for x in xs]}
+        ok = all(line.get(fm, {}).get("n", 0) >= me for fm in a.get("formats", []))
+        line["verdict"] = "比べられる" if ok else f"まだ比べられない（各形式 {me} 本から）"
+        if any(line.get(fm, {}).get("metric") in ("followers", "site_visits", "purchases", "retention") for fm in by):
+            line["note"] = "この型の見る数字は記事ごとに取れない（フォロワー・サイトへの流入は note の改善の週の集計で見る。サイトへの流入は人だけ）"
+        out.append(line)
+    print(json.dumps({"min_days": md, "min_each": me, "by_type": out}, ensure_ascii=False, indent=1))
+
+
 def main():
     a = sys.argv[1:]
+    if a and a[0] == "ab":
+        ab()
+        return
     if not a or a[0] == "status":
         status()
         return

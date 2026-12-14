@@ -118,6 +118,7 @@ note に、購買段階（認知 → 興味 → 信頼 → 検討 → 購入 →
 1. `python scripts/note_funnel.py status` と `next` で、段階と今日書く記事を確かめる（待ちが6本以上なら書かない）。plan が足りなければ、段階の mix と slots に合わせて案を足す
 2. `patterns/outputs/note_learnings.md`・`persona.md` を読み、`src` の根拠（無料の章・用語集・仕事入門・試験情報・`casebook/` など、公開しているものだけ）を読んで書く。会員の章・模擬試験は使わない
 3. どの記事にも、`## 次に読む記事`（公開済みの note の URL）と、サイトの無料の入口へのバナー（utm つき）を入れる。`meta.yaml` を書く
+3-2. 形式は `next` の `format`（text か lp。A/B で比べる）。lp は `panels.yaml` を書いて `python scripts/note_panels.py note-funnel/<フォルダ>` で図を作る（`note_funnel.md` の「形式の比べ」）
 4. `python scripts/note_funnel.py check note-funnel/<フォルダ>` と `python scripts/verify.py note-funnel/<フォルダ>/article.md` を通す
 5. 別の目の点検（サブエージェント）：事実が根拠と合うか、型の構成になっているか、次に読む記事とサイトの入口が話の続きになっているか、約束・公式と読める書き方・非公式・マーケッターが無いか
 6. ブランチ `note/<日付>-funnel` でプルリクエスト（自動マージの対象）
