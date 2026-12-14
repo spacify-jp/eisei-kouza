@@ -1,0 +1,103 @@
+# note の購買段階の記事（2026-12-14 佐藤さんの依頼）の設定と公開順。
+# 決まりの本体は patterns/outputs/note_funnel.md。点検と「次に書く記事」は scripts/note_funnel.py。
+# 記事は note-funnel/<3けたの番号>-<英字の短い名前>/ に置く（article.md と meta.yaml）。
+# Mac の自動投稿（queue.yaml の funnel）が、番号の順に1日3回（7:25・12:25・19:25）1本ずつ出す。
+
+# いまの運用の段階。launch（立ち上げ期）→ grow（育成期）は、公開した本数で自動で進む。
+# sell（販売期）は、佐藤さんが「販売期にする」と言ったときだけ、ここを sell に書き換える（自動では入らない）。
+phase: launch
+launch_until: 30        # funnel と scenes の記事が合わせてこの本数になるまでが立ち上げ期
+per_day: 3              # 1日に出す本数（2〜3。Mac の投稿の回数と合わせる）
+buffer_days: 2          # 投稿を待つ記事を何日分ためるか（per_day × buffer_days 本まで書く）
+
+# 段階ごとに書いてよい記事の型と、型ごとの目安の割合（1日3本の枠に当てる）
+mix:
+  launch:   {1: 0.6, 4: 0.15, 7: 0.15, 5: once, 6: once, 3: when_theme}
+  grow:     {1: 0.3, 2: 0.1, 3: when_theme, 4: 0.15, 7: 0.1, 8: 0.15, 9: 0.1, 10: 0.1}
+  sell:     {9: 0.2, 12: 0.2, 11: 0.2, 13: 0.1, 1: 0.2, 8: 0.1}
+
+# 1日の3つの枠（Mac の投稿の時刻）。朝は検索で来る人、昼は保存・連載、夜はフォローにつながる型
+slots:
+  "07:25": [1]
+  "12:25": [4, 7, 1, 8, 11]
+  "19:25": [5, 6, 3, 7, 9, 10, 2, 1]
+
+# 型の一覧（13種類）。stage は購買段階、metric は記事ごとに見る数字（1つだけ）
+types:
+  1:  {name: 検索流入, stage: 認知, metric: pv}
+  2:  {name: 拡散, stage: 認知, metric: pv}
+  3:  {name: お題参加, stage: 認知, metric: pv}
+  4:  {name: まとめ, stage: 認知, metric: likes}
+  5:  {name: フラッグシップ, stage: 興味, metric: followers}
+  6:  {name: プロフィール, stage: 興味, metric: followers}
+  7:  {name: 連載, stage: 興味, metric: followers}
+  8:  {name: 実績・事例, stage: 信頼, metric: likes_comments}
+  9:  {name: プロセス公開, stage: 信頼, metric: likes_comments}
+  10: {name: 思想・価値観, stage: 信頼, metric: likes_comments}
+  11: {name: 比較・反論処理, stage: 検討, metric: site_visits}
+  12: {name: 販売, stage: 購入, metric: purchases}
+  13: {name: 購入者向け, stage: 継続, metric: retention}
+
+# 公開順（立ち上げ期の30本）。上から順に書く。書いたら folder を足す（scripts/note_funnel.py が数える）。
+# 書き終えたら、毎日の定期実行が段階の mix と slots に合わせて、下に新しい案を足していく（同じ題材・同じ検索の言葉は使わない）。
+# scene：1 社内に聞ける人がいない／2 ひとりで学ぶ・転職／3 名刺や履歴書に書きたい／4 担当業界の事例
+# src：書くときの根拠（無料で公開しているものだけ。会員の章・模擬試験は使わない）
+plan:
+  - {n: 1, type: 5, scene: 1, title: "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）", keyword: "衛星データ 入門", src: "sdb-course course/chapters/ch01.js・ch02.js、scripts/career_intro.py、exam/、articles/", site: quiz}
+  - {n: 2, type: 1, scene: 3, title: "サテライトデータビジネス検定の勉強法　6科目の範囲と、何から始めるか", keyword: "サテライトデータビジネス検定 勉強法", src: "sdb-course exam/（scripts/build.py）、course.js の科目", site: exam}
+  - {n: 3, type: 1, scene: 1, title: "衛星データは何から勉強する？　社内に聞ける人がいない人の最初の1週間", keyword: "衛星データ 何から", src: "ch01・ch02 の s1、glossary.js", site: quiz}
+  - {n: 4, type: 6, scene: 1, title: "Satellite to Decision とは　衛星データを「使う側」の学び場を作った理由と、読者に約束すること", keyword: "衛星データ 学び", src: "sdb-course の about（scripts/build.py）、patterns/persona.md、data/note/profile_facts.md（佐藤さんの事実。無ければ事業の事実だけで書く）", site: top}
+  - {n: 5, type: 1, scene: 2, title: "宇宙業界の仕事の種類　「つくる・打ち上げる・受け取る・使う」の4つで見る業界の地図", keyword: "宇宙 仕事 種類", src: "scripts/career_intro.py の s1", site: career}
+  - {n: 6, type: 4, scene: 1, title: "無料で使える衛星データの入り口まとめ　Sentinel・Landsat・だいちを、目的別にどう選ぶか", keyword: "衛星データ 無料", src: "ch01 の「地球観測の実利用と、無償データの広がり」、learn/sentinel.qmd", site: ch01}
+  - {n: 7, type: 1, scene: 1, title: "空間分解能とは　「30cm」と「10m」で見えるもの・見えないもの", keyword: "空間分解能 とは", src: "ch02 の「空間分解能と観測幅は、高さとモードで決まる」", site: ch02}
+  - {n: 8, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第1回】会社の研修がない人の、衛星データの学び方の全体像", keyword: "衛星データ 独学", src: "scripts/career_intro.py の s5、ch01", site: career}
+  - {n: 9, type: 1, scene: 2, title: "宇宙ビジネスに未経験から転職するとき、今の経験はどの仕事に当たるか（対応表つき）", keyword: "宇宙ビジネス 転職 未経験", src: "scripts/career_intro.py の s3（対応表）", site: career}
+  - {n: 10, type: 1, scene: 1, title: "回帰日数と再訪間隔の違い　「毎日撮れる」を読み違えないために", keyword: "回帰日数 再訪間隔", src: "ch02 の「回帰日数と再訪間隔を読み分ける」", site: ch02}
+  - {n: 11, type: 4, scene: 3, title: "サテライトデータビジネス検定の対策ロードマップ　無料で解ける練習問題の場所まとめ", keyword: "サテライトデータビジネス検定 対策", src: "sdb-course learn/（10問力試し・弱点診断・暗記カード・章末テスト）", site: diag}
+  - {n: 12, type: 1, scene: 1, title: "低軌道・静止軌道の違い　衛星の高さで、撮れるものと頻度が変わる理由", keyword: "低軌道 静止軌道 違い", src: "ch02 の「軌道の高さで分ける」", site: ch02}
+  - {n: 13, type: 1, scene: 4, title: "農業で衛星データはどう使われているか　作付け確認と生育の見方を、公開の事例で読む", keyword: "衛星データ 農業 活用", src: "casebook の農業の事例、sdb-course articles/industry/agri/", site: industry}
+  - {n: 14, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第2回】宇宙開発の流れを1時間でつかむ　第1章の読み方", keyword: "宇宙開発 歴史", src: "ch01", site: ch01}
+  - {n: 15, type: 1, scene: 1, title: "SARと光学衛星の違い　雲の日でも撮れる衛星は、何が見えにくいか", keyword: "SAR 光学 違い", src: "glossary.js、ch02、casebook の SAR の事例", site: quiz}
+  - {n: 16, type: 1, scene: 3, title: "サテライトデータビジネス検定の難易度は？　範囲の広さと、準備にかかる時間の考え方", keyword: "サテライトデータビジネス検定 難易度", src: "exam/（公式の情報だけ。合格率は書かない）", site: exam}
+  - {n: 17, type: 4, scene: 2, title: "宇宙業界への転職で読んでおきたい無料の資料まとめ　業界の地図・求人の読み方・学び方", keyword: "宇宙業界 転職 勉強", src: "sdb-course career/、career/intro/", site: career}
+  - {n: 18, type: 1, scene: 1, title: "太陽同期軌道とは　毎回同じ時刻に撮る理由を、1枚の図で", keyword: "太陽同期軌道 とは", src: "ch02 の「軌道の傾きと太陽同期軌道」", site: ch02}
+  - {n: 19, type: 1, scene: 4, title: "防災で衛星データはどう使われているか　浸水と土砂の把握で、できること・できないこと", keyword: "衛星データ 防災", src: "casebook の防災の事例、articles/industry/", site: industry}
+  - {n: 20, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第3回】衛星の種類と軌道を1時間で　第2章の読み方", keyword: "人工衛星 種類", src: "ch02", site: ch02}
+  - {n: 21, type: 1, scene: 1, title: "衛星コンステレーションとは　小型衛星をたくさん飛ばすと、何が変わるか", keyword: "衛星コンステレーション とは", src: "ch01 の「小型衛星と衛星コンステレーション」", site: ch01}
+  - {n: 22, type: 1, scene: 2, title: "宇宙業界の求人票の読み方　「衛星データ」の仕事に書かれている言葉を読み解く", keyword: "衛星データ 仕事", src: "scripts/career_intro.py", site: career}
+  - {n: 23, type: 4, scene: 1, title: "衛星データの用語、最初に覚えたい20語　意味と、取り違えやすい言葉", keyword: "リモートセンシング 用語", src: "glossary.js（科目1・2）", site: cards}
+  - {n: 24, type: 1, scene: 3, title: "衛星データの資格にはどんなものがあるか　学んだことを名刺や履歴書で示す方法", keyword: "衛星データ 資格", src: "exam/、courses/（独自資格は当社のものと明記）", site: exam}
+  - {n: 25, type: 1, scene: 1, title: "衛星データで「できないこと」　分解能・頻度・天候・納期の4つの制約", keyword: "衛星データ できないこと", src: "ch02、career_intro.py の s4", site: quiz}
+  - {n: 26, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第4回】解いて覚える　章末テストと暗記カードの回し方", keyword: "宇宙ビジネス 勉強 何から", src: "learn/ の章末テスト・暗記カード・弱点診断", site: cards}
+  - {n: 27, type: 1, scene: 4, title: "インフラ点検で衛星データはどう使われているか　地盤の動きを見る仕組みと、現地確認の役割", keyword: "衛星データ インフラ 点検", src: "casebook のインフラの事例、report-infra-cases-japan", site: industry}
+  - {n: 28, type: 1, scene: 1, title: "みちびき（準天頂衛星）とは　GPSとの違いと、仕事で効く場面", keyword: "みちびき とは", src: "ch02 の「測位衛星とみちびきの軌道」", site: ch02}
+  - {n: 29, type: 1, scene: 3, title: "サテライトデータビジネス検定の過去問はある？　代わりに使える練習問題と、解き方のコツ", keyword: "サテライトデータビジネス検定 過去問", src: "exam/（過去問は使っていない、オリジナルの4択と正直に書く）", site: quiz}
+  - {n: 30, type: 1, scene: 1, title: "宇宙のごみ（スペースデブリ）問題とは　衛星を使う側が知っておきたいルール", keyword: "スペースデブリ とは", src: "ch02 の「宇宙のごみ問題と、軌道を使うためのルール」", site: ch02}
+
+# サイトの入口（site の名前 → URL。?utm_* は点検が付け方を確かめる）
+sites:
+  top:      https://satellite-to-decision.com/
+  quiz:     "https://satellite-to-decision.com/learn/#quiz"
+  ch01:     "https://satellite-to-decision.com/learn/#ch01"
+  ch02:     "https://satellite-to-decision.com/learn/#ch02"
+  diag:     "https://satellite-to-decision.com/learn/#diag"
+  cards:    "https://satellite-to-decision.com/learn/#cards/s1"
+  exam:     https://satellite-to-decision.com/exam/
+  career:   https://satellite-to-decision.com/learn/career/
+  industry: https://satellite-to-decision.com/articles/
+  reports:  https://satellite-to-decision.com/reports/
+  course:   https://satellite-to-decision.com/courses/sdb/
+
+# サイトの入口ごとのバナー（Mac の _assets にある画像）
+banners:
+  top: ban-author.png
+  quiz: ban-quiz.png
+  ch01: ban-learn.png
+  ch02: ban-ch02.png
+  diag: ban-diag.png
+  cards: ban-cards.png
+  exam: ban-exam.png
+  career: ban-career.png
+  industry: ban-industry.png
+  reports: ban-reports.png
+  course: ban-learn.png

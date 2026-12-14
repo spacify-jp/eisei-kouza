@@ -111,6 +111,17 @@ note・YouTube（日本語）・X の題材選びと言葉づかい、毎週の�
 
 noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投稿」が行う（`note/<フォルダ>/article.md` と画像を使う。「（ここに 名前.png｜URL）」は押すと飛ぶ画像になり、figures.html のある記事には最後のバナーが付く。スクリプトは利用者の Mac の `Documents/note_autopost`）。Claudeはこの手順の中では投稿しない。プルリクエストが main に入ると、同じ記事がサイトの「時事解説」に公開される。
 
+## 「note の購買段階の記事を書いて」と頼まれたら（毎日の自動実行「note の購買段階の記事」も同じ。2026-12-14）
+
+note に、購買段階（認知 → 興味 → 信頼 → 検討 → 購入 → 継続）の13種類の記事を、毎日2〜3本出す（佐藤さんの依頼）。決まりは `patterns/outputs/note_funnel.md`、設定と公開順は `data/note/funnel.yaml`、点検は `scripts/note_funnel.py`。記事は `note-funnel/<番号>-<英字>/`（`note/` の時事解説とは別。サイトには出ない）。Mac の自動投稿（queue.yaml の funnel）が番号の順に1日3回、1本ずつ公開する。
+
+1. `python scripts/note_funnel.py status` と `next` で、段階と今日書く記事を確かめる（待ちが6本以上なら書かない）。plan が足りなければ、段階の mix と slots に合わせて案を足す
+2. `patterns/outputs/note_learnings.md`・`persona.md` を読み、`src` の根拠（無料の章・用語集・仕事入門・試験情報・`casebook/` など、公開しているものだけ）を読んで書く。会員の章・模擬試験は使わない
+3. どの記事にも、`## 次に読む記事`（公開済みの note の URL）と、サイトの無料の入口へのバナー（utm つき）を入れる。`meta.yaml` を書く
+4. `python scripts/note_funnel.py check note-funnel/<フォルダ>` と `python scripts/verify.py note-funnel/<フォルダ>/article.md` を通す
+5. 別の目の点検（サブエージェント）：事実が根拠と合うか、型の構成になっているか、次に読む記事とサイトの入口が話の続きになっているか、約束・公式と読める書き方・非公式・マーケッターが無いか
+6. ブランチ `note/<日付>-funnel` でプルリクエスト（自動マージの対象）
+
 ## 「今日の市場レポートを作って」と頼まれたら（毎朝の自動実行も同じ）
 
 1. `python scripts/build.py check` を通す。次に `python scripts/build.py reports 2` で、次に書く2本（テーマと切り口）を確かめる
