@@ -1,33 +1,33 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "channels": {
   "ja": {
    "name": "Satellite to Decision JP",
    "subscribers": 83,
    "views": 377,
-   "videos": 60,
+   "videos": 63,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "RELATED_VIDEO",
-     "views": 171,
-     "minutes": 213
+     "views": 146,
+     "minutes": 171
     },
     {
      "source": "SUBSCRIBER",
-     "views": 88,
+     "views": 81,
      "minutes": 7
     },
     {
-     "source": "YT_CHANNEL",
+     "source": "YT_SEARCH",
      "views": 31,
-     "minutes": 94
+     "minutes": 12
     },
     {
-     "source": "YT_SEARCH",
+     "source": "YT_CHANNEL",
      "views": 30,
-     "minutes": 12
+     "minutes": 94
     },
     {
      "source": "NO_LINK_OTHER",
@@ -51,15 +51,19 @@
     }
    ],
    "last_28d": {
-    "views": 350,
+    "views": 318,
     "subscribersGained": 5,
     "subscribersLost": 0,
-    "averageViewPercentage": 11.32
+    "averageViewPercentage": 11.24
    },
    "search_terms_28d": [
     {
      "term": "学習発表会",
      "views": 2
+    },
+    {
+     "term": "1a系",
+     "views": 1
     },
     {
      "term": "マイバッハ gls600",
@@ -79,20 +83,20 @@
   "en": {
    "name": "Satellite to Decision ",
    "subscribers": 0,
-   "views": 214,
+   "views": 218,
    "videos": 46,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "RELATED_VIDEO",
-     "views": 80,
+     "views": 81,
      "minutes": 33
     },
     {
      "source": "YT_SEARCH",
-     "views": 73,
-     "minutes": 26
+     "views": 74,
+     "minutes": 27
     },
     {
      "source": "NO_LINK_OTHER",
@@ -126,15 +130,19 @@
     }
    ],
    "last_28d": {
-    "views": 175,
+    "views": 177,
     "subscribersGained": 0,
     "subscribersLost": 0,
-    "averageViewPercentage": 14.93
+    "averageViewPercentage": 14.800000000000002
    },
    "search_terms_28d": [
     {
      "term": "eudr",
      "views": 3
+    },
+    {
+     "term": "entwaldungsverordnung",
+     "views": 1
     },
     {
      "term": "ukraine war map",
@@ -537,9 +545,9 @@
    "views": 9,
    "likes": 0,
    "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 6,
-   "avg_view_pct": 1.5,
+   "minutes": 2,
+   "avg_view_sec": 20,
+   "avg_view_pct": 4.9,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -594,6 +602,24 @@
    "minutes": 12,
    "avg_view_sec": 187,
    "avg_view_pct": 31.1,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "usecase-wildfire-spread-alerts-en",
+   "id": "Z0f41sbaRho",
+   "title": "Tracking wildfire spread with free satellite data (NASA FIRMS)",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-29",
+   "yt_title": "Tracking wildfire spread with free satellite data (NASA FIRMS)",
+   "duration": "PT6M35S",
+   "views": 8,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 13,
+   "avg_view_pct": 3.4,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -718,8 +744,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 4,
-   "avg_view_pct": 0.6,
+   "avg_view_sec": 3,
+   "avg_view_pct": 0.5,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -778,6 +804,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-hdmap-satellite-lanes-en",
+   "id": "nMF8khJeZqs",
+   "title": "Mapping lanes for self-driving cars from space | Satellite Data",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-28",
+   "yt_title": "Mapping lanes for self-driving cars from space | Satellite Data",
+   "duration": "PT6M17S",
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 43,
+   "avg_view_pct": 11.5,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "usecase-war-damage-satellite-map-archive-en",
    "id": "VMmuZKR4GZM",
    "title": "Satellite data archives war damage: Ukraine, 130 sites in one month",
@@ -792,24 +836,6 @@
    "minutes": 0,
    "avg_view_sec": 8,
    "avg_view_pct": 2.4,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "usecase-wildfire-spread-alerts-en",
-   "id": "Z0f41sbaRho",
-   "title": "Tracking wildfire spread with free satellite data (NASA FIRMS)",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-29",
-   "yt_title": "Tracking wildfire spread with free satellite data (NASA FIRMS)",
-   "duration": "PT6M35S",
-   "views": 5,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 13,
-   "avg_view_pct": 3.4,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -994,24 +1020,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-hdmap-satellite-lanes-en",
-   "id": "nMF8khJeZqs",
-   "title": "Mapping lanes for self-driving cars from space | Satellite Data",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-28",
-   "yt_title": "Mapping lanes for self-driving cars from space | Satellite Data",
-   "duration": "PT6M17S",
-   "views": 4,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 1,
-   "avg_view_sec": 43,
-   "avg_view_pct": 11.5,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
    "vid": "usecase-lng-methane-tip-cue-en",
    "id": "kJKzdXbPIV4",
    "title": "Satellite data to verify methane in the LNG supply chain",
@@ -1025,7 +1033,7 @@
    "comments": 0,
    "minutes": 0,
    "avg_view_sec": 2,
-   "avg_view_pct": 0.4,
+   "avg_view_pct": 0.5,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1184,6 +1192,24 @@
    "duration": "PT12M17S",
    "views": 3,
    "likes": 0,
+   "comments": 0,
+   "minutes": 6,
+   "avg_view_sec": 180,
+   "avg_view_pct": 24.5,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "lecture-codex-6-24-what-can-be-said",
+   "id": "Cx9tpQ75Uvg",
+   "title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-13",
+   "yt_title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
+   "duration": "PT14M31S",
+   "views": 3,
+   "likes": 0,
    "comments": 0
   },
   {
@@ -1307,8 +1333,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 25,
-   "avg_view_pct": 4.9,
+   "avg_view_sec": 18,
+   "avg_view_pct": 3.7,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1475,6 +1501,32 @@
    "subs_lost": 0
   },
   {
+   "vid": "exam-ch01-s5",
+   "id": "Cm0tQhDWdB4",
+   "title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-12",
+   "yt_title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
+   "duration": "PT6M50S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "vid": "exam-ch01-s7",
+   "id": "Xh3Ka6nz99E",
+   "title": "小型衛星とキューブサットの違い｜サテライトデータビジネス検定 第1章⑦",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-13",
+   "yt_title": "小型衛星とキューブサットの違い｜サテライトデータビジネス検定 第1章⑦",
+   "duration": "PT6M53S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "lecture-agri-service-selection",
    "id": "-m8L4EpTf80",
    "title": "衛星データの営農支援サービスの比べ方：7つの観点と4つの入口",
@@ -1557,7 +1609,12 @@
    "duration": "PT9M51S",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 4,
+   "avg_view_pct": 0.8,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-chusankan-patrol-en",
@@ -1699,19 +1756,6 @@
    "comments": 0
   },
   {
-   "vid": "exam-ch01-s5",
-   "id": "Cm0tQhDWdB4",
-   "title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-12",
-   "yt_title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
-   "duration": "PT6M50S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "vid": "exam-ch01-s6",
    "id": "Io_XeuvxvWc",
    "title": "宇宙基本法・宇宙活動法・リモセン法の違い｜サテライトデータビジネス検定 第1章⑥",
@@ -1772,6 +1816,19 @@
    "published": "2026-11-27",
    "yt_title": "Mapping coral reef habitats with free satellite data",
    "duration": "PT6M18S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "vid": "usecase-gas-flaring-viirs-tracker",
+   "id": "RfVU1yoWL7w",
+   "title": "衛星データ入門：夜の熱から世界のガスフレア167bcmを推定する仕組み",
+   "channel": "ja",
+   "kind": "usecase",
+   "published": "2026-12-13",
+   "yt_title": "衛星データ入門：夜の熱から世界のガスフレア167bcmを推定する仕組み",
+   "duration": "PT9M11S",
    "views": 0,
    "likes": 0,
    "comments": 0
