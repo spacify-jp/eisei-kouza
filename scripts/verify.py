@@ -37,7 +37,7 @@ CITE = re.compile(r"\\?\[(\d+)\\?\]")
 
 def articles():
     out = []
-    for pattern in ("casebook/*.qmd", "landscape/*/*.qmd", "learn/*/*.qmd", "note/*/article.md"):
+    for pattern in ("casebook/*.qmd", "landscape/*/*.qmd", "learn/*/*.qmd", "note/*/article.md", "note-funnel/*/article.md"):
         for p in sorted(ROOT.glob(pattern)):
             if p.name in GENERATED or p.name.startswith("course-") or "/quiz/" in p.as_posix():
                 continue

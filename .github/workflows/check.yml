@@ -26,6 +26,10 @@ jobs:
         env:
           VERIFY_BASE: origin/${{ github.base_ref }}
         run: python scripts/verify.py --changed --links
+      - name: note の購買段階の記事の点検（note-funnel/）
+        env:
+          VERIFY_BASE: origin/${{ github.base_ref }}
+        run: python scripts/note_funnel.py check --changed
       - name: 台本の点検（video/*/script.yaml）
         env:
           VERIFY_BASE: origin/${{ github.base_ref }}
