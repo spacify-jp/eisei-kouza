@@ -1,0 +1,13 @@
+type: 6
+stage: 興味
+scene: 1
+metric: followers
+site: top
+next: {title: "衛星データの提案書、社内に聞ける人がいないときの読み方　「分解能」「回帰日数」「再訪間隔」の3つの読み違い", url: "https://note.com/s_to_decision/n/nc2a73f265f6f"}
+next_planned: "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）"
+sources:
+  - "sdb-course about/（名前の由来、学ぶ・続ける・示す、中立性の方針、合格を保証しません、問題について）"
+  - "sdb-course courses/sdb/（11章・106ステップ・500問）、scripts/build.py の SCENES（4つの場面）"
+  - "経歴の段は作らない（data/note/profile_facts.md が無いため）"
+images: "生成AIのイメージ（文字なし）に、文字を重ねて作る"
+tags: [衛星データ, 衛星データ入門, 自己紹介, サテライトデータビジネス検定]

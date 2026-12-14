@@ -1,0 +1,14 @@
+type: 5
+stage: 興味
+scene: 1
+issue: 2
+metric: followers
+keyword: 衛星データ 入門
+site: quiz
+next: {title: "衛星データの担当になったら、最初の1週間で押さえること　現場の目線で、まちがえない始め方", url: "https://note.com/s_to_decision/n/n3456db0b7634"}
+sources:
+  - "sdb-course scripts/career_intro.py の s1（宇宙基本計画 令和5年6月改定の目標。経済産業省「宇宙産業」）・s4・s5"
+  - "sdb-course course/chapters/ch01.js・ch02.js のステップの題名"
+  - "sdb-course exam/（シラバスの6科目、Dunlosky ほか 2013、Rozenblit・Keil 2002）"
+images: "生成AIのイメージ（文字なし）に、文字を重ねて作る。作り方は patterns/outputs/note_funnel.md の「画像（イメージ枠）」"
+tags: [衛星データ, 衛星データ入門, 独学, サテライトデータビジネス検定]
