@@ -12,3 +12,13 @@ sources:
   - "sdb-course exam/（シラバスの6科目、Dunlosky ほか 2013、Rozenblit・Keil 2002）"
 images: "生成AIのイメージ（文字なし）に、文字を重ねて作る。作り方は patterns/outputs/note_funnel.md の「画像（イメージ枠）」"
 tags: [衛星データ, 衛星データ入門, 独学, サテライトデータビジネス検定]
+# 図の一覧（図の在庫 data/figure_library.json に載る。講座・動画・X で使い回すときの説明）
+figures:
+  img-flow: {"alt": "つくる（衛星を設計・組み立て・試験）／打ち上げる（ロケットで宇宙へ運ぶ）／受け取る（地上局でデータを受信）／使う（売る・解析する・業務に使う）", "kind": "写真＋見出し", "photo": "s2d-001-flow.jpg"}
+  img-history: {"alt": "第2段　宇宙開発の流れ：「国がつくる」から、 「国が民間から買う」へ", "kind": "写真＋見出し", "photo": "s2d-001-history.jpg"}
+  img-orbit: {"alt": "第3段　衛星の種類と軌道：高さで、撮れるものと 撮れる頻度が変わる", "kind": "写真＋見出し", "photo": "s2d-001-orbit.jpg"}
+  img-limits: {"alt": "第4段　できないこと：雲の下は、光学の衛星では写らない。天候・細かさ・頻度・納期の4つを、先に確かめる", "kind": "写真＋見出し", "photo": "s2d-001-limits.jpg"}
+  img-practice: {"alt": "第5段　解いて確かめる：読み返すより、解く。1つ読んだら、1問解く。1文で説明してみる。", "kind": "写真＋見出し", "photo": "s2d-001-practice.jpg"}
+  img-quiz: {"alt": "練習問題：「毎日、工場を撮ってほしい」 最初に確かめることは？", "kind": "写真＋見出し", "photo": "s2d-001-quiz.jpg"}
+  img-roadmap: {"alt": "まとめ：5つの段を、ひとつずつ。どの段も、無料の教材で歩けます", "kind": "写真＋見出し", "photo": "s2d-001-roadmap.jpg"}
+  ban-cta-quiz: {"alt": "約5分・登録なし・無料：10問力試しで、 手薄な科目を知る。6科目から10問。解き終わると、どこから学ぶかが分かります。", "kind": "写真＋見出し", "photo": "s2d-cta-quiz.jpg"}

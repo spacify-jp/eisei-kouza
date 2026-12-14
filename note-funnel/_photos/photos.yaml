@@ -1,0 +1,152 @@
+about: note の記事のために Gemini で作った写真（文字なし）。講座・動画・X・note で使い回してよい。使うときは「イメージ（生成AI）」と添える。事実を示す図ではないので、数字・地図・衛星画像の代わりにしない。
+photos:
+- file: s2d-007-aerial.jpg
+  alt: 真上から見た日本の郊外。直線の道路と車、住宅の屋根、区画のはっきりした田畑。
+  used_by: note-funnel/_manual/007-resolution
+  size:
+  - 1600
+  - 1200
+- file: s2d-007-desk.jpg
+  alt: 明るいオフィスで、提案書とノートパソコンの航空写真を見比べる会社員。
+  used_by: note-funnel/_manual/007-resolution
+  size:
+  - 1600
+  - 1200
+- file: s2d-007-flood.jpg
+  alt: 大雨で川があふれ、広い平野の田畑と集落が浸水した様子を上空から見渡した写真。
+  used_by: note-funnel/_manual/007-resolution
+  size:
+  - 1600
+  - 1200
+- file: s2d-007-landslide.jpg
+  alt: 山の斜面の一か所で起きた地すべりを、上空から斜めに見た写真。
+  used_by: note-funnel/_manual/007-resolution
+  size:
+  - 1600
+  - 1200
+- file: s2d-007-typhoon.jpg
+  alt: 宇宙船の窓から見た、日本付近の台風の雲の渦。手前に人の後ろ姿。
+  used_by: note-funnel/_manual/007-resolution
+  size:
+  - 1600
+  - 1200
+- file: s2d-001-flow.jpg
+  alt: 2×2の4コマに分かれた1枚の画像（コマの間に細い白い線）。左上：クリーンルームで白い防塵服の技術者が人工衛星を組み立てている。右上：ロケットが炎を上げて打ち上がる。左下：夕暮れの丘に立つ大きなパラボラアンテナの地上局。右下：オフィスで数人が大型モニターの衛星画像（農地の地図）を見ながら話し合う後ろ姿。
+  used_by: note-funnel/001-flagship-map
+  size:
+  - 1600
+  - 900
+- file: s2d-001-hero.jpg
+  alt: 夜明けの地球を周回する地球観測衛星を、宇宙から見た写実的なシーン。下には日本列島の海岸線と、朝の光に照らされた雲。左側3分の1は暗い宇宙の余白（あとで文字を重ねるため）。
+  used_by: note-funnel/001-flagship-map
+  size:
+  - 1600
+  - 900
+- file: s2d-001-history.jpg
+  alt: 左から右へ時代が流れる構図。古いロケット、大型の地球観測衛星、連なって周回する小型衛星。
+  used_by: note-funnel/001-flagship-map
+  size:
+  - 1600
+  - 900
+- file: s2d-001-limits.jpg
+  alt: 飛行機の高さから見下ろした、厚い雲に覆われた田園地帯。雲の切れ間に水田。
+  used_by: note-funnel/001-flagship-map
+  size:
+  - 1600
+  - 900
+- file: s2d-001-orbit.jpg
+  alt: 地球の周りの高さの違う軌道の輪と、それぞれを回る小さな人工衛星。
+  used_by: note-funnel/001-flagship-map
+  size:
+  - 1600
+  - 900
+- file: s2d-001-practice.jpg
+  alt: 朝のカフェの窓際で、スマートフォンで問題を解きながらノートにメモを取る人の手元。机にコーヒー。
+  used_by: note-funnel/001-flagship-map
+  size:
+  - 1600
+  - 900
+- file: s2d-001-quiz.jpg
+  alt: 机の上のタブレットに、工場と雲が写った衛星画像が表示されている。その横で鉛筆を持った手が、丸い選択肢が並んだマークシートに印をつけている。
+  used_by: note-funnel/001-flagship-map
+  size:
+  - 1600
+  - 900
+- file: s2d-001-roadmap.jpg
+  alt: 夜明けの山へ続く曲がりくねった一本道。道沿いに間隔をあけて5本の小さな旗が立つ。空には星と、人工衛星の光の軌跡。
+  used_by: note-funnel/001-flagship-map
+  size:
+  - 1600
+  - 900
+- file: s2d-002-exam.jpg
+  alt: 自宅のデスクでノートパソコンに向かって試験を受けている人の後ろ姿。机に卓上カレンダーと置き時計。落ち着いた夜の照明。
+  used_by: note-funnel/002-exam-study
+  size:
+  - 1600
+  - 900
+- file: s2d-002-hero.jpg
+  alt: 夜の自宅の机。ノートパソコンの画面に地球の衛星画像、横に開いたノートとペン、窓の外に街の灯り。左側3分の1は暗い余白。
+  used_by: note-funnel/002-exam-study
+  size:
+  - 1600
+  - 900
+- file: s2d-002-steps.jpg
+  alt: 夜明けの空へ向かって上る4段の大きな石の階段。最上段の先に朝日、空に人工衛星の光。
+  used_by: note-funnel/002-exam-study
+  size:
+  - 1600
+  - 900
+- file: s2d-002-subjects.jpg
+  alt: 木の机の上に6つの物を一列に並べた静物写真：ロケットの模型、人工衛星の模型、小さな地球儀、衛星画像の地図の印刷、分厚い法律の本、棒グラフの書類。
+  used_by: note-funnel/002-exam-study
+  size:
+  - 1600
+  - 900
+- file: s2d-002-tips.jpg
+  alt: 机の上に、無地の暗記カードの束、ペン、付箋、スマートフォン。上から見た構図。
+  used_by: note-funnel/002-exam-study
+  size:
+  - 1600
+  - 900
+- file: s2d-004-hero.jpg
+  alt: 宇宙の人工衛星から、地上の会議室へ一本の光の線が降りてくる幻想的な構図。会議室では数人が地図を囲んでいる（後ろ姿）。左側3分の1は暗い余白。
+  used_by: note-funnel/004-about-s2d
+  size:
+  - 1600
+  - 900
+- file: s2d-004-learn.jpg
+  alt: 開いた本から光の階段が空へ伸び、その先に地球と人工衛星が浮かんでいる幻想的な絵。
+  used_by: note-funnel/004-about-s2d
+  size:
+  - 1600
+  - 900
+- file: s2d-004-name.jpg
+  alt: 3つのコマを横に並べた1枚の画像（コマの間に細い白い線）：左は宇宙を飛ぶ人工衛星、中央はモニターに映る色分けされた衛星画像、右は会議室の机で握手する二人の手元。
+  used_by: note-funnel/004-about-s2d
+  size:
+  - 1600
+  - 900
+- file: s2d-004-neutral.jpg
+  alt: 紺色の宇宙を背景にした金色の天秤。両側の皿に小さな人工衛星の模型が1つずつ載り、釣り合っている。
+  used_by: note-funnel/004-about-s2d
+  size:
+  - 1600
+  - 900
+- file: s2d-004-promise.jpg
+  alt: 夜明けの海辺の岩の上に置かれた真鍮の古いコンパス（方位磁針）のアップ。空に人工衛星の光。
+  used_by: note-funnel/004-about-s2d
+  size:
+  - 1600
+  - 900
+- file: s2d-004-scenes.jpg
+  alt: 2×2の4コマ（コマの間に細い白い線）：左上はオフィスで一人資料を前に悩む人の後ろ姿、右上は夜の自宅で一人勉強する人、左下は名刺入れと白紙の履歴書が置かれた机、右下は農地と港を上空から見た衛星写真のような景色。
+  used_by: note-funnel/004-about-s2d
+  size:
+  - 1600
+  - 900
+- file: s2d-cta-quiz.jpg
+  alt: 手に持ったスマートフォンの画面に、4つの丸い選択肢ボタンのような図形が光っている。背景は夜の地球の衛星写真のようにぼけている。画面の右半分は暗い余白。
+  used_by: note-funnel/001-flagship-map, 002-exam-study
+  size:
+  - 1600
+  - 900

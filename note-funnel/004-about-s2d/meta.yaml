@@ -11,3 +11,11 @@ sources:
   - "経歴の段は作らない（data/note/profile_facts.md が無いため）"
 images: "生成AIのイメージ（文字なし）に、文字を重ねて作る"
 tags: [衛星データ, 衛星データ入門, 自己紹介, サテライトデータビジネス検定]
+# 図の一覧（図の在庫 data/figure_library.json に載る。講座・動画・X で使い回すときの説明）
+figures:
+  img-name: {"alt": "Satellite（宇宙から、地球を測る）／データ（選んで、読み解く）／Decision（業務の判断に使う）", "kind": "写真＋見出し", "photo": "s2d-004-name.jpg"}
+  img-scenes: {"alt": "1 社内に聞ける人がいない／2 ひとりで学ぶしかない／3 名刺や履歴書に書きたい／4 業界の事例が少ない", "kind": "写真＋見出し", "photo": "s2d-004-scenes.jpg"}
+  img-learn: {"alt": "していること：学ぶ・続ける・示す。1ステップ約5分の本文と練習問題で、基礎を順に", "kind": "写真＋見出し", "photo": "s2d-004-learn.jpg"}
+  img-neutral: {"alt": "中立性の方針：特定の事業者を勧めない。掲載料や紹介料は受け取りません。根拠を示します。", "kind": "写真＋見出し", "photo": "s2d-004-neutral.jpg"}
+  img-promise: {"alt": "読者に約束すること：出典のない数字は書かない。 できないことも書く。。合格・転職・年収は約束しません", "kind": "写真＋見出し", "photo": "s2d-004-promise.jpg"}
+  ban-cta-top: {"alt": "登録なしで、無料で始められます：Satellite to Decision をのぞいてみる。第1〜2章・10問力試し・宇宙業界の仕事入門は無料です。", "kind": "写真＋見出し", "photo": "s2d-001-hero.jpg"}

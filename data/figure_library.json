@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1232,
+ "count": 1286,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -1349,6 +1349,30 @@
    "alt": "NASAがISSへの輸送を民間から買う形に移した流れを3コマで。2008年に物資輸送の最初の契約を民間と結んだ。2012年から民間の補給船が物資を運んでいる。宇宙飛行士はシャトルの引退後しばらくロシアのソユーズで運ばれ、2020年にスペースX社の宇宙船が認定を受けてから民間の輸送を使うようになった",
    "used_by": [
     "video/exam-ch01-tf"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s1/roles",
+   "type": "illust",
+   "alt": "衛星の役目の例を4つの絵で。地球観測衛星は多くが低軌道から地表や海を細かく測る。気象衛星ひまわりは静止軌道から同じ範囲を見続ける（地球観測衛星の一種）。通信衛星は地上どうしの通信や放送を宇宙で中継する。測位衛星は位置を測るための電波を送り、GPSなどがある",
+   "used_by": [
+    "video/exam-ch02-s1"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s1/optical-sar",
+   "type": "illust",
+   "alt": "観測する衛星の2つの種類。光学衛星は太陽の光で撮り、画像は人の目で見た景色に近く読み取りやすいが、雲に隠れた所や夜は撮れない。SAR衛星は自分で電波を出して測るので雲を通して夜でも撮れるが、画像の見え方が写真と違い、読み取りに慣れが要る",
+   "used_by": [
+    "video/exam-ch02-s1"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s1/geo-delay",
+   "type": "illust",
+   "alt": "通信衛星の2つの置き方。静止軌道の通信衛星は見渡しが利くが、地上から静止衛星を経て別の地上局に届くまで電波は少なくとも約7万2千km走り、1回の中継で約0.24秒かかる。低軌道の通信網は地面に近いので遅れが小さい一方、1機から見える範囲が狭く通り過ぎていくので、多数の衛星を網のように並べる",
+   "used_by": [
+    "video/exam-ch02-s1"
    ]
   },
   {
@@ -10040,6 +10064,492 @@
    "alt": "この使い方の4つの限界",
    "used_by": [
     "note/usecase-yukyu-nochi-screening"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-flow.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "つくる（衛星を設計・組み立て・試験）／打ち上げる（ロケットで宇宙へ運ぶ）／受け取る（地上局でデータを受信）／使う（売る・解析する・業務に使う）",
+   "photo": "s2d-001-flow.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-history.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "第2段　宇宙開発の流れ：「国がつくる」から、 「国が民間から買う」へ",
+   "photo": "s2d-001-history.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-limits.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "第4段　できないこと：雲の下は、光学の衛星では写らない。天候・細かさ・頻度・納期の4つを、先に確かめる",
+   "photo": "s2d-001-limits.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-orbit.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "第3段　衛星の種類と軌道：高さで、撮れるものと 撮れる頻度が変わる",
+   "photo": "s2d-001-orbit.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-practice.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "第5段　解いて確かめる：読み返すより、解く。1つ読んだら、1問解く。1文で説明してみる。",
+   "photo": "s2d-001-practice.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-quiz.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "練習問題：「毎日、工場を撮ってほしい」 最初に確かめることは？",
+   "photo": "s2d-001-quiz.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-roadmap.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "まとめ：5つの段を、ひとつずつ。どの段も、無料の教材で歩けます",
+   "photo": "s2d-001-roadmap.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/002-exam-study/img-exam.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "試験について：分かっていること・ 分かっていないこと。日程・形式は、必ず公式サイトで確かめる",
+   "photo": "s2d-002-exam.jpg",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/002-exam-study/img-steps.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "勉強法：4つのステップで進める。① 10問解く　② 順に読む　③ 7割を目安に解き直す　④ 通して解く",
+   "photo": "s2d-002-steps.jpg",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/002-exam-study/img-subjects.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "出題の範囲：シラバスの6科目。歴史 ／ 人工衛星 ／ 地球観測データ ／ 社会への価値 ／ ビジネス環境 ／ 法律・プラットフォーム",
+   "photo": "s2d-002-subjects.jpg",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/002-exam-study/img-tips.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "3つのコツ：解く・説明する・2つ比べる。そして、できないことも一緒に覚える",
+   "photo": "s2d-002-tips.jpg",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-learn.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "していること：学ぶ・続ける・示す。1ステップ約5分の本文と練習問題で、基礎を順に",
+   "photo": "s2d-004-learn.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-name.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "Satellite（宇宙から、地球を測る）／データ（選んで、読み解く）／Decision（業務の判断に使う）",
+   "photo": "s2d-004-name.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-neutral.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "中立性の方針：特定の事業者を勧めない。掲載料や紹介料は受け取りません。根拠を示します。",
+   "photo": "s2d-004-neutral.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-promise.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "読者に約束すること：出典のない数字は書かない。 できないことも書く。。合格・転職・年収は約束しません",
+   "photo": "s2d-004-promise.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-scenes.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "1 社内に聞ける人がいない／2 ひとりで学ぶしかない／3 名刺や履歴書に書きたい／4 業界の事例が少ない",
+   "photo": "s2d-004-scenes.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：「分解能50cm」と書いてあるけれど…（何が見えるか説明できない、いちばん細かいデータを選びそう、足りるか答えられない）",
+   "photo": "s2d-007-desk.jpg",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p02.png",
+   "type": "note-funnel",
+   "kind": "図解",
+   "alt": "空間分解能＝どのくらいの大きさまで見分けられるか。1つのマス（画素）が地上で受け持つ幅の図",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p03.png",
+   "type": "note-funnel",
+   "kind": "図解（模式図）",
+   "alt": "マスが粗いほど形が消えていく：同じ絵を4段階に粗くした模式図（実際の衛星画像ではない）",
+   "photo": "s2d-007-aerial.jpg",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p04.png",
+   "type": "note-funnel",
+   "kind": "図解",
+   "alt": "よくある誤解：「50cm」＝50cmの物がはっきり見える、ではない。1マスでは点、何マスもまたがると形が分かる",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p05.png",
+   "type": "note-funnel",
+   "kind": "図解",
+   "alt": "低く飛ぶほど細かく、そのぶん狭くなる：高さ600kmと300kmで1画素の幅も観測幅もおよそ半分",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p06.png",
+   "type": "note-funnel",
+   "kind": "図解（数字・出典つき）",
+   "alt": "だいち2号の観測モード：スポットライト1〜3m・幅25km、高分解能3〜10m・幅50〜70km、広域観測60m・100m・幅350〜490km",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p07.png",
+   "type": "note-funnel",
+   "kind": "写真2枚の対比",
+   "alt": "使い分け：1か所を詳しく（地すべり・細かいモード）と、広がりを一度に（県全体の浸水・広域モード）",
+   "photo": "s2d-007-landslide.jpg, s2d-007-flood.jpg",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p08.png",
+   "type": "note-funnel",
+   "kind": "写真＋数字",
+   "alt": "軌道でも違う：低軌道30cm〜100km、静止軌道500m〜2km（ひまわり0.5〜2km）。静止軌道の衛星は建物1棟は見分けられない",
+   "photo": "s2d-007-typhoon.jpg",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p09.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：県全体の浸水を一度につかむなら、だいち2号のどのモード？（答え：広域観測）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p10.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "まとめ：数字は1マスの幅／細かさと広さは引き換え／細かいほど重い",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-aerial.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "真上から見た日本の郊外。直線の道路と車、住宅の屋根、区画のはっきりした田畑。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-desk.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "明るいオフィスで、提案書とノートパソコンの航空写真を見比べる会社員。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-flood.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "大雨で川があふれ、広い平野の田畑と集落が浸水した様子を上空から見渡した写真。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-landslide.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "山の斜面の一か所で起きた地すべりを、上空から斜めに見た写真。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-typhoon.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "宇宙船の窓から見た、日本付近の台風の雲の渦。手前に人の後ろ姿。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-flow.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "2×2の4コマに分かれた1枚の画像（コマの間に細い白い線）。左上：クリーンルームで白い防塵服の技術者が人工衛星を組み立てている。右上：ロケットが炎を上げて打ち上がる。左下：夕暮れの丘に立つ大きなパラボラアンテナの地上局。右下：オフィスで数人が大型モニターの衛星画像（農地の地図）を見ながら話し合う後ろ姿。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-hero.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜明けの地球を周回する地球観測衛星を、宇宙から見た写実的なシーン。下には日本列島の海岸線と、朝の光に照らされた雲。左側3分の1は暗い宇宙の余白（あとで文字を重ねるため）。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-history.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "左から右へ時代が流れる構図。古いロケット、大型の地球観測衛星、連なって周回する小型衛星。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-limits.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "飛行機の高さから見下ろした、厚い雲に覆われた田園地帯。雲の切れ間に水田。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-orbit.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "地球の周りの高さの違う軌道の輪と、それぞれを回る小さな人工衛星。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-practice.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "朝のカフェの窓際で、スマートフォンで問題を解きながらノートにメモを取る人の手元。机にコーヒー。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-quiz.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "机の上のタブレットに、工場と雲が写った衛星画像が表示されている。その横で鉛筆を持った手が、丸い選択肢が並んだマークシートに印をつけている。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-roadmap.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜明けの山へ続く曲がりくねった一本道。道沿いに間隔をあけて5本の小さな旗が立つ。空には星と、人工衛星の光の軌跡。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-exam.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "自宅のデスクでノートパソコンに向かって試験を受けている人の後ろ姿。机に卓上カレンダーと置き時計。落ち着いた夜の照明。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-hero.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜の自宅の机。ノートパソコンの画面に地球の衛星画像、横に開いたノートとペン、窓の外に街の灯り。左側3分の1は暗い余白。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-steps.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜明けの空へ向かって上る4段の大きな石の階段。最上段の先に朝日、空に人工衛星の光。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-subjects.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "木の机の上に6つの物を一列に並べた静物写真：ロケットの模型、人工衛星の模型、小さな地球儀、衛星画像の地図の印刷、分厚い法律の本、棒グラフの書類。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-tips.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "机の上に、無地の暗記カードの束、ペン、付箋、スマートフォン。上から見た構図。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-hero.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "宇宙の人工衛星から、地上の会議室へ一本の光の線が降りてくる幻想的な構図。会議室では数人が地図を囲んでいる（後ろ姿）。左側3分の1は暗い余白。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-learn.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "開いた本から光の階段が空へ伸び、その先に地球と人工衛星が浮かんでいる幻想的な絵。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-name.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "3つのコマを横に並べた1枚の画像（コマの間に細い白い線）：左は宇宙を飛ぶ人工衛星、中央はモニターに映る色分けされた衛星画像、右は会議室の机で握手する二人の手元。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-neutral.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "紺色の宇宙を背景にした金色の天秤。両側の皿に小さな人工衛星の模型が1つずつ載り、釣り合っている。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-promise.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜明けの海辺の岩の上に置かれた真鍮の古いコンパス（方位磁針）のアップ。空に人工衛星の光。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-scenes.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "2×2の4コマ（コマの間に細い白い線）：左上はオフィスで一人資料を前に悩む人の後ろ姿、右上は夜の自宅で一人勉強する人、左下は名刺入れと白紙の履歴書が置かれた机、右下は農地と港を上空から見た衛星写真のような景色。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-cta-quiz.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "手に持ったスマートフォンの画面に、4つの丸い選択肢ボタンのような図形が光っている。背景は夜の地球の衛星写真のようにぼけている。画面の右半分は暗い余白。",
+   "used_by": [
+    "note-funnel/001-flagship-map",
+    "002-exam-study"
    ]
   }
  ]

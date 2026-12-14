@@ -47,8 +47,13 @@ def conf():
     return yaml.safe_load(CONF.read_text(encoding="utf-8"))
 
 
-def folders():
-    return sorted(p for p in FUNNEL.glob("[0-9][0-9][0-9]-*") if (p / "article.md").exists()) if FUNNEL.exists() else []
+def folders(manual=True):
+    """記事のフォルダ。_manual/ の下は、佐藤さんが note の画面で手で公開する記事（Mac の自動投稿は拾わない）。
+    番号は公開順の plan と共通なので、書いた本数には数える。"""
+    if not FUNNEL.exists():
+        return []
+    pats = ["[0-9][0-9][0-9]-*"] + (["_manual/[0-9][0-9][0-9]-*"] if manual else [])
+    return sorted((p for pat in pats for p in FUNNEL.glob(pat) if (p / "article.md").exists()), key=lambda p: p.name)
 
 
 def title_of(p: Path) -> str:
@@ -66,8 +71,8 @@ def status(c=None, quiet=False):
     c = c or conf()
     pub = published()
     fs = folders()
-    waiting = [f for f in fs if re.sub(r"\s", "", title_of(f)) not in pub]
-    done = len(fs) - len(waiting)
+    waiting = [f for f in fs if re.sub(r"\s", "", title_of(f)) not in pub and f.parent.name != "_manual"]
+    done = sum(1 for f in fs if re.sub(r"\s", "", title_of(f)) in pub)
     total = done + SCENES_DONE
     out = {"phase": c.get("phase"), "written": len(fs), "published": done, "waiting": len(waiting),
            "launch_count": total, "launch_until": c.get("launch_until", 30),
@@ -190,7 +195,16 @@ def check(folder: Path, c, pub_keys):
 def changed():
     base = os.environ.get("VERIFY_BASE", "origin/main")
     res = subprocess.run(["git", "diff", "--name-only", f"{base}...HEAD"], cwd=ROOT, capture_output=True, text=True)
-    return sorted({ROOT / "/".join(Path(n).parts[:2]) for n in res.stdout.split() if n.startswith("note-funnel/") and len(Path(n).parts) > 2})
+    out = set()
+    for n in res.stdout.split():
+        parts = Path(n).parts
+        if not n.startswith("note-funnel/") or len(parts) < 3:
+            continue
+        if parts[1] == "_manual" and len(parts) > 3:
+            out.add(ROOT / "/".join(parts[:3]))
+        elif not parts[1].startswith("_"):
+            out.add(ROOT / "/".join(parts[:2]))
+    return sorted(p for p in out if (p / "article.md").exists())
 
 
 def main():
