@@ -2,6 +2,7 @@ type: 6
 stage: 興味
 scene: 1
 metric: followers
+format: text
 site: top
 next: {title: "衛星データの提案書、社内に聞ける人がいないときの読み方　「分解能」「回帰日数」「再訪間隔」の3つの読み違い", url: "https://note.com/s_to_decision/n/nc2a73f265f6f"}
 next_planned: "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）"

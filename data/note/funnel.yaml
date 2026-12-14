@@ -10,6 +10,16 @@ launch_until: 30        # funnel と scenes の記事が合わせてこの本数
 per_day: 3              # 1日に出す本数（2〜3。Mac の投稿の回数と合わせる）
 buffer_days: 2          # 投稿を待つ記事を何日分ためるか（per_day × buffer_days 本まで書く）
 
+# 形式の比べ（A/B。2026-12-15 佐藤さんの依頼「この形式の投稿も含めていきたい。ABテストみたいに」）
+#   text：文章が主役。節の頭に写真＋見出しの画像（001〜004）
+#   lp  ：LP の型。説明は文字、1つの節に1枚の縦長の図（パネル）。手本は note-funnel/_manual/007-resolution
+# 同じ型（types の番号）の中で、2つの形式が同じ本数になるように交互に書く（scripts/note_funnel.py next が決める）。
+# 比べるのは、同じ型どうし・公開から7日以上の記事の、その型の見る数字（metric）。どちらも min_each 本たまるまでは判定しない。
+ab:
+  formats: [text, lp]
+  min_days: 7
+  min_each: 3
+
 # 段階ごとに書いてよい記事の型と、型ごとの目安の割合（1日3本の枠に当てる）
 mix:
   launch:   {1: 0.6, 4: 0.15, 7: 0.15, 5: once, 6: once, 3: when_theme}

@@ -91,3 +91,12 @@ CAMPFIRE のページのように、画像をめくって読めるようにす�
 - 作った図は `meta.yaml` の `figures`（名前 → alt・kind・photo）に書き、写真は `note-funnel/_photos/` と `photos.yaml` に入れる。図の在庫（`data/figure_library.json`）に載り、講座・動画・X で使い回せる
 - 手本：`note-funnel/_manual/007-resolution/`
 - `_manual/` の下の記事は、佐藤さんが note の画面で手で公開するもの。Mac の自動投稿は拾わない。番号は plan と共通
+
+## 形式の比べ（A/B。2026-12-15 佐藤さんの依頼「この形式の投稿も含めていきたい。ABテストみたいに」）
+
+- 形式は2つ。`text`（文章が主役。節の頭に写真＋見出しの画像。001〜004）と `lp`（上の「LP の型」。手本は `_manual/007-resolution`）
+- どちらで書くかは `python scripts/note_funnel.py next` の items の `format` に従う（同じ型の中で本数がそろうように交互に当てる）。`meta.yaml` に `format: text` か `format: lp` を書く（点検が止める）
+- `lp` の作り方：記事フォルダに `panels.yaml` を書き、`python scripts/note_panels.py note-funnel/<フォルダ>` でパネル（p01.png〜）・`thumbnail.png`・`ban-cta-*.png` を作る（先に `apt-get install -y fonts-noto-cjk`）。図は5枚以上、`meta.yaml` の `figures` に1枚ずつ説明。1枚ずつ見て、文字のはみ出し・重なりを直す。本文には、パネルの間に節の見出しと説明の文を書く（パネルの要点も文字で）
+- 写真：`note-funnel/_photos/`（`photos.yaml`）の生成AIの写真から、場面に合うものを選んで使い回す。合うものが無ければ写真なしで、図・チェックリスト・数字・対比で組む（毎日の自動実行は Gemini を使えない。佐藤さんの Chrome で新しい写真を作ったときは `_photos/` と `photos.yaml` に足す）
+- `text` の作り方：今までどおり。見出し画像（thumbnail.png）は `note_panels.py` の thumbnail だけ書いて作ってよい
+- 比べ方：毎週の「note の改善」で `python scripts/note_funnel.py ab` を見る。同じ型どうし・公開から7日以上・各形式3本から。認知（1〜4）は閲覧数、信頼（8〜10）はスキ＋コメント。フォロワー・サイトへの流入（人だけ）は記事ごとに取れないので、週の集計で形式ごとに見る。差がはっきりしたら（同じ型で3本ずつ以上、中央値が1.5倍以上）`note_learnings.md` に「仮」で書き、佐藤さんに報告して、funnel.yaml の ab を片寄せるか決めてもらう
