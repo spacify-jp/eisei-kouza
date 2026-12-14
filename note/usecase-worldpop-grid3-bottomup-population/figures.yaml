@@ -1,0 +1,39 @@
+# note記事「国勢調査ができない地域の人口を衛星データで推計する：WorldPopとGRID3」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星画像と模型が行う
+    items:
+    - 建物の輪郭を地図にする
+    - 格子ごとに建物を数える
+    - 人口と推計の幅を出す
+  right:
+    title: 人が行う
+    items:
+    - 小さな区域で全員を数える
+    - 推計を現地の記録と照らす
+    - 配分や区割りを決める
+  note: 衛星で分かるのは建物の分布まで。何人住むかは調査と模型の推計
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 建物の用途は分からない
+    text: 住宅も倉庫も同じに数える
+    role: none
+  - title: 推計には幅がある
+    text: 州全体で340万〜480万人
+    role: none
+  - title: 農村部は偏りが大きい
+    text: 遠い区域で少なめに出た
+    role: none
+  - title: 急な人の移動は追えない
+    text: 避難や季節の移動
+    role: none
+  - title: 国勢調査の代わりではない
+    text: 年齢や世帯の数字は調査で
+    role: none

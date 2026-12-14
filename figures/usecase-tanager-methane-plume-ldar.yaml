@@ -1,0 +1,88 @@
+# ユースケースの記事「メタンの漏れを施設ごとに衛星データで撮る：Carbon MapperのTanager-1」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星とCarbon Mapperが行う
+      items:
+        - 施設の単位でプルームを撮る
+        - 発生源の位置と排出量を見積もる
+        - 検出結果を公開する
+    right:
+      title: 事業者と規制当局が行う
+      items:
+        - どの設備かを現地で突き止める
+        - 修理や運転の変更をする
+        - 報告の数字を見直す
+    note: 位置の誤差は約50m。設備の特定と修理は現地の仕事
+
+  - id: mdl
+    type: bar
+    alt: 公表されている検出下限（毎時のメタンの量）
+    unit: kg/時
+    source: Carbon Mapper（2024年6月24日の性能の公表値）、Duren ほか（2025年の論文）。条件が違うので直接は比べられない
+    items:
+      - label: 公表値（9割検出）
+        value: 180
+        note: 90〜180
+      - label: 論文の見積もり
+        value: 126
+        note: 約64〜126
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 検出下限は条件つき
+        text: 風速3m/s・反射率25%での値
+        role: none
+      - title: 位置の誤差は約50m
+        text: 設備が密な所は特定できない
+        role: none
+      - title: 使えない画像がある
+        text: 雲、煙、もや、夜
+        role: none
+      - title: 撮った瞬間しか写らない
+        text: 作業のときだけの漏れは逃す
+        role: none
+      - title: 公開は撮影から30日後
+        text: 早く欲しければ契約が要る
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 漏えいの点検と修理に、衛星の検出を入れる流れ
+    steps:
+      - title: 施設を登録
+        text: 井戸、配管、フレア
+        who: human
+      - title: 検出と照らす
+        text: 位置と排出量
+        who: satellite
+      - title: 周りを点検
+        text: 50m以内を大きい順に
+        who: human
+      - title: 直して記録
+        text: 点検の記録へ
+        who: human
+      - title: 再び観測
+        text: 雲の少ない画像で
+        who: satellite
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 陸上の大きな漏れ
+        text: 乾いた明るい地表
+      - title: 密な処理の施設
+        text: どの設備か分からない
+      - title: 作業の漏れ
+        text: 時々しか出ない
+      - title: 暗い地表や雲
+        text: 夜も撮れない

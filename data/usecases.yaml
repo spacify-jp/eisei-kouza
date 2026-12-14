@@ -2529,6 +2529,7 @@ usecases:
   verified: true
 - 'no': 127
   name: AISを出さない船の候補抽出
+  skip: true  # no.117（gfw-untracked-fishing-sar）と同じ事例（Global Fishing Watch、Nature 2024）のため、記事にしない
   theme: 水産・海洋
   field: 海洋・船舶
   stage: 商用
@@ -2588,6 +2589,7 @@ usecases:
   verified: true
 - 'no': 130
   name: 施設単位のメタン漏えい検知
+  slug: tanager-methane-plume-ldar
   theme: エネルギー・資源
   field: エネルギー
   stage: 商用
@@ -2607,6 +2609,7 @@ usecases:
   verified: true
 - 'no': 131
   name: 熱帯林の伐採の早期警戒
+  skip: true  # no.116（jjfast-tropical-forest-alert）と同じ事例（JICA・JAXAのJJ-FAST）のため、記事にしない
   theme: 環境・水
   field: 環境・気候
   stage: 商用
@@ -2626,6 +2629,7 @@ usecases:
   verified: true
 - 'no': 132
   name: 係争海域の埋立てと拠点の追跡
+  slug: amti-island-tracker-reclamation
   theme: 安全保障・物流
   field: 安全保障
   stage: 商用
@@ -2645,6 +2649,7 @@ usecases:
   verified: true
 - 'no': 133
   name: 国勢調査のない地域の人口推計
+  slug: worldpop-grid3-bottomup-population
   theme: 公衆衛生・人道支援
   field: 人道支援・国際開発
   stage: 商用
