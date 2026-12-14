@@ -1,0 +1,115 @@
+# English use-case video. Same facts as casebook/gsmap-weather-index-insurance.qmd; English narration & slides.
+# Facts checked on 2026-12-15 against: Cabinet Office award sheet (2nd Space Development and Utilization Award, FY2015),
+# Ministry of the Environment good-practice sheet (2016), A-PLAT / NIES entry (updated 8 Jul 2022),
+# and Sompo Japan Nipponkoa's ADB event slides (16 Mar 2018).
+# Left out: "development stage (2017-)" - the slide does not clearly tie it to Myanmar.
+lang: en
+voice: Joe
+title: "Drought insurance paid by satellite rainfall"
+yt_title: "Satellite data for drought insurance: rainfall index cover in Myanmar"
+series: CASEBOOK
+kicker: Use case
+number: 109
+total: 221
+thumb: Rain sets the payout
+scene: 1
+issue: 1
+summary: How a Japanese insurer designed drought insurance for rice and sesame farmers in Myanmar's Central Dry Zone, paying a fixed amount when satellite-estimated rainfall (JAXA's GSMaP, about 10 km grid, hourly) falls below a set threshold, with no loss survey. Developed in December 2014 and piloted from December 2018 to January 2021 with Myanma Insurance and the Myanma Agricultural Development Bank. Where it fits, what decisions it supports, its limits as of 2026, and where the costs sit. 6 minutes.
+figure_plan:  # what to show as figures (patterns/outputs/video.md, "図解の設計"). All drawn as pictures (type: illust)
+  - "How it pays: rain from space, season total vs threshold, fixed payout with no loss survey (3 panels)"
+  - "Satellite side (index per grid cell) + people (design, sell with a loan, farm location app) (2 panels)"
+  - "Thailand rain gauges (80%+ paid in 2012) vs Myanmar satellite rain (results not published) (2 panels)"
+  - "Four limits: one 10 km cell, basis risk, an estimate, no public results (2 x 2)"
+scenes:
+  - kind: cover
+    heading: Drought insurance paid by satellite rainfall
+    sub: An index insurance pilot for rice and sesame farmers in Myanmar
+    say: Can you insure farmers against drought where there are almost no rain gauges? Yes, by measuring the rain from space. A Japanese insurer built drought insurance for farmers in Myanmar that pays out when satellite-estimated rainfall falls below a set line, with no one visiting the farm to assess the loss. In this video, we look at who uses it, how it works, what it lets you decide, its limits, and where the costs sit.
+
+  - kind: bullets
+    heading: Where, who, and why
+    items:
+      - "Where: Myanmar's Central Dry Zone. Rice and sesame farmers"
+      - "Who: Sompo Japan Nipponkoa (as it was then) and its risk management arm"
+      - "With: RESTEC, the Remote Sensing Technology Center of Japan"
+      - "Why: index insurance needs rainfall data, and weather stations are scarce"
+    say: The case is set in the Central Dry Zone of Myanmar, where rice and sesame farmers face drought in a poor rainy season. The insurer was Sompo Japan Nipponkoa, as it was then called, with its risk management company. They developed the product with RESTEC, the Remote Sensing Technology Center of Japan, and it won a Japanese government space award. Why satellites? Weather index insurance pays according to a measured index, such as rainfall. But in many developing regions, there are not enough weather stations to measure it. The product was developed in December 2014, and Japan's Cabinet Office describes it as the first in Japan to use this satellite rainfall for insurance.
+
+  - kind: figure
+    heading: How the payout works
+    image: figures/usecase-gsmap-weather-index-insurance-en/how.svg
+    say: Here is how it works, in three steps. First, satellites estimate rainfall over the whole globe. The data set is called GSMaP, published by JAXA, Japan's space agency. It comes on a grid of about ten kilometres, every hour, and is delivered about four hours after observation. Second, after the rainy season, the total rainfall for the farmer's grid cell is compared with a threshold agreed in advance. Third, if the total is below the threshold, the farmer receives a fixed, predefined payout. Notice what is missing. Nobody goes out to measure the damage. That makes payment faster and cheaper, and removes the incentive to cause losses on purpose.
+
+  - kind: figure
+    heading: Satellite side, plus people
+    image: figures/usecase-gsmap-weather-index-insurance-en/roles.svg
+    say: So who does what? On the left, the satellite side. RESTEC takes the raw GSMaP data, calculates the index for each grid cell under the agreed conditions, and passes it to the insurer and the sales network. On the right, the people. The insurer designs the threshold and the premium. Banks and microfinance institutions sell the policy, bundled with farm loans, and manage each farmer's contract. And farmers use a smartphone app to record where their field is, which links it automatically to the right grid cell. For example, the prototype design in a March 2018 presentation targeted rice farmers in Shwebo and Pyay, with the rainy-season rainfall total as the index.
+
+  - kind: figure
+    heading: Same insurer, two rainfall products
+    image: figures/usecase-gsmap-weather-index-insurance-en/compare.svg
+    say: It helps to compare this with the same company's product in Thailand. In north-east Thailand, it has sold drought index insurance to rice farmers since 2010. There, the index is rainfall from the Thai Meteorological Department, measured on the ground, not by satellite. It is sold through BAAC, the agricultural bank, to its borrowers. In the 2012 drought, it paid over eighty percent of insured farmers. Myanmar took this model to places without rain gauges. From December 2018, the company ran a pilot with Myanma Insurance and the Myanma Agricultural Development Bank, and gave technical support until January 2021. But the number of farmers, the premiums and the payouts in Myanmar have not been published. So the eighty percent belongs to Thailand, not to satellite rainfall.
+
+  - kind: steps
+    heading: How an insurer could build it in
+    items:
+      - Choose the region, crop, risk, and the bank or lender that will sell it
+      - Compare past satellite rainfall with past crop losses, cell by cell
+      - Set the threshold, the fixed payout, and the premium for each cell
+      - Sell with loans; link each farm's location to a grid cell
+      - After the rainy season, pay the cells below the line; ask farmers about real losses
+    say: Here is how an insurer could build it in. This is an assumed workflow, for a consultant supporting product design, not a real procedure. First, choose the region, the crop, the risk, and above all, the bank or lender that will reach the farmers. Second, take past satellite rainfall for each grid cell and compare it with past crop losses, from statistics or farmer interviews. Third, set the threshold, the payout and the premium. Local knowledge matters most here, because the threshold should match the rainfall at which crops actually fail. Fourth, sell it with loans, and link each farm to a grid cell. Fifth, after the rainy season, pay the cells that fell short, and ask farmers about their real losses, to improve the threshold next year.
+
+  - kind: table
+    heading: What decisions it supports
+    columns: [What you receive, What you can decide]
+    widths: [0.46, 0.54]
+    rows:
+      - ["Hourly rainfall estimates, about 10 km grid", The raw material for the index]
+      - [Rainy-season total vs threshold per cell, "Whether to pay, and to which cells' farmers"]
+      - [Past yearly and monthly rainfall totals, The threshold and the premium rate]
+      - [Farm location linked to a grid cell, Which cell's index applies to each contract]
+      - [Farmer interviews on real losses, How large the basis risk is; revising the threshold]
+    say: Here is what you receive, and what it lets you decide. The hourly grid estimates are the raw material. The rainy-season total against the threshold decides whether to pay, and which farmers. Past yearly and monthly totals set the threshold and the premium rate. The link between each farm and a grid cell decides which index applies to each contract. And interviews on real losses tell you how big the gap is between the index and the damage. Remember, the satellite rainfall decides the trigger. It never looks at the farmer's actual crop.
+
+  - kind: figure
+    heading: Limits as of 2026
+    image: figures/usecase-gsmap-weather-index-insurance-en/limits.svg
+    say: Now the limits. First, one grid cell is about ten kilometres across. Several villages and many fields share one cell, and they all get the same index, even if rain fell differently on each. Second, basis risk. The insurer's own slides say index insurance has it. A farmer whose rain was fine may still lose the crop to pests or floods, and get nothing. Another may get paid without a loss. Third, GSMaP is an estimate from satellites, not a rain gauge reading, and the error over the Myanmar target area is not stated. Fourth, the results are not public. We cannot say, from published material, that satellite rainfall insurance actually covered farmers' losses in Myanmar.
+
+  - kind: table
+    heading: Where the costs sit (assumption)
+    columns: [Item, What it involves]
+    widths: [0.26, 0.74]
+    rows:
+      - [Data, "GSMaP is published by JAXA free of charge. No rain gauges to install"]
+      - [Index, "Building a feed that turns raw data into cell totals (RESTEC's role here)"]
+      - [System, "Farm location app, cell matching, contract records at the lenders"]
+      - [Operations, "No loss surveys. Main costs: design, licensing, partners, explaining to farmers"]
+      - [Not published, "Development cost, premiums and payout amounts"]
+    say: What does it cost? No amounts are published, so here is the shape, under an assumption. Assume you use the free GSMaP data and calculate the cell totals yourself. Then you buy no satellite data, and you install no rain gauges. The money goes into building the calculation, the farm location app and contract records, and above all, people. Designing the product, getting the local insurance licence, partnering with lenders, and explaining to farmers how it pays. Because there are no loss surveys, the cost of paying claims is small.
+
+  - kind: table
+    heading: When it fits, and when it does not
+    columns: [Factor, Fits, Does not fit]
+    widths: [0.22, 0.39, 0.39]
+    rows:
+      - [Region, Few weather stations, Good station data (Thailand used it)]
+      - [Risk, Drought set by rainy-season rain, "Local downpours, pests, floods"]
+      - [Area, Wide farmland treated alike per 10 km, Rain differs village by village]
+      - [Sales, Lenders who can bundle it with loans, No channel that reaches farmers]
+      - [Expectation, "Farmers accept 'paid when rain is low'", Farmers expect payment for any loss]
+    say: Finally, where it fits. It fits regions with few weather stations, droughts driven by rainy-season rain, wide farmland that one ten-kilometre cell can treat alike, and lenders who can sell it with loans. It does not fit where good station data already exists, where losses come from local downpours, pests or floods, where rain varies village by village, or where farmers expect to be paid for any loss. If you are advising on this, three points matter. Ask first about the sales channel and the licence. Never say the satellite sees the damage. And if asked for results, say plainly that Myanmar's figures are not published.
+
+  - kind: cta
+    heading: Designing a rainfall index product?
+    action: For an RFP and competitive quotes, contact us from the form
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
+    credits:
+      - "Cabinet Office of Japan, 2nd Space Development and Utilization Award case sheet (FY2015) https://www8.cao.go.jp/space/prize/second/jirei-fy27-3.pdf"
+      - "Ministry of the Environment, Japan, Principles for Financial Action good practice (2016) https://www.env.go.jp/policy/keiei_portal/kinyu/pdf/h27_g_practice02.pdf"
+      - "A-PLAT, NIES, Weather Index Insurance for Farmers in Southeast Asia (updated 8 Jul 2022)"
+      - "Sompo Japan Nipponkoa, Our Efforts in Agricultural Market in SEA, ADB event (16 Mar 2018)"
+      - "Cost: no amounts are published. The cost table is an assumption, not a quote"
+    say: To consider this for your own region or client, here is the next step. We help you write the RFP and gather competitive quotes, independent of any satellite operator or analytics company. Use the form in the description to get in touch. Thanks for watching.
