@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1199,
+ "count": 1232,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -1413,6 +1413,38 @@
    "alt": "同じ800筆を、2つの塗り方で色分けした地図。左は最大値を等間隔の5段階で自動に分けた地図。最大値0.98の1筆が幅を決め、798筆が最低の段階に入って、ほぼ全部が同じ薄い色になる。右は業務の基準で境界を0.3、0.5、0.7に固定し、平均で塗り直した地図。0.5以上の筆は63筆で、3つの地区に分かれて見える",
    "used_by": [
     "video/lecture-codex-6-23-maps-and-tables"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-24-what-can-be-said/layers",
+   "type": "illust",
+   "alt": "報告の文の根拠は3つの層に分かれ、原因はどの層にも無い。左上は測った値で、衛星が電波を当てて記録した位相の差。右上は計算した数で、決まった手順で出した視線方向の変化。左下は推定で、沈下や耕作放棄のように、しきい値と仮定を添えて業務の言葉に置き換えたもの。右下は原因で、盛土の圧密か地下水かは衛星のデータに入っておらず、現地の確認や工事の記録が要る",
+   "used_by": [
+    "video/lecture-codex-6-24-what-can-be-said"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-24-what-can-be-said/errors",
+   "type": "illust",
+   "alt": "AIのコードにある4つの誤りを絵で。左上は3・4行目で、値が無い区画を変状なしにしている。木の茂った場所で干渉せず、計測できていないのに丸が付く。右上は7行目で、視線方向の変化を沈下と書き、確認と書いている。斜めの電波の向きの変化は、上下の沈下と同じではない。左下は8行目で、表に無い原因、盛土の圧密を全部の行に同じ文字列で付けている。右下は9行目で、要約に期間、画像の枚数、しきい値、除外の件数が無い",
+   "used_by": [
+    "video/lecture-codex-6-24-what-can-be-said"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-24-what-can-be-said/counts",
+   "type": "illust",
+   "alt": "のり面300か所の結果を3つの区分で数える。1コマ目は変化の候補で20か所、視線方向の変化が年10ミリを超えた区画。2コマ目は変化は検出されずで235か所、計測できてしきい値未満の区画。3コマ目は計測できずで45か所、干渉した画像の割合が低く値が無い区画。AIの要約の変状なし280か所は、235か所と45か所を足した数だった",
+   "used_by": [
+    "video/lecture-codex-6-24-what-can-be-said"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-24-what-can-be-said/periods",
+   "type": "illust",
+   "alt": "候補の上位の1区画を、2つの期間の結果で比べる。左は夏の画像が多い期間で、視線方向の変化が年32ミリと大きい。水蒸気のムラによる見掛けの変化が疑われる。右は別の期間で、同じ区画の値は年8ミリ、向きも逆だった。向きがそろわないので、原因は書かず、候補として現地で確かめる",
+   "used_by": [
+    "video/lecture-codex-6-24-what-can-be-said"
    ]
   },
   {
@@ -3753,6 +3785,38 @@
    ]
   },
   {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker/v-scheme",
+   "type": "illust",
+   "alt": "ガスフレアの追跡の仕組みを3コマで。1、油田で燃やされるガスの炎の熱を、米国の衛星のVIIRSが夜に捉える。約1,100℃以上の熱源だけを選ぶ。2、熱の放射の強さを、燃やしたガスの量に換算する。3、世界銀行がフレアの地点ごと・国ごとの年間の推定値を毎年公表する",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker/v-numbers",
+   "type": "illust",
+   "alt": "2025年の数字を3コマで。1、世界のフレア量は167bcm（10億立方メートル）で、2024年の157bcmから6%増えた。2、ロシア、イラン、イラクなど9か国で世界のフレア量の83%を占め、石油生産は世界の46%にとどまる。3、燃やされたガスの価値は推定540億ドル、排出は二酸化炭素換算で4億2,900万トン",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker/v-split",
+   "type": "illust",
+   "alt": "衛星と人の分担。左、衛星の推定が示すのは、フレアの地点と年間の推定量、国や鉱区ごとの傾向。右、人が行うのは、施設台帳と突き合わせて持ち主を特定し、推定と自己申告の差の大きい施設を現地で実測し、回収設備を入れる順番を決めること",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、推定値であって、現地の実測ではない。2、画素は約750m四方で、近くのフレアが1つに混ざる。3、2026年に較正の方法が変わり、過去の数字も直された。4、消えて漏れているフレアは熱として見えず、燃えずに漏れるメタンは測れない",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker"
+   ]
+  },
+  {
    "ref": "figures/usecase-gfw-untracked-fishing-sar/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -3937,6 +4001,46 @@
    ]
   },
   {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/payout",
+   "type": "bar",
+   "alt": "ケニアとエチオピアの支払額",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/flow",
+   "type": "flow",
+   "alt": "衛星の植生指数を家畜の保険に入れる手順",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-illegal-building-satellite-review/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -4062,6 +4166,46 @@
    "alt": "衛星の監視が効く対象から、効きにくい対象まで",
    "used_by": [
     "casebook/illegal-fill-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/split",
+   "type": "split",
+   "alt": "衛星などの技術に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/premium",
+   "type": "bar",
+   "alt": "農家が払う保険料の上限",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/flow",
+   "type": "flow",
+   "alt": "技術の収量推定を保険金の計算に入れる手順",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
    ]
   },
   {
@@ -5324,6 +5468,38 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/powerline-vegetation-satellite-risk.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-red-sea-construction-monthly-imagery/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/red-sea-construction-monthly-imagery.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-red-sea-construction-monthly-imagery/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/red-sea-construction-monthly-imagery.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-red-sea-construction-monthly-imagery/flow",
+   "type": "flow",
+   "alt": "月ごとの衛星画像を工事の管理に入れる手順",
+   "used_by": [
+    "casebook/red-sea-construction-monthly-imagery.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-red-sea-construction-monthly-imagery/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/red-sea-construction-monthly-imagery.qmd"
    ]
   },
   {
@@ -7779,6 +7955,46 @@
    ]
   },
   {
+   "ref": "note/2026-12-14-wakato-bridge-sar/ban-sdb-exam.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（ban-sdb-exam）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
+   "ref": "note/2026-12-14-wakato-bridge-sar/fig-1.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（fig-1）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
+   "ref": "note/2026-12-14-wakato-bridge-sar/fig-2.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（fig-2）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
+   "ref": "note/2026-12-14-wakato-bridge-sar/fig-actions.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（fig-actions）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
+   "ref": "note/2026-12-14-wakato-bridge-sar/fig-roles.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（fig-roles）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
    "ref": "note/report-infra-cases-japan/fig-1.png",
    "type": "note",
    "alt": "実装が進んだ分野と、実証が中心の分野",
@@ -8467,6 +8683,22 @@
    ]
   },
   {
+   "ref": "note/usecase-ibli-livestock-insurance-ndvi/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-ibli-livestock-insurance-ndvi"
+   ]
+  },
+  {
+   "ref": "note/usecase-ibli-livestock-insurance-ndvi/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-ibli-livestock-insurance-ndvi"
+   ]
+  },
+  {
    "ref": "note/usecase-illegal-building-satellite-review/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -8528,6 +8760,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-illegal-fill-monitoring"
+   ]
+  },
+  {
+   "ref": "note/usecase-india-pmfby-yes-tech-yield/fig-1.png",
+   "type": "note",
+   "alt": "衛星などの技術に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-india-pmfby-yes-tech-yield"
+   ]
+  },
+  {
+   "ref": "note/usecase-india-pmfby-yes-tech-yield/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-india-pmfby-yes-tech-yield"
    ]
   },
   {
@@ -9104,6 +9352,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-powerline-vegetation-satellite-risk"
+   ]
+  },
+  {
+   "ref": "note/usecase-red-sea-construction-monthly-imagery/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-red-sea-construction-monthly-imagery"
+   ]
+  },
+  {
+   "ref": "note/usecase-red-sea-construction-monthly-imagery/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-red-sea-construction-monthly-imagery"
    ]
   },
   {
