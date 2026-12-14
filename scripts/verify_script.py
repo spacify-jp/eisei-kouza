@@ -25,6 +25,7 @@ BANNED = [
      "波長の「帯」は「帯域」と書く（帯状の意味なら「帯状」「帯の形」と書く）"),
     (re.compile(r"短波赤外"), "「短波長赤外」に統一"),
     (re.compile(r"一律にずれ"), "ずらしの誤りは「一律」ではなく「0に向かって縮む」。数字は実際の値で計算して置く"),
+    (re.compile(r"非公式|主催者とは関係|運営団体とは関係"), "「非公式」「主催者とは関係ありません」の注意書きは入れない（2026-12-10 佐藤さんの決定。12/14「つぎから非公式ですって言ってなければいい」）。公式・公認と読める書き方もしない"),
 ]
 # 図解の決まり（patterns/outputs/video.md の「図解の設計」）。2026-12-09 より前からある台本は対象外（video/figure_exempt.txt）
 FIG_MIN = {"exam": 2, "lecture": 3, "usecase": 3, "codex": 2, "report": 2}
@@ -144,7 +145,7 @@ def check(path):
     # 1. 決まりに反する語
     for pat, why in BANNED:
         for i, s in enumerate(scenes):
-            blob = str(s.get("say", "")) + "\n" + "\n".join(map(str, s.get("items", []) or [])) + "\n" + "\n".join("\n".join(map(str, r)) for r in (s.get("rows") or []))
+            blob = str(s.get("say", "")) + "\n" + "\n".join(map(str, s.get("items", []) or [])) + "\n" + "\n".join("\n".join(map(str, r)) for r in (s.get("rows") or [])) + "\n" + "\n".join(map(str, s.get("credits", []) or []))
             m = pat.search(blob)
             if m:
                 ctx = blob[max(0, m.start() - 10):m.end() + 10].replace("\n", " ")
