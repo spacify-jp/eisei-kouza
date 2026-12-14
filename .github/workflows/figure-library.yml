@@ -9,6 +9,7 @@ on:
       - "figures/*.yaml"
       - "video/*/script.yaml"
       - "note/**"
+      - "note-funnel/**"
       - "learn/**/*.qmd"
       - "casebook/*.qmd"
       - "landscape/**/*.qmd"

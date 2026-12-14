@@ -12,3 +12,10 @@ sources:
   - "sdb-course scripts/career_intro.py の s5（練習問題）"
 images: "生成AIのイメージ（文字なし）に、文字を重ねて作る"
 tags: [衛星データ, サテライトデータビジネス検定, 勉強法, 資格]
+# 図の一覧（図の在庫 data/figure_library.json に載る。講座・動画・X で使い回すときの説明）
+figures:
+  img-exam: {"alt": "試験について：分かっていること・ 分かっていないこと。日程・形式は、必ず公式サイトで確かめる", "kind": "写真＋見出し", "photo": "s2d-002-exam.jpg"}
+  img-subjects: {"alt": "出題の範囲：シラバスの6科目。歴史 ／ 人工衛星 ／ 地球観測データ ／ 社会への価値 ／ ビジネス環境 ／ 法律・プラットフォーム", "kind": "写真＋見出し", "photo": "s2d-002-subjects.jpg"}
+  img-steps: {"alt": "勉強法：4つのステップで進める。① 10問解く　② 順に読む　③ 7割を目安に解き直す　④ 通して解く", "kind": "写真＋見出し", "photo": "s2d-002-steps.jpg"}
+  img-tips: {"alt": "3つのコツ：解く・説明する・2つ比べる。そして、できないことも一緒に覚える", "kind": "写真＋見出し", "photo": "s2d-002-tips.jpg"}
+  ban-cta-quiz: {"alt": "ステップ1は、ここから：10問力試しで、 手薄な科目を知る。6科目から10問。約5分・登録なし・無料です。", "kind": "写真＋見出し", "photo": "s2d-cta-quiz.jpg"}

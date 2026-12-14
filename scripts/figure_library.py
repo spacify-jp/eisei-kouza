@@ -65,6 +65,24 @@ def build():
                 continue
             items.append({"ref": png.relative_to(ROOT).as_posix(), "type": "note",
                           "alt": alts.get(png.stem) or f"{title}（{png.stem}）", "used_by": [f"note/{d.name}"]})
+    # note の購買段階の記事（note-funnel/。手で公開する記事は _manual/ の下）の図。説明は meta.yaml の figures
+    fun = ROOT / "note-funnel"
+    for d in sorted([*fun.glob("[0-9][0-9][0-9]-*"), *fun.glob("_manual/[0-9][0-9][0-9]-*")]):
+        meta = yaml.safe_load((d / "meta.yaml").read_text(encoding="utf-8")) if (d / "meta.yaml").exists() else {}
+        figs = (meta or {}).get("figures") or {}
+        for png in sorted(d.glob("*.png")):
+            if png.stem == "thumbnail" or png.stem.startswith(("ban-", "link")):
+                continue
+            f = figs.get(png.stem) or {}
+            items.append({"ref": png.relative_to(ROOT).as_posix(), "type": "note-funnel",
+                          "kind": f.get("kind", ""), "alt": f.get("alt") or png.stem,
+                          "photo": f.get("photo", ""), "used_by": [d.relative_to(ROOT).as_posix()]})
+    # 生成AIの写真（文字なし）。講座・動画・X で背景や挿絵に使える。「イメージ（生成AI）」と添える
+    ph = fun / "_photos" / "photos.yaml"
+    if ph.exists():
+        for it in (yaml.safe_load(ph.read_text(encoding="utf-8")) or {}).get("photos", []):
+            items.append({"ref": f"note-funnel/_photos/{it['file']}", "type": "ai-photo", "kind": "生成AIの写真（文字なし）",
+                          "alt": it.get("alt", ""), "used_by": [u.strip() for u in str(it.get("used_by", "")).split(",") if u.strip()]})
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({"how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。"
                                       "新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
@@ -75,7 +93,7 @@ def build():
 def search(words):
     lib = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {"items": []}
     for it in lib["items"]:
-        blob = it["ref"] + it["alt"] + " ".join(it["used_by"])
+        blob = it["ref"] + it["alt"] + it.get("kind", "") + " ".join(it["used_by"])
         if all(w in blob for w in words):
             print(f"eisei-kouza:{it['ref']}\t{it['type']}\t{it['alt'][:60]}")
 
