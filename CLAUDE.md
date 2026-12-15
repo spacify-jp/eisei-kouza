@@ -207,6 +207,7 @@ note に、購買段階（認知 → 興味 → 信頼 → 検討 → 購入 →
    - **図解（絵を描く工程）**：`patterns/outputs/video.md` の「図解の設計」に従う。台本の先頭に `figure_plan:`、本文の要点は図を2〜3枚。図は**絵で描く**（`type: illust`。年表は3コマ、対比は2コマ、4つの区別は2×2、数字は大きな数字＋絵。箱と矢印の flow・cards・split は使わない）。`figures/exam-<章>-<ステップ>.yaml` に書き、`python scripts/figures.py exam-<章>-<ステップ>` で作って1枚ずつ見て直し、`python scripts/verify_script.py --art video/exam-<章>-<ステップ>/script.yaml` を通す。手本：`figures/exam-ch01-s4.yaml`・`exam-ch01-s6.yaml`
    - 場面：表紙（問いと答え）→ この動画で押さえること → 本文の要点2〜4場面（図を中心に。表・箇条書きは図にしにくいものだけ）→ 練習問題（checks から1問、ア〜エ、正解の位置は前の動画と変える）→ 正解と理由 → 宿題（別の1問。答えは言わず無料の講座へ）→ cta（無料の講座のそのステップ）
    - credits は出典名（章の sources のとおり）。「非公式」「主催者とは関係ありません」の注意書きは入れない（2026-12-10 佐藤さんの決定）
+   - `say` は字幕にそのまま出る。略語・型番は元の表記（NASA、JAXA、GPS、H-IIA）で書き、読み仮名（ナサ、ジーピーエス）にしない。読みは `video/readings.yaml` に足す（2026-12-16 佐藤さんの指摘。`verify_script.py` が止める）
    - `scene: 1`（場面1）を書く
    - 合格の保証、「公式」と紛らわしい言い方、試験の出題の傾向の断定はしない
    - サムネイル：`thumb_a`・`thumb_b`・`thumb_note` と、読み手の困りごとを会話にした `thumb_chat`（台本にある事実だけ。`patterns/outputs/video.md` の4）。型と赤丸・ハンコは自動で変わる
