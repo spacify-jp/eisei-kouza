@@ -1,0 +1,89 @@
+# 検定対策の動画「軌道の高さで分ける（低軌道・中軌道・静止軌道）」（exam-ch02-s2）の図。事実は台本と講座の第2章 s2 にあるものだけ。
+# 動画の図は絵で描く（illust。2026-12-10 佐藤さんの決定）
+figures:
+  - id: heights
+    type: illust
+    alt: 軌道の高さの3つの区分を3コマで。低軌道は高度2,000kmより下で約90分で1周し、ISSや地球観測衛星の多くが使う。中軌道は低軌道と静止軌道の間で、GPSは高度約20,200kmを約12時間で1周する。静止軌道は赤道上空35,786kmで約1日（23時間56分4秒）で1周し、ひまわりや通信・放送衛星が使う
+    note: "出どころ：ESA「Types of orbits」／GPS.gov「Space Segment」／みちびき公式サイト「測位衛星の3種類の軌道」"
+    panels:
+      - bg: space
+        ground: none
+        caption: "低軌道：2,000kmより下"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .9, size: .9}
+          - {a: iss, x: .3, y: .5, size: .6}
+          - {a: satellite, x: .76, y: .54, size: .45}
+          - {a: big, x: .5, y: .2, text: "約90", unit: 分, size: .7}
+      - bg: space
+        ground: none
+        caption: "中軌道：GPSは約20,200km"
+        role: gold
+        art:
+          - {a: earth, x: .5, y: .92, size: .7}
+          - {a: satellite, x: .22, y: .5, size: .45}
+          - {a: satellite, x: .78, y: .5, size: .45}
+          - {a: big, x: .5, y: .2, text: "約12", unit: 時間, size: .7}
+      - bg: space
+        ground: none
+        caption: "静止軌道：35,786km"
+        role: none
+        art:
+          - {a: earth, x: .5, y: .94, size: .5}
+          - {a: cloud, x: .3, y: .7, size: .5}
+          - {a: satellite, x: .5, y: .5, size: .45}
+          - {a: big, x: .5, y: .2, text: "約1", unit: 日, size: .7}
+
+  - id: fine-or-watch
+    type: illust
+    between: VS
+    alt: データを使う側から見た違い。低軌道の衛星は地面に近いので細かく撮れるが、ある場所の上空を短い時間で通り過ぎ、1回の通過で撮れる範囲が限られる。静止軌道の衛星は同じ場所を見続けられるが、細かさでは低軌道にかなわない
+    note: "出どころ：講座の第2章 ステップ2の本文"
+    panels:
+      - bg: day
+        ground: farm
+        caption: "低軌道：細かいが通り過ぎる"
+        role: satellite
+        art:
+          - {a: satellite, x: .34, y: .16, size: .7}
+          - {a: light, from: [.34, .24], to: [.36, .78]}
+          - {a: house, x: .22, y: .9, size: .6}
+          - {a: magnifier, x: .8, y: .56, size: .7}
+          - {a: label, x: .76, y: .3, text: "すぐ通り過ぎる", color: warm}
+      - bg: space
+        ground: none
+        caption: "静止軌道：見続けるが粗い"
+        role: none
+        art:
+          - {a: earth, x: .5, y: .82, size: .9}
+          - {a: satellite, x: .5, y: .14, size: .55}
+          - {a: light, from: [.5, .22], to: [.5, .7]}
+          - {a: cloud, x: .34, y: .62, size: .6}
+          - {a: label, x: .78, y: .44, text: "いつも同じ場所", color: warm}
+
+  - id: high-latitude
+    type: illust
+    between: VS
+    alt: 高緯度の見え方の違い。静止軌道の衛星は赤道の上から見下ろすので、北や南の高緯度はいつも視野の端になり、斜めに見るぶん1画素が受け持つ地上の範囲が広がる。中軌道の測位衛星（GPS・Galileo）は高緯度の空にも来る
+    note: "出どころ：講座の第2章 ステップ2の本文／NASA Earth Observatory「Catalog of Earth Satellite Orbits」"
+    panels:
+      - bg: space
+        ground: none
+        caption: "静止軌道：高緯度は斜め"
+        role: none
+        art:
+          - {a: earth, x: .42, y: .6, size: 1.0}
+          - {a: satellite, x: .88, y: .6, size: .5}
+          - {a: light, from: [.82, .58], to: [.26, .6]}
+          - {a: magnifier, x: .14, y: .36, size: .6}
+          - {a: label, x: .34, y: .16, text: "視野の端", color: warm}
+      - bg: day
+        ground: snow
+        caption: "中軌道：高緯度の空にも来る"
+        role: gold
+        art:
+          - {a: satellite, x: .18, y: .2, size: .45}
+          - {a: satellite, x: .5, y: .12, size: .45}
+          - {a: satellite, x: .82, y: .2, size: .45}
+          - {a: person, x: .5, y: .98, pose: point, face: smile, shirt: "#2f6fb3", size: .85}
+          - {a: label, x: .24, y: .5, text: "測位衛星", color: warm}
