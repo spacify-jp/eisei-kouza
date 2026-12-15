@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1286,
+ "count": 1355,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -1376,6 +1376,30 @@
    ]
   },
   {
+   "ref": "figures/exam-ch02-s2/heights",
+   "type": "illust",
+   "alt": "軌道の高さの3つの区分を3コマで。低軌道は高度2,000kmより下で約90分で1周し、ISSや地球観測衛星の多くが使う。中軌道は低軌道と静止軌道の間で、GPSは高度約20,200kmを約12時間で1周する。静止軌道は赤道上空35,786kmで約1日（23時間56分4秒）で1周し、ひまわりや通信・放送衛星が使う",
+   "used_by": [
+    "video/exam-ch02-s2"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s2/fine-or-watch",
+   "type": "illust",
+   "alt": "データを使う側から見た違い。低軌道の衛星は地面に近いので細かく撮れるが、ある場所の上空を短い時間で通り過ぎ、1回の通過で撮れる範囲が限られる。静止軌道の衛星は同じ場所を見続けられるが、細かさでは低軌道にかなわない",
+   "used_by": [
+    "video/exam-ch02-s2"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s2/high-latitude",
+   "type": "illust",
+   "alt": "高緯度の見え方の違い。静止軌道の衛星は赤道の上から見下ろすので、北や南の高緯度はいつも視野の端になり、斜めに見るぶん1画素が受け持つ地上の範囲が広がる。中軌道の測位衛星（GPS・Galileo）は高緯度の空にも来る",
+   "used_by": [
+    "video/exam-ch02-s2"
+   ]
+  },
+  {
    "ref": "figures/lecture-codex-5-21-atmospheric-gas/errors",
    "type": "cards",
    "alt": "AIが返した二酸化窒素の月平均のコードにある4つの誤り。1つ目は品質の値で選んでいないこと（0.75より大きい画素だけを残す）。2つ目は画素の5.5km×3.5kmより細かい0.01度の格子に、滑らかにする補間で落としていること。3つ目は格子ごとの有効な日数を数えていないこと。4つ目は柱の量（mol/m²）に100万を掛けてppmと呼び、環境基準と比べていること",
@@ -1469,6 +1493,46 @@
    "alt": "候補の上位の1区画を、2つの期間の結果で比べる。左は夏の画像が多い期間で、視線方向の変化が年32ミリと大きい。水蒸気のムラによる見掛けの変化が疑われる。右は別の期間で、同じ区画の値は年8ミリ、向きも逆だった。向きがそろわないので、原因は書かず、候補として現地で確かめる",
    "used_by": [
     "video/lecture-codex-6-24-what-can-be-said"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/mapping",
+   "type": "illust",
+   "alt": "同じ7つの要素を、違う粒度で書く。左はAIへの指示文で、パソコンの前の担当者がAIに、関数の名前や計算の順番まで手順を書く。右は事業者への依頼文で、役所が事業者と握手し、手順は書かずに、許せる誤りと検収の方法、つまり要求水準を書く",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/proposals",
+   "type": "illust",
+   "alt": "依頼文の許せる誤りを「精度95%以上」とだけ書いたら、3社の提案が比べられなかった。1コマ目はA社で95%、2コマ目はB社で90%、どちらも母数を自分で決めて書いた。3コマ目はC社で、較差の標準偏差0.6cmと指標で答えた。何と何の差を、どの点で数えたかがそろっていない",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/ten-days",
+   "type": "illust",
+   "alt": "検収で見ることと、検収で見ないこと。左は納品から10日以内の検収で、事務所で納品物の形式と属性、精度検証の表と照査の記録を確かめる。右は現地の確認で、10日では終わらないので検収の条件にせず、見つかった不一致は契約不適合の条文で、受託者の負担による補足修正として扱う",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/errors",
+   "type": "illust",
+   "alt": "AIが作った依頼文の下書きの4つの誤りを絵で。左上は4行目で、最新のデータを3年分とだけ書き、シーン数の下限と同一の衛星の条件が無い。右上は5行目で、指示文の手順をそのまま要求事項にしている。左下は6行目で、精度95%以上に指標と母数が無い。右下は8行目で、検収を納品から30日以内とし、現地確認の結果との照合を条件にしている。法律は10日以内",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/missing",
+   "type": "illust",
+   "alt": "区画300か所のうち、納品物の計測点は250か所にしか無かった。左は計測点のある250か所で、衛星の電波が返ってくる斜面。右は計測点の無い50か所で、植生や造成で干渉せず、どの事業者でも計測点が出ない。成果物の別表に欠ける場所の一覧が無いと、納品漏れか仕様どおりかを検収で決められない",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
    ]
   },
   {
@@ -2508,6 +2572,86 @@
    "alt": "2026年時点の4つの限界。1、名義を貸しただけの人が被告になり、資金を出した人や首謀者は名前が出ないことがある。2、Imazonの2022年の調べで、訴訟の78%が中身の判断に入らずに退けられた。3、伐採地図は年1回で、何月に伐ったかは示せない。4、一定の広さを超える伐採が対象で、小さな伐採は対象になりにくい",
    "used_by": [
     "video/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/outposts",
+   "type": "bar",
+   "alt": "AMTIの記録にある、拠点の数",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/flow",
+   "type": "flow",
+   "alt": "調査の報告に、衛星画像の比較を入れる流れ",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-tracker",
+   "type": "illust",
+   "alt": "Island Trackerの仕組みを3コマで。1、南シナ海の係争海域の岩礁には、研究者や記者はほぼ立ち入れない。2、商用の衛星が同じ拠点を時期を変えて撮る。3、米国のシンクタンクCSISのAMTIが、拠点ごとの画像と関連情報をウェブで公開し、変化をまとめて公表する",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-numbers",
+   "type": "illust",
+   "alt": "AMTIの記録にある数字を3コマで。1、南シナ海で5つの国と地域が占める、約70の係争の岩礁と小島。2、そこに作られた拠点は90を超える。3、中国は2013年以降、浚渫と人工島の造成で5,460エーカー（約22平方キロメートル）の土地を作ったと記録されている",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-change",
+   "type": "illust",
+   "alt": "画像で記録された変化を3コマで。1、2021年3月、西沙諸島の島で港の入口が幅175mから200mに広げられた。2、2023〜2024年、南沙諸島の大きな3つの拠点に、アンテナを並べた舗装の区画が少なくとも6か所作られた。3、2025年初め、レーダーの覆い（レドーム）の対が完成した。用途は推定にとどまる",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-split",
+   "type": "illust",
+   "alt": "衛星と人の分担。左、衛星画像が示すのは、埋立ての広がり、港や滑走路の形、建物やアンテナの増減と、その時期。右、人が行うのは、形から施設の用途を推定し、政府の発表や報道などほかの情報で裏付け、何を公表するかを決めること",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、特定の装備を見分けるのは、空からの写真でも難しい。2、迷彩の覆いの下にあるものは、上からは見えない。3、施設の用途は形からの推定で、裏付けは別の情報に頼る。4、光学の画像は雲があると地表が写らず、変化の時期は2枚の画像の間という幅でしか言えない",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
    ]
   },
   {
@@ -3950,6 +4094,38 @@
    "alt": "衛星の自動分類が効く条件から、効きにくい条件まで",
    "used_by": [
     "casebook/green-cover-survey.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gsmap-weather-index-insurance-en/how",
+   "type": "illust",
+   "alt": "How satellite rainfall insurance pays, in three panels. First, satellites estimate rainfall for the whole globe on a grid of about 10 kilometres, every hour (JAXA's GSMaP). Second, after the rainy season, the total rainfall for the farmer's grid cell is compared with a threshold set in advance; in a drought it falls below. Third, the farmer receives a fixed payout, with no one visiting to assess the loss.",
+   "used_by": [
+    "video/usecase-gsmap-weather-index-insurance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gsmap-weather-index-insurance-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite side - JAXA's GSMaP estimates rainfall from several satellites, and RESTEC calculates the rainy-season index for each grid cell and passes it to the insurer and the sales network. On the right, the people - the insurer designs the threshold and premium, banks and microfinance institutions sell the policy together with loans, and farmers use an app to record where their field is, which links it to a grid cell.",
+   "used_by": [
+    "video/usecase-gsmap-weather-index-insurance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gsmap-weather-index-insurance-en/compare",
+   "type": "illust",
+   "alt": "The same insurer's two rainfall products. Left, Thailand - sold since 2010 in the north-east, the index is the Thai Meteorological Department's rain-gauge rainfall, sold to borrowers of the agricultural bank BAAC; in the 2012 drought it paid over 80 percent of insured farmers. Right, Myanmar - developed in December 2014 with satellite rainfall (GSMaP) for rice and sesame farmers in the Central Dry Zone, and piloted from December 2018 to January 2021; subscriber and payout numbers are not published.",
+   "used_by": [
+    "video/usecase-gsmap-weather-index-insurance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gsmap-weather-index-insurance-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. One grid cell is about 10 kilometres, so differences between villages inside it are not seen. Basis risk - rainfall and the real crop loss can disagree, for example pests or floods. The rainfall is a satellite estimate, not a rain-gauge reading. Subscriber numbers, premiums and payouts for Myanmar are not published.",
+   "used_by": [
+    "video/usecase-gsmap-weather-index-insurance-en"
    ]
   },
   {
@@ -6275,6 +6451,46 @@
    ]
   },
   {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/mdl",
+   "type": "bar",
+   "alt": "公表されている検出下限（毎時のメタンの量）",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/flow",
+   "type": "flow",
+   "alt": "漏えいの点検と修理に、衛星の検出を入れる流れ",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-telecom-5g-3d-map/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -7032,6 +7248,46 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/wildfire-spread-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/estimate",
+   "type": "bar",
+   "alt": "カサイ・オリエンタル州の2024年の人口の推計と幅",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/flow",
+   "type": "flow",
+   "alt": "予防接種の計画に、格子の人口推計を入れる流れ",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
    ]
   },
   {
@@ -8019,6 +8275,78 @@
    ]
   },
   {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/ban-sdb-career.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（ban-sdb-career）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/fig-1.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（fig-1）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/fig-2.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（fig-2）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/fig-actions.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（fig-actions）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/fig-roles.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（fig-roles）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-jaxa-eumetsat-amsr3/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "雨の衛星データは、なぜ国をまたいで交換するのか：JAXAと欧州気象衛星開発機構が協定を更新、いぶきGWのAMSR3も提供へ｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/2026-12-15-jaxa-eumetsat-amsr3"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-jaxa-eumetsat-amsr3/fig-1.png",
+   "type": "note",
+   "alt": "雨の衛星データは、なぜ国をまたいで交換するのか：JAXAと欧州気象衛星開発機構が協定を更新、いぶきGWのAMSR3も提供へ｜衛星データ入門（fig-1）",
+   "used_by": [
+    "note/2026-12-15-jaxa-eumetsat-amsr3"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-jaxa-eumetsat-amsr3/fig-2.png",
+   "type": "note",
+   "alt": "雨の衛星データは、なぜ国をまたいで交換するのか：JAXAと欧州気象衛星開発機構が協定を更新、いぶきGWのAMSR3も提供へ｜衛星データ入門（fig-2）",
+   "used_by": [
+    "note/2026-12-15-jaxa-eumetsat-amsr3"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-jaxa-eumetsat-amsr3/fig-actions.png",
+   "type": "note",
+   "alt": "雨の衛星データは、なぜ国をまたいで交換するのか：JAXAと欧州気象衛星開発機構が協定を更新、いぶきGWのAMSR3も提供へ｜衛星データ入門（fig-actions）",
+   "used_by": [
+    "note/2026-12-15-jaxa-eumetsat-amsr3"
+   ]
+  },
+  {
    "ref": "note/report-infra-cases-japan/fig-1.png",
    "type": "note",
    "alt": "実装が進んだ分野と、実証が中心の分野",
@@ -8096,6 +8424,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "note/usecase-amti-island-tracker-reclamation/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "note/usecase-amti-island-tracker-reclamation/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "note/usecase-amti-island-tracker-reclamation"
    ]
   },
   {
@@ -9731,6 +10075,22 @@
    ]
   },
   {
+   "ref": "note/usecase-tanager-methane-plume-ldar/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-tanager-methane-plume-ldar"
+   ]
+  },
+  {
+   "ref": "note/usecase-tanager-methane-plume-ldar/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-tanager-methane-plume-ldar"
+   ]
+  },
+  {
    "ref": "note/usecase-telecom-5g-3d-map/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -10051,6 +10411,22 @@
    ]
   },
   {
+   "ref": "note/usecase-worldpop-grid3-bottomup-population/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-worldpop-grid3-bottomup-population"
+   ]
+  },
+  {
+   "ref": "note/usecase-worldpop-grid3-bottomup-population/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-worldpop-grid3-bottomup-population"
+   ]
+  },
+  {
    "ref": "note/usecase-yukyu-nochi-screening/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、農業委員会が行うこと",
@@ -10064,6 +10440,36 @@
    "alt": "この使い方の4つの限界",
    "used_by": [
     "note/usecase-yukyu-nochi-screening"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/fig-ch01.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "無料の第1章「宇宙開発の歴史と今のトレンド」の8つのステップ。仕事で使う人に特に大事なのは4（無償データ）・5（国が民間から買う）・7（小型衛星とコンステレーション）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/fig-ch02.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "無料の第2章「人工衛星の種類と軌道」の8つのステップ。読み違えやすいのは5（空間分解能と観測幅）と6（回帰日数と再訪間隔）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/fig-limits.png",
+   "type": "note-funnel",
+   "kind": "思い込みと本当の対比（図）",
+   "alt": "よくある思い込みと本当のところ：天候・細かさ・頻度・納期の4つの制約",
+   "photo": "",
+   "used_by": [
+    "note-funnel/001-flagship-map"
    ]
   },
   {
@@ -10137,6 +10543,16 @@
    ]
   },
   {
+   "ref": "note-funnel/002-exam-study/fig-subjects.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "出題の範囲：シラバス（2026年1月20日版）の6科目をひとことで。技術は科目2・3、ビジネスは科目4〜6",
+   "photo": "",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
    "ref": "note-funnel/002-exam-study/img-exam.png",
    "type": "note-funnel",
    "kind": "写真＋見出し",
@@ -10174,6 +10590,96 @@
    "photo": "s2d-002-tips.jpg",
    "used_by": [
     "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：衛星データの担当になったが、社内に聞ける人がいない（詳しい先輩がいない、本の最初の章で止まった、何から覚えるか分からない）",
+   "photo": "s2d-007-desk.jpg",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p02.png",
+   "type": "note-funnel",
+   "kind": "図解（手順）",
+   "alt": "最初の1週間の地図：1日目 10問解く／2日目 衛星の役目／3日目 軌道の高さ／4〜5日目 最初の用語／6〜7日目 流れをつかみ説明する",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p03.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "1日目：読む前に、まず10問解く。間違えた問題が、次に読む場所",
+   "photo": "s2d-001-quiz.jpg",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p04.png",
+   "type": "note-funnel",
+   "kind": "2つの対比",
+   "alt": "衛星を役目で分ける：光学衛星（読み取りやすいが雲の下と夜は撮れない）とSAR衛星（雲も夜も撮れるが見え方が写真と違う）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p05.png",
+   "type": "note-funnel",
+   "kind": "数字の比べ",
+   "alt": "軌道の高さ：低軌道は高度2,000km未満・約90分で1周、静止軌道は35,786km・いつも同じ範囲が見える",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p06.png",
+   "type": "note-funnel",
+   "kind": "用語カード",
+   "alt": "最初に覚える4つの言葉：空間分解能・回帰日数・観測幅・アーカイブデータ",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p07.png",
+   "type": "note-funnel",
+   "kind": "年表カード",
+   "alt": "宇宙開発の流れを3つの年で：1957年スプートニク、1970年おおすみ（世界で4番目）、2003年JAXAの発足",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p08.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：気象衛星ひまわりが遠い静止軌道にいる理由は？（答え：同じ範囲を途切れずに見続けられるから）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p09.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "7日目：自分の言葉で説明してみる。言えなければ、そこが2週目に読む場所",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
    ]
   },
   {
@@ -10224,6 +10730,96 @@
    "photo": "s2d-004-scenes.jpg",
    "used_by": [
     "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/005-space-jobs/fig-flow.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "宇宙業界の仕事は「つくる・打ち上げる・受け取る・使う」の4つの流れ。衛星データの仕事はおもに受け取る・使う側",
+   "photo": "",
+   "used_by": [
+    "note-funnel/005-space-jobs"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：「無料の衛星データ」、どれを使えばいい？（種類が多すぎる、いきなり有料の見積もり、雲で写っていない）",
+   "photo": "s2d-001-hero.jpg",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p02.png",
+   "type": "note-funnel",
+   "kind": "数字の比べ（出典つき）",
+   "alt": "無償にしたら利用が100倍を超えた：ランドサットの保管庫から出ていくシーンは1日53から5,775に（USGS）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p03.png",
+   "type": "note-funnel",
+   "kind": "比較カード（出典つき）",
+   "alt": "4つの入り口：Sentinel-2（光学・10〜60m・2機で5日）、Sentinel-1（レーダー・幅250km・5m×20m）、Landsat（1972年から・30m・16日）、だいち2号・4号（災害時の枠組みで緊急観測。個人は直接使えない）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p04.png",
+   "type": "note-funnel",
+   "kind": "選び方の表",
+   "alt": "目的別の選び方：植物・土地の色→Sentinel-2、雲の日・夜・浸水・地面の動き→Sentinel-1、何十年前と比べる→Landsat、大きな災害の直後→国際災害チャータ・センチネルアジア",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p05.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "よくある失敗：光学だけで探して雲で写っていない。雨の多い時期はレーダーも候補に",
+   "photo": "s2d-001-limits.jpg",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p06.png",
+   "type": "note-funnel",
+   "kind": "数字（出典つき）",
+   "alt": "できないこと：Sentinel-2はいちばん細かくても10m、Sentinel-1は1機で12日ごと。より細かく頻繁にが要るなら商用を検討",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p07.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：梅雨どきに水田に水が入ったかを確かめたい（答え：Sentinel-1のレーダー画像を前後で比べる）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p08.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "まとめ：無料の衛星データは3つの問いで選ぶ（色か形・水か、雲の日でも要るか、足りなければ商用）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
    ]
   },
   {
