@@ -16,3 +16,4 @@ images: "見出し画像（thumbnail.png）だけ note_panels.py で作る。写
 tags: [衛星データ, 宇宙業界, 転職, 宇宙ビジネス]
 figures:
   thumbnail: {"alt": "宇宙業界の仕事の種類：つくる・打ち上げる・受け取る・使う", "kind": "見出し画像", "photo": "s2d-001-flow.jpg"}
+  fig-flow: {"alt": "宇宙業界の仕事は「つくる・打ち上げる・受け取る・使う」の4つの流れ。衛星データの仕事はおもに受け取る・使う側", "kind": "番号つきの一覧（図）"}

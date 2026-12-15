@@ -19,6 +19,8 @@ panels.yaml の形：
        nums: [{tag: 低軌道, num: "30cm〜100km", note: …}],
        quiz: {choices: [ア…, イ…], answer: "答えは エ", why: …},
        svg: "<svg …>",                     # 手で描く図（模式図と書く）
+       steps: [{t: 項目, d: 説明, hl: true, badge: 札, mark: "✕"}],  # 番号つきの一覧を図に（hl＝強調、mark＝番号の代わりの印。cols: 1|2）
+       table: {head: [..], rows: [[..]], hl: [行の番号]},   # 表は note で崩れるので、必ずこれで図にする
        src: 出典, note: 注記}
   cta: {name: ban-cta-ch02, kicker: 無料・登録なし, h: …, t: …, btn: "第2章を無料で読む"}
 """
@@ -49,6 +51,15 @@ CSS = f"""*{{margin:0;box-sizing:border-box}} body{{font-family:'Noto Sans CJK J
 .bar .bn{{font-weight:900;font-size:36px;color:{NAVY}}} .navy .bar .bn{{color:#fff}} .bar .bs{{font-weight:700;font-size:30px;color:#5b6b7a;margin-left:16px}}
 .bar .bb{{display:flex;align-items:center;gap:16px;margin-top:10px}} .bar .bb div{{height:44px;background:{BLUE};border-radius:8px}} .bar .bb b{{font-size:34px;color:{BLUE}}}
 .btn{{display:block;text-align:center;background:{GOLD};color:{NAVY};font-weight:900;font-size:46px;padding:30px;border-radius:999px;margin-top:44px}}
+.st{{display:grid;gap:20px;margin-top:36px}} .st.c2{{grid-template-columns:1fr 1fr}}
+.st>div{{display:flex;gap:20px;align-items:flex-start;background:#fff;border:3px solid #d5dee8;border-radius:18px;padding:24px 26px}}
+.pale .st>div{{border-color:#fff}} .st>div.hl{{border:5px solid {GOLD};background:#fffaf0}}
+.st .n{{flex:none;width:64px;height:64px;border-radius:50%;background:{NAVY};color:#fff;font-weight:900;font-size:36px;display:flex;align-items:center;justify-content:center}}
+.st .hl .n{{background:{GOLD};color:{NAVY}}} .st .tt{{font-weight:900;font-size:36px;line-height:1.45;color:{NAVY}}} .st .dd{{font-size:28px;line-height:1.55;margin-top:6px;color:#36506b}}
+.st .bd{{display:inline-block;background:{GOLD};color:{NAVY};font-size:22px;font-weight:900;padding:2px 12px;border-radius:6px;margin-left:10px;vertical-align:middle}}
+table.tb{{width:100%;border-collapse:separate;border-spacing:0;margin-top:36px;font-size:34px;line-height:1.55;border-radius:18px;overflow:hidden;border:3px solid {NAVY}}}
+.tb th{{background:{NAVY};color:#fff;font-weight:900;padding:20px 22px;text-align:left}} .tb td{{padding:20px 22px;border-top:2px solid #d5dee8;background:#fff;vertical-align:top}}
+.tb tr:nth-child(even) td{{background:{PALE}}} .tb td:first-child{{font-weight:900;color:{NAVY}}} .tb tr.hl td{{background:#fff4d6}} .tb td b{{color:{BLUE}}}
 .src{{font-size:22px;color:#6b7b8a;margin-top:26px;line-height:1.6}} .navy .src{{color:#9fb0c2}}
 """
 
@@ -104,6 +115,20 @@ def panel(folder, p):
         q = p["quiz"]
         out.append('<div class="t" style="font-size:36px">' + "<br>".join(md(c) for c in q.get("choices", [])) + "</div>")
         out.append(f'<div class="card" style="background:{PALE};box-shadow:none"><div class="ct">{md(q.get("answer"))}</div><div class="cd">{md(q.get("why"))}</div></div>')
+    if p.get("steps"):
+        cols = "c2" if p.get("cols", 1) == 2 else ""
+        out.append(f'<div class="st {cols}">' + "".join(
+            f'<div class="{"hl" if x.get("hl") else ""}"><span class="n">{x.get("mark", i + 1)}</span><div>'
+            f'<div class="tt">{md(x.get("t"))}{("<span class=bd>" + md(x["badge"]) + "</span>") if x.get("badge") else ""}</div>'
+            f'{("<div class=dd>" + md(x["d"]) + "</div>") if x.get("d") else ""}</div></div>'
+            for i, x in enumerate(p["steps"])) + "</div>")
+    if p.get("table"):
+        tb, hl = p["table"], set(p["table"].get("hl") or [])
+        w = tb.get("widths")
+        cg = "<colgroup>" + "".join(f'<col style="width:{x}">' for x in w) + "</colgroup>" if w else ""
+        out.append(f'<table class="tb">{cg}<tr>' + "".join(f"<th>{md(h)}</th>" for h in tb.get("head", [])) + "</tr>" + "".join(
+            f'<tr class="{"hl" if i + 1 in hl else ""}">' + "".join(f"<td>{md(c)}</td>" for c in r) + "</tr>"
+            for i, r in enumerate(tb.get("rows", []))) + "</table>")
     if p.get("note"): out.append(f'<div class="note">{md(p["note"])}</div>')
     if p.get("src"): out.append(f'<div class="src">出典：{md(p["src"])}</div>')
     out.append("</div>")

@@ -18,6 +18,10 @@
 
 （ここに p03.png）
 
+10問力試しは、約5分・登録なしで、科目ごとの結果が出ます。
+
+（ここに ban-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=003-study-first&utm_content=quiz-day1#quiz）
+
 ## 2日目：衛星を「役目」で分ける
 
 衛星を役目で分けると、地球観測、測位、通信、宇宙の科学、技術試験の衛星になります。衛星データの仕事で「衛星データ」と言うとき、ふつうは地球観測衛星が撮った画像や測定値を指します。
@@ -34,6 +38,10 @@
 
 （ここに p05.png）
 
+高さと軌道の話は、無料の第2章「人工衛星の種類と軌道」で、図と問題で確かめられます。
+
+（ここに ban-ch02.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=003-study-first&utm_content=ch02#ch02）
+
 ## 4〜5日目：最初に覚える4つの言葉
 
 用語は一度にたくさん覚えようとせず、2日目・3日目の話につながる言葉から覚えます。「空間分解能」「回帰日数」「観測幅」「アーカイブデータ」の4つは、このあとの章でも繰り返し出てくる言葉です。
@@ -47,6 +55,10 @@
 歴史は細かい年号を全部覚えるより、流れをつかむのが先です。1957年にソ連が打ち上げたスプートニクが、宇宙時代の始まりとしてよく挙げられます。日本は1970年に初の人工衛星「おおすみ」を打ち上げ、ソ連、米国、フランスに次いで世界で4番目になりました。2003年には、目的ごとに分かれていた3つの機関（ISAS・NAL・NASDA）が統合して、JAXAが生まれています。
 
 （ここに p07.png）
+
+流れの全体は、無料の第1章「宇宙開発の歴史と今のトレンド」で、練習問題つきで読めます。
+
+（ここに ban-learn.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=003-study-first&utm_content=ch01#ch01）
 
 ## 練習問題
 
@@ -69,6 +81,12 @@
 - **1日目を飛ばして、最初から読み始める**：手薄でない所に時間を使ってしまいます。先に10問解きます
 - **用語を一度に全部覚えようとする**：2日目・3日目の話につながる言葉から、少しずつ覚えます
 - **「低軌道の観測衛星なら、同じ場所をいつでも撮れる」と思い込む**：低軌道の衛星は上空を通り過ぎていきます。同じ範囲を見続けるのは、静止軌道の気象衛星の得意なことです
+
+## 質問はありますか？
+
+読んでいて分からなかった言葉や、自分の場合はどうかという疑問は、「AIに聞く」で質問できます。講座とサイトの記事をもとに、出典つきで答えます（無料の登録で3回まで）。
+
+（ここに ban-ai.png｜https://satellite-to-decision.com/ai/?utm_source=note&utm_medium=article&utm_campaign=003-study-first&utm_content=ai）
 
 ## Q&A
 
