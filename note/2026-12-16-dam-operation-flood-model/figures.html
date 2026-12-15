@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../design/note/base.css">
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px}
+.way{border-radius:22px;padding:22px 24px 24px;border:3px solid}
+.way.g{border-color:var(--main);background:var(--pale)}
+.way.s{border-color:var(--warm);background:var(--warm-pale)}
+.way .wl{font-size:19px;font-weight:800;color:#6b7686}
+.way .wt{font-size:30px;font-weight:900;line-height:1.25;margin-top:4px}
+.way.g .wt{color:var(--main)} .way.s .wt{color:var(--warm-deep)}
+.way .wd{font-size:19px;line-height:1.55;color:#3b4757;margin-top:10px}
+.way .who{display:inline-block;margin-top:12px;font-size:17px;font-weight:800;color:#fff;border-radius:99px;padding:4px 14px}
+.way.g .who{background:var(--main)} .way.s .who{background:var(--warm)}
+.way svg{display:block;margin:12px auto 0}
+.scene{margin-top:26px;border-radius:22px;overflow:hidden;background:linear-gradient(#eaf1f9,#f7fafd)}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.note{border-radius:16px;padding:14px 16px;background:#fff;border:2px solid #e3e7ee}
+.note .nt{font-size:21px;font-weight:900;color:var(--deep);display:flex;gap:10px;align-items:center}
+.note .nt i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--main);color:#fff;font-style:normal;font-size:17px;display:flex;align-items:center;justify-content:center}
+.note.hl .nt i{background:var(--warm)}
+.note .nd{font-size:17px;line-height:1.5;color:#4a5668;margin-top:6px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.tile{background:var(--gray-pale);border-radius:16px;padding:14px 18px}
+.tile .tn{font-size:40px;font-weight:900;color:var(--main);line-height:1.1}
+.tile .tn small{font-size:20px}
+.tile .td{font-size:17px;line-height:1.45;color:#4a5668;margin-top:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.box{border-radius:20px;overflow:hidden;border:3px solid #d5dfeb;background:#fff}
+.box.w{border-color:var(--warm)}
+.box .bl{padding:14px 20px 16px;font-size:20px;line-height:1.5;color:#3b4757}
+.box .bl b{display:block;font-size:26px;color:var(--deep)}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.job{border-radius:20px;background:var(--pale);padding:20px 22px;display:grid;grid-template-columns:84px 1fr;gap:18px;align-items:center}
+.job:nth-child(2),.job:nth-child(3){background:var(--warm-pale)}
+.job h4{font-size:25px;font-weight:900;color:var(--deep);line-height:1.35}
+.job p{font-size:19px;line-height:1.5;color:#3b4757;margin-top:6px}
+</style>
+</head>
+<body>
+
+<section class="fig" id="thumbnail"><svg class="stars" width="1280" height="670"><g fill="#fff" opacity=".5"><circle cx="700" cy="60" r="1.6"/><circle cx="1180" cy="120" r="1.8"/><circle cx="620" cy="30" r="1"/></g></svg>
+<svg class="art" viewBox="0 0 600 670"><path d="M-20 670 Q20 560 62 517 L600 517 L600 670 Z" fill="#1c3a2c"/><g transform="translate(60 270) scale(1.45)"><g transform="translate(0 0) scale(1)"><path d="M-10 40 L40 160 L230 160 L230 30 L250 30 L250 170 L-10 170 Z" fill="#8a7a66"/><path d="M-4 55 L230 55 L230 160 L40 160 Z" fill="#5b8fd0"/><path d="M228 22 L262 22 L300 170 L228 170 Z" fill="#c3cad3"/><path d="M282 130 Q330 132 345 168" stroke="#7fb0ff" stroke-width="12" fill="none" stroke-linecap="round"/></g></g><path d="M545 515 Q570 530 600 525 L600 575 Q560 570 530 540 Z" fill="#5b8fd0"/>
+<path d="M200 165 L135 375 L350 375 Z" fill="#7fb0ff" opacity=".2"/><g transform="translate(200 150) rotate(-8) scale(0.9)"><rect x="-90" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="20" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="-20" y="-22" width="40" height="44" rx="6" fill="#e9eef5"/></g><line x1="372" y1="300" x2="372" y2="352" stroke="#ffd166" stroke-width="0"/><g font-family="Noto Sans CJK JP" font-weight="900" text-anchor="middle"><text x="245" y="352" font-size="26" fill="#ffe3a3">水位を見る</text><text x="470" y="284" font-size="26" fill="#ffc2a8">いつ流す？</text></g></svg><div class="txt"><div class="tag"><b>◆ NEWS</b><span>時事解説 ｜ 宇宙業界の仕事 × 防災</span></div><div class="place"><svg width="30" height="30" viewBox="0 0 40 40"><path d="M20 3 C11 3 6 10 6 17 C6 27 20 37 20 37 C20 37 34 27 34 17 C34 10 29 3 20 3 Z" fill="#ff6b2c"/><circle cx="20" cy="17" r="6" fill="#0b1524"/></svg>ベトナム・ザライ省の洪水</div><h1>衛星が見るのは<br><em>ダムの水位</em>まで</h1><div class="sub">いつ流すかはモデルで補う。<br>そこにある4つの仕事</div><div class="statchip"><b>約30時間前</b><span>の条件でやり直した予測が<br>浸水域の8割以上を捉えた</span></div></div><div class="brand">Satellite <em>to</em> Decision</div></section>
+
+<section class="fig" id="fig-1"><div class="pad"><div class="eyebrow">発表の要点</div><h2>衛星は<em>水位</em>まで。<br>放流の判断は、モデルが補う</h2><div class="scene"><svg width="888" height="400" viewBox="0 0 888 400"><rect y="318" width="888" height="82" fill="#b9cf9f"/><g transform="translate(150 52) rotate(0) scale(0.8)"><rect x="-90" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="20" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="-20" y="-22" width="40" height="44" rx="6" fill="#0b1524"/></g><path d="M150 80 L70 205 L260 205 Z" fill="#5b8fd0" opacity=".22"/><g transform="translate(40 120) scale(1.2)"><path d="M-10 40 L40 160 L230 160 L230 30 L250 30 L250 170 L-10 170 Z" fill="#8a7a66"/><path d="M2 70 L230 70 L230 160 L40 160 Z" fill="#5b8fd0"/><path d="M228 22 L262 22 L300 170 L228 170 Z" fill="#c3cad3"/><path d="M282 130 Q330 132 345 168" stroke="#7fb0ff" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+<path d="M450 322 Q560 345 640 330 Q760 315 888 340 L888 372 Q760 350 640 362 Q540 375 440 340 Z" fill="#5b8fd0"/>
+<g transform="translate(680 240)"><rect width="46" height="62" fill="#e9eef5" stroke="#8a949c" stroke-width="2"/><rect x="56" y="22" width="40" height="40" fill="#fff" stroke="#8a949c" stroke-width="2"/><path d="M50 24 L76 4 L102 24 Z" fill="#c2410c"/><rect x="112" y="10" width="50" height="52" fill="#e9eef5" stroke="#8a949c" stroke-width="2"/></g>
+<g font-family="Noto Sans CJK JP" font-weight="900" text-anchor="middle" font-size="23"><g transform="translate(360 46)"><rect x="-124" y="-28" width="248" height="42" rx="21" fill="#2f5d94"/><text y="1" fill="#fff">1 衛星が水位を見る</text></g><g transform="translate(540 190)"><rect x="-128" y="-28" width="256" height="42" rx="21" fill="#ff6b2c"/><text y="1" fill="#fff">2 放流をモデルで再現</text></g><g transform="translate(745 385)"><rect x="-128" y="-30" width="256" height="42" rx="21" fill="#0b1524"/><text y="-1" fill="#fff">3 下流の浸水を予測</text></g></g></svg></div>
+<div class="pair"><div class="box"><div class="bl"><b>事前放流をしない</b>空きが少ないまま、洪水の水が入ってくる</div></div><div class="box w"><div class="bl"><b>事前放流をする</b>先に流して、空きを作ってから受け止める</div></div></div><div class="mini"><span>この2つを計算で比べられる。下流の浸水は</span><b>30m</b><span>の細かさで予測する</span></div><div class="src">出典：株式会社Aquniaの発表（2026年12月15日）をもとに作図。絵はイメージ</div></div></section>
+
+<section class="fig" id="fig-num"><div class="pad"><div class="eyebrow">数字の読み方</div><h2>「8割以上」は、<br><em>3つの問い</em>で読む</h2><div class="stat-grid"><div><div class="waffle"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div><div class="hero">8割<small>以上</small></div><div class="hero-cap">衛星観測から推定した浸水域のうち、<b>約30時間前の再予報</b>が捉えた割合（下流域）</div></div><div>
+<div class="note"><div class="nt"><i>1</i>何と比べた？</div><div class="nd" style="font-size:20px">現地の調査ではなく、<b>衛星からの推定</b>と比べた</div></div>
+<div class="note" style="margin-top:16px"><div class="nt"><i>2</i>いつの計算？</div><div class="nd" style="font-size:20px">洪水の後で、約30時間前の時点に戻って<b>やり直した予測</b></div></div>
+<div class="note hl" style="margin-top:16px;border-color:var(--warm)"><div class="nt"><i>3</i>外れ方は？</div><div class="nd" style="font-size:20px">見逃しを避ける設定で、<b>実際より広く見積もる</b>傾向。空振りの割合は書かれていない</div></div></div></div><div class="src">出典：株式会社Aquniaの発表（2026年12月15日）をもとに作図。対象は2025年11月のベトナム・ザライ省の洪水</div></div></section>
+
+<section class="fig" id="fig-2"><div class="pad"><div class="eyebrow">この発表を「仕事」で分けると</div><h2>衛星に詳しい人だけでは<br><em>回らない</em>、4つの仕事</h2><div class="jobs"><div class="job"><svg width="84" height="84" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#fff"/><g transform="translate(42 42) rotate(-15) scale(0.36)"><rect x="-90" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="20" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="-20" y="-22" width="40" height="44" rx="6" fill="#0b1524"/></g></svg><div><h4>衛星のデータを読む</h4><p>水位や浸水の範囲を取り出す。<br>近い経験：データ分析、測量</p></div></div><div class="job"><svg width="84" height="84" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#fff"/><path d="M18 30 L50 30 L50 62 L26 62 Z" fill="#5b8fd0"/><path d="M50 22 L58 22 L68 62 L50 62 Z" fill="#8a949c"/></svg><div><h4>川とダムのモデルを作る</h4><p>流れ込む量と流す量を計算する。<br>近い経験：土木、河川、計算</p></div></div><div class="job"><svg width="84" height="84" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#fff"/><circle cx="30" cy="32" r="9" fill="#2f5d94"/><path d="M16 60 Q30 38 44 60 Z" fill="#2f5d94"/><circle cx="56" cy="32" r="9" fill="#ff6b2c"/><path d="M42 60 Q56 38 70 60 Z" fill="#ff6b2c"/></svg><div><h4>現地と確かめる</h4><p>実際の操作や浸水と比べる。<br>近い経験：防災、設備の運用</p></div></div><div class="job"><svg width="84" height="84" viewBox="0 0 84 84"><circle cx="42" cy="42" r="40" fill="#fff"/><rect x="24" y="18" width="36" height="48" rx="4" fill="#2f5d94"/><g stroke="#fff" stroke-width="4"><line x1="31" y1="31" x2="53" y2="31"/><line x1="31" y1="42" x2="53" y2="42"/><line x1="31" y1="53" x2="45" y2="53"/></g></svg><div><h4>実証を組み立てる</h4><p>相手と計画、費用を決める。<br>近い経験：企画、営業、補助事業</p></div></div></div><div class="src">株式会社Aquniaの発表（2026年12月15日）の内容をもとに、当サイトで整理。目安であり、採用の条件ではない</div></div></section>
+
+<section class="fig" id="fig-actions"><div class="pad"><div class="eyebrow">今、できること</div><h2>ひとりで学ぶ人の<br>今日の<em>3つの練習</em></h2><div class="acts"><div class="act h"><div class="num">1</div><span class="who">置いてみる</span><h4>自分の経験は<br>どこに近い？</h4><p>データ、モデル、現地、企画の4つのどれかに置く</p><div class="chk">1つに決めなくてよい</div></div><div class="act p"><div class="num">2</div><span class="who">読む</span><h4>「8割」を<br>3つの問いで</h4><p>何と比べたか、いつの計算か、外れ方はどちら向きか</p><div class="chk">他の発表でも使える</div></div><div class="act p"><div class="num">3</div><span class="who">書き出す</span><h4>登場する<br>組織</h4><p>会社、研究機関、行政、国の補助事業</p><div class="chk">仕事の相手が見えてくる</div></div></div></div></section>
+
+<section class="link l-course" id="link-quiz">
+  <div class="shot">
+    <div class="page" style="height:300px;-webkit-mask-image:none">
+      <div class="bar"><i></i><i></i><i></i><span>サテライトデータビジネス検定 対策講座</span></div>
+      <div class="pc">
+        <div class="pk">10問力試し ｜ 無料</div>
+        <div class="pt">サテライトデータビジネス検定<br>10問力試し</div>
+        <div id="qgrid" style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:16px"></div>
+      </div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="kind">検定対策講座 ｜ 無料</div>
+    <div class="ttl">業界の基礎を<br>4択の10問で試す</div>
+    <div class="desc">オリジナルの4択10問。転職の前に、業界の言葉をどこまで説明できるかを確かめる</div>
+    <div class="tap"><span class="hand">👆</span>ここをタップ！ 力試しをする</div>
+  </div>
+</section>
+
+<section class="link l-case" id="link-case1"><div class="shot" style="background:linear-gradient(160deg,#eef4fb,#dbe7f5)"><div class="page" style="height:300px;-webkit-mask-image:none"><div class="bar"><i></i><i></i><i></i><span>Satellite <em>to</em> Decision ｜ ユースケース集</span></div><div class="pc"><div class="pk" style="color:#c2410c">防災 ／ 実証 ／ 国内</div><div class="pt">衛星データで洪水を30時間以上<br>前に予測する防災システム</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px"><div style="background:var(--pale);border-radius:10px;padding:10px"><div style="font-size:24px;font-weight:900;color:var(--main)">約90%</div><div style="font-size:12px;color:#4a5668;font-weight:700">捕捉率</div></div><div style="background:#eef1f3;border-radius:10px;padding:10px"><div style="font-size:24px;font-weight:900;color:#4b5563">約25%</div><div style="font-size:12px;color:#4a5668;font-weight:700">適中率</div></div></div></div></div></div>
+<div class="body"><div class="kind">ユースケース集 ｜ 全文無料</div><div class="ttl">「捉えた割合」と<br>「空振り」を並べた例</div><div class="desc">東京大学とJAXAのToday&#39;s Earth。4回に3回は空振り、という限界も</div><div class="tap"><span class="hand">👆</span>ここをタップ！ 事例を読む</div></div></section>
+
+<section class="link l-course" id="link-ai"><div class="shot"><div class="page" style="height:300px;-webkit-mask-image:none"><div class="bar"><i></i><i></i><i></i><span>AIに聞く</span></div><div class="pc"><div style="background:var(--pale);border-radius:14px;padding:14px 16px;font-size:17px;font-weight:700;line-height:1.5;margin-left:40px">捕捉率と適中率は、<br>何が違うの？</div><div style="background:var(--warm-pale);border-radius:14px;padding:14px 16px;font-size:16px;font-weight:700;line-height:1.5;margin:14px 40px 0 0">講座とサイトの記事をもとに、出典つきで答えます</div></div></div></div>
+<div class="body"><div class="kind">質問はありますか？</div><div class="ttl">分からない言葉は<br>「AIに聞く」で質問</div><div class="desc">講座とサイトの記事をもとに、出典つきで答えます（無料の登録で3回まで）</div><div class="tap"><span class="hand">👆</span>ここをタップ！ AIに聞く</div></div></section>
+
+<script>
+(function(){let o='';for(let i=1;i<=10;i++){o+=`<div style="aspect-ratio:1;border-radius:8px;background:${i<=6?'var(--main)':'#e3e7ee'};color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">${i}</div>`;}document.getElementById('qgrid').innerHTML=o;})();
+</script>
+</body></html>
