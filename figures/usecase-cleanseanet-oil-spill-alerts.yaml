@@ -83,3 +83,168 @@ figures:
     text: 光学の画像で補う
   - title: 油の種類や違法性
     text: 分からない
+
+# ここから動画用（type: illust）。事実は記事と出典にあるものだけ
+- id: v-scheme
+  type: illust
+  alt: 通報の仕組みを3コマで。1、レーダー衛星が夜でも雲があっても海へ電波を当てる。2、油の膜がある所はさざ波が抑えられ、電波の戻りが弱く、画像に黒い影として写る。3、沿岸国の当番に、通常は衛星の通過から20分以内に通報が届く
+  panels:
+  - bg: night
+    ground: sea
+    caption: 夜でも雲でも電波で見る
+    role: satellite
+    art:
+    - {a: satellite, x: .55, y: .18, size: 1.4, kind: sar}
+    - {a: moon, x: .14, y: .36, size: .8}
+    - {a: cloud, x: .78, y: .48, size: .9, dark: true}
+    - {a: radar, from: [.52, .28], to: [.44, .76], size: .9}
+    - {a: ship, x: .38, y: .93, size: 1.3}
+  - bg: plain
+    ground: sea
+    caption: 油の膜は黒い影に写る
+    role: satellite
+    art:
+    - {a: field, x: .42, y: .98, size: 1.0, color: ink}
+    - {a: ship, x: .78, y: .8, size: .8, flip: true}
+    - {a: magnifier, x: .34, y: .52, size: 2.0}
+    - {a: label, x: .64, y: .3, text: 電波の戻りが弱い, color: navy}
+  - bg: office
+    ground: floor
+    caption: 沿岸国の当番へ通報
+    role: human
+    art:
+    - {a: person, x: .3, y: .98, pose: laptop, face: surprised, shirt: "#2f6fb3", hair: short, size: 1.5}
+    - {a: phone, x: .78, y: .74, size: 1.5}
+    - {a: map, x: .8, y: .42, size: .9}
+    - {a: big, x: .32, y: .25, text: "20", unit: 分以内, size: .85}
+
+- id: v-check
+  type: illust
+  alt: 欧州会計検査院が調べた2022〜2023年の結果。加盟国が確かめた通報は半分に満たず、汚染を確認できたのは7%。理由の1つは、撮影から確認までに時間がたつこと
+  between: →
+  note: 出どころ：欧州会計検査院「特別報告 06/2025」（2022〜2023年）
+  panels:
+  - bg: dusk
+    ground: sea
+    caption: 確かめたのは半分未満
+    role: human
+    art:
+    - {a: phone, x: .16, y: .34, size: 1.3}
+    - {a: check, x: .16, y: .62, size: 1.0}
+    - {a: phone, x: .38, y: .34, size: 1.3}
+    - {a: check, x: .38, y: .62, size: 1.0, ok: false}
+    - {a: phone, x: .6, y: .34, size: 1.3}
+    - {a: check, x: .6, y: .62, size: 1.0, ok: false}
+    - {a: ship, x: .5, y: .94, size: 1.4}
+  - bg: day
+    ground: sea
+    caption: 汚染を確認できた割合
+    role: none
+    art:
+    - {a: boat, x: .72, y: .93, size: 2.4, flip: true}
+    - {a: magnifier, x: .24, y: .72, size: 1.7}
+    - {a: cloud, x: .82, y: .24, size: 1.1}
+    - {a: big, x: .36, y: .42, text: "7", unit: "%", size: 1.6}
+
+- id: v-split
+  type: illust
+  alt: 左は衛星と解析の仕事。広い海を昼も夜も見て、黒い影を探し、近くの船の信号と重ねる。右は人の仕事。現場へ行って油かどうかを確かめ、船を調べ、処分を決める
+  between: ＋
+  panels:
+  - bg: space
+    ground: sea
+    caption: 衛星：疑いを見つける
+    role: satellite
+    art:
+    - {a: satellite, x: .28, y: .18, size: 1.4, kind: sar}
+    - {a: radar, from: [.3, .33], to: [.5, .74], size: 1}
+    - {a: ship, x: .72, y: .92, size: 1.4, flip: true}
+    - {a: field, x: .26, y: .98, size: .8, color: ink}
+    - {a: pin, x: .72, y: .7, size: 1.1}
+    - {a: label, x: .76, y: .3, text: 近くの船と重ねる, color: blue}
+  - bg: day
+    ground: sand
+    caption: 人：油か、誰かを確かめる
+    role: human
+    art:
+    - {a: person, x: .2, y: .97, pose: point, face: smile, shirt: "#ff6b2c", size: 1.5}
+    - {a: person, x: .55, y: .98, pose: hold, face: flat, shirt: "#3f8f4a", hair: bun, skin: 1, size: 1.5}
+    - {a: law, x: .84, y: .4, size: 1.3}
+    - {a: boat, x: .84, y: .86, size: 1.6}
+    - {a: label, x: .42, y: .14, text: 処分を決めるのは人, color: warm}
+
+- id: v-flow
+  type: illust
+  alt: （仮）業務に入れる流れを3コマで。1、夜間と休日も通報を受ける当番を決める。2、風速・近くの船・海岸までの距離で順位を付ける。3、数時間以内に船や航空機で現場を確かめ、結果を記録する
+  panels:
+  - bg: night
+    ground: city
+    caption: 夜も受ける当番を決める
+    role: human
+    art:
+    - {a: office, x: .78, y: .95, size: 1.2, floors: 4}
+    - {a: person, x: .3, y: .98, pose: wave, face: smile, shirt: "#6b5bb3", hair: long, size: 1.4}
+    - {a: phone, x: .53, y: .46, size: 1.1}
+    - {a: moon, x: .84, y: .16, size: .6}
+  - bg: office
+    ground: floor
+    caption: 行く順を付ける
+    role: human
+    art:
+    - {a: board, x: .68, y: .95, size: 1.4}
+    - {a: person, x: .24, y: .98, pose: think, face: flat, shirt: "#2f6fb3", hairc: 1, size: 1.4}
+    - {a: bulb, x: .26, y: .36, size: .9}
+    - {a: label, x: .6, y: .2, text: 風・船・海岸, color: navy}
+  - bg: day
+    ground: sea
+    caption: 現場で確かめて記録
+    role: human
+    art:
+    - {a: boat, x: .36, y: .94, size: 2.6}
+    - {a: doc, x: .78, y: .58, size: 1.3, stamp: true}
+    - {a: sun, x: .86, y: .16, size: .6}
+    - {a: label, x: .4, y: .34, text: 数時間以内に, color: red}
+
+- id: v-limits
+  type: illust
+  alt: 2026年時点の4つの限界。1、黒い影は油とは限らず、氷や藻、魚や植物の油でも似た影になる。2、風が弱すぎても強すぎても見つけにくい。3、海の上の油は数時間のうちに見えなくなることがある。4、衛星が通らない時間の排出は写らない
+  cols: 2
+  note: 風の目安：毎秒2〜3m未満と、毎秒15m超（EMSA）
+  panels:
+  - bg: plain
+    ground: sea
+    caption: 影は油とは限らない
+    role: none
+    art:
+    - {a: field, x: .32, y: .98, size: 1.0, color: ink}
+    - {a: question, x: .32, y: .5, size: 1.6}
+    - {a: ship, x: .78, y: .92, size: 1.4, flip: true}
+    - {a: magnifier, x: .76, y: .46, size: 1.5}
+    - {a: label, x: .46, y: .15, text: 氷や藻でも黒い, color: navy}
+  - bg: dusk
+    ground: sea
+    caption: 風が弱くても強くても
+    role: none
+    art:
+    - {a: cloud, x: .3, y: .34, size: 1.4, dark: true}
+    - {a: flag, x: .57, y: .74, size: 1.5}
+    - {a: ship, x: .46, y: .95, size: 1.6}
+    - {a: cloud, x: .84, y: .34, size: 1.1}
+  - bg: day
+    ground: sea
+    caption: 数時間で消えることも
+    role: none
+    art:
+    - {a: sun, x: .28, y: .3, size: 1.0}
+    - {a: magnifier, x: .52, y: .62, size: 1.3}
+    - {a: boat, x: .26, y: .95, size: 2.2}
+    - {a: say, x: .76, y: .3, text: もう見えない, tail: [-1, 1]}
+  - bg: space
+    ground: none
+    caption: 通らない間は写らない
+    role: none
+    art:
+    - {a: earth, x: .5, y: .58, size: .7}
+    - {a: satellite, x: .82, y: .26, size: 1.4, kind: sar}
+    - {a: ship, x: .4, y: .88, size: 1.2}
+    - {a: check, x: .24, y: .42, size: 1.2, ok: false}
