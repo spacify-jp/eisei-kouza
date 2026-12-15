@@ -24,6 +24,7 @@ FUNNEL = ROOT / "note-funnel"
 CONF = ROOT / "data" / "note" / "funnel.yaml"
 STATS = ROOT / "data" / "note" / "stats.json"
 SCENES_DONE = 4  # 2026-12-11〜15 に Mac の手元の scenes から出した4本（立ち上げ期の本数に数える）
+BANNERS_MIN = 4  # 末尾に Mac が付ける「試験情報」と冒頭の「書いている人」は数えない
 NOTE_URL = re.compile(r"https://note\.com/s_to_decision/n/(n[0-9a-f]{10,14})")
 BANNER = re.compile(r"（ここに\s*(ban-[\w\-]+\.png)｜(https://satellite-to-decision\.com/[^）\s]*)）")
 NG = [
@@ -185,10 +186,43 @@ def check(folder: Path, c, pub_keys):
         miss = [p.stem for p in pans if p.stem not in figs]
         if miss:
             stop.append(f"meta.yaml の figures に図の説明が無い：{', '.join(miss)}（図の在庫に載せるため）")
-    # サイトへの導線
+    # 本文の図（fig-*）は形式によらず図の在庫に載せる
+    figs = meta.get("figures") or {}
+    miss = [p.stem for p in folder.glob("fig-*.png") if p.stem not in figs]
+    if miss:
+        stop.append(f"meta.yaml の figures に図の説明が無い：{', '.join(miss)}（図の在庫に載せるため）")
+    for img in re.findall(r"（ここに\s*([\w\-]+\.png)", text):
+        if not img.startswith("ban-") and not (folder / img).exists():
+            stop.append(f"画像が記事フォルダに無い：{img}")
+    # 表と長い一覧（2026-12-15 佐藤さん「Noteの記事この表はひどいよ。がぞうにして」「こういうの画像とか図解を使って解説できない？」）
+    lines = text.splitlines()
+    if any(re.match(r"^\s*\|.*\|\s*$", l) for l in lines):
+        stop.append("表（| … |）は note で記号のまま出る。scripts/note_panels.py の table か steps で図にする")
+    run = 0
+    for l in lines + [""]:
+        if re.match(r"^\s*(\d+\.|[-*・])\s", l):
+            run += 1
+            continue
+        if run >= 6:
+            stop.append(f"文字だけの一覧が{run}行続く。scripts/note_panels.py の steps で図にし、本文では要点だけを書く")
+        run = 0 if l.strip() else run
+    # サイトへの導線：URL つきのバナーを多く（2026-12-15 佐藤さん「NoteはURL付与されたバナーを多用するようにして。仕組みにくわえて」）
     bans = BANNER.findall(text)
     if not bans:
         stop.append("サイトへの導線（（ここに ban-xxx.png｜https://satellite-to-decision.com/…））が本文に無い")
+    if len(bans) < BANNERS_MIN:
+        stop.append(f"URL つきのバナーは{BANNERS_MIN}枚以上（今 {len(bans)} 枚）。節の終わりごとに、その節の続きを学べるページへ（patterns/outputs/note_funnel.md の「バナー」）")
+    if not any("/ai/" in u for _, u in bans):
+        stop.append("「質問はありますか？」の節と「AIに聞く」のバナー（ban-ai.png｜https://satellite-to-decision.com/ai/?…）が無い")
+    secs = re.split(r"^## ", text, flags=re.M)[1:]
+    gap = 0
+    for sec in secs:
+        if sec.startswith(("次に読む記事", "Q&A", "よくある失敗", "まとめ")):
+            continue
+        gap = 0 if BANNER.search(sec) else gap + 1
+        if gap >= 3:
+            mark.append(f"バナーの無い節が3つ続く（「{sec.splitlines()[0]}」のあたり）。節の終わりにバナーを足す")
+            gap = 0
     for img, url in bans:
         q = url.split("#", 1)[0]
         need = ["utm_source=note", "utm_medium=article", f"utm_campaign={name}", "utm_content="]

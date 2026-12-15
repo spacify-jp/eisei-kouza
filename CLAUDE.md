@@ -107,6 +107,8 @@ note・YouTube（日本語）・X の題材選びと言葉づかい、毎週の�
 5. ブランチ `note/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、出典、確かめきれずに外した記述を書く
 6. 最後に、作った本数と題名、プルリクエストの場所を短く報告する
 
+**note は表を使わず図に、URL つきのバナーを多く**（2026-12-15 佐藤さんの指摘「Noteの記事この表はひどいよ。がぞうにして」「NoteはURL付与されたバナーを多用するようにして。仕組みにくわえて」）：note は表（| … |）に対応していないので、note に出す記事（時事解説・ユースケース・市場レポートの note 用、`note-funnel/`）には表を書かず、`scripts/note_panels.py` の `table`・`steps` で図にする。文字だけの長い一覧も図にする。バナー（「（ここに ban-xxx.png｜URL）」）は節ごとに置き、「質問はありますか？」と「AIに聞く」（ban-ai、`/ai/`）を入れる。決まりの本体は `patterns/outputs/note_funnel.md` の「表・一覧・バナー」
+
 **講座のサイトへのリンクを積極的に貼る**（2026-12-10、佐藤さんの依頼）：note は冒頭に講座のバナー1枚（`scripts/note_course_link.py`。ユースケース集・市場レポートの full.md は `notefull` が自動で入れる）と、最後のバナーの先頭2枚（`build.py` の `NOTE_BANNERS`。10問力試しと宇宙業界の仕事入門）。YouTube は説明欄の題名のすぐ下に、場面に合う講座のページ（`video.py` の `TOP_LINKS`。投稿済みの分は `scripts/desc_top_link.py` で直した）。行き先は spacify-jp/sdb-course のページだけにし、utm を付ける。X は非公開のリポジトリの `ops/x/post.py`（`auto_link`）
 
 noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投稿」が行う（`note/<フォルダ>/article.md` と画像を使う。「（ここに 名前.png｜URL）」は押すと飛ぶ画像になり、figures.html のある記事には最後のバナーが付く。スクリプトは利用者の Mac の `Documents/note_autopost`）。Claudeはこの手順の中では投稿しない。プルリクエストが main に入ると、同じ記事がサイトの「時事解説」に公開される。
@@ -117,7 +119,7 @@ note に、購買段階（認知 → 興味 → 信頼 → 検討 → 購入 →
 
 1. `python scripts/note_funnel.py status` と `next` で、段階と今日書く記事を確かめる（待ちが6本以上なら書かない）。plan が足りなければ、段階の mix と slots に合わせて案を足す
 2. `patterns/outputs/note_learnings.md`・`persona.md` を読み、`src` の根拠（無料の章・用語集・仕事入門・試験情報・`casebook/` など、公開しているものだけ）を読んで書く。会員の章・模擬試験は使わない
-3. どの記事にも、`## 次に読む記事`（公開済みの note の URL）と、サイトの無料の入口へのバナー（utm つき）を入れる。`meta.yaml` を書く
+3. どの記事にも、`## 次に読む記事`（公開済みの note の URL）と、サイトの無料の入口への URL つきバナー（utm つき）を**節ごとに4枚以上**、「## 質問はありますか？」と「AIに聞く」のバナー（ban-ai）を入れる。表は書かず、表と長い一覧は `panels.yaml` の `table`・`steps` で図にする（`note_funnel.md` の「表・一覧・バナー」）。`meta.yaml` を書く
 3-2. 形式は `next` の `format`（text か lp。A/B で比べる）。lp は `panels.yaml` を書いて `python scripts/note_panels.py note-funnel/<フォルダ>` で図を作る（`note_funnel.md` の「形式の比べ」）
 4. `python scripts/note_funnel.py check note-funnel/<フォルダ>` と `python scripts/verify.py note-funnel/<フォルダ>/article.md` を通す
 5. 別の目の点検（サブエージェント）：事実が根拠と合うか、型の構成になっているか、次に読む記事とサイトの入口が話の続きになっているか、約束・公式と読める書き方・非公式・マーケッターが無いか

@@ -47,6 +47,10 @@ Satellite to Decision という名前には、衛星（Satellite）のデータ�
 
 当社の独自資格（衛星データビジネス活用検定など）の合格者は、名刺や履歴書に「SD認定」と書けます。「SD認定」は Satellite to Decision（運営：Spacify合同会社）独自の認定で、サテライトデータビジネス検定とは別のものです。
 
+無料の第1〜2章と10問力試しは、登録なしで、今すぐ読めます。
+
+（ここに ban-learn.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=004-about-s2d&utm_content=ch01#ch01）
+
 ## なぜ発信するか：中立の立場で
 
 （ここに img-neutral.png）
@@ -75,6 +79,12 @@ Satellite to Decision という名前には、衛星（Satellite）のデータ�
 - 転職や採用、年収が上がることも約束しません
 - 検定の日程や範囲は変わることがあります。最新の情報は、必ず検定の公式サイトで確かめてください
 
+## 質問はありますか？
+
+この学び場のことや、衛星データの分からない言葉は、「AIに聞く」で質問できます。講座とサイトの記事をもとに、出典つきで答えます（無料の登録で3回まで）。
+
+（ここに ban-ai.png｜https://satellite-to-decision.com/ai/?utm_source=note&utm_medium=article&utm_campaign=004-about-s2d&utm_content=ai）
+
 ## 合わないかもしれない人
 
 正直に書いておきます。次のような方には、この場所は合わないかもしれません。
@@ -89,6 +99,10 @@ Satellite to Decision という名前には、衛星（Satellite）のデータ�
 どの場面の方にも、最初の一歩としておすすめしているのが「10問力試し」です。6科目から10問、約5分・登録なしで、自分が手薄な分野が分かります。下の画像から、Satellite to Decision のトップに入れます（10問力試しも、トップから始められます）。
 
 （ここに ban-cta-top.png｜https://satellite-to-decision.com/?utm_source=note&utm_medium=article&utm_campaign=004-about-s2d&utm_content=top）
+
+10問力試しに直接入るなら、こちらからどうぞ。
+
+（ここに ban-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=004-about-s2d&utm_content=quiz#quiz）
 
 ## 次に読む記事
 

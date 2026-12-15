@@ -117,6 +117,7 @@ sites:
   satcom:   https://satellite-to-decision.com/learn/satcom-basic/
   satcombiz: https://satellite-to-decision.com/learn/satcom-biz/
   wxdata:   https://satellite-to-decision.com/learn/wx-data/
+  ai:       https://satellite-to-decision.com/ai/
 
 # サイトの入口ごとのバナー（Mac の _assets にある画像）
 banners:
@@ -137,3 +138,4 @@ banners:
   satcom: ban-learn.png
   satcombiz: ban-learn.png
   wxdata: ban-learn.png
+  ai: ban-ai.png

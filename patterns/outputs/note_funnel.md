@@ -104,6 +104,18 @@ CAMPFIRE のページのように、画像をめくって読めるようにす�
 - 手本：`note-funnel/_manual/007-resolution/`
 - `_manual/` の下の記事は、佐藤さんが note の画面で手で公開するもの。Mac の自動投稿は拾わない。番号は plan と共通
 
+## 表・一覧・バナー（2026-12-15 佐藤さんの指摘。text と lp のどちらにも）
+
+佐藤さん：「Noteの記事この表はひどいよ。がぞうにして」「こういうの画像とか図解を使って解説できない？」「NoteはURL付与されたバナーを多用するようにして。仕組みにくわえて」「何か質問ありますか？って言ってAIに聞く！バナーを追加しないと」
+
+- **表は書かない**。note は表（| … |）に対応しておらず、記号のまま出る。`panels.yaml` に図（`fig-<名前>`）として書き、`python scripts/note_panels.py note-funnel/<フォルダ>` で PNG にして「（ここに fig-xxx.png）」で置く。番号つき・項目と説明の一覧は `steps`（強調は `hl`、札は `badge`、番号の代わりの印は `mark`）、行と列が要るときだけ `table`。スマホで読むので、項目と説明のカードにできるものは `steps` を先に考える
+- **文字だけの一覧（6行以上）も図にする**。本文には要点（どれが大事か）だけを文字で書く（検索に拾われるため）。手本：`001-flagship-map` の `fig-ch01`・`fig-ch02`・`fig-limits`、`002-exam-study` の `fig-subjects`
+- 図は `meta.yaml` の `figures` に説明を書く（図の在庫に載る）
+- **URL つきのバナーを多く**。本文に「（ここに ban-xxx.png｜https://satellite-to-decision.com/…?utm_source=note&utm_medium=article&utm_campaign=<フォルダ>&utm_content=<場所>#…）」を**4枚以上**。節の終わりごとに、その節の続きを学べるページへ（1文の案内＋バナー）。バナーの無い節を3つ続けない。`utm_content` は置いた場所で変える（quiz-step1、ch02 など）
+- 使えるバナー（Mac の `_assets`）：ban-quiz（10問力試し `learn/#quiz`）、ban-learn（第1〜2章 `learn/#ch01`）、ban-ch02（第2章 `learn/#ch02`）、ban-diag（弱点診断 `learn/#diag`）、ban-cards（暗記カード `learn/#cards/s1`）、ban-career（仕事入門 `learn/career/`）、ban-industry（業界の事例 `articles/`）、ban-reports（`reports/`）、ban-exam（`exam/`。末尾に Mac が付ける）、**ban-ai（AIに聞く `ai/`）**。記事だけのバナーは `panels.yaml` の `cta` で作る
+- **「## 質問はありますか？」の節**を、練習問題・説明させる問いのあと（Q&A の前）に置き、「AIに聞く」のバナー（ban-ai）を付ける。文は「講座とサイトの記事をもとに、出典つきで答えます（無料の登録で3回まで）」の範囲で書く
+- 点検（`note_funnel.py check`）が、表・6行以上の文字の一覧・バナー4枚未満・AIに聞くのバナー無しを止め、バナーの無い節が3つ続くと印を出す。Mac の自動投稿も、取りこぼした表は画像にしてから出す（受け皿）
+
 ## 形式の比べ（A/B。2026-12-15 佐藤さんの依頼「この形式の投稿も含めていきたい。ABテストみたいに」）
 
 - 形式は2つ。`text`（文章が主役。節の頭に写真＋見出しの画像。001〜004）と `lp`（上の「LP の型」。手本は `_manual/007-resolution`）
