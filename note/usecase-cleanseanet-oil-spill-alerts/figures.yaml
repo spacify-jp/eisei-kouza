@@ -1,0 +1,35 @@
+# note記事「油流出の疑いを衛星データで見つけ、沿岸国へ知らせる：欧州のCleanSeaNet」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 広い海を昼も夜も見る
+    - 海面の黒い影を探す
+    - 近くの船と重ねる
+  right:
+    title: 人が行う
+    items:
+    - 通報に順位を付ける
+    - 現場で油か確かめる
+    - 船を調べ、処分を決める
+  note: 衛星が出すのは「油の可能性」。確かめるのは現場
+- id: fig-2
+  type: bar
+  alt: 2023年に現場で確かめた2,464件の結果
+  unit: 件
+  source: 欧州環境機関（EEA）、2023年。「そのほか」は合計からの差し引き
+  items:
+  - label: 何も見つからず
+    value: 1490
+    note: 60%
+  - label: 鉱油と確認
+    value: 133
+    note: 5%
+  - label: そのほか
+    value: 841
+    note: 差し引き
+    muted: true

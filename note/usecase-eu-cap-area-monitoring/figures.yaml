@@ -1,0 +1,36 @@
+# note記事「農業補助金の全区画を衛星データで監視する：EUの面積監視システム（AMS）」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星に任せる
+    items:
+    - 全区画を数日おきに見る
+    - 耕作や草刈りの有無を見る
+    - 区画を3色に分ける
+  right:
+    title: 人が行う
+    items:
+    - 農家が写真で説明する
+    - 担当者が疑わしい区画を調べる
+    - 支払いと減額を決める
+  note: 全区画を見るのは衛星。支払いを決めるのは人
+- id: fig-2
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 小さな区画
+    text: 画素10mでは足りない
+    role: none
+  - title: 雲の多い地域
+    text: 光学の画像がそろわない
+    role: none
+  - title: 牧草地の作業
+    text: 放牧は見分けにくい
+    role: none
+  - title: 見えない条件
+    text: 植えた種の数、細い生け垣
+    role: none

@@ -1,0 +1,85 @@
+# ユースケースの記事「油流出の疑いを衛星データで見つけ、沿岸国へ知らせる：欧州のCleanSeaNet」の図。
+figures:
+- id: split
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 広い海を昼も夜も見る
+    - 海面の黒い影を探す
+    - 近くの船と重ねる
+  right:
+    title: 人が行う
+    items:
+    - 通報に順位を付ける
+    - 現場で油か確かめる
+    - 船を調べ、処分を決める
+  note: 衛星が出すのは「油の可能性」。確かめるのは現場
+- id: verified
+  type: bar
+  alt: 2023年に現場で確かめた2,464件の結果
+  unit: 件
+  source: 欧州環境機関（EEA）、2023年。「そのほか」は合計からの差し引き
+  items:
+  - label: 何も見つからず
+    value: 1490
+    note: 60%
+  - label: 鉱油と確認
+    value: 133
+    note: 5%
+  - label: そのほか
+    value: 841
+    note: 差し引き
+    muted: true
+- id: limits
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 影は油とは限らない
+    text: 潮の流れ、氷、生き物の膜も
+    role: none
+  - title: 風に左右される
+    text: 毎秒2〜3m未満と15m超
+    role: none
+  - title: 時間がたつと消える
+    text: 数時間で確かめられなくなる
+    role: none
+  - title: 撮影の間は見えない
+    text: 衛星が通る時だけ写る
+    role: none
+- id: flow
+  type: flow
+  alt: 見回りの前に、衛星の通報を入れる流れ
+  steps:
+  - title: 海域を決める
+    text: 航路、施設、海岸
+    who: human
+  - title: 通報を受ける
+    text: 通常20分以内
+    who: satellite
+  - title: 順位を付ける
+    text: 風速、船、海岸の距離
+    who: human
+  - title: 現場で確認
+    text: 数時間以内に着く
+    who: human
+  - title: 結果を戻す
+    text: 3つに分けて記録
+    who: human
+- id: scale
+  type: scale
+  alt: 効きやすい条件から、効きにくい条件まで
+  left: 効きやすい
+  right: 効きにくい
+  items:
+  - title: 沖合の大きな油膜
+    text: 影がはっきり出る
+  - title: 航路の見回り
+    text: 行き先を選べる
+  - title: 岸の近くや港
+    text: 光学の画像で補う
+  - title: 油の種類や違法性
+    text: 分からない
