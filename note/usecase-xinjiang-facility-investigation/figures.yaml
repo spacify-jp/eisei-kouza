@@ -1,0 +1,36 @@
+# note記事「立ち入れない施設を衛星データで調べる：米BuzzFeed Newsの新疆の調査」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星画像で分かる
+    items:
+    - 施設の位置と広さ
+    - 塀や監視塔の形
+    - 建設と拡張の時期
+  right:
+    title: 人が行う
+    items:
+    - 見る場所を絞る
+    - 証言や文書で裏付ける
+    - 確からしさを分けて公表
+  note: 画像が示すのは外の形と時期まで。中の様子は証言に頼る
+- id: fig-2
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 中は見えない
+    text: 人数や扱いは証言に頼る
+    role: none
+  - title: 用途は推定
+    text: 176か所は画像だけで判断
+    role: none
+  - title: 画像が古い場所がある
+    text: 2006年から撮影がない例も
+    role: none
+  - title: 手がかりは続かない
+    text: 地図の空白は当時の表示
+    role: none

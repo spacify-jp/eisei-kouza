@@ -1,0 +1,103 @@
+# ユースケースの記事「立ち入れない施設を衛星データで調べる：米BuzzFeed Newsの新疆の調査」の図。
+figures:
+- id: split
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星画像で分かる
+    items:
+    - 施設の位置と広さ
+    - 塀や監視塔の形
+    - 建設と拡張の時期
+  right:
+    title: 人が行う
+    items:
+    - 見る場所を絞る
+    - 証言や文書で裏付ける
+    - 確からしさを分けて公表
+  note: 画像が示すのは外の形と時期まで。中の様子は証言に頼る
+- id: funnel
+  type: funnel
+  alt: 調べる場所を絞り込んだ流れ
+  stages:
+  - label: 約500万枚
+    title: 地図サービスの画像の空白
+    text: 新疆全体にあった空白の数
+    who: none
+  - label: 約5万か所
+    title: 町と主要道路の近くに絞る
+    text: 建設には道路や電気が要るため
+    who: human
+  - label: 428か所
+    title: 刑務所や拘置施設の特徴
+    text: 塀、監視塔などを画像で判読
+    who: satellite
+- id: breakdown
+  type: bar
+  alt: 特定した428か所の内訳
+  unit: か所
+  source: BuzzFeed News（2020年8月、Pulitzer Center掲載）
+  items:
+  - label: 新しい収容施設か刑務所
+    value: 268
+  - label: 以前からの刑務所
+    value: 63
+    note: 2016年より前
+  - label: 拡張のない拘置施設
+    value: 47
+    note: 2016年以降
+  - label: 閉鎖の可能性が高い
+    value: 39
+  - label: 閉鎖
+    value: 11
+- id: limits
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 中は見えない
+    text: 人数や扱いは証言に頼る
+    role: none
+  - title: 用途は推定
+    text: 176か所は画像だけで判断
+    role: none
+  - title: 画像が古い場所がある
+    text: 2006年から撮影がない例も
+    role: none
+  - title: 手がかりは続かない
+    text: 地図の空白は当時の表示
+    role: none
+- id: flow
+  type: flow
+  alt: 調査の初期に、衛星画像を入れる流れ
+  steps:
+  - title: 問いを決める
+    text: どこに、いつ建ったか
+    who: human
+  - title: 候補を絞る
+    text: 既知の場所の共通点
+    who: human
+  - title: 時期順に見る
+    text: 無償の画像から始める
+    who: satellite
+  - title: 裏付ける
+    text: 証言、公文書、写真
+    who: human
+  - title: 分けて報告
+    text: 確からしさを3区分
+    who: human
+- id: scale
+  type: scale
+  alt: 効きやすい条件から、効きにくい条件まで
+  left: 効きやすい
+  right: 効きにくい
+  items:
+  - title: 建設の時期
+    text: 大きな施設なら追える
+  - title: 塀や監視塔
+    text: 高分解能の画像で
+  - title: 施設の用途
+    text: 推定になる
+  - title: 中の人数や扱い
+    text: 見えない

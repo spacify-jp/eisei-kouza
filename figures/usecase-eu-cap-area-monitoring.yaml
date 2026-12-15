@@ -1,0 +1,98 @@
+# ユースケースの記事「農業補助金の全区画を衛星データで監視する：EUの面積監視システム（AMS）」の図。
+figures:
+- id: split
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星に任せる
+    items:
+    - 全区画を数日おきに見る
+    - 耕作や草刈りの有無を見る
+    - 区画を3色に分ける
+  right:
+    title: 人が行う
+    items:
+    - 農家が写真で説明する
+    - 担当者が疑わしい区画を調べる
+    - 支払いと減額を決める
+  note: 全区画を見るのは衛星。支払いを決めるのは人
+- id: signal
+  type: cards
+  alt: 区画の判定から支払いまで
+  columns: 3
+  items:
+  - title: 緑
+    text: 条件を満たす。支払いへ
+    role: satellite
+  - title: 黄
+    text: まだ判定できない。農家の対応は不要
+    role: none
+  - title: 赤
+    text: 満たさない。農家が写真か修正で答える
+    role: human
+- id: limits
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 小さな区画
+    text: 画素10mでは足りない
+    role: none
+  - title: 雲の多い地域
+    text: 光学の画像がそろわない
+    role: none
+  - title: 牧草地の作業
+    text: 放牧は見分けにくい
+    role: none
+  - title: 見えない条件
+    text: 植えた種の数、細い生け垣
+    role: none
+- id: small
+  type: bar
+  alt: 0.5ha未満で「黄」になった区画の割合（件数）
+  unit: '%'
+  source: 欧州会計検査院 特別報告 04/2020 表2。面積の割合は0.1〜0.3%
+  items:
+  - label: デンマーク
+    value: 5.7
+    note: 面積0.3%
+  - label: フランダース（ベルギー）
+    value: 1.9
+    note: 面積0.2%
+  - label: カスティーリャ・イ・レオン
+    value: 1.0
+    note: 面積0.1%
+- id: flow
+  type: flow
+  alt: 交付金の確認に、衛星の監視を入れる流れ
+  steps:
+  - title: 台帳をそろえる
+    text: 申請と区画の形を結ぶ
+    who: human
+  - title: 条件を分ける
+    text: 衛星、写真、現地
+    who: human
+  - title: 3色に分ける
+    text: 全区画を衛星で見る
+    who: satellite
+  - title: 農家に知らせる
+    text: 赤の区画だけ
+    who: human
+  - title: 現地で見る
+    text: 緑も一部を抜き取る
+    who: human
+- id: scale
+  type: scale
+  alt: 効きやすい条件から、効きにくい条件まで
+  left: 効きやすい
+  right: 効きにくい
+  items:
+  - title: 大きな畑の耕作
+    text: 画素が十分に入る
+  - title: 草刈りの有無
+    text: 雲の少ない地域で
+  - title: 0.5ha未満の区画
+    text: 黄色になりやすい
+  - title: 種の数、細い生け垣
+    text: 見えない

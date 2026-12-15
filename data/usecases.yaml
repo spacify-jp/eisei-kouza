@@ -2669,6 +2669,7 @@ usecases:
   verified: true
 - 'no': 134
   name: 立ち入れない施設の調査報道
+  slug: xinjiang-facility-investigation
   theme: 生活・文化・その他
   field: 報道・調査
   stage: 商用
@@ -2688,6 +2689,7 @@ usecases:
   verified: true
 - 'no': 135
   name: 農業補助金の全区画監視
+  slug: eu-cap-area-monitoring
   theme: 農業・食料
   field: 農業
   stage: 商用
@@ -2707,6 +2709,7 @@ usecases:
   verified: true
 - 'no': 136
   name: 油流出の検知と通報
+  slug: cleanseanet-oil-spill-alerts
   theme: 水産・海洋
   field: 海洋・船舶
   stage: 商用
