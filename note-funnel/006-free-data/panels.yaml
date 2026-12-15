@@ -1,0 +1,77 @@
+thumbnail: {kicker: 衛星データ入門, h: "無料で使える<br>衛星データの<br>入り口まとめ", sub: "Sentinel・Landsat・だいちを<br>目的別に選ぶ", photo: s2d-001-hero.jpg, fs: 64}
+panels:
+  - name: p01
+    bg: white
+    kicker: こんなこと、ありませんか
+    h: 「無料の衛星データ」、<br>どれを使えばいい？
+    checks:
+      - 無料のデータがあると聞いたが、種類が多すぎる
+      - いきなり有料の画像の見積もりを取ろうとしている
+      - 取ってきた画像が、雲で何も写っていなかった
+    photo: s2d-001-hero.jpg
+    photo_h: 440
+  - name: p02
+    bg: pale
+    kicker: なぜ無料なのか
+    h: 無償にしたら、<br>利用が100倍を超えた
+    t: ランドサットは2008年に全アーカイブの無償配布を決定。保管庫から出ていくシーンの数は**1日53 → 5,775**に。
+    bars:
+      - {name: 無償にする前, sub: 1日あたり, label: "53シーン", value: 53}
+      - {name: 無償にした後, sub: 1日あたり, label: "5,775シーン", value: 5775}
+    src: USGS「Free, Open Landsat Data Unleashed the Power of Remote Sensing a Decade Ago」（Satellite to Decision 第1章 ステップ4）
+  - name: p03
+    bg: white
+    kicker: 4つの入り口
+    h: 光学か、レーダーか。<br>今か、昔か
+    cards:
+      - {tag: 光学, t: Sentinel-2, d: "13の波長帯、分解能10〜60m。2機で赤道付近なら**5日ごと**"}
+      - {tag: レーダー, t: Sentinel-1, d: "雲があっても夜でも撮れる。幅250km・分解能5m×20m"}
+      - {tag: 長い記録, t: Landsat, d: "1972年から続く観測。Landsat 8は分解能30m・**16日**ごと"}
+      - {tag: 災害時, t: だいち2号・4号, d: "大きな災害のとき、防災機関の要請でデータを出し合う枠組みで緊急観測。**個人は直接使えない**"}
+    src: Copernicus SentiWiki（Sentinel-1・2）、USGS Landsat 8 Fact Sheet、JAXA（国際災害チャータ・センチネルアジア）
+  - name: p04
+    bg: pale
+    kicker: 目的別の選び方
+    h: 「何を知りたいか」<br>から選ぶ
+    cards:
+      - {t: 植物の元気さ・土地の色の変化, d: "→ **Sentinel-2**（光学の指数と時系列）"}
+      - {t: 雲の日・夜・浸水・地面の動き, d: "→ **Sentinel-1**（レーダーの前後比較・干渉SAR）"}
+      - {t: 何十年前と比べたい, d: "→ **Landsat**（1972年からの記録）"}
+      - {t: 大きな災害の直後, d: "→ **国際災害チャータ・センチネルアジア**（防災機関が要請する）"}
+  - name: p05
+    bg: white
+    kicker: よくある失敗
+    h: 光学だけで探して、<br>雲で写っていない
+    t: 光学の衛星は**雲の下を写せない**。雨の多い時期や災害の直後は、雲を通して撮れる**レーダー（Sentinel-1）**も候補に入れる。
+    photo: s2d-001-limits.jpg
+    photo_h: 460
+  - name: p06
+    bg: pale
+    kicker: できないこと
+    h: 無償のデータにも、<br>細かさと頻度の限りがある
+    nums:
+      - {tag: Sentinel-2, num: "10m", note: "いちばん細かい波長帯でも、1画素が10m"}
+      - {tag: Sentinel-1（1機）, num: "12日", note: "同じ条件で撮るのは12日ごと（2機で6日）"}
+    note: より細かく、より頻繁に撮りたいときは、無償では手に入らない価値として商用の衛星を検討する。
+    src: Copernicus SentiWiki、Satellite to Decision 第1章 ステップ4
+  - name: p07
+    bg: white
+    kicker: 練習問題
+    h: 梅雨どきに、水田に<br>水が入ったかを確かめたい
+    quiz:
+      choices:
+        - ア　Sentinel-2の光学の画像だけを待つ
+        - イ　Sentinel-1のレーダーの画像を前後で比べる
+        - ウ　Landsatの1972年の画像と比べる
+        - エ　国際災害チャータに個人で申し込む
+      answer: 答えは イ
+      why: "雲の多い時期でも撮れるレーダーで、**前と後の画像を比べる**。災害の枠組みは防災機関が要請するもの"
+  - name: p08
+    bg: navy
+    kicker: まとめ
+    h: 無料の衛星データは、<br>3つの問いで選ぶ
+    cards:
+      - {tag: "1", t: 色を見たいか、形や水を見たいか, d: "光学（Sentinel-2・Landsat）か、レーダー（Sentinel-1）か"}
+      - {tag: "2", t: 雲の日でも要るか, d: "要るならレーダーを候補に"}
+      - {tag: "3", t: 足りなければ, d: "細かさ・頻度が要るときに、はじめて商用を検討"}
+cta: {name: ban-cta-ch01, kicker: 無料・登録なし, h: 無償データが広がった<br>流れを、第1章で, t: ランドサット・コペルニクス・災害の枠組みを、**練習問題つき**で学べます。, btn: 第1章を無料で読む}

@@ -1,0 +1,29 @@
+type: 4
+stage: 認知
+scene: 1
+issue: 3
+metric: likes
+keyword: 衛星データ 無料
+format: lp
+site: ch01
+next: {title: "「12日に1回」の意味は？無償のSentinel-1の観測計画で学ぶ、衛星の撮影頻度｜衛星データ入門", url: "https://note.com/s_to_decision/n/n7bf872d3ccab"}
+next_planned: "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）"
+sources:
+  - "sdb-course course/chapters/ch01.js の s4（ランドサット1972年・1980年代の民営化で650ドル→4,400ドル・2008年の全アーカイブ無償・1日53→5,775シーン〔USGS〕、コペルニクス2013年〔ESA〕、国際災害チャータ・センチネルアジア〔JAXA〕、商用に求められる価値）"
+  - "eisei-kouza data/sentinel_methods.yaml（Sentinel-1・2の仕様〔Copernicus SentiWiki〕、手法ごとの用途、水田に水が入った時期）"
+  - "eisei-kouza data/sources.yaml（USGS Landsat 8 Fact Sheet 2012-3072：30m・16日、JAXA ALOSシリーズ Open and Free）。JAXA の配布ページの停止表示は 2026-12-15 に開いて確認"
+  - "eisei-kouza note/2026-11-18-sentinel2c-anomaly（Sentinel-2C の機上の異常、11月17日以降のデータの損失）"
+  - "sdb-course course/glossary.js（光学センサ・SARセンサ）"
+images: "パネルは note_panels.py で作る。写真は note-funnel/_photos/ の生成AIのイメージ（文字なし）を使い回す"
+tags: [衛星データ, 衛星データ入門, Sentinel, Landsat, 無料]
+figures:
+  p01: {"alt": "こんなこと、ありませんか：「無料の衛星データ」、どれを使えばいい？（種類が多すぎる、いきなり有料の見積もり、雲で写っていない）", "kind": "チェックリスト＋写真", "photo": "s2d-001-hero.jpg"}
+  p02: {"alt": "無償にしたら利用が100倍を超えた：ランドサットの保管庫から出ていくシーンは1日53から5,775に（USGS）", "kind": "数字の比べ（出典つき）"}
+  p03: {"alt": "4つの入り口：Sentinel-2（光学・10〜60m・2機で5日）、Sentinel-1（レーダー・幅250km・5m×20m）、Landsat（1972年から・30m・16日）、だいち2号・4号（災害時の枠組みで緊急観測。個人は直接使えない）", "kind": "比較カード（出典つき）"}
+  p04: {"alt": "目的別の選び方：植物・土地の色→Sentinel-2、雲の日・夜・浸水・地面の動き→Sentinel-1、何十年前と比べる→Landsat、大きな災害の直後→国際災害チャータ・センチネルアジア", "kind": "選び方の表"}
+  p05: {"alt": "よくある失敗：光学だけで探して雲で写っていない。雨の多い時期はレーダーも候補に", "kind": "写真＋見出し", "photo": "s2d-001-limits.jpg"}
+  p06: {"alt": "できないこと：Sentinel-2はいちばん細かくても10m、Sentinel-1は1機で12日ごと。より細かく頻繁にが要るなら商用を検討", "kind": "数字（出典つき）"}
+  p07: {"alt": "練習問題：梅雨どきに水田に水が入ったかを確かめたい（答え：Sentinel-1のレーダー画像を前後で比べる）", "kind": "練習問題"}
+  p08: {"alt": "まとめ：無料の衛星データは3つの問いで選ぶ（色か形・水か、雲の日でも要るか、足りなければ商用）", "kind": "まとめ"}
+  ban-cta-ch01: {"alt": "無償データが広がった流れを第1章で。練習問題つき・無料・登録なし", "kind": "サイトへのバナー"}
+  thumbnail: {"alt": "無料で使える衛星データの入り口まとめ：Sentinel・Landsat・だいちを目的別に選ぶ", "kind": "見出し画像", "photo": "s2d-001-hero.jpg"}

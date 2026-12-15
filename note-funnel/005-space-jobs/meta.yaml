@@ -1,0 +1,18 @@
+type: 1
+stage: 認知
+scene: 2
+issue: 5
+metric: pv
+keyword: 宇宙 仕事 種類
+format: text
+site: career
+next: {title: "【宇宙業界の転職マップ】衛星データの仕事20種と、今の経験からの入り方", url: "https://note.com/s_to_decision/n/n71de15ae8f3f"}
+next_planned: "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）"
+sources:
+  - "sdb-course scripts/career_intro.py の s1（4つの流れ、宇宙基本計画 令和5年6月改定の目標＝経済産業省「宇宙産業」）・s2（技術の仕事と事業の仕事）・s1 の練習問題と説明させる問い"
+  - "sdb-course course/glossary.js（衛星製造・打ち上げサービス・地上設備・地上局・ライドシェア・小型衛星）"
+  - "sdb-course course/chapters/ch01.js の s7（NASA の小型衛星の定義、相乗りと小型ロケット）・s4（ランドサット2008年・コペルニクス2013年の無償公開、商用に求められる価値）"
+images: "見出し画像（thumbnail.png）だけ note_panels.py で作る。写真は生成AIのイメージ"
+tags: [衛星データ, 宇宙業界, 転職, 宇宙ビジネス]
+figures:
+  thumbnail: {"alt": "宇宙業界の仕事の種類：つくる・打ち上げる・受け取る・使う", "kind": "見出し画像", "photo": "s2d-001-flow.jpg"}
