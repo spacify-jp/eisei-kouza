@@ -96,6 +96,48 @@ MIXED = [
 ]
 
 
+# 字幕は say をそのまま出す（声だけ video/readings.yaml で読みに直す）。say に読み仮名（ナサ、ジーピーエス）を書くと、
+# 字幕が読み仮名になる（2026-12-16 佐藤さん「読み方をそのまま字幕に書いてどうするの？ここはJAXAって書かないとダメでしょ？」）。
+# 略語は元の表記（NASA、GPS、SAR）で書き、読みが無ければ readings.yaml に足す
+_LETTERS = "ダブリュー|エックス|エイチ|ジェー|キュー|アール|ディー|ティー|エー|ビー|シー|イー|エフ|ジー|アイ|ケー|エル|エム|エヌ|オー|ピー|エス|ユー|ブイ|ワイ|ゼット"
+_SPELLED = re.compile(r"(?<![ァ-ヶー・])(?:%s)(?:・?(?:%s))+(?:ワン|ツー|スリー)?(?![ァ-ヶー])" % (_LETTERS, _LETTERS))
+_NUMBERED = re.compile(r"(?<![ァ-ヶー・])[ァ-ヶー]{2,}(?:ワン|ツー|スリー)(?:エー|ビー|シー|ディー)?(?:(?=ロケット|号|衛星)|(?![ァ-ヶー]))")
+
+
+def reading_words():
+    """readings.yaml の略語（大文字の英字）の読み → 元の表記。say にこの読みが単独で出たら止める"""
+    path = ROOT / "video" / "readings.yaml"
+    rows = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("readings", []) if path.exists() else []
+    out = {}
+    for r in rows:
+        if not isinstance(r, dict) or r.get("regex"):
+            continue
+        a, b = str(r.get("from", "")), str(r.get("to", ""))
+        # 略語・型番（大文字が2つ以上か、数字を含む。Xバンドのような英字と日本語の組も）だけ。Terra、Landsat のような
+        # カタカナで書くのがふつうの名前と、HAND（ハンド）は見ない
+        latin = re.findall(r"[A-Z]", a)
+        abbr = len(latin) >= 2 or (re.search(r"[0-9０-９σ]", a) and a != b) or (latin and re.search(r"[^\x00-\x7f]", a))
+        if abbr and re.fullmatch(r"[ァ-ヶー・ ]+", b) and a not in ("HAND",):
+            out[b.replace(" ", "")] = a
+    return out
+
+
+def kana_spellings(say, words=None):
+    """say の中の、英字の略語を読み仮名で書いた所（ナサ、ジーピーエス、センチネルワン）を [(読み, 元の表記の候補)] で返す"""
+    words = reading_words() if words is None else words
+    found = []
+    for k in sorted(words, key=len, reverse=True):
+        for m in re.finditer(r"(?<![ァ-ヶー・])%s(?![ァ-ヶー])" % re.escape(k), say):
+            found.append((m.group(0), words[k]))
+        say = re.sub(r"(?<![ァ-ヶー・])%s(?![ァ-ヶー])" % re.escape(k), "＃", say)
+    for m in _SPELLED.finditer(say):
+        found.append((m.group(0), "英字"))
+    say = _SPELLED.sub("＃", say)
+    for m in _NUMBERED.finditer(say):
+        found.append((m.group(0), "数字（1、2）"))
+    return found
+
+
 def scripts_to_check():
     out = []
     for p in sorted((ROOT / "video").glob("*/script.yaml")):
@@ -206,6 +248,15 @@ def check(path):
     creds = "\n".join(map(str, (cta or {}).get("credits", []) or []))
     if re.search(r"作例|例として置いた", creds) is None and re.search(r"たとえば.*\d", text_all):
         mark.append("作例の数字がありますが、締めの credits に「作例」「例として置いた値」と計算の根拠が書かれていません")
+
+    # 9. 字幕に読み仮名が出ないか（say は字幕にそのまま出る）。投稿済みの台本は直さないので見ない
+    if not (path.parent / "youtube.json").exists():
+        words = reading_words()
+        for i, s in enumerate(scenes):
+            hits = kana_spellings(str(s.get("say", "")), words)
+            if hits:
+                shown = "、".join(f"{a}→{b}" for a, b in hits[:5])
+                stop.append(f"場面{i + 1}「{s.get('heading', '')}」：say に読み仮名が書かれています（{shown}）。say は字幕にそのまま出るので、元の表記（NASA、GPS、センチネル1 など）で書き、読みは video/readings.yaml か台本の readings: に足す")
 
     return stop, mark
 
