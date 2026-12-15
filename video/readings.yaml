@@ -32,6 +32,15 @@ readings:
   - {from: "JAXA", to: "ジャクサ"}
   - {from: "ESA", to: "イーサ"}
   - {from: "NASA", to: "ナサ"}
+  - {from: "L-4S", to: "エル・フォー・エス"}
+  - {from: "SpaceX", to: "スペースエックス"}
+  - {from: "スペースX", to: "スペースエックス"}
+  - {from: "ISS", to: "アイエスエス"}
+  - {from: "GPS", to: "ジーピーエス"}
+  - {from: "QPS", to: "キューピーエス"}
+  - {from: "LEO", to: "エルイーオー"}
+  - {from: "MEO", to: "エムイーオー"}
+  - {from: "GEO", to: "ジーイーオー"}
   - {from: "USGS", to: "ユーエスジーエス"}
   - {from: "EU", to: "イーユー"}
   - {from: "YouTube", to: "ユーチューブ"}
