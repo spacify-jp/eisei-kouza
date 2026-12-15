@@ -32,7 +32,7 @@ readings:
   - {from: "JAXA", to: "ジャクサ"}
   - {from: "ESA", to: "イーサ"}
   - {from: "NASA", to: "ナサ"}
-  - {from: "L-4S", to: "エル・フォー・エス"}
+  - {from: "L-4S", to: "ラムダよんエス"}
   - {from: "SpaceX", to: "スペースエックス"}
   - {from: "スペースX", to: "スペースエックス"}
   - {from: "ISS", to: "アイエスエス"}
@@ -43,13 +43,13 @@ readings:
   - {from: "GEO", to: "ジーイーオー"}
   - {from: "NASDA", to: "ナスダ"}
   - {from: "ISAS", to: "アイサス"}
-  - {from: "NACA", to: "エヌエーシーエー"}
+  - {from: "NACA", to: "ナカ"}
   - {from: "NAL", to: "エヌエーエル"}
   - {from: "ELDO", to: "エルド"}
   - {from: "ESRO", to: "エスロ"}
   - {from: "EROS", to: "イーロス"}
   - {from: "ERS-1", to: "イーアールエスワン"}
-  - {from: "ERTS-1", to: "イーアールティーエスワン"}
+  - {from: "ERTS-1", to: "アーツワン"}
   - {from: "Sentinel-1A", to: "センチネルワンエー"}
   - {from: "センチネル1A", to: "センチネルワンエー"}
   - {from: "センチネル1", to: "センチネルワン"}
@@ -58,8 +58,8 @@ readings:
   - {from: "H-IIA", to: "エイチツーエー"}
   - {from: "H-II", to: "エイチツー"}
   - {from: "H3", to: "エイチスリー"}
-  - {from: "ALOS-2", to: "アロスツー"}
-  - {from: "ALOS-4", to: "アロスフォー"}
+  - {from: "ALOS-2", to: "エイロスツー"}
+  - {from: "ALOS-4", to: "エイロスフォー"}
   - {from: "PALSAR-2", to: "パルサーツー"}
   - {from: "PALSAR-3", to: "パルサースリー"}
   - {from: "ADRAS-J", to: "アドラスジェイ"}
@@ -72,6 +72,27 @@ readings:
   - {from: "AMTI", to: "エーエムティーアイ"}
   - {from: "AIS", to: "エーアイエス"}
   - {from: "BCM", to: "ビーシーエム"}
+  - {from: "JCSAT", to: "ジェイシーサット"}
+  # 講座の音声（spacify-jp/sdb-course の scripts/audio_readings.yaml）と同じ読みにそろえる
+  - {from: "ALOS", to: "エイロス"}
+  - {from: "APRSAF", to: "エイピーアールエスエーエフ"}
+  - {from: "COPUOS", to: "コプオス"}
+  - {from: "COTS", to: "コッツ"}
+  - {from: "J-SPARC", to: "ジェイスパーク"}
+  - {from: "TIRSAT", to: "ティルサット"}
+  - {from: "CE-SAT-IE", to: "シーイーサットワンイー"}
+  - {from: "CONSEO", to: "コンセオ"}
+  - {from: "MSAS", to: "エムサス"}
+  - {from: "TRMM", to: "トリム"}
+  - {from: "N-I", to: "エヌワン"}
+  - {from: "Envisat", to: "エンビサット"}
+  - {from: "Synspective", to: "シンスペクティブ"}
+  - {from: "SmallSat", to: "スモールサット"}
+  - {from: "ランドサット8", to: "ランドサットエイト"}
+  - {from: "ランドサット9", to: "ランドサットナイン"}
+  - {from: "ファルコン9", to: "ファルコンナイン"}
+  - {from: "kg", to: "キログラム"}
+  - {from: '(\d)U(?![A-Za-z])', to: '\1ユー', regex: true}
   - {from: "USGS", to: "ユーエスジーエス"}
   - {from: "EU", to: "イーユー"}
   - {from: "YouTube", to: "ユーチューブ"}
