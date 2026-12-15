@@ -60,29 +60,43 @@ plan:
   - {n: 5, type: 1, scene: 2, title: "宇宙業界の仕事の種類　「つくる・打ち上げる・受け取る・使う」の4つで見る業界の地図", keyword: "宇宙 仕事 種類", src: "scripts/career_intro.py の s1", site: career}
   - {n: 6, type: 4, scene: 1, title: "無料で使える衛星データの入り口まとめ　Sentinel・Landsat・だいちを、目的別にどう選ぶか", keyword: "衛星データ 無料", src: "ch01 の「地球観測の実利用と、無償データの広がり」、learn/sentinel.qmd", site: ch01}
   - {n: 7, type: 1, scene: 1, title: "空間分解能とは　「30cm」と「10m」で見えるもの・見えないもの", keyword: "空間分解能 とは", src: "ch02 の「空間分解能と観測幅は、高さとモードで決まる」", site: ch02}
-  - {n: 8, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第1回】会社の研修がない人の、衛星データの学び方の全体像", keyword: "衛星データ 独学", src: "scripts/career_intro.py の s5、ch01", site: career}
-  - {n: 9, type: 1, scene: 2, title: "宇宙ビジネスに未経験から転職するとき、今の経験はどの仕事に当たるか（対応表つき）", keyword: "宇宙ビジネス 転職 未経験", src: "scripts/career_intro.py の s3（対応表）", site: career}
-  - {n: 10, type: 1, scene: 1, title: "回帰日数と再訪間隔の違い　「毎日撮れる」を読み違えないために", keyword: "回帰日数 再訪間隔", src: "ch02 の「回帰日数と再訪間隔を読み分ける」", site: ch02}
-  - {n: 11, type: 4, scene: 3, title: "サテライトデータビジネス検定の対策ロードマップ　無料で解ける練習問題の場所まとめ", keyword: "サテライトデータビジネス検定 対策", src: "sdb-course learn/（10問力試し・弱点診断・暗記カード・章末テスト）", site: diag}
-  - {n: 12, type: 1, scene: 1, title: "低軌道・静止軌道の違い　衛星の高さで、撮れるものと頻度が変わる理由", keyword: "低軌道 静止軌道 違い", src: "ch02 の「軌道の高さで分ける」", site: ch02}
-  - {n: 13, type: 1, scene: 4, title: "農業で衛星データはどう使われているか　作付け確認と生育の見方を、公開の事例で読む", keyword: "衛星データ 農業 活用", src: "casebook の農業の事例、sdb-course articles/industry/agri/", site: industry}
-  - {n: 14, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第2回】宇宙開発の流れを1時間でつかむ　第1章の読み方", keyword: "宇宙開発 歴史", src: "ch01", site: ch01}
-  - {n: 15, type: 1, scene: 1, title: "SARと光学衛星の違い　雲の日でも撮れる衛星は、何が見えにくいか", keyword: "SAR 光学 違い", src: "glossary.js、ch02、casebook の SAR の事例", site: quiz}
-  - {n: 16, type: 1, scene: 3, title: "サテライトデータビジネス検定の難易度は？　範囲の広さと、準備にかかる時間の考え方", keyword: "サテライトデータビジネス検定 難易度", src: "exam/（公式の情報だけ。合格率は書かない）", site: exam}
-  - {n: 17, type: 4, scene: 2, title: "宇宙業界への転職で読んでおきたい無料の資料まとめ　業界の地図・求人の読み方・学び方", keyword: "宇宙業界 転職 勉強", src: "sdb-course career/、career/intro/", site: career}
-  - {n: 18, type: 1, scene: 1, title: "太陽同期軌道とは　毎回同じ時刻に撮る理由を、1枚の図で", keyword: "太陽同期軌道 とは", src: "ch02 の「軌道の傾きと太陽同期軌道」", site: ch02}
-  - {n: 19, type: 1, scene: 4, title: "防災で衛星データはどう使われているか　浸水と土砂の把握で、できること・できないこと", keyword: "衛星データ 防災", src: "casebook の防災の事例、articles/industry/", site: industry}
-  - {n: 20, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第3回】衛星の種類と軌道を1時間で　第2章の読み方", keyword: "人工衛星 種類", src: "ch02", site: ch02}
-  - {n: 21, type: 1, scene: 1, title: "衛星コンステレーションとは　小型衛星をたくさん飛ばすと、何が変わるか", keyword: "衛星コンステレーション とは", src: "ch01 の「小型衛星と衛星コンステレーション」", site: ch01}
-  - {n: 22, type: 1, scene: 2, title: "宇宙業界の求人票の読み方　「衛星データ」の仕事に書かれている言葉を読み解く", keyword: "衛星データ 仕事", src: "scripts/career_intro.py", site: career}
-  - {n: 23, type: 4, scene: 1, title: "衛星データの用語、最初に覚えたい20語　意味と、取り違えやすい言葉", keyword: "リモートセンシング 用語", src: "glossary.js（科目1・2）", site: cards}
-  - {n: 24, type: 1, scene: 3, title: "衛星データの資格にはどんなものがあるか　学んだことを名刺や履歴書で示す方法", keyword: "衛星データ 資格", src: "exam/、courses/（独自資格は当社のものと明記）", site: exam}
-  - {n: 25, type: 1, scene: 1, title: "衛星データで「できないこと」　分解能・頻度・天候・納期の4つの制約", keyword: "衛星データ できないこと", src: "ch02、career_intro.py の s4", site: quiz}
-  - {n: 26, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第4回】解いて覚える　章末テストと暗記カードの回し方", keyword: "宇宙ビジネス 勉強 何から", src: "learn/ の章末テスト・暗記カード・弱点診断", site: cards}
-  - {n: 27, type: 1, scene: 4, title: "インフラ点検で衛星データはどう使われているか　地盤の動きを見る仕組みと、現地確認の役割", keyword: "衛星データ インフラ 点検", src: "casebook のインフラの事例、report-infra-cases-japan", site: industry}
-  - {n: 28, type: 1, scene: 1, title: "みちびき（準天頂衛星）とは　GPSとの違いと、仕事で効く場面", keyword: "みちびき とは", src: "ch02 の「測位衛星とみちびきの軌道」", site: ch02}
-  - {n: 29, type: 1, scene: 3, title: "サテライトデータビジネス検定の過去問はある？　代わりに使える練習問題と、解き方のコツ", keyword: "サテライトデータビジネス検定 過去問", src: "exam/（過去問は使っていない、オリジナルの4択と正直に書く）", site: quiz}
-  - {n: 30, type: 1, scene: 1, title: "宇宙のごみ（スペースデブリ）問題とは　衛星を使う側が知っておきたいルール", keyword: "スペースデブリ とは", src: "ch02 の「宇宙のごみ問題と、軌道を使うためのルール」", site: ch02}
+  # 2026-12-15 佐藤さんの決定：「検索に答える」記事を、まず note に出す。効果が出た記事を、似た記事としてサイトに出す（決まりは patterns/outputs/note_funnel.md の「サイトへの転用」）。
+  # 8番から、上位が売り込みのページしか無い検索の言葉（違い・選び方・値段）の記事を前に寄せた。比べる記事は方式で比べ、会社名・価格は出典の欄だけ（同日の決定）
+  - {n: 8, type: 1, scene: 1, title: "RTK・CLAS・MADOCA-PPPの違いと選び方　精度・待ち時間・使える場所を1つの表で（方式で比べる）", keyword: "RTK CLAS MADOCA-PPP 違い", src: "sdb-course course/fields/gnss-biz/ch01.json・gnss-basic/ch01.json、内閣府 みちびき公式サイトの各サービスの仕様（qzss.go.jp）。会社名・製品名・価格は表に入れない（2026-12-15 佐藤さんの決定）", site: gnssbiz}
+  - {n: 9, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第1回】会社の研修がない人の、衛星データの学び方の全体像", keyword: "衛星データ 独学", src: "scripts/career_intro.py の s5、ch01", site: career}
+  - {n: 10, type: 1, scene: 3, title: "サテライトデータビジネス検定の過去問はある？　代わりに使える練習問題と、解き方のコツ", keyword: "サテライトデータビジネス検定 過去問", src: "exam/（過去問は使っていない、オリジナルの4択と正直に書く）", site: quiz}
+  - {n: 11, type: 1, scene: 1, title: "光学衛星とSAR衛星、どちらを選ぶか　場面別の選び方と、雲の日でも撮れる衛星が苦手なこと", keyword: "光学衛星 SAR 違い 選び方", src: "glossary.js、ch02、sdb-course course/fields/eo-basic/ch01.json、casebook の SAR と光学の事例", site: eo}
+  - {n: 12, type: 1, scene: 1, title: "スマホと衛星が直接つながる通信（衛星ダイレクト通信）　できること・できないこと", keyword: "衛星ダイレクト通信 とは", src: "sdb-course course/fields/satcom-basic/ch01.json・satcom-biz/ch01.json、総務省の衛星ダイレクト通信の公開資料（一次資料を開いて確かめる）。会社名・料金は表に入れない", site: satcom}
+  - {n: 13, type: 1, scene: 3, title: "サテライトデータビジネス検定の難易度は？　範囲の広さと、準備にかかる時間の考え方", keyword: "サテライトデータビジネス検定 難易度", src: "exam/（公式の情報だけ。合格率は書かない）", site: exam}
+  - {n: 14, type: 1, scene: 1, title: "衛星データの値段の調べ方　無料・アーカイブ・新規撮像の違いと、公開事例の実際の金額", keyword: "衛星データ 価格", src: "glossary.js（アーカイブデータ・新規撮像・ライセンス）、casebook のうち公開の金額が出典つきで書かれた事例（固定資産の現況確認、5G基地局の3D地図、生育診断など）", site: quiz}
+  - {n: 15, type: 1, scene: 2, title: "宇宙ビジネスに未経験から転職するとき、今の経験はどの仕事に当たるか（対応表つき）", keyword: "宇宙ビジネス 転職 未経験", src: "scripts/career_intro.py の s3（対応表）", site: career}
+  - {n: 16, type: 4, scene: 4, title: "自治体の衛星データ活用事例まとめ　業務ごとに、費用・精度・できないことを並べる", keyword: "衛星データ 自治体 活用", src: "casebook の自治体の事例（農地パトロール、固定資産税、不法投棄、盛土、都市計画基礎調査など）、sdb-course articles/industry/public/", site: industry}
+  - {n: 17, type: 1, scene: 1, title: "低軌道と静止衛星の通信の違い　遅延・カバー範囲・雨の影響を、使う場面から比べる", keyword: "低軌道 静止衛星 通信 違い", src: "sdb-course course/fields/satcom-basic/ch01.json・satcom-biz/ch01.json。会社名・料金は表に入れない", site: satcom}
+  - {n: 18, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第2回】宇宙開発の流れを1時間でつかむ　第1章の読み方", keyword: "宇宙開発 歴史", src: "ch01", site: ch01}
+  - {n: 19, type: 1, scene: 4, title: "気象データを仕事に使う始め方　アメダス・解析雨量・推計気象分布・GPVの違いと、手に入れる先", keyword: "気象データ ビジネス 活用", src: "sdb-course course/fields/wx-data/ch01.json、気象庁の公開ページ（一次資料を開いて確かめる）", site: wxdata}
+  - {n: 20, type: 1, scene: 1, title: "回帰日数と再訪間隔の違い　「毎日撮れる」を読み違えないために", keyword: "回帰日数 再訪間隔", src: "ch02 の「回帰日数と再訪間隔を読み分ける」", site: ch02}
+  - {n: 21, type: 4, scene: 3, title: "サテライトデータビジネス検定の対策ロードマップ　無料で解ける練習問題の場所まとめ", keyword: "サテライトデータビジネス検定 対策", src: "sdb-course learn/（10問力試し・弱点診断・暗記カード・章末テスト）", site: diag}
+  - {n: 22, type: 1, scene: 4, title: "干渉SAR（InSAR）でできること・できないこと　地盤沈下・堤防・ダムの公開事例の精度を比べる", keyword: "干渉SAR 地盤沈下", src: "casebook の InSAR の事例（空港の滑走路、ロックフィルダム、道路のり面、河川堤防、トンネル、火山）、sdb-course course/fields/eo-basic/ch01.json", site: eo}
+  - {n: 23, type: 1, scene: 1, title: "自社で気象データを使うとき、予報業務の許可が要る場合・要らない場合", keyword: "予報業務許可 とは", src: "気象庁「予報業務の許可について」（一次資料を開いて確かめる）、sdb-course course/fields/wx-data/ch01.json。個別の判断は気象庁に確かめるよう書く", site: wxdata}
+  - {n: 24, type: 1, scene: 1, title: "低軌道・静止軌道の違い　衛星の高さで、撮れるものと頻度が変わる理由", keyword: "低軌道 静止軌道 違い", src: "ch02 の「軌道の高さで分ける」", site: ch02}
+  - {n: 25, type: 1, scene: 4, title: "農業で衛星データはどう使われているか　作付け確認と生育の見方を、公開の事例で読む", keyword: "衛星データ 農業 活用", src: "casebook の農業の事例、sdb-course articles/industry/agri/", site: industry}
+  - {n: 26, type: 1, scene: 1, title: "GNSSのなりすまし・妨害とは　位置情報を仕事に使う前に確かめること", keyword: "GNSS なりすまし 対策", src: "sdb-course course/fields/gnss-basic/ch01.json、note/ のみちびきのなりすまし対策の時事解説（内閣府の発表）。製品・会社は勧めない", site: gnss}
+  - {n: 27, type: 4, scene: 2, title: "宇宙業界への転職で読んでおきたい無料の資料まとめ　業界の地図・求人の読み方・学び方", keyword: "宇宙業界 転職 勉強", src: "sdb-course career/、career/intro/", site: career}
+  - {n: 28, type: 1, scene: 1, title: "太陽同期軌道とは　毎回同じ時刻に撮る理由を、1枚の図で", keyword: "太陽同期軌道 とは", src: "ch02 の「軌道の傾きと太陽同期軌道」", site: ch02}
+  - {n: 29, type: 1, scene: 4, title: "防災で衛星データはどう使われているか　浸水と土砂の把握で、できること・できないこと", keyword: "衛星データ 防災", src: "casebook の防災の事例、articles/industry/", site: industry}
+  - {n: 30, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第3回】衛星の種類と軌道を1時間で　第2章の読み方", keyword: "人工衛星 種類", src: "ch02", site: ch02}
+  - {n: 31, type: 1, scene: 1, title: "衛星コンステレーションとは　小型衛星をたくさん飛ばすと、何が変わるか", keyword: "衛星コンステレーション とは", src: "ch01 の「小型衛星と衛星コンステレーション」", site: ch01}
+  - {n: 32, type: 1, scene: 2, title: "宇宙業界の求人票の読み方　「衛星データ」の仕事に書かれている言葉を読み解く", keyword: "衛星データ 仕事", src: "scripts/career_intro.py", site: career}
+  - {n: 33, type: 4, scene: 1, title: "衛星データの用語、最初に覚えたい20語　意味と、取り違えやすい言葉", keyword: "リモートセンシング 用語", src: "glossary.js（科目1・2）", site: cards}
+  - {n: 34, type: 1, scene: 3, title: "衛星データの資格にはどんなものがあるか　学んだことを名刺や履歴書で示す方法", keyword: "衛星データ 資格", src: "exam/、courses/（独自資格は当社のものと明記）", site: exam}
+  - {n: 35, type: 1, scene: 1, title: "衛星データで「できないこと」　分解能・頻度・天候・納期の4つの制約", keyword: "衛星データ できないこと", src: "ch02、career_intro.py の s4", site: quiz}
+  - {n: 36, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第4回】解いて覚える　章末テストと暗記カードの回し方", keyword: "宇宙ビジネス 勉強 何から", src: "learn/ の章末テスト・暗記カード・弱点診断", site: cards}
+  - {n: 37, type: 1, scene: 4, title: "インフラ点検で衛星データはどう使われているか　地盤の動きを見る仕組みと、現地確認の役割", keyword: "衛星データ インフラ 点検", src: "casebook のインフラの事例、report-infra-cases-japan", site: industry}
+  - {n: 38, type: 1, scene: 1, title: "みちびき（準天頂衛星）とは　GPSとの違いと、仕事で効く場面", keyword: "みちびき とは", src: "ch02 の「測位衛星とみちびきの軌道」", site: ch02}
+  - {n: 39, type: 1, scene: 1, title: "宇宙のごみ（スペースデブリ）問題とは　衛星を使う側が知っておきたいルール", keyword: "スペースデブリ とは", src: "ch02 の「宇宙のごみ問題と、軌道を使うためのルール」", site: ch02}
+  - {n: 40, type: 1, scene: 4, title: "ネットワークRTKの費用の考え方　月額・端末・基地局を自分で持つ場合との比べ方", keyword: "ネットワークRTK 料金", src: "sdb-course course/fields/gnss-biz/ch01.json、公開の一次資料。会社名・製品名・価格は表に入れない", site: gnssbiz}
+  - {n: 41, type: 1, scene: 4, title: "法人の衛星通信の選び方　使う場面から決める5つの物差し", keyword: "衛星通信 法人 比較", src: "sdb-course course/fields/satcom-biz/course.json・ch01.json。会社名・料金は表に入れない", site: satcombiz}
+  - {n: 42, type: 1, scene: 4, title: "自治体の災害時の通信の備え　常に置くか、発災後に持ち込むか", keyword: "衛星通信 災害 自治体", src: "sdb-course course/fields/satcom-biz/ch01.json、総務省・消防庁の公開資料（一次資料を開いて確かめる）", site: satcombiz}
 
 # サイトの入口（site の名前 → URL。?utm_* は点検が付け方を確かめる）
 sites:
@@ -97,6 +111,12 @@ sites:
   industry: https://satellite-to-decision.com/articles/
   reports:  https://satellite-to-decision.com/reports/
   course:   https://satellite-to-decision.com/courses/sdb/
+  eo:       https://satellite-to-decision.com/learn/eo-basic/
+  gnss:     https://satellite-to-decision.com/learn/gnss-basic/
+  gnssbiz:  https://satellite-to-decision.com/learn/gnss-biz/
+  satcom:   https://satellite-to-decision.com/learn/satcom-basic/
+  satcombiz: https://satellite-to-decision.com/learn/satcom-biz/
+  wxdata:   https://satellite-to-decision.com/learn/wx-data/
 
 # サイトの入口ごとのバナー（Mac の _assets にある画像）
 banners:
@@ -111,3 +131,9 @@ banners:
   industry: ban-industry.png
   reports: ban-reports.png
   course: ban-learn.png
+  eo: ban-learn.png
+  gnss: ban-learn.png
+  gnssbiz: ban-learn.png
+  satcom: ban-learn.png
+  satcombiz: ban-learn.png
+  wxdata: ban-learn.png
