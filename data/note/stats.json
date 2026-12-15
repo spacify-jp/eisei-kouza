@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "creator": "s_to_decision",
  "followers": 5,
- "note_count": 64,
+ "note_count": 68,
  "pv_source": "pv.json",
  "pv_updated": "2026-12-13T23:54+09:00",
  "periods": {
@@ -55,6 +55,81 @@
  },
  "notes": [
   {
+   "key": "n36a7ab46fcac",
+   "title": "サテライトデータビジネス検定の勉強法　6科目の範囲と、何から始めるか",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-15T19:26:27+09:00",
+   "likes": 0,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#資格",
+    "#勉強法",
+    "#衛星データ",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 8
+  },
+  {
+   "key": "n813d4fa9efa5",
+   "title": "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-15T12:26:46+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#独学",
+    "#衛星データ",
+    "#衛星データ入門",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 11
+  },
+  {
+   "key": "n7696e7b3eb7d",
+   "title": "会社の研修がない人の、衛星データ独学4週間　範囲・順番・解く練習を自分で決める",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-15T07:26:21+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#宇宙ビジネス",
+    "#衛星データ",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 7
+  },
+  {
+   "key": "n6226068caf0f",
+   "title": "空間分解能とは　「30cm」と「10m」で見えるもの・見えないもの",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-15T01:22:52+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#衛星データ",
+    "#リモートセンシング",
+    "#空間分解能",
+    "#衛星データ入門"
+   ],
+   "images": 12
+  },
+  {
    "key": "nc2a73f265f6f",
    "title": "衛星データの提案書、社内に聞ける人がいないときの読み方　「分解能」「回帰日数」「再訪間隔」の3つの読み違い",
    "folder": null,
@@ -98,8 +173,8 @@
    "folder": null,
    "series": "不明",
    "published": "2026-12-13T22:20:45+09:00",
-   "likes": 1,
-   "comments": 1,
+   "likes": 2,
+   "comments": 2,
    "pv": null,
    "pv_7d": null,
    "pv_28d": null,
@@ -619,7 +694,7 @@
   },
   {
    "key": "n7bf872d3ccab",
-   "title": "「12日に1回」の意味は？無償のSentinel-1の観測計画で学ぶ、衛星の撮影頻度｜衛星データ入門",
+   "title": "無償の衛星Sentinelの観測計画の基準文書（HLOP）が第4版に。欧州以外のレーダー観測は「12日に1回・片方向」が基本。衛星データで地盤変位のインフラ監視を頼む側は、観測の頻度の約束をどう確かめるか",
    "folder": "2026-11-16-sentinel-hlop4",
    "series": "時事解説",
    "published": "2026-11-17T18:20:28+09:00",
@@ -1075,7 +1150,7 @@
   },
   {
    "key": "nb99e9b22fc1a",
-   "title": "衛星データのことを、社内で聞ける人がいない。自治体の約4分の1は技術職員ゼロ、国交省の答申が認めた「判断できる人」の壁",
+   "title": "国交省の審議会が「インフラマネジメントへの転換」を中間答申。衛星データなど新技術を点検に、自治体の4分の1は技術職員ゼロ",
    "folder": "2026-10-23-mlit-infra-management",
    "series": "時事解説",
    "published": "2026-11-15T23:56:48+09:00",
