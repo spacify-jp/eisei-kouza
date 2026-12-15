@@ -1,0 +1,148 @@
+# 講義動画「衛星データ解析のよくある失敗の総合演習」（video/lecture-codex-6-26-common-failures）の図。
+# 2026-12-10 の決定に従い、絵を描く型（illust）で描く。章の図（figures/codex-6-26-common-failures.yaml の order・priority）は箱の図なので使わない。
+# 事実と数字は章（learn/codex/codex-6-26-common-failures.qmd）にあるものだけ。
+# 1,200筆・310筆・1,840ha・96.5%・200筆は章の作例（架空）。
+# 雲の分類の番号（3 雲の影、8・9 雲、10 薄い雲）、ずらしと倍率：ESA SentiWiki「S2 Products」「S2 Processing」（章の出典1・2）。
+# 同じ軌道の前の画像と比べる、都市などは検出できない場所として除外：GFM Product Definition Document（章の出典3）。
+
+figures:
+  - id: neighbor
+    type: illust
+    between: VS
+    alt: 正解データの分け方の比べ。左は画素で分けた場合で、同じ畑の中に学習用と確認用の画素が隣り合い、となりの答えを見ながらテストを受けるのと同じになる。右は筆、つまり畑の1区画ごとに分けた場合で、学習用の畑と確認用の畑が別になり、初めて見る畑で当たるかを確かめられる
+    note: 章の演習3（作例）。隣り合う画素はほぼ同じ値なので、画素で分けると正解率が高く出る
+    panels:
+      - bg: dusk
+        ground: farm
+        caption: "画素で分ける：同じ畑に両方"
+        role: none
+        art:
+          - {a: field, x: .45, y: .9, size: 1.5}
+          - {a: pin, x: .34, y: .8, size: .7, color: "#2f6fb3"}
+          - {a: pin, x: .5, y: .8, size: .7, color: "#e0403a"}
+          - {a: person, x: .84, y: .98, pose: think, face: worried, shirt: "#2f6fb3", size: 1, flip: true}
+          - {a: say, x: .42, y: .2, text: 隣の答えが見える, tail: [.6, 1]}
+      - bg: day
+        ground: farm
+        caption: "筆で分ける：別の畑で確かめる"
+        role: satellite
+        art:
+          - {a: field, x: .24, y: .9, size: .85}
+          - {a: field, x: .7, y: .9, size: .85, color: "#e0a21b"}
+          - {a: pin, x: .24, y: .74, size: .7, color: "#2f6fb3"}
+          - {a: pin, x: .7, y: .74, size: .7, color: "#e0403a"}
+          - {a: satellite, x: .5, y: .14, size: .7}
+          - {a: label, x: .26, y: .38, text: 学習用, color: blue}
+          - {a: label, x: .72, y: .38, text: 確認用, color: red}
+
+  - id: farmland
+    type: illust
+    cols: 2
+    nobadge: true
+    height: 205
+    alt: 演習1、遊休農地の候補310筆に重なった4つの誤りを絵で。左上は値の倍率で、ずらしを足さずに10000で割った。右上は雲と影で、薄い雲と雲の影が残ったまま。左下は比べる条件で、前の年の5月と今年の9月を比べている。右下は欠けた値で、雲で見えない所を0にして平均に混ぜた
+    note: 章の演習1（作例）。ずらしと倍率、雲の分類の番号：ESA SentiWiki「S2 Products」「S2 Processing」
+    panels:
+      - bg: office
+        ground: floor
+        caption: "取る：ずらしを足し忘れ"
+        role: satellite
+        art:
+          - {a: laptop, x: .24, y: .94, size: 1.8}
+          - {a: doc, x: .54, y: .62, size: 1.1}
+          - {a: person, x: .82, y: .98, pose: think, face: worried, shirt: "#3f8f4a", size: 1.6, flip: true}
+          - {a: label, x: .36, y: .2, text: "÷10000だけ？", color: red}
+      - bg: day
+        ground: farm
+        caption: "選ぶ：3の影と10の薄い雲が残る"
+        role: satellite
+        art:
+          - {a: satellite, x: .18, y: .22, size: 1.2}
+          - {a: cloud, x: .7, y: .28, size: 1.8}
+          - {a: field, x: .32, y: .95, size: 1.3, color: "#3f8f4a"}
+          - {a: field, x: .72, y: .95, size: 1.3}
+          - {a: cloud, x: .34, y: .6, size: 1.1, dark: true}
+          - {a: pin, x: .66, y: .8, size: .9}
+          - {a: pin, x: .78, y: .82, size: .9}
+      - bg: dusk
+        ground: grass
+        caption: "選ぶ：5月と9月を比べた"
+        role: human
+        art:
+          - {a: calendar, x: .2, y: .34, size: 1.5, text: 5月}
+          - {a: calendar, x: .52, y: .34, size: 1.5, text: 9月}
+          - {a: field, x: .2, y: .95, size: .95}
+          - {a: field, x: .54, y: .95, size: .95, color: "#e0a21b"}
+          - {a: person, x: .86, y: .98, pose: point, face: surprised, shirt: "#2f6fb3", hair: long, size: 1.5, flip: true}
+      - bg: day
+        ground: farm
+        caption: "まとめる：見えない所を0に"
+        role: none
+        art:
+          - {a: field, x: .34, y: .95, size: 1.7}
+          - {a: cloud, x: .34, y: .66, size: 1.7}
+          - {a: magnifier, x: .8, y: .62, size: 1.5}
+          - {a: big, x: .34, y: .34, text: "0", unit: で計算, size: 1.1}
+
+  - id: flood
+    type: illust
+    alt: 演習2、浸水の地図を3コマで読む。1コマ目は山の片側の斜面だけに細長い浸水が並ぶ。前と後で衛星の飛ぶ向きが違うため。2コマ目は市街地に浸水がほとんど無い。レーダーでは市街地の浸水を検出できない場所があり、無いとは言えない。3コマ目は画像の読み込みに失敗しても0で埋めて、浸水なしの表ができてしまう
+    note: 章の演習2（作例）。同じ軌道の組、都市などの除外：Copernicus GFM 製品定義書 4.0版
+    panels:
+      - bg: day
+        ground: grass
+        caption: "山の片側だけ浸水？"
+        role: satellite
+        art:
+          - {a: satellite, x: .42, y: .16, size: .7, kind: sar}
+          - {a: satellite, x: .78, y: .22, size: .7, kind: sar, flip: true}
+          - {a: mountain, x: .45, y: .88, size: 1.2, snow: false}
+          - {a: flood, x: .64, y: .72, size: .3}
+          - {a: flood, x: .72, y: .83, size: .34}
+          - {a: label, x: .5, y: .42, text: 飛ぶ向きが違う, color: red}
+      - bg: night
+        ground: city
+        caption: "市街地は浸水なし？"
+        role: none
+        art:
+          - {a: office, x: .22, y: .94, size: 1, floors: 4}
+          - {a: house, x: .56, y: .95, size: .95}
+          - {a: car, x: .85, y: .97, size: .7}
+          - {a: question, x: .62, y: .54, size: 1.2}
+          - {a: label, x: .5, y: .3, text: 見えないだけかも, color: warm}
+      - bg: office
+        ground: floor
+        caption: "読めない画像も0"
+        role: human
+        art:
+          - {a: laptop, x: .3, y: .94, size: 1.3}
+          - {a: person, x: .76, y: .98, pose: stand, face: surprised, shirt: "#ff6b2c", hair: bun, size: 1.2, flip: true}
+          - {a: check, x: .3, y: .56, size: 1.1, ok: false}
+          - {a: label, x: .5, y: .3, text: 失敗が表に出ない, color: navy}
+
+  - id: upstream
+    type: illust
+    between: VS
+    alt: 直す順番の比べ。左は下流から直した場合で、面積の表を先に直し、あとから分類をやり直したので、もう一度面積を直すことになる。右は上流から直した場合で、正解率の根拠を先に直してから面積を出すので、1回で済む
+    note: 章の「直し方の優先順位」から
+    panels:
+      - bg: dusk
+        ground: floor
+        caption: "下流から：面積を2回直す"
+        role: none
+        art:
+          - {a: board, x: .28, y: .92, size: 1.2}
+          - {a: doc, x: .58, y: .44, size: .6}
+          - {a: doc, x: .66, y: .5, size: .6}
+          - {a: person, x: .8, y: .98, pose: think, face: worried, shirt: "#8a949c", size: 1.1, flip: true}
+          - {a: say, x: .36, y: .18, text: また直すの…, tail: [.6, 1]}
+      - bg: day
+        ground: grass
+        caption: "上流から：1回で済む"
+        role: satellite
+        art:
+          - {a: mountain, x: .26, y: .8, size: 1.1}
+          - {a: flood, x: .42, y: .95, size: 1.1}
+          - {a: boat, x: .42, y: .92, size: 1}
+          - {a: person, x: .8, y: .98, pose: cheer, face: happy, shirt: "#ff6b2c", hair: long, size: 1.05, flip: true}
+          - {a: label, x: .55, y: .2, text: 上流から順に, color: blue}
