@@ -1,0 +1,145 @@
+# Figures for the English use-case video (usecase-gas-flaring-viirs-tracker-en). Drawn as pictures (type: illust).
+# Facts only from casebook/gas-flaring-viirs-tracker.qmd, checked on 2026-12-16 against the World Bank Global Gas Flaring
+# Tracker Report (June 2026) and the Payne Institute / NOAA papers on VIIRS Nightfire.
+figures:
+  - id: how
+    type: illust
+    alt: How gas flares are measured from space, in three panels. First, at night the VIIRS sensor on US satellites picks up the heat of a flare at an oil field, and only very hot sources above about 1,100 degrees Celsius are kept. Second, the strength of the heat is converted into a volume of gas. Third, the World Bank publishes yearly estimates per flare site and per country.
+    note: "Sources: World Bank, Global Gas Flaring Tracker Report (Jun 2026); Elvidge et al. (2016)"
+    panels:
+      - bg: night
+        ground: sand
+        caption: "1. See heat at night"
+        role: satellite
+        art:
+          - {a: satellite, x: .68, y: .16, size: .8}
+          - {a: moon, x: .36, y: .16, size: .5}
+          - {a: light, from: [.68, .24], to: [.34, .8], size: .45}
+          - {a: factory, x: .74, y: .92, size: 1.0, smoke: false}
+          - {a: fire, x: .32, y: .88, size: 1.1}
+          - {a: label, x: .3, y: .42, text: "Over 1,100 °C", color: red}
+      - bg: plain
+        ground: floor
+        caption: "2. Heat to gas volume"
+        role: satellite
+        art:
+          - {a: person, x: .26, y: .98, pose: laptop, face: smile, shirt: "#2f6fb3", hair: bun, skin: 1, size: 1.15}
+          - {a: fire, x: .42, y: .36, size: .9}
+          - {a: arrow, from: [.54, .24], to: [.74, .48], size: .8}
+          - {a: board, x: .72, y: .98, size: 1.15}
+      - bg: day
+        ground: city
+        caption: "3. Yearly estimates"
+        role: human
+        art:
+          - {a: office, x: .22, y: .92, size: 1.1, floors: 4}
+          - {a: map, x: .68, y: .5, size: 1.3}
+          - {a: pin, x: .56, y: .52, size: .7}
+          - {a: doc, x: .72, y: .82, size: .9}
+          - {a: label, x: .56, y: .28, text: "Site, country", color: navy}
+
+  - id: numbers
+    type: illust
+    alt: The 2025 results in three panels. First, global flaring was an estimated 167 billion cubic metres, up 6 percent from 157 in 2024. Second, nine countries accounted for 83 percent of flaring while producing 46 percent of the world's oil. Third, the gas burned was worth an estimated 54 billion US dollars.
+    note: "Source: World Bank, Global Gas Flaring Tracker Report (Jun 2026). bcm = billion cubic metres"
+    panels:
+      - bg: night
+        ground: sand
+        caption: "Up 6% on 2024"
+        role: satellite
+        art:
+          - {a: fire, x: .18, y: .92, size: .75}
+          - {a: fire, x: .82, y: .92, size: .6}
+          - {a: factory, x: .5, y: .93, size: .6, smoke: false}
+          - {a: satellite, x: .82, y: .14, size: .5}
+          - {a: big, x: .4, y: .46, text: "167", unit: bcm, size: .85}
+      - bg: space
+        ground: none
+        caption: "From nine countries"
+        role: none
+        art:
+          - {a: earth, x: .5, y: .62, size: .75}
+          - {a: fire, x: .3, y: .84, size: .4}
+          - {a: fire, x: .52, y: .76, size: .4}
+          - {a: fire, x: .74, y: .86, size: .4}
+          - {a: big, x: .42, y: .36, text: "83", unit: "%", size: .95}
+      - bg: dusk
+        ground: sand
+        caption: "Value of gas burned"
+        role: human
+        art:
+          - {a: fire, x: .76, y: .92, size: .9}
+          - {a: cloud, x: .76, y: .5, size: .6, dark: true}
+          - {a: person, x: .3, y: .98, pose: think, face: worried, shirt: "#12314f", hair: long}
+          - {a: big, x: .42, y: .34, text: "$54", unit: billion, size: .75}
+
+  - id: roles
+    type: illust
+    alt: Two panels. On the left, the satellite shows where each flare is and roughly how much gas it burned in a year. On the right, people match the flare with a facility register to find out whose it is, and go to the site to measure it.
+    between: "+"
+    panels:
+      - bg: space
+        ground: none
+        caption: "Satellite: where, how much"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .72, size: .75}
+          - {a: satellite, x: .3, y: .2, size: .9}
+          - {a: light, from: [.32, .29], to: [.52, .76], size: .45}
+          - {a: fire, x: .52, y: .8, size: .5}
+          - {a: calendar, x: .82, y: .26, size: .8, text: Year}
+      - bg: day
+        ground: sand
+        caption: "People: whose, confirm"
+        role: human
+        art:
+          - {a: person, x: .22, y: .98, pose: hold, face: flat, shirt: "#ff6b2c", hair: bun, skin: 2, size: 1.1}
+          - {a: factory, x: .62, y: .9, size: 1.0, smoke: false}
+          - {a: fire, x: .88, y: .92, size: .8}
+          - {a: magnifier, x: .84, y: .5, size: .9}
+          - {a: label, x: .5, y: .16, text: "Whose flare?", color: red}
+
+  - id: limits
+    type: illust
+    cols: 2
+    height: 230
+    alt: Four limits in a 2 by 2 grid. The volumes are estimates, not site measurements. One pixel is about 750 metres across, so flares close together are hard to separate. The method changed in 2026, so earlier figures changed too. An unlit flare that is leaking gas gives off no flame heat to measure.
+    note: "Source: World Bank, Global Gas Flaring Tracker Report (Jun 2026)"
+    panels:
+      - bg: day
+        ground: sand
+        caption: "An estimate"
+        role: none
+        art:
+          - {a: factory, x: .26, y: .92, size: 1.3, smoke: false}
+          - {a: fire, x: .52, y: .92, size: 1.0}
+          - {a: person, x: .82, y: .98, pose: think, face: flat, shirt: "#2f6fb3", flip: true, size: 1.1}
+          - {a: label, x: .36, y: .2, text: "Not measured", color: navy}
+      - bg: night
+        ground: sand
+        caption: "Large pixels"
+        role: none
+        art:
+          - {a: satellite, x: .82, y: .18, size: .9}
+          - {a: fire, x: .24, y: .92, size: 1.1}
+          - {a: fire, x: .4, y: .92, size: 1.0}
+          - {a: factory, x: .74, y: .93, size: .75, smoke: false}
+          - {a: big, x: .28, y: .36, text: "750", unit: m, size: .9}
+      - bg: office
+        ground: floor
+        caption: "New method in 2026"
+        role: none
+        art:
+          - {a: calendar, x: .22, y: .5, size: 1.6, text: "2026"}
+          - {a: doc, x: .48, y: .62, size: 1.5}
+          - {a: person, x: .82, y: .98, pose: think, face: surprised, shirt: "#8a949c", size: 1.2, flip: true}
+      - bg: dusk
+        ground: sand
+        caption: "Unlit flares"
+        role: none
+        art:
+          - {a: factory, x: .3, y: .92, size: 1.3, smoke: false}
+          - {a: cloud, x: .5, y: .5, size: 1.0}
+          - {a: satellite, x: .84, y: .2, size: .8}
+          - {a: question, x: .84, y: .62, size: 1.0}
+          - {a: label, x: .38, y: .2, text: "Leaks, no flame", to: [.48, .46], color: red}

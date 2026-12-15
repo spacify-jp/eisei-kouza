@@ -1,0 +1,126 @@
+# English use-case video. Same facts as casebook/gas-flaring-viirs-tracker.qmd; English narration & slides.
+# Facts checked on 2026-12-16 against: World Bank, Global Gas Flaring Tracker Report (June 2026, full text),
+# Elvidge et al. 2016 (NOAA repository), Energies 2025 18(17) 4765 (new calibration), and the Earth Observation Group data page.
+# Left out because the source page could not be opened this time: "moonlight and city lights have no effect",
+# and "the World Bank warns that a flare may be assigned to the wrong field".
+lang: en
+voice: Ryan
+title: "Measuring the world's gas flares from space"
+yt_title: "Satellite data on gas flaring: 167 bcm in 2025, mostly nine countries"
+series: CASEBOOK
+kicker: Use case
+number: 110
+total: 221
+thumb: Gas flares from space
+scene: 1
+issue: 1
+summary: How the World Bank and the Colorado School of Mines estimate the gas burned off at oil and gas sites, using the night-time heat seen by the VIIRS sensor on US satellites. In 2025 the estimate was 167 billion cubic metres, and nine countries (Russia, Iran, Iraq, Venezuela, Mexico, Libya, Algeria, Nigeria and the United States) accounted for 83 percent. Where it fits in an emissions review, what decisions it supports, its limits as of 2026, and where the costs sit. About 7 minutes.
+tags: [gas flaring, VIIRS, World Bank, methane, oil and gas emissions]
+figure_plan:  # what to show as figures (patterns/outputs/video.md, "図解の設計"). All drawn as pictures (type: illust)
+  - "How it works: night heat above about 1,100 C, heat to gas volume, yearly estimates (3 panels)"
+  - "2025 results: 167 bcm, nine countries 83%, 54 billion dollars (3 panels with big numbers)"
+  - "Satellite (where, how much) + people (whose, confirm on site) (2 panels)"
+  - "Four limits: an estimate, 750 m pixels, method changed in 2026, unlit flares (2 x 2)"
+scenes:
+  - kind: cover
+    heading: Measuring the world's gas flares from space
+    sub: The World Bank's Global Gas Flaring Tracker
+    say: Can you tell from space how much gas the world's oil and gas sites burn off? Yes, as an estimate, by reading the heat of the flames at night. In this video, you will see how it works, what it lets you decide, and what it cannot tell you.
+
+  - kind: bullets
+    heading: Where, who, and why
+    items:
+      - "Where: oil and gas production sites worldwide"
+      - "Who: the World Bank's flaring partnership and the Colorado School of Mines"
+      - "Data: night-time heat from VIIRS, a sensor on US satellites"
+      - "Users: governments, oil companies, international bodies"
+      - "Why: to check progress from outside, not only from self-reports"
+    say: When oil comes out of the ground, gas often comes with it. If there is no pipeline or no buyer, it is often simply burned on the spot. That is a gas flare. It wastes energy, and it releases carbon dioxide and some unburned methane. The World Bank leads an initiative to end routine flaring by 2030. But if all you have is what countries and companies report, how can an outsider tell whether flaring is really falling? So the World Bank works with the Colorado School of Mines, which estimates flaring from satellite data. This is not a trial. The results are published every year.
+
+  - kind: figure
+    heading: How a flame becomes a number
+    image: figures/usecase-gas-flaring-viirs-tracker-en/how.svg
+    say: Here is how it works, in three steps. First, the satellites pass over at night. With no sunlight, the infrared channels used here respond only to things that are burning or very hot. Gas flares burn hotter than wildfires or crop burning, so keeping only the sources above about eleven hundred degrees Celsius picks out the flares. Around ten thousand production flares are identified each year. Second, the strength of the heat is converted into a volume of gas. That conversion is calibrated against test flares whose gas flow was metered. Third, the estimates are added up for the year, for each flare site and each country, in a series that goes back to 2012.
+
+  - kind: figure
+    heading: What it showed for 2025
+    image: figures/usecase-gas-flaring-viirs-tracker-en/numbers.svg
+    say: So what did it show for 2025? On the left, the world flared an estimated one hundred sixty-seven billion cubic metres of gas. That is six percent more than in 2024, the third increase in a row, and the highest level since 2019. In the middle, nine countries, including Russia, Iran and Iraq, accounted for eighty-three percent of it, yet they produced only forty-six percent of the world's oil. So flaring is concentrated in a few places. On the right, the gas burned was worth an estimated fifty-four billion US dollars. Countries also moved in different directions. Russia, the largest, went up by nine percent, while the United States cut its flaring by seven percent.
+
+  - kind: figure
+    heading: Satellite side, plus people
+    image: figures/usecase-gas-flaring-viirs-tracker-en/roles.svg
+    say: Who does what? On the left, the satellite side gives you two things. Where each flare is, and roughly how much gas it burned in a year. On the right is the part that people have to do. Heat does not tell you which company owns the flare. For that, you match the location with a register of facilities. And if you need the true volume at one site, someone has to go and measure it. For example, an energy ministry could line up the satellite estimate and a company's own report, and visit the site where the two disagree most.
+
+  - kind: steps
+    heading: How it could fit an emissions review
+    items:
+      - Take the yearly estimates for your country or licence area
+      - Match each flare with your facility register
+      - Compare the trend with what operators report
+      - Measure on site where the gap is largest
+      - Decide where to install gas recovery first
+    say: Here is how it could fit into an emissions review. This is an assumed workflow, not a real procedure. Start with the published estimates for your country or licence area. Match each flare with your own facility register. Where facilities sit close together, treat them as one group. Then put the satellite trend next to what the operators report. Where the gap is large, or the estimate keeps rising, measure on site. Finally, put all three side by side, the satellite, the reports and the site measurements, and decide which field should get gas recovery equipment first.
+
+  - kind: table
+    heading: What decisions it supports
+    columns: [What you receive, What you can decide]
+    widths: [0.46, 0.54]
+    rows:
+      - [Yearly estimate per flare site, Candidates for gas recovery equipment]
+      - [Country totals and flaring per barrel, Progress against national targets]
+      - [Flares matched with your register, Which facilities an estimate covers]
+      - [Gap between estimate and self-report, Which sites to measure first]
+    say: What can you decide with this? For an inspector, the most useful line is the last one. The gap between the satellite estimate and the self-report tells you where to send your inspectors first. The country totals show whether a national target is on track, and flaring per barrel lets you compare large and small producers. And the yearly trend per site points to candidates for gas recovery. But keep the line clear. The satellite shows trends and priorities. It does not settle the exact volume at a single facility.
+
+  - kind: figure
+    heading: Limits as of 2026
+    image: figures/usecase-gas-flaring-viirs-tracker-en/limits.svg
+    say: Now the limits. First, these are estimates. The report itself says they do not reflect site measurements. Second, one pixel is about seven hundred fifty metres across, far larger than a flare, so flares close together are hard to tell apart. The new method improves this, but does not remove the problem. Third, the method changed in the 2026 report. Large flares had been underestimated and small ones overestimated. With the new method, the global figure for 2024 came out about four percent higher. So never mix old and new figures in one chart. Fourth, a flare that has gone out gives no flame heat to measure, even if it is leaking gas. And even a burning flare lets some methane through. The report says that at ninety-four percent efficiency instead of ninety-eight, methane emissions would triple. So track methane by other means.
+
+  - kind: table
+    heading: Where the costs sit (assumption)
+    columns: [Item, What it involves]
+    widths: [0.26, 0.74]
+    rows:
+      - [Data, "No imagery to buy. Yearly estimates are published free; check the licence"]
+      - [Analysis, "Matching flares with your own facility register"]
+      - [System, "A map with yearly trends beside self-reported volumes"]
+      - [Operations, "Site measurements and finding the cause of each gap"]
+      - [Not published, "What it costs an agency or a company to use this"]
+    say: What does it cost? No amounts are published for the user's side, so here is just the breakdown, assuming you use the published estimates rather than building your own. In that case, there is no satellite imagery to buy. But check the licence before commercial use. For example, the site-level files released by the Colorado team are for non-commercial use. The money goes into matching flares with your register, a simple map system, and above all, site measurements. And remember, the satellite only helps you choose where to act. The report puts the upfront cost of ending routine flaring at about seventy to one hundred billion US dollars.
+
+  - kind: table
+    heading: When it fits, and when it does not
+    columns: [Factor, Fits, Does not fit]
+    widths: [0.2, 0.4, 0.4]
+    rows:
+      - [Question, Trend for a country or licence area, Exact volume at one facility]
+      - [Flares, "Large, and far apart", "Very small, enclosed, or unlit"]
+      - [Layout, Sites well over 750 m apart, Tightly packed sites]
+      - [Comparison, Years under the same method, Old figures against new ones]
+      - [Your records, Facility register and self-reports, No register and no reports]
+    say: When does it fit? It fits when you want the trend for a country or a licence area, when flares are large and far apart, and when you already have a facility register and reported volumes to compare. It does not fit when you need the exact volume at one facility, or, in our reading, when flares are very small, enclosed or unlit. If you are advising a client, ask first whether their register has coordinates. And never say the satellite measures each facility's flaring.
+
+  - kind: bullets
+    heading: The same principle at sea
+    items:
+      - "Flares: night heat shows where. A register shows whose"
+      - "Fishing boats: night lights show where. Ship signals (AIS) may show who"
+      - "In common: the satellite finds it; other records help identify it"
+      - "Your turn: what could you still do without a facility register?"
+    say: One last idea. The same sensor is also used at sea. There, it picks up the lights of fishing boats at night, and those lights are compared with the position signals that some ships send out. Many lights have no matching signal, and that gap is useful information in itself. Oil fields and fishing boats look like very different worlds, but the principle is the same. The satellite finds where something is. Other records, when they exist, help tell you whose it is. So here is a question for you. If a country has no facility register, what could it still do with these estimates? Try explaining it in your own words.
+
+  - kind: cta
+    heading: Reviewing flaring in your region?
+    action: For an RFP and competitive quotes, contact us from the form
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
+    credits:
+      - "World Bank, Global Gas Flaring Tracker Report (June 2026)"
+      - "Elvidge et al., Energies 9(1), 2016 (VIIRS flare survey; threshold 1,400 K, about 1,100 °C)"
+      - "Energies 18(17) 4765, 2025 (new calibration) https://mdpi.com/1996-1073/18/17/4765"
+      - "Earth Observation Group, site-level data (CC BY-NC 4.0) https://eogdata.mines.edu/products/vnf/global_gas_flare.html"
+      - "Fishing boats: Global Fishing Watch (6 Apr 2022) https://globalfishingwatch.org/data/ais-viirs-reveals-dark-fleet/"
+      - "Cost: no amounts are published for users. The cost table is an assumption, not a quote"
+    say: To consider this for your own region or client, here is the next step. We help you write the RFP and gather competitive quotes, independent of any satellite operator or analytics company. Use the form in the description to get in touch. Thanks for watching.
