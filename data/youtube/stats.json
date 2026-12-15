@@ -1,38 +1,38 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "channels": {
   "ja": {
    "name": "Satellite to Decision JP",
    "subscribers": 83,
-   "views": 377,
-   "videos": 63,
+   "views": 391,
+   "videos": 67,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "RELATED_VIDEO",
-     "views": 146,
-     "minutes": 171
+     "views": 114,
+     "minutes": 137
     },
     {
      "source": "SUBSCRIBER",
-     "views": 81,
+     "views": 82,
      "minutes": 7
     },
     {
+     "source": "YT_CHANNEL",
+     "views": 29,
+     "minutes": 93
+    },
+    {
      "source": "YT_SEARCH",
-     "views": 31,
+     "views": 27,
      "minutes": 12
     },
     {
-     "source": "YT_CHANNEL",
-     "views": 30,
-     "minutes": 94
-    },
-    {
      "source": "NO_LINK_OTHER",
-     "views": 18,
-     "minutes": 48
+     "views": 17,
+     "minutes": 47
     },
     {
      "source": "EXT_URL",
@@ -41,8 +41,8 @@
     },
     {
      "source": "YT_OTHER_PAGE",
-     "views": 5,
-     "minutes": 10
+     "views": 3,
+     "minutes": 0
     },
     {
      "source": "NOTIFICATION",
@@ -51,22 +51,14 @@
     }
    ],
    "last_28d": {
-    "views": 318,
-    "subscribersGained": 5,
+    "views": 279,
+    "subscribersGained": 4,
     "subscribersLost": 0,
-    "averageViewPercentage": 11.24
+    "averageViewPercentage": 11.6
    },
    "search_terms_28d": [
     {
-     "term": "学習発表会",
-     "views": 2
-    },
-    {
      "term": "1a系",
-     "views": 1
-    },
-    {
-     "term": "マイバッハ gls600",
      "views": 1
     },
     {
@@ -82,8 +74,8 @@
   },
   "en": {
    "name": "Satellite to Decision ",
-   "subscribers": 0,
-   "views": 218,
+   "subscribers": 1,
+   "views": 228,
    "videos": 46,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
@@ -95,8 +87,8 @@
     },
     {
      "source": "YT_SEARCH",
-     "views": 74,
-     "minutes": 27
+     "views": 77,
+     "minutes": 29
     },
     {
      "source": "NO_LINK_OTHER",
@@ -130,10 +122,10 @@
     }
    ],
    "last_28d": {
-    "views": 177,
+    "views": 180,
     "subscribersGained": 0,
     "subscribersLost": 0,
-    "averageViewPercentage": 14.800000000000002
+    "averageViewPercentage": 14.89
    },
    "search_terms_28d": [
     {
@@ -217,7 +209,7 @@
    "published": "2026-11-29",
    "yt_title": "Satellite data for 5G network planning: buying a 3D city map",
    "duration": "PT7M5S",
-   "views": 23,
+   "views": 24,
    "likes": 0,
    "comments": 0,
    "minutes": 21,
@@ -282,6 +274,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "lecture-codex-6-22-field-check-combo",
+   "id": "Vha6Xd08bx4",
+   "title": "衛星データの現地確認：抜き取り20件で「見逃し0%」は本当か",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-09",
+   "yt_title": "衛星データの現地確認：抜き取り20件で「見逃し0%」は本当か",
+   "duration": "PT13M33S",
+   "views": 19,
+   "likes": 1,
+   "comments": 0,
+   "minutes": 9,
+   "avg_view_sec": 48,
+   "avg_view_pct": 5.9,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-codex-0-3-code-review",
    "id": "sCVykOZ7Usg",
    "title": "衛星データ解析コードの読み方：5つの塊と12の観点で、書けなくても確かめる",
@@ -296,24 +306,6 @@
    "minutes": 17,
    "avg_view_sec": 87,
    "avg_view_pct": 8.7,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "lecture-codex-6-22-field-check-combo",
-   "id": "Vha6Xd08bx4",
-   "title": "衛星データの現地確認：抜き取り20件で「見逃し0%」は本当か",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-09",
-   "yt_title": "衛星データの現地確認：抜き取り20件で「見逃し0%」は本当か",
-   "duration": "PT13M33S",
-   "views": 16,
-   "likes": 1,
-   "comments": 0,
-   "minutes": 9,
-   "avg_view_sec": 52,
-   "avg_view_pct": 6.4,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -344,7 +336,7 @@
    "published": "2026-11-27",
    "yt_title": "衛星データのSAR解析入門：Sentinel-1の明るさでAIが誤る3点",
    "duration": "PT21M4S",
-   "views": 14,
+   "views": 15,
    "likes": 0,
    "comments": 0,
    "minutes": 26,
@@ -498,6 +490,37 @@
    "subs_lost": 0
   },
   {
+   "vid": "lecture-codex-6-24-what-can-be-said",
+   "id": "Cx9tpQ75Uvg",
+   "title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-13",
+   "yt_title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
+   "duration": "PT14M31S",
+   "views": 11,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "vid": "usecase-wildfire-spread-alerts-en",
+   "id": "Z0f41sbaRho",
+   "title": "Tracking wildfire spread with free satellite data (NASA FIRMS)",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-29",
+   "yt_title": "Tracking wildfire spread with free satellite data (NASA FIRMS)",
+   "duration": "PT6M35S",
+   "views": 11,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 13,
+   "avg_view_pct": 3.4,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "usecase-rooftop-solar-estimate-en",
    "id": "MTSTABEPT1Y",
    "title": "Estimating rooftop solar before the site visit",
@@ -606,24 +629,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-wildfire-spread-alerts-en",
-   "id": "Z0f41sbaRho",
-   "title": "Tracking wildfire spread with free satellite data (NASA FIRMS)",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-29",
-   "yt_title": "Tracking wildfire spread with free satellite data (NASA FIRMS)",
-   "duration": "PT6M35S",
-   "views": 8,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 13,
-   "avg_view_pct": 3.4,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
    "vid": "lecture-codex-2-7-vegetation-index",
    "id": "KApOEynXtew",
    "title": "衛星データのNDVI：Sentinel-2で雲を除いて区画ごとに平均、誤り4つ",
@@ -714,6 +719,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "lecture-codex-6-23-maps-and-tables",
+   "id": "THICQW8Uz6Y",
+   "title": "衛星データを台帳の表と地図に：800筆が210筆に減る落とし穴",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-11",
+   "yt_title": "衛星データを台帳の表と地図に：800筆が210筆に減る落とし穴",
+   "duration": "PT12M17S",
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 6,
+   "avg_view_sec": 180,
+   "avg_view_pct": 24.5,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "usecase-chusankan-patrol",
    "id": "S6ZTdvJ9l0o",
    "title": "中山間地の見回りを衛星で減らす",
@@ -732,6 +755,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-coral-bleaching-alert-en",
+   "id": "rF_X71o7z6U",
+   "title": "Satellite data for daily coral bleaching alerts, free from NOAA",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-27",
+   "yt_title": "Satellite data for daily coral bleaching alerts, free from NOAA",
+   "duration": "PT6M48S",
+   "views": 6,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-codex-5-21-atmospheric-gas",
    "id": "Ku0xHd0Dflo",
    "title": "衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か",
@@ -746,24 +787,6 @@
    "minutes": 0,
    "avg_view_sec": 3,
    "avg_view_pct": 0.5,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "usecase-coral-bleaching-alert-en",
-   "id": "rF_X71o7z6U",
-   "title": "Satellite data for daily coral bleaching alerts, free from NOAA",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-27",
-   "yt_title": "Satellite data for daily coral bleaching alerts, free from NOAA",
-   "duration": "PT6M48S",
-   "views": 5,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 0,
-   "avg_view_pct": 0,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -930,6 +953,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "report-forest-players-en",
+   "id": "Kow0OfgI9n4",
+   "title": "Forest carbon from space - who sells it, who verifies it, who buys it | Satellite Data",
+   "channel": "en",
+   "kind": "report",
+   "published": "2026-11-26",
+   "yt_title": "Forest carbon from space - who sells it, who verifies it, who buys it | Satellite Data",
+   "duration": "PT7M21S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 48,
+   "avg_view_pct": 11.1,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "report-infra-world-market-en",
    "id": "EcbyjWufar8",
    "title": "How big is the Earth observation market, and who is buying?",
@@ -1074,6 +1115,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "exam-ch01-s3",
+   "id": "OnK5HeHTW64",
+   "title": "宇宙条約とISSの国際協力｜サテライトデータビジネス検定 第1章③",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-09",
+   "yt_title": "宇宙条約とISSの国際協力｜サテライトデータビジネス検定 第1章③",
+   "duration": "PT4M54S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 10,
+   "avg_view_pct": 3.6,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-agri-carbon-credit",
    "id": "mts4mYLC7BM",
    "title": "衛星データで中干しの延長を証明できるか：J-クレジットの証拠と5つの限界",
@@ -1122,8 +1181,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 21,
-   "avg_view_pct": 2.8,
+   "avg_view_sec": 18,
+   "avg_view_pct": 2.4,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1182,51 +1241,20 @@
    "subs_lost": 0
   },
   {
-   "vid": "lecture-codex-6-23-maps-and-tables",
-   "id": "THICQW8Uz6Y",
-   "title": "衛星データを台帳の表と地図に：800筆が210筆に減る落とし穴",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-11",
-   "yt_title": "衛星データを台帳の表と地図に：800筆が210筆に減る落とし穴",
-   "duration": "PT12M17S",
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 6,
-   "avg_view_sec": 180,
-   "avg_view_pct": 24.5,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "lecture-codex-6-24-what-can-be-said",
-   "id": "Cx9tpQ75Uvg",
-   "title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-13",
-   "yt_title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
-   "duration": "PT14M31S",
-   "views": 3,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "report-forest-players-en",
-   "id": "Kow0OfgI9n4",
-   "title": "Forest carbon from space - who sells it, who verifies it, who buys it | Satellite Data",
+   "vid": "report-forest-cases-overseas-en",
+   "id": "kb_10uDLGyE",
+   "title": "How the world monitors forests and carbon from orbit | Satellite Data",
    "channel": "en",
    "kind": "report",
    "published": "2026-11-26",
-   "yt_title": "Forest carbon from space - who sells it, who verifies it, who buys it | Satellite Data",
-   "duration": "PT7M21S",
+   "yt_title": "How the world monitors forests and carbon from orbit | Satellite Data",
+   "duration": "PT6M38S",
    "views": 3,
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 5,
-   "avg_view_pct": 1.3,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1339,6 +1367,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-soil-carbon-credit-remote-sensing-en",
+   "id": "L6xfq6OqJ4I",
+   "title": "Soil carbon credits from satellites and AI: 3.03 million credits in Mexico",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-12-08",
+   "yt_title": "Soil carbon credits from satellites and AI: 3.03 million credits in Mexico",
+   "duration": "PT7M24S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "exam-ch01-s1",
    "id": "lVnv4Zob2A8",
    "title": "宇宙開発の歴史を5分で｜サテライトデータビジネス検定 第1章①",
@@ -1353,24 +1399,6 @@
    "minutes": 0,
    "avg_view_sec": 0,
    "avg_view_pct": 0,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "exam-ch01-s3",
-   "id": "OnK5HeHTW64",
-   "title": "宇宙条約とISSの国際協力｜サテライトデータビジネス検定 第1章③",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-09",
-   "yt_title": "宇宙条約とISSの国際協力｜サテライトデータビジネス検定 第1章③",
-   "duration": "PT4M54S",
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 10,
-   "avg_view_pct": 3.6,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1393,22 +1421,17 @@
    "subs_lost": 0
   },
   {
-   "vid": "report-forest-cases-overseas-en",
-   "id": "kb_10uDLGyE",
-   "title": "How the world monitors forests and carbon from orbit | Satellite Data",
+   "vid": "report-forest-data-and-methods-en",
+   "id": "40woagEdDqg",
+   "title": "Forests and carbon from orbit: the data and the methods | Satellite Data",
    "channel": "en",
    "kind": "report",
    "published": "2026-11-26",
-   "yt_title": "How the world monitors forests and carbon from orbit | Satellite Data",
-   "duration": "PT6M38S",
+   "yt_title": "Forests and carbon from orbit: the data and the methods | Satellite Data",
+   "duration": "PT6M30S",
    "views": 2,
    "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 0,
-   "avg_view_pct": 0,
-   "subs_gained": 0,
-   "subs_lost": 0
+   "comments": 0
   },
   {
    "vid": "usecase-cems-earthquake-damage-grading",
@@ -1445,6 +1468,19 @@
    "avg_view_pct": 12.7,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "usecase-gas-flaring-viirs-tracker",
+   "id": "RfVU1yoWL7w",
+   "title": "衛星データ入門：夜の熱から世界のガスフレア167bcmを推定する仕組み",
+   "channel": "ja",
+   "kind": "usecase",
+   "published": "2026-12-13",
+   "yt_title": "衛星データ入門：夜の熱から世界のガスフレア167bcmを推定する仕組み",
+   "duration": "PT9M11S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "usecase-nakaboshi-flooding-check-en",
@@ -1743,6 +1779,19 @@
    "subs_lost": 0
   },
   {
+   "vid": "career-s3",
+   "id": "h50orKrdqj8",
+   "title": "宇宙業界に転職｜営業・企画・分析の経験は、衛星データのどの仕事に当たる？",
+   "channel": "ja",
+   "kind": "career",
+   "published": "2026-12-15",
+   "yt_title": "宇宙業界に転職｜営業・企画・分析の経験は、衛星データのどの仕事に当たる？",
+   "duration": "PT5M10S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "exam-ch01-s2",
    "id": "uDNKyDulvpM",
    "title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
@@ -1769,6 +1818,19 @@
    "comments": 0
   },
   {
+   "vid": "exam-ch01-s8",
+   "id": "HUw-iMhQFFQ",
+   "title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-15",
+   "yt_title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
+   "duration": "PT6M37S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "lecture-codex-4-18-ml-classification",
    "id": "E1SrDnL0c3A",
    "title": "衛星データの機械学習による分類：確認用で99.8%が出たら、答えが漏れている",
@@ -1782,14 +1844,14 @@
    "comments": 0
   },
   {
-   "vid": "report-forest-data-and-methods-en",
-   "id": "40woagEdDqg",
-   "title": "Forests and carbon from orbit: the data and the methods | Satellite Data",
-   "channel": "en",
-   "kind": "report",
-   "published": "2026-11-26",
-   "yt_title": "Forests and carbon from orbit: the data and the methods | Satellite Data",
-   "duration": "PT6M30S",
+   "vid": "lecture-codex-6-25-briefing-vendors",
+   "id": "9bkcf7z6LVA",
+   "title": "衛星データ解析の依頼文：AIの「精度95%・検収30日」の落とし穴",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-15",
+   "yt_title": "衛星データ解析の依頼文：AIの「精度95%・検収30日」の落とし穴",
+   "duration": "PT12M39S",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -1808,6 +1870,19 @@
    "comments": 0
   },
   {
+   "vid": "usecase-amti-island-tracker-reclamation",
+   "id": "v1LJ9cbJXaQ",
+   "title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
+   "channel": "ja",
+   "kind": "usecase",
+   "published": "2026-12-15",
+   "yt_title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
+   "duration": "PT9M47S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "usecase-coral-reef-habitat-atlas-en",
    "id": "3uSHFZsH9yw",
    "title": "Mapping coral reef habitats with free satellite data",
@@ -1816,19 +1891,6 @@
    "published": "2026-11-27",
    "yt_title": "Mapping coral reef habitats with free satellite data",
    "duration": "PT6M18S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "usecase-gas-flaring-viirs-tracker",
-   "id": "RfVU1yoWL7w",
-   "title": "衛星データ入門：夜の熱から世界のガスフレア167bcmを推定する仕組み",
-   "channel": "ja",
-   "kind": "usecase",
-   "published": "2026-12-13",
-   "yt_title": "衛星データ入門：夜の熱から世界のガスフレア167bcmを推定する仕組み",
-   "duration": "PT9M11S",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -1871,24 +1933,6 @@
    "views": 0,
    "likes": 0,
    "comments": 0
-  },
-  {
-   "vid": "usecase-soil-carbon-credit-remote-sensing-en",
-   "id": "L6xfq6OqJ4I",
-   "title": "Soil carbon credits from satellites and AI: 3.03 million credits in Mexico",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-12-08",
-   "yt_title": "Soil carbon credits from satellites and AI: 3.03 million credits in Mexico",
-   "duration": "PT7M24S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 0,
-   "avg_view_pct": 0,
-   "subs_gained": 0,
-   "subs_lost": 0
   },
   {
    "vid": "usecase-urban-heat-lst-ecostress-en",
