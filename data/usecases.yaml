@@ -2729,6 +2729,7 @@ usecases:
   verified: true
 - 'no': 137
   name: 国向けの干ばつ保険
+  slug: malawi-arc-drought-insurance
   theme: 保険・金融
   field: 保険
   stage: 商用
@@ -2748,6 +2749,7 @@ usecases:
   verified: true
 - 'no': 138
   name: 原油タンクの在庫の推定
+  slug: oil-tank-floating-roof-sar
   theme: エネルギー・資源
   field: エネルギー
   stage: 商用
@@ -2767,6 +2769,7 @@ usecases:
   verified: true
 - 'no': 139
   name: 森林減少アラートの統合監視
+  slug: gfw-integrated-forest-alerts
   theme: 環境・水
   field: 環境・気候
   stage: 商用

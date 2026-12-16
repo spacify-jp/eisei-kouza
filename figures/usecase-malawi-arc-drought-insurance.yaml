@@ -1,0 +1,86 @@
+# ユースケースの記事「国の干ばつ保険を衛星データの雨量で払う：マラウイの2015/16年」の図。
+figures:
+- id: split
+  type: split
+  alt: 衛星とモデルに任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星とモデルに任せる
+    items:
+    - 10日ごとの雨量を推定
+    - 作物の水不足を計算
+    - 影響を受けた人数を推計
+  right:
+    title: 人が行う
+    items:
+    - 作物と暮らしの前提を決める
+    - 現地の調査と突き合わせる
+    - 支払いと使い道を決める
+  note: 2016年に外れたのは雨量ではなく、人が入れた作物の前提
+- id: money
+  type: bar
+  alt: 2015/16年のマラウイの保険と、干ばつの対応費用
+  unit: 万ドル
+  source: ActionAid（2017年）、African Risk Capacity。対応費用は2016年7月の計画の見積もり
+  items:
+  - label: 保険料
+    value: 470
+  - label: 支払われた額
+    value: 810
+  - label: 保険の上限
+    value: 3000
+    muted: true
+  - label: 対応費用
+    value: 39500
+    note: 見積もり
+    muted: true
+- id: limits
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 作物の前提で外れる
+    text: 品種がずれると人数も変わる
+    role: none
+  - title: 細かい違いは見えない
+    text: 雨量は約10km四方
+    role: none
+  - title: 雨以外は別に見る
+    text: 洪水、物価、バッタなど
+    role: none
+  - title: 全額はまかなえない
+    text: 大規模な支援の代わりではない
+    role: none
+- id: flow
+  type: flow
+  alt: 雨季の前から支払いのあとまでの流れ
+  steps:
+  - title: 前提を集める
+    text: 品種、種まき、作付け
+    who: human
+  - title: 過去で試す
+    text: 支援の記録と比べる
+    who: human
+  - title: 契約する
+    text: 再審査の手順も決める
+    who: human
+  - title: 途中で見る
+    text: 月1回、推計を確認
+    who: satellite
+  - title: 振り返る
+    text: 推計と実際の差を記録
+    who: human
+- id: scale
+  type: scale
+  alt: 効きやすい条件から、効きにくい条件まで
+  left: 効きやすい
+  right: 効きにくい
+  items:
+  - title: 広い範囲の雨不足
+    text: 国や地方の単位
+  - title: 統計が新しい国
+    text: 前提を毎年直せる
+  - title: 品種が変わる途中
+    text: 前提がずれやすい
+  - title: 村の被害や洪水
+    text: 雨量では表せない

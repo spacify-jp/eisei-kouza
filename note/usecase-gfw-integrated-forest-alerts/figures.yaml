@@ -1,0 +1,36 @@
+# note記事「森林減少の衛星データのアラートを重ねて使う」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 木が減った場所に印
+    - 複数の方式を重ねる
+    - 確からしさを3段階で示す
+  right:
+    title: 人が行う
+    items:
+    - 自社の調達先と重ねる
+    - 細かい画像と現地で確認
+    - 説明を求め、取引を決める
+  note: 分かるのは場所と時期まで。原因と許可は人が確かめる
+- id: fig-2
+  type: bar
+  alt: アマゾンの10地点で、森林の減少を検出できた割合
+  unit: '%'
+  source: Reiche ほか（2024年）。2021年、アマゾンの10地点の平均
+  items:
+  - label: GLAD-L
+    value: 38.3
+    note: 光学30m
+  - label: RADD
+    value: 60.2
+    note: レーダー10m
+  - label: GLAD-S2
+    value: 85.7
+    note: 光学10m
+  - label: 3方式の併用
+    value: 97

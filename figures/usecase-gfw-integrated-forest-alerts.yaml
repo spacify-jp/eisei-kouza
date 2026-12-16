@@ -1,0 +1,86 @@
+# ユースケースの記事「森林減少の衛星データのアラートを重ねて使う：Global Forest Watch」の図。
+figures:
+- id: split
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 木が減った場所に印
+    - 複数の方式を重ねる
+    - 確からしさを3段階で示す
+  right:
+    title: 人が行う
+    items:
+    - 自社の調達先と重ねる
+    - 細かい画像と現地で確認
+    - 説明を求め、取引を決める
+  note: 分かるのは場所と時期まで。原因と許可は人が確かめる
+- id: detect
+  type: bar
+  alt: アマゾンの10地点で、森林の減少を検出できた割合
+  unit: "%"
+  source: Reiche ほか（2024年）。2021年、アマゾンの10地点の平均
+  items:
+  - label: GLAD-L
+    value: 38.3
+    note: 光学30m
+  - label: RADD
+    value: 60.2
+    note: レーダー10m
+  - label: GLAD-S2
+    value: 85.7
+    note: 光学10m
+  - label: 3方式の併用
+    value: 97
+- id: limits
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 原因は分からない
+    text: 伐採と自然の災害を分けない
+    role: none
+  - title: 雲で遅れる
+    text: 光学は雲の下を見られない
+    role: none
+  - title: 確度は後から上がる
+    text: 「最高」まで平均45日
+    role: none
+  - title: 重なりは熱帯だけ
+    text: 熱帯の外は1方式
+    role: none
+- id: flow
+  type: flow
+  alt: アラートから取引の判断までの流れ
+  steps:
+  - title: 区画を登録
+    text: 農園と工場の位置
+    who: human
+  - title: 確度で分ける
+    text: 高い順に見る
+    who: satellite
+  - title: 画像で見る
+    text: 伐採か、収穫か
+    who: human
+  - title: 調達先に聞く
+    text: 日付と画像を示す
+    who: human
+  - title: 判断し記録
+    text: 続ける、止める
+    who: human
+- id: scale
+  type: scale
+  alt: 効きやすい条件から、効きにくい条件まで
+  left: 効きやすい
+  right: 効きにくい
+  items:
+  - title: 熱帯の天然林
+    text: 複数の方式が重なる
+  - title: 熱帯の農園の周り
+    text: 収穫との見分けが要る
+  - title: 熱帯の外の森林
+    text: 1つの方式だけ
+  - title: 違法かの判断
+    text: 分からない
