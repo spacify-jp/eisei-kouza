@@ -1,0 +1,82 @@
+# ユースケースの記事「原油の在庫を衛星データで測る：タンクの浮き屋根」の図。
+figures:
+- id: split
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - タンクの場所と大きさ
+    - 浮き屋根の高さを測る
+    - 在庫の量と増減を計算
+  right:
+    title: 人が行う
+    items:
+    - 測れない在庫を見積もる
+    - 公式統計と突き合わせる
+    - 売買と調達の時期を決める
+  note: 量＝タンクの面積×油の高さ。測れるのは浮き屋根のタンクだけ
+- id: cushing
+  type: bar
+  alt: クッシングの原油タンクの容量の内訳
+  unit: "%"
+  source: Kayrros、2021年8月。容量に占めるおよその割合
+  items:
+  - label: 浮き屋根
+    value: 93
+    note: 測れる
+  - label: 固定屋根
+    value: 7
+    note: 78基、測れない
+    muted: true
+- id: limits
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 固定屋根は測れない
+    text: 屋根が動かない
+    role: none
+  - title: 地下は見えない
+    text: 岩盤の空洞などの貯蔵
+    role: none
+  - title: 通らない日は不明
+    text: 毎日の増減は追えない
+    role: none
+  - title: 検証が見えない
+    text: 精度の比較相手が書かれていない
+    role: none
+- id: flow
+  type: flow
+  alt: 毎週の需給の会議に入れる流れ
+  steps:
+  - title: 拠点を選ぶ
+    text: 調達に効く数か所
+    who: human
+  - title: 測れない割合
+    text: 固定屋根と地下を調べる
+    who: human
+  - title: 過去と比べる
+    text: 推定と統計を1年分
+    who: satellite
+  - title: 会議で使う
+    text: 統計、船、衛星を並べる
+    who: human
+  - title: 外れを記録
+    text: 使う拠点を見直す
+    who: human
+- id: scale
+  type: scale
+  alt: 効きやすい条件から、効きにくい条件まで
+  left: 効きやすい
+  right: 効きにくい
+  items:
+  - title: 大きな浮き屋根
+    text: 地上の集積地
+  - title: 統計の少ない国
+    text: 地上の在庫の増減
+  - title: 固定屋根が多い
+    text: ドローンなどで補う
+  - title: 地下の貯蔵
+    text: 中の量は分からない

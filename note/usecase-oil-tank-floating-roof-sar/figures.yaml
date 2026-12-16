@@ -1,0 +1,32 @@
+# note記事「原油の在庫を衛星データで測る：タンクの浮き屋根」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - タンクの場所と大きさ
+    - 浮き屋根の高さを測る
+    - 在庫の量と増減を計算
+  right:
+    title: 人が行う
+    items:
+    - 測れない在庫を見積もる
+    - 公式統計と突き合わせる
+    - 売買と調達の時期を決める
+  note: 量＝タンクの面積×油の高さ。測れるのは浮き屋根のタンクだけ
+- id: fig-2
+  type: bar
+  alt: クッシングの原油タンクの容量の内訳
+  unit: '%'
+  source: Kayrros、2021年8月。容量に占めるおよその割合
+  items:
+  - label: 浮き屋根
+    value: 93
+    note: 測れる
+  - label: 固定屋根
+    value: 7
+    note: 78基、測れない
+    muted: true
