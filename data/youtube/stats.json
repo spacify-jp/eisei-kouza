@@ -1,23 +1,23 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "channels": {
   "ja": {
    "name": "Satellite to Decision JP",
-   "subscribers": 83,
-   "views": 391,
-   "videos": 67,
+   "subscribers": 84,
+   "views": 409,
+   "videos": 70,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "RELATED_VIDEO",
-     "views": 114,
-     "minutes": 137
+     "views": 102,
+     "minutes": 140
     },
     {
      "source": "SUBSCRIBER",
-     "views": 82,
-     "minutes": 7
+     "views": 72,
+     "minutes": 6
     },
     {
      "source": "YT_CHANNEL",
@@ -26,7 +26,7 @@
     },
     {
      "source": "YT_SEARCH",
-     "views": 27,
+     "views": 28,
      "minutes": 12
     },
     {
@@ -51,10 +51,10 @@
     }
    ],
    "last_28d": {
-    "views": 279,
+    "views": 258,
     "subscribersGained": 4,
     "subscribersLost": 0,
-    "averageViewPercentage": 11.6
+    "averageViewPercentage": 12.65
    },
    "search_terms_28d": [
     {
@@ -75,20 +75,20 @@
   "en": {
    "name": "Satellite to Decision ",
    "subscribers": 1,
-   "views": 228,
+   "views": 233,
    "videos": 46,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
+     "source": "YT_SEARCH",
+     "views": 81,
+     "minutes": 30
+    },
+    {
      "source": "RELATED_VIDEO",
      "views": 81,
      "minutes": 33
-    },
-    {
-     "source": "YT_SEARCH",
-     "views": 77,
-     "minutes": 29
     },
     {
      "source": "NO_LINK_OTHER",
@@ -122,10 +122,10 @@
     }
    ],
    "last_28d": {
-    "views": 180,
+    "views": 184,
     "subscribersGained": 0,
     "subscribersLost": 0,
-    "averageViewPercentage": 14.89
+    "averageViewPercentage": 14.96
    },
    "search_terms_28d": [
     {
@@ -197,8 +197,7 @@
    "avg_view_sec": 63,
    "avg_view_pct": 14.5,
    "subs_gained": 0,
-   "subs_lost": 0,
-   "retention": {}
+   "subs_lost": 0
   },
   {
    "vid": "usecase-telecom-5g-3d-map-en",
@@ -346,6 +345,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "lecture-codex-6-24-what-can-be-said",
+   "id": "Cx9tpQ75Uvg",
+   "title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-13",
+   "yt_title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
+   "duration": "PT14M31S",
+   "views": 15,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 16,
+   "avg_view_sec": 327,
+   "avg_view_pct": 37.6,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-agri-abandoned-farmland",
    "id": "orbDRgsIzqk",
    "title": "衛星データで農地パトロールの筆を約50%減らす：農業委員会の5つの手順と限界",
@@ -490,19 +507,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "lecture-codex-6-24-what-can-be-said",
-   "id": "Cx9tpQ75Uvg",
-   "title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-13",
-   "yt_title": "衛星データの報告文：AIの「変状なし280か所」に45か所の欠け",
-   "duration": "PT14M31S",
-   "views": 11,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "vid": "usecase-wildfire-spread-alerts-en",
    "id": "Z0f41sbaRho",
    "title": "Tracking wildfire spread with free satellite data (NASA FIRMS)",
@@ -514,9 +518,9 @@
    "views": 11,
    "likes": 0,
    "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 13,
-   "avg_view_pct": 3.4,
+   "minutes": 2,
+   "avg_view_sec": 29,
+   "avg_view_pct": 7.6,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -665,6 +669,42 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-coral-bleaching-alert-en",
+   "id": "rF_X71o7z6U",
+   "title": "Satellite data for daily coral bleaching alerts, free from NOAA",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-27",
+   "yt_title": "Satellite data for daily coral bleaching alerts, free from NOAA",
+   "duration": "PT6M48S",
+   "views": 7,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "usecase-hdmap-satellite-lanes-en",
+   "id": "nMF8khJeZqs",
+   "title": "Mapping lanes for self-driving cars from space | Satellite Data",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-28",
+   "yt_title": "Mapping lanes for self-driving cars from space | Satellite Data",
+   "duration": "PT6M17S",
+   "views": 7,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 43,
+   "avg_view_pct": 11.5,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-agri-cost-benefit",
    "id": "B3QfigN7yEo",
    "title": "衛星データの営農支援、費用対効果を自分の数字で測る6つの手順",
@@ -755,24 +795,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-coral-bleaching-alert-en",
-   "id": "rF_X71o7z6U",
-   "title": "Satellite data for daily coral bleaching alerts, free from NOAA",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-27",
-   "yt_title": "Satellite data for daily coral bleaching alerts, free from NOAA",
-   "duration": "PT6M48S",
-   "views": 6,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 0,
-   "avg_view_pct": 0,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
    "vid": "lecture-codex-5-21-atmospheric-gas",
    "id": "Ku0xHd0Dflo",
    "title": "衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か",
@@ -827,24 +849,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-hdmap-satellite-lanes-en",
-   "id": "nMF8khJeZqs",
-   "title": "Mapping lanes for self-driving cars from space | Satellite Data",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-28",
-   "yt_title": "Mapping lanes for self-driving cars from space | Satellite Data",
-   "duration": "PT6M17S",
-   "views": 5,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 1,
-   "avg_view_sec": 43,
-   "avg_view_pct": 11.5,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
    "vid": "usecase-war-damage-satellite-map-archive-en",
    "id": "VMmuZKR4GZM",
    "title": "Satellite data archives war damage: Ukraine, 130 sites in one month",
@@ -877,6 +881,24 @@
    "minutes": 0,
    "avg_view_sec": 17,
    "avg_view_pct": 2.3,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "lecture-agri-variable-fertilizer",
+   "id": "Tx_slzI3_8I",
+   "title": "衛星データで可変施肥：小麦の収量6〜18%増に要る3つの条件",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-11-15",
+   "yt_title": "衛星データで可変施肥：小麦の収量6〜18%増に要る3つの条件",
+   "duration": "PT12M43S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 18,
+   "avg_view_pct": 2.4,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1061,6 +1083,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-frontex-copernicus-border-surveillance",
+   "id": "L4M0xr3YNhw",
+   "title": "衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²",
+   "channel": "ja",
+   "kind": "usecase",
+   "published": "2026-12-09",
+   "yt_title": "衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²",
+   "duration": "PT8M38S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 18,
+   "avg_view_pct": 3.7,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "usecase-lng-methane-tip-cue-en",
    "id": "kJKzdXbPIV4",
    "title": "Satellite data to verify methane in the LNG supply chain",
@@ -1166,24 +1206,6 @@
    "avg_view_sec": 201,
    "avg_view_pct": 27.5,
    "subs_gained": 1,
-   "subs_lost": 0
-  },
-  {
-   "vid": "lecture-agri-variable-fertilizer",
-   "id": "Tx_slzI3_8I",
-   "title": "衛星データで可変施肥：小麦の収量6〜18%増に要る3つの条件",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-11-15",
-   "yt_title": "衛星データで可変施肥：小麦の収量6〜18%増に要る3つの条件",
-   "duration": "PT12M43S",
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 18,
-   "avg_view_pct": 2.4,
-   "subs_gained": 0,
    "subs_lost": 0
   },
   {
@@ -1349,24 +1371,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-frontex-copernicus-border-surveillance",
-   "id": "L4M0xr3YNhw",
-   "title": "衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²",
-   "channel": "ja",
-   "kind": "usecase",
-   "published": "2026-12-09",
-   "yt_title": "衛星データで国境と沿岸を監視：EUのFrontexが10年で約270万km²",
-   "duration": "PT8M38S",
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 18,
-   "avg_view_pct": 3.7,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
    "vid": "usecase-soil-carbon-credit-remote-sensing-en",
    "id": "L6xfq6OqJ4I",
    "title": "Soil carbon credits from satellites and AI: 3.03 million credits in Mexico",
@@ -1383,6 +1387,19 @@
    "avg_view_pct": 0,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "career-s3",
+   "id": "h50orKrdqj8",
+   "title": "宇宙業界に転職｜営業・企画・分析の経験は、衛星データのどの仕事に当たる？",
+   "channel": "ja",
+   "kind": "career",
+   "published": "2026-12-15",
+   "yt_title": "宇宙業界に転職｜営業・企画・分析の経験は、衛星データのどの仕事に当たる？",
+   "duration": "PT5M10S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "exam-ch01-s1",
@@ -1519,6 +1536,32 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-water-leak-screening-en",
+   "id": "Nityl3Y0Kss",
+   "title": "Narrowing water-leak surveys to a third with satellites",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-29",
+   "yt_title": "Narrowing water-leak surveys to a third with satellites",
+   "duration": "PT6M21S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "vid": "exam-ch01-s2",
+   "id": "uDNKyDulvpM",
+   "title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-08",
+   "yt_title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
+   "duration": "PT4M56S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "exam-ch01-s4",
    "id": "Cwff9m8xUQk",
    "title": "ランドサット無償化と災害チャータ｜サテライトデータビジネス検定 第1章④",
@@ -1547,7 +1590,12 @@
    "duration": "PT6M50S",
    "views": 1,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "exam-ch01-s7",
@@ -1558,6 +1606,19 @@
    "published": "2026-12-13",
    "yt_title": "小型衛星とキューブサットの違い｜サテライトデータビジネス検定 第1章⑦",
    "duration": "PT6M53S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "vid": "exam-ch01-s8",
+   "id": "HUw-iMhQFFQ",
+   "title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-15",
+   "yt_title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
+   "duration": "PT6M37S",
    "views": 1,
    "likes": 0,
    "comments": 0
@@ -1651,6 +1712,19 @@
    "avg_view_pct": 0.8,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "usecase-amti-island-tracker-reclamation",
+   "id": "v1LJ9cbJXaQ",
+   "title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
+   "channel": "ja",
+   "kind": "usecase",
+   "published": "2026-12-15",
+   "yt_title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
+   "duration": "PT9M47S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "usecase-chusankan-patrol-en",
@@ -1779,32 +1853,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "career-s3",
-   "id": "h50orKrdqj8",
-   "title": "宇宙業界に転職｜営業・企画・分析の経験は、衛星データのどの仕事に当たる？",
-   "channel": "ja",
-   "kind": "career",
-   "published": "2026-12-15",
-   "yt_title": "宇宙業界に転職｜営業・企画・分析の経験は、衛星データのどの仕事に当たる？",
-   "duration": "PT5M10S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "exam-ch01-s2",
-   "id": "uDNKyDulvpM",
-   "title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-08",
-   "yt_title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
-   "duration": "PT4M56S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "vid": "exam-ch01-s6",
    "id": "Io_XeuvxvWc",
    "title": "宇宙基本法・宇宙活動法・リモセン法の違い｜サテライトデータビジネス検定 第1章⑥",
@@ -1818,14 +1866,14 @@
    "comments": 0
   },
   {
-   "vid": "exam-ch01-s8",
-   "id": "HUw-iMhQFFQ",
-   "title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
+   "vid": "exam-ch01-tf",
+   "id": "wkETd9Mvkmw",
+   "title": "ISSは米国が単独？よくある誤解4問｜サテライトデータビジネス検定 第1章⑨",
    "channel": "ja",
    "kind": "exam",
-   "published": "2026-12-15",
-   "yt_title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
-   "duration": "PT6M37S",
+   "published": "2026-12-16",
+   "yt_title": "ISSは米国が単独？よくある誤解4問｜サテライトデータビジネス検定 第1章⑨",
+   "duration": "PT5M8S",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -1857,6 +1905,19 @@
    "comments": 0
   },
   {
+   "vid": "lecture-codex-6-26-common-failures",
+   "id": "t4AvxvqPs7Y",
+   "title": "衛星データ解析の失敗12個：AIの「正解率96.5%」は何から直すか",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-16",
+   "yt_title": "衛星データ解析の失敗12個：AIの「正解率96.5%」は何から直すか",
+   "duration": "PT10M47S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "report-forest-world-market-en",
    "id": "zRpmJKsL_jk",
    "title": "Forest carbon from space - how big is the market, and who pays? | Satellite Data",
@@ -1870,14 +1931,14 @@
    "comments": 0
   },
   {
-   "vid": "usecase-amti-island-tracker-reclamation",
-   "id": "v1LJ9cbJXaQ",
-   "title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
+   "vid": "usecase-cleanseanet-oil-spill-alerts",
+   "id": "ovQNhX3R8-E",
+   "title": "衛星データ入門：欧州の海の油流出、疑いを通常20分以内に通報する仕組み",
    "channel": "ja",
    "kind": "usecase",
-   "published": "2026-12-15",
-   "yt_title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
-   "duration": "PT9M47S",
+   "published": "2026-12-16",
+   "yt_title": "衛星データ入門：欧州の海の油流出、疑いを通常20分以内に通報する仕組み",
+   "duration": "PT8M42S",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -1943,19 +2004,6 @@
    "published": "2026-12-02",
    "yt_title": "Mapping a city's heat with satellite land surface temperature",
    "duration": "PT6M41S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "usecase-water-leak-screening-en",
-   "id": "Nityl3Y0Kss",
-   "title": "Narrowing water-leak surveys to a third with satellites",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-29",
-   "yt_title": "Narrowing water-leak surveys to a third with satellites",
-   "duration": "PT6M21S",
    "views": 0,
    "likes": 0,
    "comments": 0
