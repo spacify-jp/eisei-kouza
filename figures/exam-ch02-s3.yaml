@@ -1,0 +1,95 @@
+# 検定対策の動画「軌道の傾きと太陽同期軌道」（exam-ch02-s3）の図。事実は台本と講座の第2章 s3 にあるものだけ。
+# 動画の図は絵で描く（illust。2026-12-10 佐藤さんの決定）
+figures:
+  - id: inclination
+    type: illust
+    alt: 軌道の傾きで、衛星の真下の点が届く緯度が決まることを3コマで。熱帯の雨を測るTRMMは傾き35度で赤道の近くを集中して回った。ISSは傾き約51.6度で、真下の点はおおむね北緯51.6度と南緯51.6度の間を行き来し、日本の上空は通るが北極圏の上は通らない。極軌道は北極と南極の近くを通り、衛星の下で地球が自転するので、やがて地球全体の上を通る
+    note: "出どころ　NASA Earth Observatory「Catalog of Earth Satellite Orbits」／ESA「Types of orbits」"
+    panels:
+      - bg: space
+        ground: none
+        caption: "TRMM　傾き35度"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .62, size: .8}
+          - {a: cloud, x: .36, y: .74, size: .45}
+          - {a: arrow, from: [.14, .52], to: [.86, .4], color: "#ffd23a"}
+          - {a: satellite, x: .7, y: .32, size: .42}
+          - {a: big, x: .5, y: .18, text: "35", unit: 度, size: .7}
+          - {a: label, x: .5, y: .9, text: "赤道の近くを集中して", color: warm}
+      - bg: space
+        ground: none
+        caption: "ISS　傾き約51.6度"
+        role: gold
+        art:
+          - {a: earth, x: .5, y: .62, size: .8}
+          - {a: arrow, from: [.2, .58], to: [.8, .32], color: "#ffd23a"}
+          - {a: iss, x: .66, y: .3, size: .32}
+          - {a: pin, x: .62, y: .76, size: .45}
+          - {a: big, x: .5, y: .16, text: "約51.6", unit: 度, size: .7}
+          - {a: label, x: .5, y: .9, text: "北極圏の上は通らない", color: warm}
+      - bg: space
+        ground: none
+        caption: "極軌道　北極と南極の近く"
+        role: none
+        art:
+          - {a: earth, x: .5, y: .62, size: .8}
+          - {a: arrow, from: [.42, .6], to: [.5, .14], color: "#ffd23a"}
+          - {a: satellite, x: .7, y: .3, size: .42}
+          - {a: cloud, x: .26, y: .74, size: .45}
+          - {a: label, x: .5, y: .9, text: "やがて全体の上を通る", color: warm}
+
+  - id: same-time
+    type: illust
+    between: "＝"
+    alt: 太陽同期軌道では、同じ緯度の上空を毎回同じ地方時に通るので、日の当たり方がほぼ同じになる。去年と今年の同じ季節の畑の画像を比べると、影の向きや明るさがそろう。たとえばSentinel-2は赤道を南へ横切る時刻が、いつも地方時の10時30分
+    note: "出どころ　ESA「S2 Mission」（SentiWiki）／JAXA「地球観測衛星の基礎知識」"
+    panels:
+      - bg: day
+        ground: farm
+        caption: "去年の同じ季節"
+        role: satellite
+        art:
+          - {a: sun, x: .2, y: .2, size: .55}
+          - {a: satellite, x: .72, y: .16, size: .5}
+          - {a: field, x: .5, y: .96, size: .75}
+          - {a: tree, x: .86, y: .9, size: .6}
+          - {a: label, x: .5, y: .5, text: "毎回同じ地方時", color: navy}
+      - bg: day
+        ground: farm
+        caption: "今年の同じ季節"
+        role: gold
+        art:
+          - {a: sun, x: .2, y: .2, size: .55}
+          - {a: satellite, x: .72, y: .16, size: .5}
+          - {a: field, x: .5, y: .96, size: .75}
+          - {a: tree, x: .86, y: .9, size: .6}
+          - {a: label, x: .5, y: .5, text: "毎回同じ地方時", color: navy}
+
+  - id: sso-vs-geo
+    type: illust
+    between: VS
+    alt: 静止軌道と太陽同期軌道は合わせる相手が違う。静止軌道は地球の自転に合わせて回るので、いつも同じ場所の上にいる。太陽同期軌道は太陽に対する軌道面の向きを保っているだけで、衛星は低軌道を100分ほどで回り、ある場所の上には決まった時刻に短い間しかいない
+    note: "出どころ　講座の第2章 ステップ3の本文"
+    panels:
+      - bg: space
+        ground: none
+        caption: "静止軌道　地球の自転に合わせる"
+        role: none
+        art:
+          - {a: earth, x: .5, y: .7, size: .9}
+          - {a: satellite, x: .5, y: .2, size: .5}
+          - {a: light, from: [.5, .28], to: [.5, .68]}
+          - {a: pin, x: .5, y: .72, size: .45}
+          - {a: cloud, x: .22, y: .6, size: .45}
+          - {a: label, x: .5, y: .88, text: "いつも同じ場所の上", color: warm}
+      - bg: space
+        ground: none
+        caption: "太陽同期軌道　太陽に合わせる"
+        role: satellite
+        art:
+          - {a: sun, x: .14, y: .2, size: .5}
+          - {a: earth, x: .5, y: .7, size: .9}
+          - {a: satellite, x: .72, y: .4, size: .45}
+          - {a: big, x: .62, y: .16, text: "約100", unit: 分で1周, size: .5}
+          - {a: label, x: .5, y: .88, text: "決まった時刻に短い間", color: warm}
