@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1355,
+ "count": 1418,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -1536,6 +1536,38 @@
    ]
   },
   {
+   "ref": "figures/lecture-codex-6-26-common-failures/neighbor",
+   "type": "illust",
+   "alt": "正解データの分け方の比べ。左は画素で分けた場合で、同じ畑の中に学習用と確認用の画素が隣り合い、となりの答えを見ながらテストを受けるのと同じになる。右は筆、つまり畑の1区画ごとに分けた場合で、学習用の畑と確認用の畑が別になり、初めて見る畑で当たるかを確かめられる",
+   "used_by": [
+    "video/lecture-codex-6-26-common-failures"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-26-common-failures/farmland",
+   "type": "illust",
+   "alt": "演習1、遊休農地の候補310筆に重なった4つの誤りを絵で。左上は値の倍率で、ずらしを足さずに10000で割った。右上は雲と影で、薄い雲と雲の影が残ったまま。左下は比べる条件で、前の年の5月と今年の9月を比べている。右下は欠けた値で、雲で見えない所を0にして平均に混ぜた",
+   "used_by": [
+    "video/lecture-codex-6-26-common-failures"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-26-common-failures/flood",
+   "type": "illust",
+   "alt": "演習2、浸水の地図を3コマで読む。1コマ目は山の片側の斜面だけに細長い浸水が並ぶ。前と後で衛星の飛ぶ向きが違うため。2コマ目は市街地に浸水がほとんど無い。レーダーでは市街地の浸水を検出できない場所があり、無いとは言えない。3コマ目は画像の読み込みに失敗しても0で埋めて、浸水なしの表ができてしまう",
+   "used_by": [
+    "video/lecture-codex-6-26-common-failures"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-26-common-failures/upstream",
+   "type": "illust",
+   "alt": "直す順番の比べ。左は下流から直した場合で、面積の表を先に直し、あとから分類をやり直したので、もう一度面積を直すことになる。右は上流から直した場合で、正解率の根拠を先に直してから面積を出すので、1回で済む",
+   "used_by": [
+    "video/lecture-codex-6-26-common-failures"
+   ]
+  },
+  {
    "ref": "figures/marketer-accuracy-field-check/conditions",
    "type": "cards",
    "alt": "精度を決める3つの条件",
@@ -2933,6 +2965,86 @@
    ]
   },
   {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/verified",
+   "type": "bar",
+   "alt": "2023年に現場で確かめた2,464件の結果",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/flow",
+   "type": "flow",
+   "alt": "見回りの前に、衛星の通報を入れる流れ",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-scheme",
+   "type": "illust",
+   "alt": "通報の仕組みを3コマで。1、レーダー衛星が夜でも雲があっても海へ電波を当てる。2、油の膜がある所はさざ波が抑えられ、電波の戻りが弱く、画像に黒い影として写る。3、沿岸国の当番に、通常は衛星の通過から20分以内に通報が届く",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-check",
+   "type": "illust",
+   "alt": "欧州会計検査院が調べた2022〜2023年の結果。加盟国が確かめた通報は半分に満たず、汚染を確認できたのは7%。理由の1つは、撮影から確認までに時間がたつこと",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-split",
+   "type": "illust",
+   "alt": "左は衛星と解析の仕事。広い海を昼も夜も見て、黒い影を探し、近くの船の信号と重ねる。右は人の仕事。現場へ行って油かどうかを確かめ、船を調べ、処分を決める",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-flow",
+   "type": "illust",
+   "alt": "（仮）業務に入れる流れを3コマで。1、夜間と休日も通報を受ける当番を決める。2、風速・近くの船・海岸までの距離で順位を付ける。3、数時間以内に船や航空機で現場を確かめ、結果を記録する",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、黒い影は油とは限らず、氷や藻、魚や植物の油でも似た影になる。2、風が弱すぎても強すぎても見つけにくい。3、海の上の油は数時間のうちに見えなくなることがある。4、衛星が通らない時間の排出は写らない",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
    "ref": "figures/usecase-climate-detectives-school/split",
    "type": "split",
    "alt": "衛星データに任せることと、生徒と先生が行うこと",
@@ -3444,6 +3556,54 @@
    ]
   },
   {
+   "ref": "figures/usecase-eu-cap-area-monitoring/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/signal",
+   "type": "cards",
+   "alt": "区画の判定から支払いまで",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/small",
+   "type": "bar",
+   "alt": "0.5ha未満で「黄」になった区画の割合（件数）",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/flow",
+   "type": "flow",
+   "alt": "交付金の確認に、衛星の監視を入れる流れ",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-eudr-plot-check/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -3910,6 +4070,38 @@
    "alt": "欧州の国境監視の流れ。加盟国の警備機関が求め、Frontexが撮影を手配し、EMSAとSatCenが船の検出・AISとの照合・画像の判読を行い、EUROSURで届け、警備機関が巡視船や航空機を向ける",
    "used_by": [
     "video/usecase-frontex-copernicus-border-surveillance"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker-en/how",
+   "type": "illust",
+   "alt": "How gas flares are measured from space, in three panels. First, at night the VIIRS sensor on US satellites picks up the heat of a flare at an oil field, and only very hot sources above about 1,100 degrees Celsius are kept. Second, the strength of the heat is converted into a volume of gas. Third, the World Bank publishes yearly estimates per flare site and per country.",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker-en/numbers",
+   "type": "illust",
+   "alt": "The 2025 results in three panels. First, global flaring was an estimated 167 billion cubic metres, up 6 percent from 157 in 2024. Second, nine countries accounted for 83 percent of flaring while producing 46 percent of the world's oil. Third, the gas burned was worth an estimated 54 billion US dollars.",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite shows where each flare is and roughly how much gas it burned in a year. On the right, people match the flare with a facility register to find out whose it is, and go to the site to measure it.",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. The volumes are estimates, not site measurements. One pixel is about 750 metres across, so flares close together are hard to separate. The method changed in 2026, so earlier figures changed too. An unlit flare that is leaking gas gives off no flame heat to measure.",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker-en"
    ]
   },
   {
@@ -7291,6 +7483,54 @@
    ]
   },
   {
+   "ref": "figures/usecase-xinjiang-facility-investigation/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/funnel",
+   "type": "funnel",
+   "alt": "調べる場所を絞り込んだ流れ",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/breakdown",
+   "type": "bar",
+   "alt": "特定した428か所の内訳",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/flow",
+   "type": "flow",
+   "alt": "調査の初期に、衛星画像を入れる流れ",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-yukyu-nochi-screening/split",
    "type": "split",
    "alt": "衛星に任せることと、農業委員会が行うこと",
@@ -8347,6 +8587,86 @@
    ]
   },
   {
+   "ref": "note/2026-12-16-dam-operation-flood-model/ban-sdb-career.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（ban-sdb-career）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-dam-operation-flood-model/fig-1.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（fig-1）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-dam-operation-flood-model/fig-2.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（fig-2）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-dam-operation-flood-model/fig-actions.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（fig-actions）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-dam-operation-flood-model/fig-num.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（fig-num）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/fig-1.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（fig-1）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/fig-2.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（fig-2）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/fig-actions.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（fig-actions）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/fig-time.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（fig-time）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
    "ref": "note/report-infra-cases-japan/fig-1.png",
    "type": "note",
    "alt": "実装が進んだ分野と、実証が中心の分野",
@@ -8555,6 +8875,30 @@
    ]
   },
   {
+   "ref": "note/usecase-cleanseanet-oil-spill-alerts/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "衛星が見つけた「油流出の疑い」は、どこまで当たるのか。欧州の2,464件の確認結果から読む、通報の使い方｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "note/usecase-cleanseanet-oil-spill-alerts/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "note/usecase-cleanseanet-oil-spill-alerts/fig-2.png",
+   "type": "note",
+   "alt": "2023年に現場で確かめた2,464件の結果",
+   "used_by": [
+    "note/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
    "ref": "note/usecase-climate-detectives-school/fig-1.png",
    "type": "note",
    "alt": "衛星データに任せることと、生徒と先生が行うこと",
@@ -8760,6 +9104,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-emissions-independent-estimate"
+   ]
+  },
+  {
+   "ref": "note/usecase-eu-cap-area-monitoring/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "note/usecase-eu-cap-area-monitoring/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "note/usecase-eu-cap-area-monitoring"
    ]
   },
   {
@@ -10427,6 +10787,22 @@
    ]
   },
   {
+   "ref": "note/usecase-xinjiang-facility-investigation/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-xinjiang-facility-investigation"
+   ]
+  },
+  {
+   "ref": "note/usecase-xinjiang-facility-investigation/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "note/usecase-xinjiang-facility-investigation"
+   ]
+  },
+  {
    "ref": "note/usecase-yukyu-nochi-screening/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、農業委員会が行うこと",
@@ -10820,6 +11196,166 @@
    "photo": "",
    "used_by": [
     "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：RTK・CLAS・MADOCA-PPPの違いを説明できない、どれも数cmに見える、現場で精度が出なかった",
+   "photo": "s2d-007-aerial.jpg",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p02.png",
+   "type": "note-funnel",
+   "kind": "段階の一覧（出典つき）",
+   "alt": "精度の3段階：メートル級（誤差10m程度）、サブメートル級（誤差1m）、センチメートル級（誤差数cm）。方式を比べるのはセンチメートル級",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p03.png",
+   "type": "note-funnel",
+   "kind": "しくみの手順（出典つき）",
+   "alt": "RTKの仕組み：基準局と求めたい点で同時に測り、基準局のデータを無線などで送って数cmで位置を決める。ネットワーク型RTKは電子基準点の網を使う",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p04.png",
+   "type": "note-funnel",
+   "kind": "特徴のカード（出典つき）",
+   "alt": "CLAS：誤差数cmが目安、専用受信機（L6D）が要り測量機材・車載が前提、補正の遅れは十数秒",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p05.png",
+   "type": "note-funnel",
+   "kind": "数字（出典つき）",
+   "alt": "MADOCA-PPP：アジア・オセアニアで使える、高い精度まで収束に20〜30分程度",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p06.png",
+   "type": "note-funnel",
+   "kind": "比較の表（出典つき）",
+   "alt": "RTK・CLAS・MADOCA-PPPを、補正の届け方・精度・待ち時間・使える場所・要る物で比べた表（会社名・価格は入れない）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p07.png",
+   "type": "note-funnel",
+   "kind": "よくある失敗の一覧",
+   "alt": "よくある失敗：ビルの谷間、屋内・地下、電源を入れてすぐ使う。備えは前もって現場で試し、止まったときの手順を決める",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p08.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：通信が届きにくい山あいの造成工事で候補に入れる方式（答え：CLAS）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p09.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "まとめ：精度の段階、使う場所、すぐ要るか、通信回線が使えるかの4つの問いで方式をしぼる",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：会社の研修がなく、範囲・順番が分からず、読み返しても覚えた気がしない",
+   "photo": "s2d-001-roadmap.jpg",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p02.png",
+   "type": "note-funnel",
+   "kind": "科目の一覧",
+   "alt": "範囲はサテライトデータビジネス検定のシラバスの6科目を目安に（第1〜2章は無料）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p03.png",
+   "type": "note-funnel",
+   "kind": "手順",
+   "alt": "学ぶ順番：宇宙業界の仕事入門 → 第1〜2章 → 第8章 → 残りの章",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p04.png",
+   "type": "note-funnel",
+   "kind": "対比（出典つき）",
+   "alt": "学び方：読み返す・線を引くより、練習問題を解く・日をあけて繰り返すほうが効果が高いとされる（Dunlosky ほか 2013、学生対象）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p05.png",
+   "type": "note-funnel",
+   "kind": "カード（出典つき）",
+   "alt": "示し方の3つ：検定（材料の1つ）、自分の言葉での説明、小さな分析（Landsat の無償データ）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p06.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：ひとりで学ぶとき範囲の目安にしやすいもの（答え：シラバスの6科目）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p07.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "まとめ：研修の代わりに範囲・順番・学び方・示し方の4つを自分で決める",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
    ]
   },
   {
