@@ -96,3 +96,203 @@ figures:
     text: 黄色になりやすい
   - title: 種の数、細い生け垣
     text: 見えない
+
+# ここから動画用（type: illust）。事実は記事と出典にあるものだけ
+- id: v-scope
+  type: illust
+  alt: 左はこれまで。農家の約5%を抜き出して現地で検査し、残りの農家はその年の現地の検査を受けない。右は2023年から義務になった面積監視システム。衛星が申告された全区画を、年間を通して数日おきに見る
+  between: →
+  note: 出どころ：欧州会計検査院 特別報告 04/2020、アイルランド農業・食料・海洋省（2025年7月更新）
+  panels:
+  - bg: dusk
+    ground: farm
+    caption: 抜き取り：現地で検査
+    role: none
+    art:
+    - {a: car, x: .22, y: .8, size: 1.1, color: warm}
+    - {a: person, x: .47, y: .97, pose: hold, face: flat, shirt: "#ff6b2c", size: 1.25}
+    - {a: magnifier, x: .76, y: .76, size: 1.5}
+    - {a: house, x: .86, y: .6, size: .7}
+    - {a: big, x: .42, y: .3, text: "約5", unit: "%の農家", size: 1.0}
+  - bg: day
+    ground: farm
+    caption: 全区画：アイルランドの例
+    role: satellite
+    art:
+    - {a: satellite, x: .28, y: .17, size: 1.4}
+    - {a: light, from: [.3, .28], to: [.5, .84], size: 1.5}
+    - {a: field, x: .26, y: .97, size: .85}
+    - {a: field, x: .74, y: .97, size: .85, color: gold}
+    - {a: field, x: .5, y: .82, size: .6}
+    - {a: tree, x: .92, y: .78, size: .7}
+    - {a: big, x: .72, y: .36, text: "約110", unit: 万区画, size: .8}
+
+- id: v-signal
+  type: illust
+  alt: 区画の判定を3コマで。緑は条件を満たし、支払いへ進む。黄はまだ判定できないが、農家の対応は要らず、支払いも進む。赤は条件を満たさず、解決するまでその区画の支払いが止まる
+  note: 出どころ：アイルランド農業・食料・海洋省、Agriland（2023年8月、同省の提供記事）
+  panels:
+  - bg: day
+    ground: grass
+    caption: 緑：条件を満たす
+    role: green
+    art:
+    - {a: field, x: .44, y: .97, size: 1.05}
+    - {a: flag, x: .4, y: .92, size: 1.7, color: green}
+    - {a: check, x: .78, y: .6, size: 1.6}
+    - {a: sun, x: .82, y: .16, size: .7}
+    - {a: label, x: .56, y: .34, text: 支払いへ, color: green}
+  - bg: plain
+    ground: grass
+    caption: 黄：まだ判定できない
+    role: gold
+    art:
+    - {a: field, x: .44, y: .97, size: 1.05, color: gold}
+    - {a: flag, x: .4, y: .92, size: 1.7, color: gold}
+    - {a: cloud, x: .76, y: .46, size: 1.0}
+    - {a: question, x: .84, y: .68, size: 1.0}
+    - {a: label, x: .56, y: .28, text: 農家は対応不要, color: gold}
+  - bg: dusk
+    ground: sand
+    caption: 赤：条件を満たさない
+    role: human
+    art:
+    - {a: field, x: .4, y: .97, size: .95, color: "#b98d5a"}
+    - {a: flag, x: .22, y: .92, size: 1.7, color: red}
+    - {a: person, x: .78, y: .97, pose: think, face: worried, shirt: "#3f8f4a", hair: short, size: 1.2, flip: true}
+    - {a: phone, x: .54, y: .6, size: 1.0}
+    - {a: label, x: .56, y: .26, text: 区画の支払い停止, color: red}
+
+- id: v-split
+  type: illust
+  alt: 左は衛星と解析の仕事。全区画を数日おきに見て、耕作や草刈りの有無から3色に分ける。右は人の仕事。農家が位置付きの写真で説明し、担当者が疑わしい区画を調べて、支払いを決める
+  between: ＋
+  panels:
+  - bg: space
+    ground: farm
+    caption: 衛星：全区画を3色に分ける
+    role: satellite
+    art:
+    - {a: satellite, x: .24, y: .2, size: 1.2}
+    - {a: satellite, x: .76, y: .16, size: 1.1, kind: sar, flip: true}
+    - {a: light, from: [.26, .3], to: [.3, .82], size: 1.0}
+    - {a: radar, from: [.74, .28], to: [.68, .74], size: .9}
+    - {a: flag, x: .2, y: .9, size: 1.1, color: green}
+    - {a: flag, x: .5, y: .94, size: 1.1, color: gold}
+    - {a: flag, x: .8, y: .9, size: 1.1, color: red}
+  - bg: office
+    ground: floor
+    caption: 人：説明し、調べて決める
+    role: human
+    art:
+    - {a: person, x: .22, y: .98, pose: point, face: smile, shirt: "#3f8f4a", hair: none, skin: 1, size: 1.35}
+    - {a: phone, x: .47, y: .46, size: 1.2}
+    - {a: person, x: .74, y: .98, pose: laptop, face: flat, shirt: "#2f6fb3", hair: bun, size: 1.35}
+    - {a: doc, x: .9, y: .3, size: .9, stamp: true}
+    - {a: label, x: .34, y: .13, text: 位置付きの写真, color: green}
+
+- id: v-flow
+  type: illust
+  alt: （仮）国や自治体の交付金の確認に入れる流れを3コマで。1、申請と区画の形を結び付け、条件を「衛星・写真・現地」に分ける。2、衛星で3色に分け、赤の区画だけを農家に知らせる。3、残りを現地で見て、緑の区画も一部を抜き取る
+  panels:
+  - bg: office
+    ground: floor
+    caption: 台帳と条件をそろえる
+    role: human
+    art:
+    - {a: books, x: .26, y: .84, size: 1.3}
+    - {a: map, x: .3, y: .42, size: 1.2}
+    - {a: person, x: .72, y: .98, pose: hold, face: smile, shirt: "#6b5bb3", hair: long, size: 1.35}
+  - bg: day
+    ground: farm
+    caption: 赤の区画だけ知らせる
+    role: satellite
+    art:
+    - {a: satellite, x: .7, y: .2, size: 1.2}
+    - {a: field, x: .3, y: .96, size: .75, color: "#b98d5a"}
+    - {a: flag, x: .28, y: .92, size: 1.5, color: red}
+    - {a: phone, x: .76, y: .72, size: 1.4}
+    - {a: arrow, from: [.48, .6], to: [.66, .6]}
+  - bg: dusk
+    ground: grass
+    caption: 緑も一部は現地で見る
+    role: human
+    art:
+    - {a: person, x: .3, y: .98, pose: point, face: happy, shirt: "#ff6b2c", hairc: 1, size: 1.3}
+    - {a: flag, x: .64, y: .84, size: 1.4, color: green}
+    - {a: car, x: .8, y: .97, size: .9, flip: true}
+    - {a: tree, x: .9, y: .78, size: .9}
+
+- id: v-small
+  type: illust
+  alt: デンマークの例。0.5ha未満で黄色になった区画は、件数では全区画の5.7%、面積では0.3%。面積ではわずかでも、件数では確認の手間が残る
+  between: でも
+  note: 出どころ：欧州会計検査院 特別報告 04/2020 表2。0.5ha未満で黄になった区画（3機関で最大のデンマーク）
+  panels:
+  - bg: day
+    ground: farm
+    caption: 面積で見ると、わずか
+    role: satellite
+    art:
+    - {a: field, x: .5, y: .98, size: 1.25}
+    - {a: flag, x: .84, y: .92, size: 1.3, color: gold}
+    - {a: tree, x: .12, y: .8, size: .9}
+    - {a: sun, x: .86, y: .17, size: .8}
+    - {a: big, x: .4, y: .42, text: "0.3", unit: "%", size: 1.3}
+  - bg: office
+    ground: floor
+    caption: 件数で見ると、手間が残る
+    role: human
+    art:
+    - {a: person, x: .24, y: .98, pose: laptop, face: worried, shirt: "#2f6fb3", hair: long, skin: 2, size: 1.35}
+    - {a: doc, x: .56, y: .72, size: 1.0}
+    - {a: doc, x: .72, y: .78, size: 1.0}
+    - {a: doc, x: .88, y: .72, size: 1.0}
+    - {a: big, x: .3, y: .3, text: "5.7", unit: "%", size: 1.3}
+
+- id: v-limits
+  type: illust
+  alt: 2026年時点の4つの限界。1、1画素が10mなので小さな区画は判定しにくい。2、雲が多い地域では光学の画像がそろわない。3、牧草地の放牧は見分けにくい。4、面積の測定には向かず、植えた作物の種類の数や細い生け垣も見えない
+  cols: 2
+  note: 出どころ：欧州会計検査院（2020年）、アイルランド農業・食料・海洋省（2025年）、オーストリアのAMA（2024年）
+  panels:
+  - bg: plain
+    ground: farm
+    caption: 小さな区画は黄になりがち
+    role: none
+    art:
+    - {a: field, x: .2, y: .84, size: .55, color: gold}
+    - {a: magnifier, x: .22, y: .66, size: 2.6}
+    - {a: field, x: .72, y: .97, size: 1.5}
+    - {a: tree, x: .93, y: .76, size: 1.3}
+    - {a: label, x: .62, y: .24, text: "1画素は10m", color: navy}
+  - bg: day
+    ground: grass
+    caption: 雲で画像がそろわない
+    role: none
+    art:
+    - {a: satellite, x: .5, y: .17, size: 1.4}
+    - {a: field, x: .5, y: .98, size: 1.3}
+    - {a: cloud, x: .22, y: .52, size: 2.1, dark: true, rain: true}
+    - {a: cloud, x: .56, y: .58, size: 2.2, dark: true}
+    - {a: cloud, x: .86, y: .48, size: 1.7}
+  - bg: dusk
+    ground: grass
+    caption: 放牧は見分けにくい
+    role: none
+    art:
+    - {a: satellite, x: .2, y: .2, size: 1.3}
+    - {a: mountain, x: .76, y: .8, size: 1.5, snow: false}
+    - {a: person, x: .46, y: .98, pose: wave, face: flat, shirt: "#e0a21b", size: 1.5}
+    - {a: question, x: .22, y: .62, size: 1.8}
+    - {a: tree, x: .92, y: .97, size: 1.3}
+  - bg: plain
+    ground: farm
+    caption: 面積や作物の種類数は苦手
+    role: none
+    art:
+    - {a: field, x: .34, y: .97, size: 1.5}
+    - {a: check, x: .34, y: .84, size: 1.5, ok: false}
+    - {a: tree, x: .12, y: .72, size: .9}
+    - {a: person, x: .82, y: .98, pose: think, face: worried, shirt: "#8a949c", hair: bun, size: 1.6}
+    - {a: label, x: .4, y: .24, text: 細い生け垣も, color: navy}
