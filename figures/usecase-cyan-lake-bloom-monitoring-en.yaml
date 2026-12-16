@@ -1,0 +1,143 @@
+# Figures for the English use-case video (usecase-cyan-lake-bloom-monitoring-en). Drawn as pictures (type: illust).
+# Facts only from casebook/cyan-lake-bloom-monitoring.qmd, checked on 2026-12-17 against EPA pages, Stroming et al. (2020),
+# Whitman et al. (2022) and Coffer et al. (2020).
+figures:
+  - id: how
+    type: illust
+    alt: How lake blooms are watched from space, in three panels. First, the Sentinel-3 satellites photograph large lakes every day with 300-metre pixels. Second, the colour of the water is turned into an estimate of cyanobacteria, and the highest value over seven days is kept. Third, the result is shown lake by lake in a free web app.
+    note: "Source: US EPA, CyAN app page and fact sheet (Dec 2024); NASA OBPG, CyAN"
+    panels:
+      - bg: day
+        ground: sea
+        caption: "Photograph the lake"
+        role: satellite
+        art:
+          - {a: satellite, x: .66, y: .18, size: .8}
+          - {a: sun, x: .3, y: .2, size: .55}
+          - {a: light, from: [.66, .26], to: [.5, .88], size: .5}
+          - {a: tree, x: .12, y: .8, size: .8}
+          - {a: boat, x: .82, y: .9, size: .8}
+          - {a: label, x: .3, y: .5, text: "300 m pixels", color: navy}
+      - bg: plain
+        ground: floor
+        caption: "Estimate the algae"
+        role: satellite
+        art:
+          - {a: person, x: .28, y: .98, pose: laptop, face: smile, shirt: "#3f8f4a", hair: bun, skin: 1, size: 1.15}
+          - {a: calendar, x: .72, y: .28, size: .85, text: "7 d"}
+          - {a: board, x: .72, y: .98, size: 1.15}
+      - bg: office
+        ground: floor
+        caption: "Free web app"
+        role: human
+        art:
+          - {a: laptop, x: .36, y: .9, size: 1.5, chart: false}
+          - {a: map, x: .36, y: .68, size: .75}
+          - {a: person, x: .8, y: .98, pose: point, face: happy, shirt: "#ff6b2c", hair: long, flip: true, size: 1.1}
+          - {a: label, x: .6, y: .18, text: "Lake by lake", color: green}
+
+  - id: utah
+    type: illust
+    alt: What happened at Utah Lake in June 2017, in three panels. On 12 June a field test found no cyanobacteria. On 20 June the satellite images showed a bloom developing. Researchers assumed that without the satellite the warning would have come seven days later, and estimated about 370,000 US dollars of health costs avoided.
+    note: "Source: Stroming et al., GeoHealth (2020). An estimate for one case; range $55,000 to $1,057,000"
+    panels:
+      - bg: day
+        ground: sea
+        caption: "Field test: none found"
+        role: human
+        art:
+          - {a: calendar, x: .3, y: .25, size: .95, text: "12 Jun"}
+          - {a: boat, x: .5, y: .95, size: 2.0}
+          - {a: person, x: .38, y: .87, pose: hold, face: smile, shirt: "#ff6b2c", size: .85}
+          - {a: tree, x: .86, y: .8, size: .9}
+      - bg: day
+        ground: sea
+        caption: "Satellite: a bloom"
+        role: satellite
+        art:
+          - {a: calendar, x: .3, y: .25, size: .95, text: "20 Jun"}
+          - {a: satellite, x: .76, y: .18, size: .75}
+          - {a: light, from: [.76, .26], to: [.5, .88], size: .6}
+          - {a: magnifier, x: .5, y: .62, size: .9}
+          - {a: big, x: .5, y: .93, text: "●●●", size: .42, color: "#3f8f4a"}
+      - bg: dusk
+        ground: sand
+        caption: "Estimated costs avoided"
+        role: human
+        art:
+          - {a: person, x: .22, y: .98, pose: point, face: surprised, shirt: "#2f6fb3", hair: long}
+          - {a: flag, x: .56, y: .95, size: 1.0}
+          - {a: person, x: .82, y: .98, pose: stand, face: worried, shirt: "#8a949c", skin: 2, size: .9}
+          - {a: big, x: .45, y: .3, text: "~$370k", size: .8}
+
+  - id: roles
+    type: illust
+    alt: Two panels. On the left, the satellite shows which lakes are turning green, week by week. On the right, people take water samples, test for toxins and decide on the warning.
+    between: "+"
+    panels:
+      - bg: space
+        ground: none
+        caption: "Satellite: which lake first"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .62, size: .75}
+          - {a: satellite, x: .28, y: .2, size: .9}
+          - {a: light, from: [.3, .29], to: [.5, .78], size: .4}
+          - {a: pin, x: .5, y: .8, size: .75, color: green}
+          - {a: pin, x: .3, y: .88, size: .5, color: gray}
+          - {a: pin, x: .72, y: .88, size: .5, color: gray}
+      - bg: day
+        ground: sea
+        caption: "People: test, then warn"
+        role: human
+        art:
+          - {a: boat, x: .36, y: .96, size: 2.2}
+          - {a: person, x: .26, y: .88, pose: hold, face: flat, shirt: "#ff6b2c", hair: bun, skin: 2, size: .95}
+          - {a: magnifier, x: .68, y: .5, size: .9}
+          - {a: flag, x: .88, y: .86, size: 1.0}
+          - {a: label, x: .46, y: .15, text: "Any toxins?", color: red}
+
+  - id: limits
+    type: illust
+    cols: 2
+    height: 230
+    alt: Four limits in a 2 by 2 grid. Only about 0.6 percent of US water bodies are large enough to measure. The shoreline, where people swim, is hard to measure. Toxins cannot be detected from space. From December to mid-March, about 70 percent of the lakes had no valid data.
+    note: "Sources: Coffer et al. (2020); Whitman et al. (2022); US EPA, Cyanobacteria in Lakes"
+    panels:
+      - bg: day
+        ground: grass
+        caption: "Most lakes are too small"
+        role: none
+        art:
+          - {a: satellite, x: .82, y: .2, size: .9}
+          - {a: flood, x: .5, y: .88, size: .9}
+          - {a: tree, x: .12, y: .9, size: 1.0}
+          - {a: tree, x: .86, y: .94, size: 1.1}
+          - {a: big, x: .3, y: .42, text: "0.6", unit: "% can be seen", size: .95}
+      - bg: day
+        ground: sea
+        caption: "Shoreline is hard to see"
+        role: none
+        art:
+          - {a: person, x: .2, y: .97, pose: cheer, face: happy, shirt: "#ff6b2c", size: 1.1}
+          - {a: person, x: .4, y: .99, pose: wave, face: smile, shirt: "#2f6fb3", hair: long, skin: 1, size: .95}
+          - {a: question, x: .64, y: .62, size: 1.1}
+          - {a: satellite, x: .84, y: .2, size: .8}
+      - bg: office
+        ground: floor
+        caption: "Toxins need a lab test"
+        role: none
+        art:
+          - {a: person, x: .2, y: .98, pose: hold, face: flat, shirt: "#ffffff", hair: bun, size: 1.2}
+          - {a: magnifier, x: .46, y: .62, size: 1.1}
+          - {a: doc, x: .76, y: .74, size: 1.1}
+          - {a: label, x: .4, y: .16, text: "Not from space", color: red}
+      - bg: dusk
+        ground: snow
+        caption: "Winter: big data gaps"
+        role: none
+        art:
+          - {a: mountain, x: .7, y: .8, size: .9}
+          - {a: cloud, x: .78, y: .22, size: 1.1}
+          - {a: tree, x: .9, y: .93, size: .9}
+          - {a: big, x: .32, y: .46, text: "70", unit: "% of lakes", size: .85}
