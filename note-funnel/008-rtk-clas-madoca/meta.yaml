@@ -1,0 +1,29 @@
+type: 1
+stage: 認知
+scene: 1
+issue: 3
+metric: pv
+keyword: RTK CLAS MADOCA-PPP 違い
+format: lp
+site: gnssbiz
+next: {title: "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）", url: "https://note.com/s_to_decision/n/n813d4fa9efa5"}
+sources:
+  - "sdb-course course/fields/gnss-biz/ch01.json の s1〜s4（精度の3段階、精度を上げると増えるもの、できないこと、みちびきの電波は無料）"
+  - "内閣府 みちびき「センチメータ級測位補強サービス」https://qzss.go.jp/overview/services/sv06_clas.html（誤差数cm、電子基準点のデータ、L6D・専用受信機、測量機材・車載、十数秒のタイムラグ、公道では補助的）2026-12-16 に開いて確認"
+  - "内閣府 みちびき「高精度測位補強サービス『MADOCA-PPP』」https://qzss.go.jp/overview/services/sv13_madoca.html（アジア・オセアニア、L6信号、収束20〜30分、7機体制で広域電離層データを送る予定）2026-12-16 に開いて確認"
+  - "内閣府 みちびき「サブメータ級測位補強サービス」「なぜ準天頂衛星システムが必要なのか」「よくある質問」（gnss-biz ch01 の出典 [1][4][5]）"
+  - "国土地理院「GNSSを使用した測量のいろいろ」https://www.gsi.go.jp/denshi/denshi45009.html・「GNSSとは」https://www.gsi.go.jp/denshi/denshi_aboutGNSS.html（RTK の仕組み、数cm、ネットワーク型RTK）2026-12-16 に開いて確認"
+images: "パネルは note_panels.py で作る。写真は note-funnel/_photos/ の生成AIのイメージ（文字なし）を使い回す"
+tags: [衛星測位, みちびき, RTK, GNSS, 衛星データ入門]
+figures:
+  p01: {"alt": "こんなこと、ありませんか：RTK・CLAS・MADOCA-PPPの違いを説明できない、どれも数cmに見える、現場で精度が出なかった", "kind": "チェックリスト＋写真", "photo": "s2d-007-aerial.jpg"}
+  p02: {"alt": "精度の3段階：メートル級（誤差10m程度）、サブメートル級（誤差1m）、センチメートル級（誤差数cm）。方式を比べるのはセンチメートル級", "kind": "段階の一覧（出典つき）"}
+  p03: {"alt": "RTKの仕組み：基準局と求めたい点で同時に測り、基準局のデータを無線などで送って数cmで位置を決める。ネットワーク型RTKは電子基準点の網を使う", "kind": "しくみの手順（出典つき）"}
+  p04: {"alt": "CLAS：誤差数cmが目安、専用受信機（L6D）が要り測量機材・車載が前提、補正の遅れは十数秒", "kind": "特徴のカード（出典つき）"}
+  p05: {"alt": "MADOCA-PPP：アジア・オセアニアで使える、高い精度まで収束に20〜30分程度", "kind": "数字（出典つき）"}
+  p06: {"alt": "RTK・CLAS・MADOCA-PPPを、補正の届け方・精度・待ち時間・使える場所・要る物で比べた表（会社名・価格は入れない）", "kind": "比較の表（出典つき）"}
+  p07: {"alt": "よくある失敗：ビルの谷間、屋内・地下、電源を入れてすぐ使う。備えは前もって現場で試し、止まったときの手順を決める", "kind": "よくある失敗の一覧"}
+  p08: {"alt": "練習問題：通信が届きにくい山あいの造成工事で候補に入れる方式（答え：CLAS）", "kind": "練習問題"}
+  p09: {"alt": "まとめ：精度の段階、使う場所、すぐ要るか、通信回線が使えるかの4つの問いで方式をしぼる", "kind": "まとめ"}
+  ban-cta-gnssbiz: {"alt": "測位ビジネス活用講座の第1章で、仕事の場面から要る精度を見積もる。無料・登録なし", "kind": "サイトへのバナー"}
+  thumbnail: {"alt": "RTK・CLAS・MADOCA-PPPの違い：補正の届け方・待ち時間・使える場所で比べる", "kind": "見出し画像", "photo": "s2d-007-aerial.jpg"}
