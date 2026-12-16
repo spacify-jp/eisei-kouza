@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../design/note/base.css">
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px}
+.way{border-radius:22px;padding:22px 24px 24px;border:3px solid}
+.way.g{border-color:var(--main);background:var(--pale)}
+.way.s{border-color:var(--warm);background:var(--warm-pale)}
+.way .wl{font-size:19px;font-weight:800;color:#6b7686}
+.way .wt{font-size:30px;font-weight:900;line-height:1.25;margin-top:4px}
+.way.g .wt{color:var(--main)} .way.s .wt{color:var(--warm-deep)}
+.way .wd{font-size:19px;line-height:1.55;color:#3b4757;margin-top:10px}
+.way .who{display:inline-block;margin-top:12px;font-size:17px;font-weight:800;color:#fff;border-radius:99px;padding:4px 14px}
+.way.g .who{background:var(--main)} .way.s .who{background:var(--warm)}
+.way svg{display:block;margin:12px auto 0}
+.scene{margin-top:26px;border-radius:22px;overflow:hidden;background:linear-gradient(#eaf1f9,#f7fafd)}
+.notes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.note{border-radius:16px;padding:14px 16px;background:#fff;border:2px solid #e3e7ee}
+.note .nt{font-size:21px;font-weight:900;color:var(--deep);display:flex;gap:10px;align-items:center}
+.note .nt i{flex:none;width:30px;height:30px;border-radius:50%;background:var(--main);color:#fff;font-style:normal;font-size:17px;display:flex;align-items:center;justify-content:center}
+.note.hl .nt i{background:var(--warm)}
+.note .nd{font-size:17px;line-height:1.5;color:#4a5668;margin-top:6px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.tile{background:var(--gray-pale);border-radius:16px;padding:14px 18px}
+.tile .tn{font-size:40px;font-weight:900;color:var(--main);line-height:1.1}
+.tile .tn small{font-size:20px}
+.tile .td{font-size:17px;line-height:1.45;color:#4a5668;margin-top:6px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:28px}
+.box{border-radius:20px;overflow:hidden;border:3px solid #d5dfeb;background:#fff}
+.box.w{border-color:var(--warm)}
+.box .bl{padding:14px 20px 16px;font-size:20px;line-height:1.5;color:#3b4757}
+.box .bl b{display:block;font-size:26px;color:var(--deep)}
+.jobs{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:28px}
+.job{border-radius:20px;background:var(--pale);padding:20px 22px;display:grid;grid-template-columns:84px 1fr;gap:18px;align-items:center}
+.job:nth-child(2),.job:nth-child(3){background:var(--warm-pale)}
+.job h4{font-size:25px;font-weight:900;color:var(--deep);line-height:1.35}
+.job p{font-size:19px;line-height:1.5;color:#3b4757;margin-top:6px}
+.tri{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:28px}.tri .bl{font-size:19px}.ok{display:inline-block;margin:8px 0;font-size:17px;font-weight:800;color:#fff;border-radius:99px;padding:3px 14px}.ok.y{background:var(--main)}.ok.n{background:var(--warm)}.ok::after{content:""}.tri .ok{display:table}
+</style>
+</head>
+<body>
+
+<section class="fig" id="thumbnail"><svg class="stars" width="1280" height="670"><g fill="#fff" opacity=".5"><circle cx="700" cy="60" r="1.6"/><circle cx="1180" cy="120" r="1.8"/><circle cx="620" cy="30" r="1"/></g></svg><svg class="art" viewBox="0 0 600 670"><g transform="translate(120 170) rotate(28) scale(1)"><rect x="-90" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="20" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="-20" y="-22" width="40" height="44" rx="6" fill="#e9eef5"/></g><path d="M140 195 L250 560 L470 350 Z" fill="#7fb0ff" opacity=".16"/><circle cx="360" cy="850" r="350" fill="#12355c"/><path d="M200 560 L365.0 340 L365.0 560 Z" fill="#f5f7fa"/><path d="M365.0 340 L530 560 L365.0 560 Z" fill="#33465c"/><path d="M430 560 L505.0 460 L505.0 560 Z" fill="#f5f7fa"/><path d="M505.0 460 L580 560 L505.0 560 Z" fill="#33465c"/><g font-family="Noto Sans CJK JP" font-weight="900" text-anchor="middle"><text x="400" y="288" font-size="27" fill="#ffe3a3">白い斜面は「変化」？</text><text x="120" y="110" font-size="25" fill="#9cc1f0">SAR衛星</text><text x="365" y="610" font-size="23" fill="#9cc1f0">衛星を向いた側だけ明るい</text></g></svg><div class="txt"><div class="tag"><b>◆ NEWS</b><span>時事解説 ｜ 衛星データ入門 × SAR</span></div><div class="place"><svg width="30" height="30" viewBox="0 0 40 40"><path d="M20 3 C11 3 6 10 6 17 C6 27 20 37 20 37 C20 37 34 27 34 17 C34 10 29 3 20 3 Z" fill="#ff6b2c"/><circle cx="20" cy="17" r="6" fill="#0b1524"/></svg>欧州 コペルニクス</div><h1>斜面が白い画像<br><em>地面の変化</em>？</h1><div class="sub">欧州のデータ基盤が<br>「地形補正」つきの計算に対応</div><div class="statchip"><b>12/11</b><span>2026年の発表<br>SARの写り方のくせをならす</span></div></div><div class="brand">Satellite <em>to</em> Decision</div></section>
+
+<section class="fig" id="fig-1"><div class="pad"><div class="eyebrow">発表の要点</div><h2>SARの明るさを、<br><em>斜面のくせをならして</em>計算できる</h2><div class="pair"><div class="box"><svg width="434" viewBox="0 0 440 190" style="display:block"><rect width="440" height="190" fill="#1c2c40"/><rect y="150" width="440" height="40" fill="#7d8fa3"/><path d="M70 150 L215.0 50 L215.0 150 Z" fill="#f7f9fb"/><path d="M215.0 50 L360 150 L215.0 150 Z" fill="#46586c"/></svg><div class="bl"><b>補正なし</b>衛星を向いた斜面が明るく、<br>反対側が暗い</div></div><div class="box w"><svg width="434" viewBox="0 0 440 190" style="display:block"><rect width="440" height="190" fill="#1c2c40"/><rect y="150" width="440" height="40" fill="#7d8fa3"/><path d="M70 150 L215.0 50 L215.0 150 Z" fill="#93a3b5"/><path d="M215.0 50 L360 150 L215.0 150 Z" fill="#93a3b5"/></svg><div class="bl"><b>地形補正（RTC）あり</b>標高データを使い、斜面の向きによる<br>明るさの違いをならす</div></div></div><div class="notes"><div class="note"><div class="nt"><i>1</i>2025年6月</div><div class="nd">担当者が掲示板で、開発中と回答</div></div><div class="note"><div class="nt"><i>2</i>2026年1月</div><div class="nd">開発は当初の期待より遅れていると説明</div></div><div class="note hl"><div class="nt"><i>3</i>12月11日</div><div class="nd">地形補正つきの計算に対応したと発表</div></div></div><div class="src">出典：Copernicus Data Space Ecosystem の発表（2026年12月11日）と利用者の掲示板、ASF「Sentinel-1 RTC Product Guide」をもとに作図。明るさは説明のための絵で、実際の画像ではない</div></div></section>
+
+<section class="fig" id="fig-why"><div class="pad"><div class="eyebrow">なぜ片側だけ明るいのか</div><h2>広い斜面の反射が、<br><em>ほぼ同時に</em>戻ってくるから</h2><div class="scene"><svg width="888" height="500" viewBox="0 0 888 500"><g stroke="#ff6b2c" stroke-width="4" stroke-dasharray="10 8"><line x1="135" y1="85" x2="308" y2="298"/><line x1="140" y1="80" x2="375" y2="240"/><line x1="146" y1="75" x2="432" y2="180"/></g><g transform="translate(110 60) rotate(25) scale(0.9)"><rect x="-90" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="20" y="-10" width="70" height="20" rx="3" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/><rect x="-20" y="-22" width="40" height="44" rx="6" fill="#0b1524"/></g>
+<path d="M300 310 L444.0 170 L444.0 310 Z" fill="#8fb07f"/><path d="M444.0 170 L660 310 L444.0 310 Z" fill="#5b7d52"/><rect x="60" y="310" width="768" height="10" fill="#7d8fa3"/>
+<g font-family="Noto Sans CJK JP" font-weight="900" text-anchor="middle"><text x="110" y="122" font-size="20" fill="#0b1524">SAR衛星</text><text x="230" y="275" font-size="21" fill="#c2410c" text-anchor="end">斜めに当てる</text><text x="384" y="302" font-size="20" fill="#0b1524">衛星を向く側</text><text x="525" y="298" font-size="20" fill="#fff">反対側</text></g>
+<g><rect x="60" y="370" width="768" height="62" rx="8" fill="#7d8fa3"/><rect x="300" y="370" width="66" height="62" fill="#fff" stroke="#ff6b2c" stroke-width="4"/><rect x="368" y="370" width="292" height="62" fill="#46586c"/></g>
+<g stroke="#8a949c" stroke-width="2.5"><line x1="300" y1="322" x2="300" y2="368"/><line x1="444" y1="322" x2="366" y2="368"/><line x1="660" y1="322" x2="660" y2="368"/></g>
+<g font-family="Noto Sans CJK JP" font-weight="900" text-anchor="middle"><text x="180" y="409" font-size="21" fill="#fff">SAR画像では</text><text x="333" y="466" font-size="23" fill="#c2410c">細くて明るい帯</text><text x="560" y="466" font-size="23" fill="#46586c">広くて暗い</text></g></svg></div><div class="tip"><svg width="44" height="44" viewBox="0 0 44 44" style="flex:none"><circle cx="22" cy="22" r="20" fill="#ff6b2c"/><text x="22" y="30" text-anchor="middle" font-size="24" font-family="Noto Sans CJK JP" font-weight="900" fill="#fff">!</text></svg><span>明るい帯は<b>写り方のくせ</b>。地面が変わったしるしとは限らない</span></div><div class="src">出典：ASF「Sentinel-1 RTC Product Guide」をもとに作図。角度と幅は説明のための絵で、実際の比率ではない</div></div></section>
+
+<section class="fig" id="fig-2"><div class="pad"><div class="eyebrow">変わること／変わらないこと</div><h2>補正をしても、<br><em>見えない斜面</em>は見えないまま</h2><div class="tri"><div class="box"><svg width="280" viewBox="0 0 280 170" style="display:block"><rect width="280" height="170" fill="#eaf1f9"/><rect y="140" width="280" height="30" fill="#7d8fa3"/><path d="M60 140 L150.0 74 L150.0 140 Z" fill="#8fb07f"/><path d="M150.0 74 L240 140 L150.0 140 Z" fill="#5b7d52"/><line x1="0" y1="20" x2="105" y2="107" stroke="#ff6b2c" stroke-width="4" stroke-dasharray="8 6"/><line x1="0" y1="0" x2="140" y2="78" stroke="#ff6b2c" stroke-width="4" stroke-dasharray="8 6"/></svg><div class="bl"><b>縮んだ斜面</b><span class="ok y">補正でならせる</span>位置のずれと明るさは、標高データで直す</div></div><div class="box w"><svg width="280" viewBox="0 0 280 170" style="display:block"><rect width="280" height="170" fill="#eaf1f9"/><rect y="140" width="280" height="30" fill="#7d8fa3"/><path d="M120 140 L150 34 L230 140 Z" fill="#8fb07f"/><path d="M120 140 L150 34 L150 140 Z" fill="#ff6b2c" opacity=".75"/><line x1="0" y1="0" x2="144" y2="40" stroke="#ff6b2c" stroke-width="4" stroke-dasharray="8 6"/><line x1="0" y1="40" x2="124" y2="124" stroke="#ff6b2c" stroke-width="4" stroke-dasharray="8 6"/></svg><div class="bl"><b>重なる斜面</b><span class="ok n">データなし</span>急な斜面が手前に倒れて重なる（レイオーバー）</div></div><div class="box w"><svg width="280" viewBox="0 0 280 170" style="display:block"><rect width="280" height="170" fill="#eaf1f9"/><rect y="140" width="280" height="30" fill="#7d8fa3"/><path d="M50 140 L130 40 L160 140 Z" fill="#8fb07f"/><path d="M130 40 L160 140 L258 140 Z" fill="#0b1524" opacity=".8"/><line x1="79" y1="0" x2="258" y2="140" stroke="#ff6b2c" stroke-width="4" stroke-dasharray="8 6"/></svg><div class="bl"><b>影になる斜面</b><span class="ok n">データなし</span>山の裏側に電波が届かない</div></div></div><div class="tip"><svg width="44" height="44" viewBox="0 0 44 44" style="flex:none"><circle cx="22" cy="22" r="20" fill="#ff6b2c"/><text x="22" y="30" text-anchor="middle" font-size="24" font-family="Noto Sans CJK JP" font-weight="900" fill="#fff">!</text></svg><span>「データなし」は<b>「異常なし」ではない</b>。見えていないだけ</span></div><div class="src">出典：ASF「Sentinel-1 RTC Product Guide」をもとに作図。「データなし」はASFの製品での扱い。絵は説明のためのもの</div></div></section>
+
+<section class="fig" id="fig-actions"><div class="pad"><div class="eyebrow">今、できること</div><h2>明るい斜面を見たときの<br><em>3つの確認</em></h2><div class="acts"><div class="act h"><div class="num">1</div><span class="who">聞く</span><h4>地形補正<br>（RTC）の有無</h4><p>山を含むSARの画像や報告書を受け取ったら、最初に確かめる</p><div class="chk">くせか、変化か</div></div><div class="act p"><div class="num">2</div><span class="who">見る</span><h4>重なりと影の<br>場所</h4><p>見えていない斜面を、地図で見せてもらう</p><div class="chk">「異常なし」と読まない</div></div><div class="act p"><div class="num">3</div><span class="who">そろえる</span><h4>前後の画像の<br>条件</h4><p>衛星の進む向きが違うと、明るく見える斜面も変わる</p><div class="chk">補正なしの2枚は要注意</div></div></div></div></section>
+
+<section class="link l-course" id="link-quiz">
+  <div class="shot">
+    <div class="page" style="height:300px;-webkit-mask-image:none">
+      <div class="bar"><i></i><i></i><i></i><span>サテライトデータビジネス検定 対策講座</span></div>
+      <div class="pc">
+        <div class="pk">10問力試し ｜ 無料</div>
+        <div class="pt">サテライトデータビジネス検定<br>10問力試し</div>
+        <div id="qgrid" style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:16px"></div>
+      </div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="kind">検定対策講座 ｜ 無料</div>
+    <div class="ttl">今の実力を<br>4択の10問で試す</div>
+    <div class="desc">オリジナルの4択10問。衛星の軌道とセンサーを、どこまで説明できるかを確かめる</div>
+    <div class="tap"><span class="hand">👆</span>ここをタップ！ 力試しをする</div>
+  </div>
+</section>
+
+<section class="link l-case" id="link-case1"><div class="shot" style="background:linear-gradient(160deg,#eef4fb,#dbe7f5)"><div class="page" style="height:300px;-webkit-mask-image:none"><div class="bar"><i></i><i></i><i></i><span>Satellite <em>to</em> Decision ｜ ユースケース集</span></div><div class="pc"><div class="pk" style="color:#c2410c">防災 ／ 商用 ／ 国内</div><div class="pt">災害直後の崩壊斜面を、<br>SAR判読で絞り込む</div><div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px"><div style="background:var(--pale);border-radius:10px;padding:10px"><div style="font-size:24px;font-weight:900;color:var(--main)">70%</div><div style="font-size:12px;color:#4a5668;font-weight:700">拾った箇所が当たった割合（九州北部の大雨）</div></div><div style="background:#eef1f3;border-radius:10px;padding:10px"><div style="font-size:24px;font-weight:900;color:#4b5563">30%</div><div style="font-size:12px;color:#4a5668;font-weight:700">崩れた箇所を拾えた割合（同じ大雨）</div></div></div></div></div></div><div class="body"><div class="kind">ユースケース集 ｜ 全文無料</div><div class="ttl">崩れた斜面を<br>SARで探した例</div><div class="desc">当たりは多いが、見逃しも多い。斜面の向きの影響も分かる</div><div class="tap"><span class="hand">👆</span>ここをタップ！ 事例を読む</div></div></section>
+
+<section class="link l-course" id="link-ai"><div class="shot"><div class="page" style="height:300px;-webkit-mask-image:none"><div class="bar"><i></i><i></i><i></i><span>AIに聞く</span></div><div class="pc"><div style="background:var(--pale);border-radius:14px;padding:14px 16px;font-size:17px;font-weight:700;line-height:1.5;margin-left:40px">レイオーバーって、<br>どういう意味？</div><div style="background:var(--warm-pale);border-radius:14px;padding:14px 16px;font-size:16px;font-weight:700;line-height:1.5;margin:14px 40px 0 0">講座とサイトの記事をもとに、出典つきで答えます</div></div></div></div>
+<div class="body"><div class="kind">質問はありますか？</div><div class="ttl">分からない言葉は<br>「AIに聞く」で質問</div><div class="desc">講座とサイトの記事をもとに、出典つきで答えます（無料の登録で3回まで）</div><div class="tap"><span class="hand">👆</span>ここをタップ！ AIに聞く</div></div></section>
+
+<script>
+(function(){let o='';for(let i=1;i<=10;i++){o+=`<div style="aspect-ratio:1;border-radius:8px;background:${i<=6?'var(--main)':'#e3e7ee'};color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">${i}</div>`;}document.getElementById('qgrid').innerHTML=o;})();
+</script>
+</body></html>
