@@ -1,0 +1,53 @@
+衛星データ入門：欧州の海の油流出、疑いを通常20分以内に通報する仕組み
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cleanseanet-oil-spill-alerts&utm_content=top#quiz
+
+■ この動画の内容
+欧州海上保安機関（EMSA）のCleanSeaNetは、レーダー衛星の画像から油流出の疑いを見つけ、通常は衛星の通過から20分以内に沿岸国へ知らせます。一方、欧州会計検査院によると、2022〜2023年に加盟国が確かめた通報は半分に満たず、汚染を確認できたのは7%でした。業務のどこに入るか、何を決める材料になるか、黒い影が油とは限らないという限界、費用のかかる所、向き不向きまで見ていきます。
+
+▶ 無料の10問力試しで、今の理解を確かめる
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cleanseanet-oil-spill-alerts#quiz
+
+▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の対策講座、第1〜2章も無料
+https://satellite-to-decision.com/learn/#quiz?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cleanseanet-oil-spill-alerts&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cleanseanet-oil-spill-alerts&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cleanseanet-oil-spill-alerts&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cleanseanet-oil-spill-alerts&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cleanseanet-oil-spill-alerts&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-cleanseanet-oil-spill-alerts&utm_content=about
+
+■ 章立て
+0:00 海の油流出を、衛星で見つけて知らせる
+0:20 Satellite to Decision とは
+0:45 どこで、誰が、何のために
+1:21 通報の仕組み
+1:57 業務の流れの、どこに入るか（仮の例）
+2:38 衛星に任せることと、人が行うこと
+3:14 何を決める材料になるか
+3:52 通報のあと、どれだけ確かめられたか
+4:35 社内で聞ける人がいなくても
+4:51 2026年時点の限界
+5:28 無償の衛星で、どこまでできるか
+6:01 費用がかかる所（概算の考え方）
+6:39 向いている条件、向いていない条件
+7:14 別の事例と並べると、共通の原理が見える
+7:56 検定の範囲で、力試しを
+8:23 社内で聞ける人がいなくても
+
+■ 出典と表記
+出典：欧州海上保安機関（EMSA）「What is CleanSeaNet and what information does the CleanSeaNet provide?」
+出典：EMSA「CleanSeaNet」10周年の資料（風、似た影、通報の中身） https://www.emsa.europa.eu/recently-published/download/4980/3150/23.html
+出典：EMSA「CleanSeaNet Service」（使う衛星。画像の多くがSentinel-1） https://www.emsa.europa.eu/csn-menu/csn-service/download/6453/4322/23.html
+出典：欧州会計検査院「Special report 06/2025」の発表（2025年3月） https://www.eca.europa.eu/ECAHTMLNews/NEWS-SR-2025-06/en/body.html
+比較の事例：Global Fishing Watch ほか（ユースケース集「追跡に現れない漁船を衛星データで数える」）
+費用：この事例の費用の公開された金額は無く、概算の金額は置いていない（仮定は見積もりの順番だけ）
+音声：AivisSpeech: 立神ケイ（ACML 1.0）/ Style-Bert-VITS2　案内役：立神ケイ
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
