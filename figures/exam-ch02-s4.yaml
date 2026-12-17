@@ -1,0 +1,95 @@
+# 検定対策の動画「測位衛星とみちびきの軌道」（exam-ch02-s4）の図。事実は台本と講座の第2章 s4 にあるものだけ。
+# 動画の図は絵で描く（illust。2026-12-10 佐藤さんの決定）
+figures:
+  - id: four-sats
+    type: illust
+    alt: 衛星測位では、受信機は電波が届くまでの時間から衛星までの距離を出す。東西、南北、高さに加えて受信機の時計のずれも分からない数なので、同時に4機以上の衛星が見えていないと位置が決まらない。GPSは高度約20,200kmの6つの軌道面に4機ずつを基本に並べ、地球上のほぼどこからでも4機以上が見えるように設計されている
+    note: "出どころ　内閣府 みちびき公式サイト「測位衛星の3種類の軌道」／GPS.gov「Space Segment」"
+    panels:
+      - bg: day
+        ground: grass
+        caption: "4機以上が見えて位置が決まる"
+        role: satellite
+        art:
+          - {a: satellite, x: .14, y: .16, size: .42}
+          - {a: satellite, x: .38, y: .1, size: .42}
+          - {a: satellite, x: .62, y: .1, size: .42}
+          - {a: satellite, x: .86, y: .16, size: .42}
+          - {a: radar, from: [.14, .22], to: [.3, .7], size: .55}
+          - {a: radar, from: [.38, .18], to: [.32, .7], size: .55}
+          - {a: radar, from: [.62, .18], to: [.35, .7], size: .55}
+          - {a: radar, from: [.86, .22], to: [.37, .7], size: .55}
+          - {a: person, x: .32, y: .96, pose: hold, face: smile, shirt: "#ff6b2c"}
+          - {a: tree, x: .12, y: .94, size: .7}
+          - {a: big, x: .76, y: .5, text: "4", unit: 機以上, size: .9}
+          - {a: label, x: .72, y: .76, text: "時計のずれも未知", color: warm}
+      - bg: space
+        ground: none
+        caption: "GPS　6つの軌道面に4機ずつ"
+        role: gold
+        art:
+          - {a: earth, x: .5, y: .66, size: .8}
+          - {a: orbit, x: .5, y: .46, size: .9}
+          - {a: orbit, x: .5, y: .5, size: .75}
+          - {a: satellite, x: .36, y: .56, size: .32}
+          - {a: satellite, x: .66, y: .56, size: .32}
+          - {a: satellite, x: .2, y: .4, size: .38}
+          - {a: satellite, x: .8, y: .4, size: .38}
+          - {a: big, x: .5, y: .2, text: "約20,200", unit: km, size: .6}
+          - {a: label, x: .5, y: .9, text: "ほぼどこでも4機以上", color: warm}
+
+  - id: city-help
+    type: illust
+    between: "＋"
+    alt: 日本でGPSだけに頼ると、ビル街や山あいでは空の一部が建物や山でふさがれ、見える衛星が足りなくなることがある。みちびきはGPSと互換性のある信号を出し、日本のほぼ真上に長くいるので、GPSと一緒に使うと衛星の数の不足を補え、電波も遮られにくい。補正情報や災害・危機管理通報も送っている
+    note: "出どころ　内閣府「準天頂衛星システム『みちびき』は日本版のGPSです」（2024年7月）"
+    panels:
+      - bg: day
+        ground: city
+        caption: "GPSだけ　ビルで遮られる"
+        role: none
+        art:
+          - {a: satellite, x: .16, y: .14, size: .42}
+          - {a: office, x: .3, y: .96, size: 1.1, floors: 7}
+          - {a: office, x: .74, y: .96, size: 1.1, floors: 7}
+          - {a: radar, from: [.16, .2], to: [.36, .45]}
+          - {a: person, x: .52, y: .96, pose: think, face: worried, shirt: "#2f6fb3", say: 衛星が足りない…}
+      - bg: day
+        ground: city
+        caption: "みちびき　ほぼ真上から"
+        role: satellite
+        art:
+          - {a: satellite, x: .5, y: .12, size: .45}
+          - {a: office, x: .26, y: .96, size: 1.1, floors: 7}
+          - {a: office, x: .78, y: .96, size: 1.1, floors: 7}
+          - {a: radar, from: [.5, .2], to: [.52, .62]}
+          - {a: person, x: .52, y: .96, pose: cheer, face: happy, shirt: "#ff6b2c"}
+          - {a: label, x: .5, y: .38, text: "真上から届く", color: blue}
+
+  - id: qzo-vs-geo
+    type: illust
+    between: VS
+    alt: 静止軌道と準天頂軌道は周期が同じ約1日。静止軌道の衛星は赤道の上から動かず、日本からはいつも南の空の同じ位置に見える。準天頂軌道は軌道面を赤道から傾け、少し楕円にした軌道で、地上から見ると8の字を描き、北半球に約13時間とどまる。東京付近から見ると1機が仰角70度以上の高い空に8時間とどまる
+    note: "出どころ　内閣府 みちびき公式サイト「みちびきの軌道」「測位衛星の3種類の軌道」／内閣府「準天頂衛星システムについて」"
+    panels:
+      - bg: dusk
+        ground: city
+        caption: "静止軌道　南の空の同じ位置"
+        role: none
+        art:
+          - {a: satellite, x: .2, y: .5, size: .42}
+          - {a: arrow, from: [.68, .74], to: [.28, .54], color: "#24324a"}
+          - {a: person, x: .74, y: .96, pose: point, face: flat, shirt: "#2f6fb3", flip: true}
+          - {a: house, x: .4, y: .96, size: .7}
+          - {a: label, x: .5, y: .16, text: "赤道の上から動かない", color: navy}
+      - bg: day
+        ground: city
+        caption: "準天頂軌道　東京付近の真上近く"
+        role: satellite
+        art:
+          - {a: satellite, x: .5, y: .12, size: .45}
+          - {a: arrow, from: [.5, .74], to: [.5, .24], color: "#24324a"}
+          - {a: person, x: .5, y: .96, pose: point, face: happy, shirt: "#ff6b2c"}
+          - {a: office, x: .84, y: .96, size: .9, floors: 6}
+          - {a: big, x: .22, y: .3, text: "8", unit: 時間, size: .8}
+          - {a: label, x: .38, y: .52, text: "1機が仰角70度以上", color: blue}
