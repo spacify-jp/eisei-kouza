@@ -84,3 +84,211 @@ figures:
     text: 1つの方式だけ
   - title: 違法かの判断
     text: 分からない
+
+# ここから動画用（type: illust）。事実は記事と出典にあるものだけ
+- id: v-why
+  type: illust
+  alt: 左はこれまで。現地の巡回や年1回の地図では、気づいたときに伐採が終わっていることがある。右は衛星のアラート。新しい画像が届くたびに前の状態と比べ、木が減ったらしい場所に印を付ける
+  between: →
+  panels:
+  - bg: dusk
+    ground: sand
+    caption: 巡回：気づいたら伐採後
+    role: human
+    art:
+    - {a: tree, x: .1, y: .8, size: 1.3}
+    - {a: field, x: .62, y: .97, size: 1.2, color: "#b98d5a"}
+    - {a: car, x: .82, y: .8, size: 1.1, color: warm}
+    - {a: person, x: .34, y: .98, pose: think, face: surprised, shirt: "#e0a21b", hairc: 1, size: 1.35, say: もう木がない…}
+  - bg: day
+    ground: forest
+    caption: 衛星：減った場所に印
+    role: satellite
+    art:
+    - {a: satellite, x: .26, y: .18, size: 1.4}
+    - {a: light, from: [.3, .28], to: [.55, .8], size: 1.3}
+    - {a: tree, x: .14, y: .95, size: 1.3}
+    - {a: field, x: .56, y: .95, size: .8, color: "#b98d5a"}
+    - {a: pin, x: .56, y: .84, size: 1.7}
+    - {a: tree, x: .9, y: .95, size: 1.4}
+
+- id: v-three
+  type: illust
+  alt: アマゾンの10地点で、2021年に起きた森林の減少を検出できた割合。Landsatを使う30mの光学の方式は38.3%、Sentinel-2を使う10mの光学の方式は85.7%、Sentinel-1を使う10mのレーダーの方式は60.2%、3つを重ねると平均97%
+  cols: 2
+  note: 森林の減少のうち検出できた割合（2021年、アマゾンの10地点の平均）。Reiche ほか（2024年）
+  panels:
+  - bg: day
+    ground: forest
+    caption: Landsatの方式（光学30m）
+    role: satellite
+    art:
+    - {a: satellite, x: .2, y: .22, size: 1.3}
+    - {a: sun, x: .88, y: .2, size: .9}
+    - {a: light, from: [.22, .34], to: [.32, .85], size: 1.0}
+    - {a: tree, x: .14, y: .95, size: 1.4}
+    - {a: big, x: .64, y: .56, text: "38.3", unit: "%", size: 1.4}
+  - bg: dusk
+    ground: forest
+    caption: Sentinel-2の方式（光学10m）
+    role: satellite
+    art:
+    - {a: satellite, x: .8, y: .2, size: 1.3, flip: true}
+    - {a: light, from: [.78, .32], to: [.74, .85], size: 1.0}
+    - {a: tree, x: .9, y: .95, size: 1.4}
+    - {a: magnifier, x: .14, y: .76, size: 1.5}
+    - {a: big, x: .42, y: .5, text: "85.7", unit: "%", size: 1.4}
+  - bg: night
+    ground: forest
+    caption: Sentinel-1の方式（レーダー）
+    role: satellite
+    art:
+    - {a: satellite, x: .2, y: .2, size: 1.3, kind: sar}
+    - {a: cloud, x: .24, y: .52, size: 1.5, dark: true}
+    - {a: radar, from: [.22, .32], to: [.3, .88], size: 1.0}
+    - {a: tree, x: .1, y: .95, size: 1.3}
+    - {a: big, x: .66, y: .56, text: "60.2", unit: "%", size: 1.4}
+  - bg: space
+    ground: none
+    caption: 3つを重ねると、平均
+    role: gold
+    art:
+    - {a: earth, x: .5, y: .72, size: 1.0}
+    - {a: satellite, x: .14, y: .34, size: 1.1}
+    - {a: satellite, x: .5, y: .16, size: 1.1, kind: sar}
+    - {a: satellite, x: .86, y: .34, size: 1.1, flip: true}
+    - {a: big, x: .5, y: .6, text: "97", unit: "%", size: 1.8}
+
+- id: v-confidence
+  type: illust
+  alt: 確からしさの3段階。はじめの印は「低い」。観測が重なると「高い」になり、平均26日かかる。2つ以上の方式が同じ場所で見つけると「最高」になり、平均45日かかる
+  note: 出どころ：Reiche ほか（2024年）。日数は最初の印からの平均（アマゾン、2021年）
+  panels:
+  - bg: plain
+    ground: forest
+    caption: 低い：はじめの印
+    role: none
+    art:
+    - {a: satellite, x: .46, y: .18, size: 1.1}
+    - {a: pin, x: .5, y: .86, size: 1.8, color: gray}
+    - {a: question, x: .78, y: .5, size: 1.4}
+    - {a: tree, x: .14, y: .95, size: 1.1}
+  - bg: day
+    ground: forest
+    caption: 高い：平均26日
+    role: gold
+    art:
+    - {a: satellite, x: .38, y: .14, size: .8}
+    - {a: satellite, x: .8, y: .2, size: .8}
+    - {a: pin, x: .5, y: .9, size: 1.8, color: gold}
+    - {a: tree, x: .86, y: .95, size: 1.1}
+    - {a: big, x: .5, y: .46, text: "26", unit: 日, size: 1.2}
+  - bg: dusk
+    ground: forest
+    caption: 最高：平均45日
+    role: human
+    art:
+    - {a: satellite, x: .38, y: .14, size: .8}
+    - {a: satellite, x: .8, y: .2, size: .8, kind: sar, flip: true}
+    - {a: pin, x: .4, y: .9, size: 1.8, color: red}
+    - {a: check, x: .7, y: .78, size: 1.5}
+    - {a: big, x: .5, y: .46, text: "45", unit: 日, size: 1.2}
+
+- id: v-flow
+  type: illust
+  alt: （仮）食品メーカーの調達部門に入れる流れを3コマで。1、調達先の農園と工場の位置を登録する。2、確度の高い順に、細かい画像で伐採か収穫かを見る。3、調達先に日付と画像を示して説明を求め、取引を判断して記録する
+  note: 食品メーカーの調達部門を想定した、仮の例
+  panels:
+  - bg: office
+    ground: floor
+    caption: 農園の位置を登録する
+    role: human
+    art:
+    - {a: map, x: .34, y: .4, size: 1.6}
+    - {a: factory, x: .22, y: .9, size: .7}
+    - {a: person, x: .74, y: .98, pose: point, face: smile, shirt: "#3f8f4a", hair: long, flip: true, size: 1.3}
+  - bg: plain
+    ground: floor
+    caption: 確度の高い順に見る
+    role: satellite
+    art:
+    - {a: satellite, x: .8, y: .13, size: .7}
+    - {a: person, x: .28, y: .98, pose: laptop, face: flat, shirt: "#2f6fb3", hair: bun, skin: 1, size: 1.3}
+    - {a: magnifier, x: .74, y: .6, size: 1.8}
+    - {a: label, x: .34, y: .3, text: 伐採？ 収穫？, color: navy}
+  - bg: dusk
+    ground: farm
+    caption: 調達先に聞き、決める
+    role: human
+    art:
+    - {a: person, x: .24, y: .98, pose: hold, face: flat, shirt: "#3f8f4a", hair: long, size: 1.25}
+    - {a: person, x: .72, y: .98, pose: wave, face: worried, shirt: "#e0a21b", hairc: 1, skin: 2, flip: true, size: 1.25}
+    - {a: doc, x: .5, y: .34, size: 1.1, stamp: true}
+
+- id: v-split
+  type: illust
+  alt: 左は衛星と解析の仕事。木が減った場所と時期を知らせ、確からしさを付ける。右は人の仕事。原因を調べ、伐採の許可の書類を確かめて、取引を決める
+  between: ＋
+  panels:
+  - bg: night
+    ground: forest
+    caption: 衛星：どこで、いつ減ったか
+    role: satellite
+    art:
+    - {a: satellite, x: .5, y: .2, size: 1.5, kind: sar}
+    - {a: radar, from: [.5, .32], to: [.5, .8], size: 1.2}
+    - {a: tree, x: .12, y: .95, size: 1.4}
+    - {a: pin, x: .5, y: .92, size: 1.6}
+    - {a: calendar, x: .82, y: .6, size: 1.3}
+  - bg: office
+    ground: floor
+    caption: 人：なぜ減ったか、許可は
+    role: human
+    art:
+    - {a: person, x: .26, y: .98, pose: think, face: flat, shirt: "#6b5bb3", hair: short, size: 1.4}
+    - {a: doc, x: .58, y: .46, size: 1.4, stamp: true}
+    - {a: law, x: .82, y: .86, size: 1.2}
+    - {a: label, x: .6, y: .15, text: 伐採の許可の書類, color: navy}
+
+- id: v-limits
+  type: illust
+  alt: 2026年時点の4つの限界。1、伐採か災害か、原因は分からない。2、光学の方式は雲で遅れる。3、「最高」になるまで平均45日待つ。4、熱帯の外では4つのうち1つの方式しか届かず、重なりで確かめられない
+  cols: 2
+  note: 出どころ：GFOI（2024年）、Reiche ほか（2024年）、Land & Carbon Lab（2026年）。45日はアマゾンの検証
+  panels:
+  - bg: dusk
+    ground: sand
+    caption: 原因は分からない
+    role: none
+    art:
+    - {a: fire, x: .2, y: .94, size: 1.5}
+    - {a: person, x: .8, y: .98, pose: stand, face: flat, shirt: "#ff6b2c", size: 1.5}
+    - {a: question, x: .5, y: .56, size: 2.2}
+    - {a: tree, x: .36, y: .95, size: 1.2}
+  - bg: day
+    ground: forest
+    caption: 光学は、雲で遅れる
+    role: none
+    art:
+    - {a: satellite, x: .5, y: .16, size: 1.3}
+    - {a: cloud, x: .24, y: .52, size: 2.0}
+    - {a: cloud, x: .74, y: .54, size: 2.1, dark: true, rain: true}
+    - {a: tree, x: .5, y: .96, size: 1.3}
+  - bg: office
+    ground: floor
+    caption: 「最高」まで待つ
+    role: none
+    art:
+    - {a: calendar, x: .2, y: .55, size: 2.0}
+    - {a: person, x: .78, y: .98, pose: think, face: worried, shirt: "#2f6fb3", hair: long, size: 1.5}
+    - {a: laptop, x: .5, y: .9, size: 1.1}
+    - {a: label, x: .42, y: .17, text: 平均45日, color: red}
+  - bg: space
+    ground: none
+    caption: 熱帯の外は、1方式だけ
+    role: none
+    art:
+    - {a: earth, x: .5, y: .62, size: 1.1}
+    - {a: satellite, x: .24, y: .26, size: 1.4}
+    - {a: pin, x: .56, y: .74, size: 1.4}
+    - {a: question, x: .8, y: .34, size: 1.5}
