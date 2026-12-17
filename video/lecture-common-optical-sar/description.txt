@@ -1,0 +1,53 @@
+衛星データ入門：光学とSARの違いと選び方、3つの問いで決める
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-optical-sar&utm_content=top#quiz
+
+■ この動画の内容
+衛星データを使うとき、光学とSARのどちらを選べばよいのか。雲の下の浸水を調べる練習問題から始めて、SARの画像の読み方、波長による草木への強さの違い、細かさと幅と回数の関係を絵で見ます。最後に、自分の仕事に合う衛星を3つの問いで選ぶ表を一緒に書きます。宿題つき。
+
+▶ 章のページで復習して、ケース問題で答え合わせ
+https://spacify-jp.github.io/eisei-kouza/learn/common/common-optical-sar.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-optical-sar
+
+▶ ケース問題（宿題の答えと解説）
+https://spacify-jp.github.io/eisei-kouza/learn/quiz/common-optical-sar.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-optical-sar
+
+▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の対策講座、第1〜2章も無料
+https://satellite-to-decision.com/learn/#quiz?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-optical-sar&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-optical-sar&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-optical-sar&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-optical-sar&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-optical-sar&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-optical-sar&utm_content=about
+
+■ 章立て
+0:00 光学かSARか。3つの問いで選ぶ
+0:18 Satellite to Decision とは
+0:43 できるようになること
+1:04 練習問題：台風の翌日、浸水の範囲を知るには？
+1:20 正解はウ：SARは、雲の下まで届く
+1:52 よくある誤解：SARは、雲に強い写真？
+2:36 草木があるなら、波長の長いLバンドから
+3:24 社内で聞ける人がいなくても
+3:40 細かく撮るほど、幅は狭く、回数は減る
+4:40 一緒にやってみよう：3つの問いに答える
+5:17 選ぶときの4つの手順
+5:34 宿題：森の道路を見張る提案の問題点は？
+5:57 宿題を解いたら、答え合わせ
+6:06 社内で聞ける人がいなくても
+
+■ 出典と表記
+出典：CONSEO事務局「CONSEO衛星データガイドブック」（2022年12月）、国土地理院「干渉SARのQ&A」Q1・Q4
+出典：国土交通省 道路局「合成開口レーダー（SAR）の道路土構造物の維持管理への活用マニュアル（案）」（2021年7月）
+出典：JAXA「だいち2号（ALOS-2）プレスキット」、JAXA「ALOS-2基本観測シナリオ（第4版）」（2025年10月）
+割合（0%、約30%、約80%）は、山地部で干渉の質（コヒーレンス）が一定以上だった割合
+台風の翌日の町、駅前の地盤沈下、測量会社の提案書は作例です（架空）
+音声：AivisSpeech: fumifumi（ACML 1.0）/ Style-Bert-VITS2　案内役：fumifumi
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
