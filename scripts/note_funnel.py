@@ -169,6 +169,10 @@ def check(folder: Path, c, pub_keys):
             ids = re.findall(r"^### (S\d+)", STORIES.read_text(encoding="utf-8"), flags=re.M) if STORIES.exists() else []
             if not sid or sid not in ids or sid == "S0":
                 stop.append("型14（体験と気づき）は meta.yaml の story に data/note/stories.md のネタの番号（S1 など）が要る。ネタに無い体験は書かない")
+            for g in folders():
+                if g.name != folder.name and (g / "meta.yaml").exists():
+                    if str((yaml.safe_load((g / "meta.yaml").read_text(encoding="utf-8")) or {}).get("story") or "") == sid and sid:
+                        stop.append(f"ネタ {sid} は {g.name} で使った（同じネタは2回使わない）")
     # 題名（2026-12-18）：一覧で選ばれる長さと、数字か具体物
     ttl = lines[0][2:].strip() if lines and lines[0].startswith("# ") else ""
     if len(ttl) > TITLE_MAX:
