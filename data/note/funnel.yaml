@@ -56,6 +56,7 @@ types:
 # 書き終えたら、毎日の定期実行が段階の mix と slots に合わせて、下に新しい案を足していく（同じ題材・同じ検索の言葉は使わない）。
 # scene：1 社内に聞ける人がいない／2 ひとりで学ぶ・転職／3 名刺や履歴書に書きたい／4 担当業界の事例
 # src：書くときの根拠（無料で公開しているものだけ。会員の章・模擬試験は使わない）
+# from: gsc の行は、Search Console の検索の言葉から毎週の定期実行が足した案（patterns/outputs/note_funnel.md の「検索の言葉から題材を足す」）
 plan:
   - {n: 1, type: 5, scene: 1, title: "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）", keyword: "衛星データ 入門", src: "sdb-course course/chapters/ch01.js・ch02.js、scripts/career_intro.py、exam/、articles/", site: quiz}
   - {n: 2, type: 1, scene: 3, title: "サテライトデータビジネス検定の勉強法　6科目の範囲と、何から始めるか", keyword: "サテライトデータビジネス検定 勉強法", src: "sdb-course exam/（scripts/build.py）、course.js の科目", site: exam}
