@@ -185,7 +185,7 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
 
 
-def description(vid, ctx, q):
+def description(vid, ctx, q, story=None):
     """説明欄と題名。本編の URL（youtube.json）と、無料の講座のそのステップ"""
     yj = json.loads((ROOT / "video" / vid / "youtube.json").read_text(encoding="utf-8"))
     cta = next((s for s in ctx["scenes"] if s.get("kind") == "cta"), {})
@@ -194,6 +194,8 @@ def description(vid, ctx, q):
     lead = str(q.get("lead") or "")
     num = re.sub(r"^.*｜", "", str(ctx.get("yt_title", "")))
     title = f"{lead}｜{num} #shorts"
+    if story and story.get("title"):
+        title = f"{story['title']} #shorts"
     if len(title) > 95:
         title = f"{lead[:95 - len(num) - 12]}…｜{num} #shorts"
     desc = [title, "",
@@ -205,19 +207,96 @@ def description(vid, ctx, q):
     return title, "\n".join(desc) + "\n", list(dict.fromkeys(tags))[:30]
 
 
+# ── 物語のショート（2026-12-18 佐藤さん「ショート動画はストーリーが大事」）────────────
+# video/<id>/short.yaml に beats（1つの画面＝1つの区切り）を書くと、問題と正解の形ではなく、物語で作る。
+# 投稿済みの台本（script.yaml）は触らない。事実は本編の台本にあることだけ。
+#   title: 投稿の題名（#shorts は自動で付く）
+#   beats:
+#     - look: hook | era | num | quiz | count | reveal | text | end
+#       kicker: 小さな見出し   big: 大きな文字（\n で改行）   sub: 下の小さな文字
+#       from / to: num の前と後（例 650ドル → 4,400ドル）   say: 読み上げ（字幕にも出る）   nosub: true で字幕を出さない
+def beats_of(vdir):
+    p = vdir / "short.yaml"
+    if not p.exists():
+        return None
+    doc = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+    return doc if doc.get("beats") else None
+
+
+def big_lines(x):
+    return [l for l in str(x or "").split("\n") if l]
+
+
+def beat_svg(ctx, b, i, n):
+    look = b.get("look", "text")
+    dark = look in ("hook", "count", "reveal", "end", "text")
+    bg, fg = (NAVY, WHITE) if dark else ("#ffffff", NAVY)
+    if look == "reveal":
+        bg = ORANGE
+        fg = NAVY
+    out = [f'<rect width="{SW}" height="{SH}" fill="{bg}"/>',
+           f'<rect x="0" y="{BOTTOM + 40}" width="{SW}" height="{SH - BOTTOM - 40}" fill="{NAVY}"/>']
+    # 進み具合の細い線（最後まで見たくなる）
+    out.append(f'<rect x="0" y="0" width="{SW * (i + 1) / n:.0f}" height="14" fill="{ORANGE if look != "reveal" else NAVY}"/>')
+    kick, big, sub = b.get("kicker", ""), big_lines(b.get("big")), b.get("sub", "")
+    accent = NAVY if look == "reveal" else ORANGE
+    if look == "count":
+        out.append(t(SW / 2, 900, str(b.get("big", "")), 520, ORANGE, "900", anchor="middle"))
+        if kick:
+            out.append(t(SW / 2, 380, kick, 60, WHITE, "bold", anchor="middle"))
+        return svg(out)
+    if look == "num":
+        out += [t(SW / 2, 380, kick, 58, SLATE, "bold", anchor="middle"),
+                t(SW / 2, 600, str(b.get("from", "")), 120, "#9aa6b5", "900", anchor="middle"),
+                f'<path d="M{SW / 2} 680 L{SW / 2} 860" stroke="{ORANGE}" stroke-width="26"/>',
+                f'<path d="M{SW / 2 - 70} 830 L{SW / 2} 920 L{SW / 2 + 70} 830 Z" fill="{ORANGE}"/>',
+                t(SW / 2, 1120, str(b.get("to", "")), 170, ORANGE, "900", anchor="middle")]
+        if sub:
+            out.append(t(SW / 2, 1260, sub, 50, NAVY, "bold", anchor="middle"))
+        return svg(out)
+    # 画面の幅いっぱいに大きく（半角の字は幅を約0.6字に数える）
+    cap = {"reveal": 330, "end": 150}.get(look, 190)
+    wid = max((sum(0.6 if ord(c) < 0x2000 else 1 for c in l) for l in big), default=1)
+    size = int(min(cap, (SW - 90) / max(wid, 1)))
+    lh = 1.22
+    h = size * lh * len(big)
+    y0 = (TOP + BOTTOM) / 2 - h / 2 + size * 0.85
+    if kick:
+        out.append(f'<rect x="{SW / 2 - (len(kick) * 31 + 50)}" y="{y0 - size - 130}" width="{len(kick) * 62 + 100}" height="96" rx="48" fill="{accent}"/>')
+        out.append(t(SW / 2, y0 - size - 64, kick, 58, NAVY if look != "reveal" else WHITE, "900", anchor="middle"))
+    for k, line in enumerate(big):
+        col = fg
+        if look in ("hook", "end", "quiz") and k == len(big) - 1:
+            col = ORANGE if look != "quiz" else ORANGE
+        out.append(t(SW / 2, y0 + k * size * lh, line, size, col, "900", anchor="middle"))
+    if sub:
+        out.append(t(SW / 2, y0 + h + 40, V.wrap(sub, 16)[:2], 60, SLATE if look not in ("reveal",) else NAVY, "bold", lh=1.3, anchor="middle"))
+    return svg(out)
+
+
+def story_parts(ctx, doc):
+    bs = doc["beats"]
+    return [(beat_svg(ctx, b, i, len(bs)), spelled(str(b.get("say", "")).strip()), bool(b.get("nosub"))) for i, b in enumerate(bs)]
+
+
 def build(vid, slides_only=False):
     vdir = ROOT / "video" / vid
     ctx = yaml.safe_load((vdir / "script.yaml").read_text(encoding="utf-8"))
     V.LANG = ctx.get("lang", "ja")
+    story = beats_of(vdir)
     got = scenes_of(ctx)
-    if not got:
+    if not got and not story:
         sys.exit(f"{vid}：練習問題と「正解は〇」の場面が見つかりません")
-    q, a, right = got
-    q_say, a_say, end_say = says(ctx, q, a)
+    q = got[0] if got else {}
     work = vdir / "_short"
     work.mkdir(exist_ok=True)
-    parts = [(slide_q(ctx, q), q_say), (slide_a(ctx, q, a, right), a_say), (slide_end(ctx), end_say)]
-    for i, (sv, _) in enumerate(parts):
+    if story:
+        parts = story_parts(ctx, story)
+    else:
+        _, a, right = got
+        q_say, a_say, end_say = says(ctx, q, a)
+        parts = [(slide_q(ctx, q), q_say, False), (slide_a(ctx, q, a, right), a_say, False), (slide_end(ctx), end_say, False)]
+    for i, (sv, _, _) in enumerate(parts):
         to_png(sv, work / f"short_{i:02d}.png")
     print(f"縦の画面 {len(parts)} 枚：{work.relative_to(ROOT)}")
     if slides_only:
@@ -226,9 +305,9 @@ def build(vid, slides_only=False):
     print(f"声：{ctx['_voice']['name']}")
     vkey = ctx["_voice"].get("id", ctx["_voice"]["name"])
     V.synth_batch([(s, work / f"s{i:02d}_{j:02d}_{vkey}.wav")
-                   for i, (_, say) in enumerate(parts) for j, s in enumerate(V.split_sentences(say))], ctx)
+                   for i, (_, say, _) in enumerate(parts) for j, s in enumerate(V.split_sentences(say))], ctx)
     clips, total_all = [], 0.0
-    for i, (_, say) in enumerate(parts):
+    for i, (_, say, nosub) in enumerate(parts):
         sents = V.split_sentences(say)
         wavs, times, tt = [], [], 0.25
         for j, s in enumerate(sents):
@@ -237,7 +316,7 @@ def build(vid, slides_only=False):
                 V.synth(s, wv, ctx)
             d = V.wav_len(wv)
             times.append((tt, tt + d, s))
-            tt += d + 0.2
+            tt += d + (0.1 if story else 0.2)
             wavs.append(wv)
         with wave.open(str(wavs[0])) as w0:
             sr, sw = w0.getframerate(), w0.getsampwidth()
@@ -245,10 +324,10 @@ def build(vid, slides_only=False):
         with wave.open(str(lead), "wb") as w:
             w.setnchannels(1); w.setsampwidth(sw); w.setframerate(sr); w.writeframes(b"\x00" * int(sr * 0.05) * sw)
         audio = work / f"audio_{i:02d}.wav"
-        V.concat_wavs([lead] + wavs, 0.2, audio)
-        total = V.wav_len(audio) + (1.2 if i == len(parts) - 1 else 0.3)
+        V.concat_wavs([lead] + wavs, 0.1 if story else 0.2, audio)
+        total = V.wav_len(audio) + (1.2 if i == len(parts) - 1 else (0.1 if story else 0.3))
         ev = []
-        for x, y, s in times:
+        for x, y, s in ([] if nosub else times):
             for k, (sa, sb, chunk) in enumerate(V.subtitle_events(x, y, s, SUB_UNITS, 2)):
                 joined = "\\N".join(V.wrap(chunk, SUB_UNITS)[:2])
                 ev.append(f"Dialogue: 0,{V.ass_time(sa)},{V.ass_time(sb + (0.2 if k == 0 else 0))},Sub,,0,0,0,,{joined}")
@@ -272,7 +351,7 @@ def build(vid, slides_only=False):
                    cwd=work, check=True)
     if total_all > 178:
         sys.exit(f"{vid}：ショートが長すぎます（{total_all:.0f}秒。YouTube のショートは3分まで）。台本の short: で読み上げを短くしてください")
-    title, desc, tags = description(vid, ctx, q)
+    title, desc, tags = description(vid, ctx, q, story)
     (vdir / "short_description.txt").write_text(desc, encoding="utf-8")
     (vdir / "short_meta.json").write_text(json.dumps({"title": title, "tags": tags}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"できました：{final.relative_to(ROOT)}（{total_all:.0f}秒）{'　※60秒を超えています' if total_all > 60 else ''}")
