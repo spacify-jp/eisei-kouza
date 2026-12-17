@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1473,
+ "count": 1521,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -1653,6 +1653,38 @@
    "alt": "買う前に確かめる4つの利用条件。左上は使う人の範囲で、組織の中だけか、顧客にも渡せるか。右上は使う目的の範囲で、内部で見るだけか、外に公開するか。左下は外に出せる形で、元の画像か、解析した結果の地図か。右下は出所の表示で、無償データでも書く",
    "used_by": [
     "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-optical-sar/typhoon",
+   "type": "illust",
+   "alt": "台風の翌日、厚い雲の下の川沿いの集落を2つの衛星で見る比べ。左の光学衛星は太陽の光の反射を写すので、厚い雲で跳ね返り、浸水した家は見えない。右のSAR衛星は自分で電波を出し、雲と雨を通り抜けて、集落に広がった水面まで届く",
+   "used_by": [
+    "video/lecture-common-optical-sar"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-optical-sar/reading",
+   "type": "illust",
+   "alt": "SARの画像の読み方を3コマで。1コマ目、平らな水面は電波をよそへ逃がすので、画像では黒く写る。2コマ目、建物の角は電波を強く返すので、白く写る。3コマ目、同じ場所を2回撮った電波の差から、cm単位の地面の動きが分かる",
+   "used_by": [
+    "video/lecture-common-optical-sar"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-optical-sar/wavelength",
+   "type": "illust",
+   "alt": "山の森にSARの電波が届く様子を、波長の違う3つのバンドで比べた絵。Xバンド（約3cm）とCバンド（約6cm）は枝葉で跳ね返り、Lバンド（約24cm）は草木を通り抜けて地面まで届く。国土交通省の研究で、山地部で干渉の質が一定以上だった割合は、Xが0%、Cが約30%、Lが約80%",
+   "used_by": [
+    "video/lecture-common-optical-sar"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-optical-sar/tradeoff",
+   "type": "illust",
+   "alt": "同じだいち2号でも、撮り方で細かさと幅が入れ替わる比べ。左は細かい撮り方で、画像の1つの点が3m、一度に撮れる幅は50km、日本全域は年に最大4回の計画。右は広い撮り方で、1つの点が100m、幅は350km、年に最大6回の計画",
+   "used_by": [
+    "video/lecture-common-optical-sar"
    ]
   },
   {
@@ -4197,6 +4229,38 @@
    ]
   },
   {
+   "ref": "figures/usecase-frontex-copernicus-border-surveillance-en/how",
+   "type": "illust",
+   "alt": "How ships are found at sea from space, in three panels. First, a radar satellite images the sea, even at night. Second, ships seen in the image are compared with AIS, the position signal ships send themselves. Third, national border and coast guard authorities receive the result.",
+   "used_by": [
+    "video/usecase-frontex-copernicus-border-surveillance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-frontex-copernicus-border-surveillance-en/rescue",
+   "type": "illust",
+   "alt": "A rescue in the Mediterranean in 2015, in three panels. A satellite scan detected four objects that did not match any known vessel. A naval ship went to the area. In total 370 people were rescued.",
+   "used_by": [
+    "video/usecase-frontex-copernicus-border-surveillance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-frontex-copernicus-border-surveillance-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite side covers the wide sea and lists ships worth checking. On the right, people go to the ship, confirm what it is, and rescue or arrest.",
+   "used_by": [
+    "video/usecase-frontex-copernicus-border-surveillance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-frontex-copernicus-border-surveillance-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. A 12-metre rubber boat covered only 1 to 5 pixels in free radar images. Between satellite passes nothing is seen. The boat was tested only in calm water, not in rough sea. The image does not show the cargo or who is on board.",
+   "used_by": [
+    "video/usecase-frontex-copernicus-border-surveillance-en"
+   ]
+  },
+  {
    "ref": "figures/usecase-frontex-copernicus-border-surveillance/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -4382,6 +4446,54 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-why",
+   "type": "illust",
+   "alt": "左はこれまで。現地の巡回や年1回の地図では、気づいたときに伐採が終わっていることがある。右は衛星のアラート。新しい画像が届くたびに前の状態と比べ、木が減ったらしい場所に印を付ける",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-three",
+   "type": "illust",
+   "alt": "アマゾンの10地点で、2021年に起きた森林の減少を検出できた割合。Landsatを使う30mの光学の方式は38.3%、Sentinel-2を使う10mの光学の方式は85.7%、Sentinel-1を使う10mのレーダーの方式は60.2%、3つを重ねると平均97%",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-confidence",
+   "type": "illust",
+   "alt": "確からしさの3段階。はじめの印は「低い」。観測が重なると「高い」になり、平均26日かかる。2つ以上の方式が同じ場所で見つけると「最高」になり、平均45日かかる",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-flow",
+   "type": "illust",
+   "alt": "（仮）食品メーカーの調達部門に入れる流れを3コマで。1、調達先の農園と工場の位置を登録する。2、確度の高い順に、細かい画像で伐採か収穫かを見る。3、調達先に日付と画像を示して説明を求め、取引を判断して記録する",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-split",
+   "type": "illust",
+   "alt": "左は衛星と解析の仕事。木が減った場所と時期を知らせ、確からしさを付ける。右は人の仕事。原因を調べ、伐採の許可の書類を確かめて、取引を決める",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、伐採か災害か、原因は分からない。2、光学の方式は雲で遅れる。3、「最高」になるまで平均45日待つ。4、熱帯の外では4つのうち1つの方式しか届かず、重なりで確かめられない",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
    ]
   },
   {
@@ -5887,6 +5999,46 @@
    ]
   },
   {
+   "ref": "figures/usecase-parking-lot-retail-earnings/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-parking-lot-retail-earnings/coverage",
+   "type": "bar",
+   "alt": "画像の対象になっていた店の割合",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-parking-lot-retail-earnings/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-parking-lot-retail-earnings/flow",
+   "type": "flow",
+   "alt": "対象を選んでから決算の後に見直すまでの流れ",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-parking-lot-retail-earnings/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-parking-space-detection/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -5988,6 +6140,46 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/pm25-exposure-satpm.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/borno",
+   "type": "bar",
+   "alt": "ボルノ州の集落の判読の結果",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/flow",
+   "type": "flow",
+   "alt": "集落の地図から接種の計画までの流れ",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
    ]
   },
   {
@@ -6580,6 +6772,46 @@
    "alt": "効果が出やすい地域から、出にくい地域まで",
    "used_by": [
     "casebook/sakutsuke-check.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/laden",
+   "type": "bar",
+   "alt": "積んでいた割合の仮定で、推定量が変わる",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/flow",
+   "type": "flow",
+   "alt": "航跡の点検から引受けの判断までの流れ",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
    ]
   },
   {
@@ -9035,6 +9267,86 @@
    ]
   },
   {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/fig-1.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（fig-1）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/fig-actions.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（fig-actions）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/fig-gap.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（fig-gap）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/fig-mrv.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（fig-mrv）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/ban-sdb-exam.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（ban-sdb-exam）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/fig-1.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（fig-1）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/fig-100m.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（fig-100m）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/fig-actions.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（fig-actions）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/fig-time.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（fig-time）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
    "ref": "note/report-infra-cases-japan/fig-1.png",
    "type": "note",
    "alt": "実装が進んだ分野と、実証が中心の分野",
@@ -10411,6 +10723,30 @@
    ]
   },
   {
+   "ref": "note/usecase-parking-lot-retail-earnings/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "駐車場の車を宇宙から数えると、決算は先に分かるのか。米国44社・470万件の研究と、写っていない4割の店｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-parking-lot-retail-earnings"
+   ]
+  },
+  {
+   "ref": "note/usecase-parking-lot-retail-earnings/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-parking-lot-retail-earnings"
+   ]
+  },
+  {
+   "ref": "note/usecase-parking-lot-retail-earnings/fig-2.png",
+   "type": "note",
+   "alt": "画像の対象になっていた店の割合",
+   "used_by": [
+    "note/usecase-parking-lot-retail-earnings"
+   ]
+  },
+  {
    "ref": "note/usecase-parking-space-detection/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -10456,6 +10792,30 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-pm25-exposure-satpm"
+   ]
+  },
+  {
+   "ref": "note/usecase-polio-settlement-microplan/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "地図にない村へ、どうやってワクチンを届けるのか。訪ねた村が無人だった割合を64%から32%に下げた、ナイジェリアの集落地図｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-polio-settlement-microplan"
+   ]
+  },
+  {
+   "ref": "note/usecase-polio-settlement-microplan/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-polio-settlement-microplan"
+   ]
+  },
+  {
+   "ref": "note/usecase-polio-settlement-microplan/fig-2.png",
+   "type": "note",
+   "alt": "ボルノ州の集落の判読の結果",
+   "used_by": [
+    "note/usecase-polio-settlement-microplan"
    ]
   },
   {
@@ -10712,6 +11072,30 @@
    "alt": "この使い方の4つの限界",
    "used_by": [
     "note/usecase-sakutsuke-check"
+   ]
+  },
+  {
+   "ref": "note/usecase-sandstone-nampo-sanctions/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "制裁下の石油の荷揚げは、宇宙からどこまで数えられるのか。北朝鮮の南浦港、画像45枚で36回。見えない積み荷の話｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-sandstone-nampo-sanctions"
+   ]
+  },
+  {
+   "ref": "note/usecase-sandstone-nampo-sanctions/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-sandstone-nampo-sanctions"
+   ]
+  },
+  {
+   "ref": "note/usecase-sandstone-nampo-sanctions/fig-2.png",
+   "type": "note",
+   "alt": "積んでいた割合の仮定で、推定量が変わる",
+   "used_by": [
+    "note/usecase-sandstone-nampo-sanctions"
    ]
   },
   {
