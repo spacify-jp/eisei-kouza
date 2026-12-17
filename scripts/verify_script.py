@@ -138,6 +138,9 @@ def kana_spellings(say, words=None):
     return found
 
 
+LEN_MARK, LEN_STOP = 2300, 2600   # 5分前後（2026-12-18）
+
+
 def scripts_to_check():
     out = []
     for p in sorted((ROOT / "video").glob("*/script.yaml")):
@@ -257,6 +260,15 @@ def check(path):
             if hits:
                 shown = "、".join(f"{a}→{b}" for a, b in hits[:5])
                 stop.append(f"場面{i + 1}「{s.get('heading', '')}」：say に読み仮名が書かれています（{shown}）。say は字幕にそのまま出るので、元の表記（NASA、GPS、センチネル1 など）で書き、読みは video/readings.yaml か台本の readings: に足す")
+
+    # 10. 長さ（2026-12-18 佐藤さん「講義は5分くらいにしよう」）。講義は1本5分前後で、長い章は「その1」「その2」に分ける。
+    #     ナレーションの字数で見る（exam の台本の約2,000〜2,300字が約5〜6分）。事例・転職・検定対策は印だけ。投稿済みの台本は見ない
+    if not (path.parent / "youtube.json").exists() and path.parent.name.startswith(("lecture-", "usecase-", "career-", "exam-")):
+        n = sum(len(str(s.get("say", ""))) for s in scenes)
+        if path.parent.name.startswith("lecture-") and n > LEN_STOP:
+            stop.append(f"講義のナレーションが長い（{n}字）。1本5分前後（{LEN_STOP}字まで）にする。場面を絞るか、「その1」「その2」の2本に分ける")
+        elif n > LEN_MARK:
+            mark.append(f"ナレーションがやや長い（{n}字）。5分前後（{LEN_MARK}字まで）が目安")
 
     return stop, mark
 
