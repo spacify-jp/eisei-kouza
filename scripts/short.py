@@ -49,16 +49,26 @@ def scenes_of(ctx):
     return q, a, m.group(1)
 
 
+def spelled(text):
+    """古い台本の読み仮名（ナサ・ジャクサなど）を、字幕のために元の英字の表記に戻す。
+    声は video.py の speakable が readings.yaml でまた読みに直すので、読み方は変わらない"""
+    for r in (yaml.safe_load((ROOT / "video" / "readings.yaml").read_text(encoding="utf-8")) or {}).get("readings", []):
+        if isinstance(r, dict) and not r.get("regex") and re.fullmatch(r"[A-Za-z0-9-]+", str(r.get("from", ""))):
+            # 前後がカタカナのときは別の言葉の一部（サテライトの「テラ」など）なので戻さない
+            text = re.sub(r"(?<![ァ-ヶー])" + re.escape(str(r["to"])) + r"(?![ァ-ヶー])", str(r["from"]), text)
+    return text
+
+
 def says(ctx, q, a):
     """3つの場面の読み上げ"""
     over = ctx.get("short") or {}
     qs = str(q.get("say", "")).strip()
-    qs = re.sub(r"^練習問題です。", "サテライトデータビジネス検定の練習問題です。", qs)
+    qs = re.sub(r"^(ここで)?練習問題です。", "サテライトデータビジネス検定の練習問題です。", qs)
     qs = re.sub(r"(少し)?考えてみてください。?$", "", qs).strip() + "あなたはどれだと思いますか。"
     sents = V.split_sentences(str(a.get("say", "")))
     a_say = "".join(sents[:2])
     end = "くわしい解説と、ほかの選択肢がなぜ違うのかは、本編の動画で。説明欄のリンクから見られます。"
-    return over.get("q_say") or qs, over.get("a_say") or a_say, over.get("end_say") or end
+    return tuple(spelled(x) for x in (over.get("q_say") or qs, over.get("a_say") or a_say, over.get("end_say") or end))
 
 
 def t(x, y, lines, size, fill=INK, weight="normal", lh=1.4, anchor="start"):
