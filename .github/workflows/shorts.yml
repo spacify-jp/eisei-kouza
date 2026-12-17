@@ -1,0 +1,219 @@
+# 検定対策の動画から、縦のショート動画（約1分）を作って日本語チャンネルに投稿する（2026-12-18 佐藤さん「ショート動画を出そう」）。
+# 中身：本編の練習問題 → 正解 → 「解説の続きは本編の動画で」。作るのは scripts/short.py、投稿は youtube_upload.py --short。
+# 候補：本編を投稿済み（youtube.json あり）で、short.json の無い exam-* の台本（short.py --todo）。毎日1本。
+# 投稿したら video/<id>/short.json を main に書き戻す（二重投稿にならない）。
+# 台本に short: false と書くと作らない。video/PAUSE に SHORTS と書くと、毎日の分を止める。
+# 手動：動画のidを指定して1本。privacy を none にすると作るだけ（成果物 shorts に入る）。
+name: shorts
+
+on:
+  schedule:
+    - cron: "37 9 * * *"   # 毎日 18:37（日本時間）
+  workflow_dispatch:
+    inputs:
+      video_id:
+        description: "もとの動画のid（例：exam-ch01-s4）"
+        required: true
+      privacy:
+        description: "public、unlisted、private、none（作るだけ。成果物 shorts に入る）"
+        default: none
+
+permissions:
+  contents: write
+
+concurrency:
+  group: video-publish
+  cancel-in-progress: false
+
+jobs:
+  short:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install pyyaml
+      - name: 作るショートを決める
+        id: plan
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "ids=${{ github.event.inputs.video_id }}" >> "$GITHUB_OUTPUT"
+            echo "privacy=${{ github.event.inputs.privacy }}" >> "$GITHUB_OUTPUT"
+          elif [ -f video/PAUSE ] && grep -qx "SHORTS" video/PAUSE; then
+            echo "止める（video/PAUSE に SHORTS）"; echo "ids=" >> "$GITHUB_OUTPUT"
+          else
+            echo "ids=$(python scripts/short.py --todo 1)" >> "$GITHUB_OUTPUT"
+            echo "privacy=public" >> "$GITHUB_OUTPUT"
+          fi
+      - name: 対象があるか確かめる
+        id: gate
+        shell: bash
+        run: |
+          if [ -z "${{ steps.plan.outputs.ids }}" ]; then echo "作るショートはありません"; echo "go=no" >> "$GITHUB_OUTPUT"
+          else echo "作る：${{ steps.plan.outputs.ids }}"; echo "go=yes" >> "$GITHUB_OUTPUT"; fi
+      - name: 日本語フォントと ffmpeg を入れる
+        if: steps.gate.outputs.go == 'yes'
+        run: sudo apt-get update && sudo apt-get install -y fonts-noto-cjk fonts-klee fonts-reggae fonts-kouzan-mouhitsu ffmpeg
+      - if: steps.gate.outputs.go == 'yes'
+        run: pip install pillow numpy qrcode google-api-python-client google-auth google-auth-oauthlib playwright
+      - name: スライドを画像にするブラウザ（Playwright の Chromium）の前回の準備結果を取り出す
+        if: steps.gate.outputs.go == 'yes'
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/ms-playwright
+          key: pw-chromium-headless-shell-${{ runner.os }}-${{ hashFiles('.github/workflows/video.yml') }}
+      - name: スライドを画像にするブラウザ（Playwright の Chromium）を入れる
+        if: steps.gate.outputs.go == 'yes'
+        shell: bash
+        run: |
+          # apt の chromium-browser は snap を呼ぶ。snap は依存の snap の取得に失敗すると、入ったように見えて起動せずに終わる
+          # （2026-11-26 run #192：英語の動画4本で slide_00.png が作られず失敗）。Playwright の Chromium（headless shell）に替える
+          python -m playwright install --with-deps chromium-headless-shell
+          python - <<'EOF'
+          import sys
+          sys.path.insert(0, "scripts")
+          from figures import find_browser
+          b = find_browser()
+          print("ブラウザ：", b)
+          assert b and "ms-playwright" in b, "Playwright の Chromium が見つかりません"
+          EOF
+      - name: 合成音声（VOICEVOX）の前回の準備結果を取り出す
+        if: steps.gate.outputs.go == 'yes'
+        uses: actions/cache/restore@v4
+        id: vv
+        with:
+          path: vv
+          key: voicevox-0.15.7-copies-v2
+      - name: 合成音声（VOICEVOX）を確かめ、無いか壊れていれば作り直す
+        if: steps.gate.outputs.go == 'yes'
+        id: vv_build
+        shell: bash
+        run: |
+          # venv の python が実行できて、本体のライブラリと辞書がそろっていれば、前回の準備結果を使う。
+          # （venv を symlink で作ると、ランナーの Python の更新で壊れる。--copies で作って依存をなくす）
+          if [ -x vv/venv/bin/python ] && vv/venv/bin/python -c "import numpy" >/dev/null 2>&1 \
+             && [ -d vv/voicevox_core-linux-x64-cpu-0.15.7 ] && [ -d vv/open_jtalk_dic_utf_8-1.11 ]; then
+            echo "前回の準備結果を使います"
+            echo "built=no" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          echo "VOICEVOX を準備し直します"
+          rm -rf vv && mkdir -p vv && cd vv
+          curl -sSL -o core.zip https://github.com/VOICEVOX/voicevox_core/releases/download/0.15.7/voicevox_core-linux-x64-cpu-0.15.7.zip
+          curl -sSL -o "voicevox_core-0.15.7+cpu-cp38-abi3-linux_x86_64.whl" "https://github.com/VOICEVOX/voicevox_core/releases/download/0.15.7/voicevox_core-0.15.7+cpu-cp38-abi3-linux_x86_64.whl"
+          curl -sSL -o dic.tgz https://github.com/r9y9/open_jtalk/releases/download/v1.11.1/open_jtalk_dic_utf_8-1.11.tar.gz
+          unzip -q core.zip && tar xzf dic.tgz && rm core.zip dic.tgz
+          python -m venv --copies venv && ./venv/bin/pip install -q "voicevox_core-0.15.7+cpu-cp38-abi3-linux_x86_64.whl" numpy
+          ./venv/bin/python -c "import numpy"
+          echo "built=yes" >> "$GITHUB_OUTPUT"
+      - name: 合成音声（VOICEVOX）の準備結果を保存する（作り直したときだけ）
+        if: steps.gate.outputs.go == 'yes' && steps.vv_build.outputs.built == 'yes'
+        uses: actions/cache/save@v4
+        with:
+          path: vv
+          key: voicevox-0.15.7-copies-v2
+      - name: 合成音声（Style-Bert-VITS2）の前回の準備結果を取り出す
+        if: steps.gate.outputs.go == 'yes'
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            sbv2
+            ~/.cache/huggingface
+          key: sbv2-v2-${{ hashFiles('video/voices.yaml') }}
+          restore-keys: |
+            sbv2-v2-
+      - name: 合成音声（Style-Bert-VITS2）を確かめ、無いか足りなければ作る
+        if: steps.gate.outputs.go == 'yes'
+        id: sbv2_build
+        shell: bash
+        env:
+          SBV2_MODELS: ${{ github.workspace }}/sbv2/models
+          CMAKE_POLICY_VERSION_MINIMUM: "3.5"
+        run: |
+          # 日本語の声（voices.yaml の engine: sbv2）。AivisHub と Hugging Face から声のモデルを取り、BERT と一緒に保存しておく。
+          # venv は --copies（ランナーの Python の更新で壊れないように）
+          built=no
+          if ! [ -x sbv2/venv/bin/python ] || ! sbv2/venv/bin/python -c "import style_bert_vits2, torch, scipy, pyopenjtalk" >/dev/null 2>&1; then
+            echo "Style-Bert-VITS2 を準備し直します"
+            rm -rf sbv2/venv && mkdir -p sbv2
+            python -m venv --copies sbv2/venv
+            sbv2/venv/bin/python -m pip install --upgrade pip
+            echo "::group::torch（CPU 版）"
+            sbv2/venv/bin/pip install --index-url https://download.pytorch.org/whl/cpu torch
+            echo "::endgroup::"
+            echo "::group::style-bert-vits2"
+            sbv2/venv/bin/pip install style-bert-vits2 scipy pyyaml "numpy<2"
+            echo "::endgroup::"
+            # pyopenjtalk は numpy 1系向けに作られている（2系だと「numpy.dtype size changed」で止まる）
+            sbv2/venv/bin/python -c "import style_bert_vits2, torch, scipy, numpy, pyopenjtalk; print('torch', torch.__version__, 'numpy', numpy.__version__)"
+            built=yes
+          fi
+          # 声のモデル（足りない分だけ取る）。1つでも新しく取ったら保存し直す
+          mkdir -p sbv2/models
+          before=$(ls sbv2/models | wc -l)
+          echo "::group::声のモデルと BERT"
+          sbv2/venv/bin/python scripts/sbv2_tts.py prepare
+          echo "::endgroup::"
+          after=$(ls sbv2/models | wc -l)
+          if [ "$before" != "$after" ]; then built=yes; fi
+          echo "built=$built" >> "$GITHUB_OUTPUT"
+      - name: 合成音声（Style-Bert-VITS2）の準備結果を保存する（作り直したときだけ）
+        if: steps.gate.outputs.go == 'yes' && steps.sbv2_build.outputs.built == 'yes'
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            sbv2
+            ~/.cache/huggingface
+          key: sbv2-v2-${{ hashFiles('video/voices.yaml') }}
+      - name: ショートを作って投稿し、書き戻す
+        if: steps.gate.outputs.go == 'yes'
+        shell: bash
+        env:
+          VOICEVOX_PY: ${{ github.workspace }}/vv/venv/bin/python
+          VOICEVOX_LIB: ${{ github.workspace }}/vv/voicevox_core-linux-x64-cpu-0.15.7
+          OPEN_JTALK_DICT: ${{ github.workspace }}/vv/open_jtalk_dic_utf_8-1.11
+          SBV2_PY: ${{ github.workspace }}/sbv2/venv/bin/python
+          SBV2_MODELS: ${{ github.workspace }}/sbv2/models
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          git config user.name "github-actions" && git config user.email "actions@users.noreply.github.com"
+          priv="${{ steps.plan.outputs.privacy }}"
+          failed=""
+          for vid in ${{ steps.plan.outputs.ids }}; do
+            echo "::group::$vid のショート"
+            if ! python scripts/short.py "$vid"; then failed="$failed $vid"; echo "::endgroup::"; continue; fi
+            if [ "$priv" = "none" ]; then echo "::endgroup::"; continue; fi
+            if python scripts/youtube_upload.py "$vid" --short --privacy "$priv" --channel ja; then
+              git add "video/$vid/short.json" && git commit -m "ショートを投稿：$vid" >/dev/null
+              pushed=no
+              for i in 1 2 3 4 5; do
+                git fetch origin main -q
+                git rebase --autostash origin/main -q && git push origin HEAD:main -q && { pushed=yes; break; }
+                git rebase --abort 2>/dev/null || true
+                sleep $((RANDOM % 5 + 3))
+              done
+              if [ "$pushed" != "yes" ]; then
+                echo "::error::$vid のショートは投稿できましたが、short.json を main に書き戻せませんでした。手で入れてください：$(cat video/$vid/short.json)"
+                exit 1
+              fi
+            else
+              failed="$failed $vid"
+            fi
+            echo "::endgroup::"
+          done
+          [ -z "$failed" ] || { echo "失敗：$failed"; exit 1; }
+      - uses: actions/upload-artifact@v4
+        if: always() && steps.gate.outputs.go == 'yes'
+        with:
+          name: shorts
+          path: |
+            video/*/short.mp4
+            video/*/_short/*.png
+          retention-days: 7

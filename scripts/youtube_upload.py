@@ -3,9 +3,10 @@
 
 使い方：
   python scripts/youtube_upload.py <動画のid> [--privacy unlisted|private|public]
+  python scripts/youtube_upload.py <動画のid> --short [--privacy public]   ショート（scripts/short.py が作った short.mp4）を投稿する
 
 必要な環境変数：YT_CLIENT_ID、YT_CLIENT_SECRET、YT_REFRESH_TOKEN
-投稿できたら、video/<id>/youtube.json に動画のidとURLを書く。
+投稿できたら、video/<id>/youtube.json に動画のidとURLを書く（ショートは short.json。サムネイルと再生リストは付けない）。
 """
 import json
 import os
@@ -21,8 +22,9 @@ vid = sys.argv[1]
 privacy = sys.argv[sys.argv.index("--privacy") + 1] if "--privacy" in sys.argv else "unlisted"
 channel = sys.argv[sys.argv.index("--channel") + 1] if "--channel" in sys.argv else "ja"
 suffix = "_EN" if channel == "en" else ""
+short = "--short" in sys.argv
 vdir = ROOT / "video" / vid
-mp4 = vdir / f"{vid}.mp4"
+mp4 = vdir / ("short.mp4" if short else f"{vid}.mp4")
 if not mp4.exists():
     sys.exit(f"動画がありません：{mp4}")
 
@@ -40,11 +42,11 @@ creds = google.oauth2.credentials.Credentials(
     scopes=["https://www.googleapis.com/auth/youtube.upload", "https://www.googleapis.com/auth/youtube"])
 yt = build("youtube", "v3", credentials=creds)
 
-desc_path = vdir / "description.txt"
+desc_path = vdir / ("short_description.txt" if short else "description.txt")
 description = desc_path.read_text(encoding="utf-8") if desc_path.exists() else ""
 title = description.splitlines()[0] if description else vid
 tags = []
-meta_path = vdir / "meta.json"   # video.py が作る。検索向けの題名とタグ
+meta_path = vdir / ("short_meta.json" if short else "meta.json")   # video.py（ショートは short.py）が作る。検索向けの題名とタグ
 if meta_path.exists():
     meta = json.loads(meta_path.read_text(encoding="utf-8"))
     title = meta.get("title") or title
@@ -62,6 +64,11 @@ while res is None:
     if status:
         print(f"  {int(status.progress() * 100)}%")
 yid = res["id"]
+if short:   # ショートはサムネイルを選べず、再生リストにも入れない
+    out = {"id": yid, "url": f"https://youtube.com/shorts/{yid}", "privacy": privacy, "title": title}
+    (vdir / "short.json").write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"ショートを投稿しました（{privacy}）：{out['url']}")
+    sys.exit(0)
 thumb = vdir / "thumbnail.png"
 if thumb.exists():
     try:
