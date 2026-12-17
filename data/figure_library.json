@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1418,
+ "count": 1470,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -1400,6 +1400,30 @@
    ]
   },
   {
+   "ref": "figures/exam-ch02-s3/inclination",
+   "type": "illust",
+   "alt": "軌道の傾きで、衛星の真下の点が届く緯度が決まることを3コマで。熱帯の雨を測るTRMMは傾き35度で赤道の近くを集中して回った。ISSは傾き約51.6度で、真下の点はおおむね北緯51.6度と南緯51.6度の間を行き来し、日本の上空は通るが北極圏の上は通らない。極軌道は北極と南極の近くを通り、衛星の下で地球が自転するので、やがて地球全体の上を通る",
+   "used_by": [
+    "video/exam-ch02-s3"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s3/same-time",
+   "type": "illust",
+   "alt": "太陽同期軌道では、同じ緯度の上空を毎回同じ地方時に通るので、日の当たり方がほぼ同じになる。去年と今年の同じ季節の畑の画像を比べると、影の向きや明るさがそろう。たとえばSentinel-2は赤道を南へ横切る時刻が、いつも地方時の10時30分",
+   "used_by": [
+    "video/exam-ch02-s3"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s3/sso-vs-geo",
+   "type": "illust",
+   "alt": "静止軌道と太陽同期軌道は合わせる相手が違う。静止軌道は地球の自転に合わせて回るので、いつも同じ場所の上にいる。太陽同期軌道は太陽に対する軌道面の向きを保っているだけで、衛星は低軌道を100分ほどで回り、ある場所の上には決まった時刻に短い間しかいない",
+   "used_by": [
+    "video/exam-ch02-s3"
+   ]
+  },
+  {
    "ref": "figures/lecture-codex-5-21-atmospheric-gas/errors",
    "type": "cards",
    "alt": "AIが返した二酸化窒素の月平均のコードにある4つの誤り。1つ目は品質の値で選んでいないこと（0.75より大きい画素だけを残す）。2つ目は画素の5.5km×3.5kmより細かい0.01度の格子に、滑らかにする補間で落としていること。3つ目は格子ごとの有効な日数を数えていないこと。4つ目は柱の量（mol/m²）に100万を掛けてppmと呼び、環境基準と比べていること",
@@ -1565,6 +1589,46 @@
    "alt": "直す順番の比べ。左は下流から直した場合で、面積の表を先に直し、あとから分類をやり直したので、もう一度面積を直すことになる。右は上流から直した場合で、正解率の根拠を先に直してから面積を出すので、1回で済む",
    "used_by": [
     "video/lecture-codex-6-26-common-failures"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/archive",
+   "type": "illust",
+   "alt": "5年前に造成した工業団地の沈下を調べる場面の比べ。左は、今から新しく撮る場合で、今日の地面しか写らず、5年前の高さとは比べられない。右は、すでに撮られて蓄積されたデータ、アーカイブを探す場合で、5年前から今までの地面を並べて比べられる",
+   "used_by": [
+    "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/library",
+   "type": "illust",
+   "alt": "無償データと商用データを、図書館と書店にたとえた比べ。左の無償データは図書館で、誰でも読めるが、読みたい本を新しく入れてもらうことはできない。右の商用データは書店で、欲しいものを選んで注文できるが、お金がかかり、条件は契約で決まる",
+   "used_by": [
+    "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/order",
+   "type": "illust",
+   "alt": "衛星は頼めばいつでも撮れるわけではないことを3コマで。1コマ目、防衛研究所の仕様書では、新規撮像は撮像日の14日前までに発注する。2コマ目、天候で撮れないときは、アーカイブで補うと決めている。3コマ目、だいち2号の3mのモードは、日本域を抜けなく撮るのに最短56日かかり、年に最大4回の計画",
+   "used_by": [
+    "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/cost",
+   "type": "illust",
+   "alt": "衛星データの費用を3つに分けた絵。1つ目はデータ代で、無償か商用か、何枚か、単位は何かで決まる。2つ目は解析で、自社で行うか、解析会社に頼むか。3つ目は確認で、現地で何か所を見に行くか",
+   "used_by": [
+    "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/license",
+   "type": "illust",
+   "alt": "買う前に確かめる4つの利用条件。左上は使う人の範囲で、組織の中だけか、顧客にも渡せるか。右上は使う目的の範囲で、内部で見るだけか、外に公開するか。左下は外に出せる形で、元の画像か、解析した結果の地図か。右下は出所の表示で、無償データでも書く",
+   "used_by": [
+    "video/lecture-common-data-cost"
    ]
   },
   {
@@ -3308,6 +3372,38 @@
    ]
   },
   {
+   "ref": "figures/usecase-cyan-lake-bloom-monitoring-en/how",
+   "type": "illust",
+   "alt": "How lake blooms are watched from space, in three panels. First, the Sentinel-3 satellites photograph large lakes every day with 300-metre pixels. Second, the colour of the water is turned into an estimate of cyanobacteria, and the highest value over seven days is kept. Third, the result is shown lake by lake in a free web app.",
+   "used_by": [
+    "video/usecase-cyan-lake-bloom-monitoring-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cyan-lake-bloom-monitoring-en/utah",
+   "type": "illust",
+   "alt": "What happened at Utah Lake in June 2017, in three panels. On 12 June a field test found no cyanobacteria. On 20 June the satellite images showed a bloom developing. Researchers assumed that without the satellite the warning would have come seven days later, and estimated about 370,000 US dollars of health costs avoided.",
+   "used_by": [
+    "video/usecase-cyan-lake-bloom-monitoring-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cyan-lake-bloom-monitoring-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite shows which lakes are turning green, week by week. On the right, people take water samples, test for toxins and decide on the warning.",
+   "used_by": [
+    "video/usecase-cyan-lake-bloom-monitoring-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cyan-lake-bloom-monitoring-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. Only about 0.6 percent of US water bodies are large enough to measure. The shoreline, where people swim, is hard to measure. Toxins cannot be detected from space. From December to mid-March, about 70 percent of the lakes had no valid data.",
+   "used_by": [
+    "video/usecase-cyan-lake-bloom-monitoring-en"
+   ]
+  },
+  {
    "ref": "figures/usecase-cyan-lake-bloom-monitoring/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -3601,6 +3697,54 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-scope",
+   "type": "illust",
+   "alt": "左はこれまで。農家の約5%を抜き出して現地で検査し、残りの農家はその年の現地の検査を受けない。右は2023年から義務になった面積監視システム。衛星が申告された全区画を、年間を通して数日おきに見る",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-signal",
+   "type": "illust",
+   "alt": "区画の判定を3コマで。緑は条件を満たし、支払いへ進む。黄はまだ判定できないが、農家の対応は要らず、支払いも進む。赤は条件を満たさず、解決するまでその区画の支払いが止まる",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-split",
+   "type": "illust",
+   "alt": "左は衛星と解析の仕事。全区画を数日おきに見て、耕作や草刈りの有無から3色に分ける。右は人の仕事。農家が位置付きの写真で説明し、担当者が疑わしい区画を調べて、支払いを決める",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-flow",
+   "type": "illust",
+   "alt": "（仮）国や自治体の交付金の確認に入れる流れを3コマで。1、申請と区画の形を結び付け、条件を「衛星・写真・現地」に分ける。2、衛星で3色に分け、赤の区画だけを農家に知らせる。3、残りを現地で見て、緑の区画も一部を抜き取る",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-small",
+   "type": "illust",
+   "alt": "デンマークの例。0.5ha未満で黄色になった区画は、件数では全区画の5.7%、面積では0.3%。面積ではわずかでも、件数では確認の手間が残る",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、1画素が10mなので小さな区画は判定しにくい。2、雲が多い地域では光学の画像がそろわない。3、牧草地の放牧は見分けにくい。4、面積の測定には向かず、植えた作物の種類の数や細い生け垣も見えない",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
    ]
   },
   {
@@ -4174,6 +4318,46 @@
    "alt": "2026年時点の4つの限界。1、推定値であって、現地の実測ではない。2、画素は約750m四方で、近くのフレアが1つに混ざる。3、2026年に較正の方法が変わり、過去の数字も直された。4、消えて漏れているフレアは熱として見えず、燃えずに漏れるメタンは測れない",
    "used_by": [
     "video/usecase-gas-flaring-viirs-tracker"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/detect",
+   "type": "bar",
+   "alt": "アマゾンの10地点で、森林の減少を検出できた割合",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/flow",
+   "type": "flow",
+   "alt": "アラートから取引の判断までの流れ",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
    ]
   },
   {
@@ -5023,6 +5207,46 @@
    ]
   },
   {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/split",
+   "type": "split",
+   "alt": "衛星とモデルに任せることと、人が行うこと",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/money",
+   "type": "bar",
+   "alt": "2015/16年のマラウイの保険と、干ばつの対応費用",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/flow",
+   "type": "flow",
+   "alt": "雨季の前から支払いのあとまでの流れ",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-missing-maps-prep/split",
    "type": "split",
    "alt": "衛星画像とボランティアに任せることと、現地の人が行うこと",
@@ -5517,6 +5741,46 @@
    "type": "scale",
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": []
+  },
+  {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/cushing",
+   "type": "bar",
+   "alt": "クッシングの原油タンクの容量の内訳",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/flow",
+   "type": "flow",
+   "alt": "毎週の需給の会議に入れる流れ",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
   },
   {
    "ref": "figures/usecase-openet-irrigation-water-use/split",
@@ -8667,6 +8931,86 @@
    ]
   },
   {
+   "ref": "note/2026-12-17-sar-terrain-correction/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-sar-terrain-correction/fig-1.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（fig-1）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-sar-terrain-correction/fig-2.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（fig-2）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-sar-terrain-correction/fig-actions.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（fig-actions）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-sar-terrain-correction/fig-why.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（fig-why）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/ban-sdb-career.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（ban-sdb-career）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/fig-1.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（fig-1）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/fig-actions.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（fig-actions）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/fig-bars.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（fig-bars）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/fig-roles.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（fig-roles）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
    "ref": "note/report-infra-cases-japan/fig-1.png",
    "type": "note",
    "alt": "実装が進んだ分野と、実証が中心の分野",
@@ -9331,6 +9675,30 @@
    ]
   },
   {
+   "ref": "note/usecase-gfw-integrated-forest-alerts/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "森林減少のアラートは、どれを信じればよいのか。3つの衛星の方式を重ねると検出率は97%、ただしアマゾンの検証で｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "note/usecase-gfw-integrated-forest-alerts/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "note/usecase-gfw-integrated-forest-alerts/fig-2.png",
+   "type": "note",
+   "alt": "アマゾンの10地点で、森林の減少を検出できた割合",
+   "used_by": [
+    "note/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
    "ref": "note/usecase-gfw-untracked-fishing-sar/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -9699,6 +10067,30 @@
    ]
   },
   {
+   "ref": "note/usecase-malawi-arc-drought-insurance/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "衛星の雨量は合っていたのに、なぜ干ばつ保険は当初、払われなかったのか。マラウイの470万ドルの保険から読む、指標の落とし穴｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-malawi-arc-drought-insurance"
+   ]
+  },
+  {
+   "ref": "note/usecase-malawi-arc-drought-insurance/fig-1.png",
+   "type": "note",
+   "alt": "衛星とモデルに任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-malawi-arc-drought-insurance"
+   ]
+  },
+  {
+   "ref": "note/usecase-malawi-arc-drought-insurance/fig-2.png",
+   "type": "note",
+   "alt": "2015/16年のマラウイの保険と、干ばつの対応費用",
+   "used_by": [
+    "note/usecase-malawi-arc-drought-insurance"
+   ]
+  },
+  {
    "ref": "note/usecase-missing-maps-prep/fig-1.png",
    "type": "note",
    "alt": "衛星画像とボランティアに任せることと、現地の人が行うこと",
@@ -9936,6 +10328,30 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-offshore-wind-sar-ireland"
+   ]
+  },
+  {
+   "ref": "note/usecase-oil-tank-floating-roof-sar/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "原油の在庫は、宇宙からどこまで測れるのか。世界1.2万基のタンクの「浮き屋根」を読む仕組みと、測れない7%｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-oil-tank-floating-roof-sar"
+   ]
+  },
+  {
+   "ref": "note/usecase-oil-tank-floating-roof-sar/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-oil-tank-floating-roof-sar"
+   ]
+  },
+  {
+   "ref": "note/usecase-oil-tank-floating-roof-sar/fig-2.png",
+   "type": "note",
+   "alt": "クッシングの原油タンクの容量の内訳",
+   "used_by": [
+    "note/usecase-oil-tank-floating-roof-sar"
    ]
   },
   {
