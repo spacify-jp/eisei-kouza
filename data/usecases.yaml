@@ -2806,6 +2806,7 @@ usecases:
   source_url: https://www.rusi.org/explore-our-research/projects/project-sandstone
   source_type: 研究機関の報告
   verified: true
+  slug: sandstone-nampo-sanctions
 - 'no': 141
   name: 予防接種の巡回用の集落地図
   theme: 公衆衛生・人道支援
@@ -2825,6 +2826,7 @@ usecases:
   source_url: https://grid3.org/news/outside-the-box-how-nigeria-won-the-fight-against-polio
   source_type: 研究機関の報告
   verified: true
+  slug: polio-settlement-microplan
 - 'no': 142
   name: 駐車場の車の数で売上を予測
   theme: 生活・文化・その他
@@ -2844,6 +2846,7 @@ usecases:
   source_url: https://newsroom.haas.berkeley.edu/how-hedge-funds-use-satellite-images-to-beat-wall-street-and-main-street/
   source_type: 研究機関の報告
   verified: true
+  slug: parking-lot-retail-earnings
 - 'no': 143
   name: パーム油調達の森林監視
   theme: 農業・食料

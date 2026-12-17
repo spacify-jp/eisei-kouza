@@ -1,0 +1,35 @@
+# note記事「予防接種の行き漏れを衛星データの集落地図で減らす」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 集落の場所を拾う
+    - 大きさで分ける
+    - 人が住んでいそうかを見る
+  right:
+    title: 人が行う
+    items:
+    - 集落の名前を集める
+    - チームの担当を割り振る
+    - 接種できたかを確かめる
+  note: 分かるのは、行く場所の漏れまで。接種の記録は別にとる
+- id: fig-2
+  type: bar
+  alt: ボルノ州の集落の判読の結果
+  unit: 集落
+  source: Higginsほか（2019年）。2017年12月時点、合計1万1,927
+  items:
+  - label: 人が住む
+    value: 8062
+    note: 優先
+  - label: 一部が無人
+    value: 662
+    note: 優先
+  - label: 無人
+    value: 3203
+    note: 後回し
+    muted: true

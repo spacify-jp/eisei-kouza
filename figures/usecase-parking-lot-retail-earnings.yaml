@@ -1,0 +1,90 @@
+# ユースケースの記事「小売の決算を駐車場の衛星データで先読みする」の図。
+figures:
+- id: split
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 駐車場の車を数える
+    - 埋まり具合を出す
+    - 前年の同じ店と比べる
+  right:
+    title: 人が行う
+    items:
+    - 数え間違いを確かめる
+    - ほかのデータと並べる
+    - 売買や出店を決める
+  note: 埋まり具合＝車の数÷駐車できる台数。見るのは前年との差
+- id: coverage
+  type: bar
+  alt: 画像の対象になっていた店の割合
+  unit: '%'
+  source: Katonaほか（2025年）の本文と付録。2011〜2017年、米国の小売44社
+  items:
+  - label: 44社の平均
+    value: 58
+    muted: true
+  - label: エルポヨロコ
+    value: 86
+    note: 飲食
+  - label: ホームデポ
+    value: 61
+    note: 住宅用品
+  - label: ウォルマート
+    value: 18
+    note: 総合
+  - label: スターバックス
+    value: 8
+    note: 飲食
+- id: limits
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 対象外の店がある
+    text: 平均で店の4割は写っていない
+    role: none
+  - title: 昼の一瞬だけ
+    text: 夕方と夜の混雑は不明
+    role: none
+  - title: 地下と立体
+    text: 上から見えない車は数えない
+    role: none
+  - title: 雲や木の影
+    text: 数えられない車が出る
+    role: none
+- id: flow
+  type: flow
+  alt: 対象を選んでから決算の後に見直すまでの流れ
+  steps:
+  - title: 対象を選ぶ
+    text: 郊外の平面の駐車場
+    who: human
+  - title: 過去で試す
+    text: 8四半期の売上と比べる
+    who: human
+  - title: 前年比を見る
+    text: 同じ店どうしで
+    who: satellite
+  - title: ほかと並べる
+    text: カードや天気と比べる
+    who: human
+  - title: 決算後に検証
+    text: 当たりと外れを残す
+    who: human
+- id: scale
+  type: scale
+  alt: 効きやすい条件から、効きにくい条件まで
+  left: 効きやすい
+  right: 効きにくい
+  items:
+  - title: 郊外の大型店
+    text: 平面の駐車場
+  - title: 写る店が多い
+    text: 半分を超える企業
+  - title: 街なかの店
+    text: 歩きの客が多い
+  - title: 通販が中心
+    text: 車の数に出ない
