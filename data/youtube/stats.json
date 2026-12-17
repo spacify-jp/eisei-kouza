@@ -1,33 +1,33 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "channels": {
   "ja": {
    "name": "Satellite to Decision JP",
    "subscribers": 84,
-   "views": 409,
-   "videos": 70,
+   "views": 412,
+   "videos": 73,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "RELATED_VIDEO",
-     "views": 102,
-     "minutes": 140
+     "views": 80,
+     "minutes": 107
     },
     {
      "source": "SUBSCRIBER",
-     "views": 72,
+     "views": 73,
      "minutes": 6
     },
     {
-     "source": "YT_CHANNEL",
-     "views": 29,
-     "minutes": 93
+     "source": "YT_SEARCH",
+     "views": 34,
+     "minutes": 13
     },
     {
-     "source": "YT_SEARCH",
-     "views": 28,
-     "minutes": 12
+     "source": "YT_CHANNEL",
+     "views": 32,
+     "minutes": 104
     },
     {
      "source": "NO_LINK_OTHER",
@@ -51,10 +51,10 @@
     }
    ],
    "last_28d": {
-    "views": 258,
-    "subscribersGained": 4,
+    "views": 246,
+    "subscribersGained": 3,
     "subscribersLost": 0,
-    "averageViewPercentage": 12.65
+    "averageViewPercentage": 12.770000000000001
    },
    "search_terms_28d": [
     {
@@ -75,15 +75,15 @@
   "en": {
    "name": "Satellite to Decision ",
    "subscribers": 1,
-   "views": 233,
+   "views": 235,
    "videos": 46,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "YT_SEARCH",
-     "views": 81,
-     "minutes": 30
+     "views": 89,
+     "minutes": 27
     },
     {
      "source": "RELATED_VIDEO",
@@ -97,7 +97,7 @@
     },
     {
      "source": "EXT_URL",
-     "views": 7,
+     "views": 8,
      "minutes": 8
     },
     {
@@ -122,10 +122,10 @@
     }
    ],
    "last_28d": {
-    "views": 184,
+    "views": 193,
     "subscribersGained": 0,
     "subscribersLost": 0,
-    "averageViewPercentage": 14.96
+    "averageViewPercentage": 13.48
    },
    "search_terms_28d": [
     {
@@ -197,7 +197,8 @@
    "avg_view_sec": 63,
    "avg_view_pct": 14.5,
    "subs_gained": 0,
-   "subs_lost": 0
+   "subs_lost": 0,
+   "retention": {}
   },
   {
    "vid": "usecase-telecom-5g-3d-map-en",
@@ -356,9 +357,9 @@
    "views": 15,
    "likes": 0,
    "comments": 0,
-   "minutes": 16,
-   "avg_view_sec": 327,
-   "avg_view_pct": 37.6,
+   "minutes": 17,
+   "avg_view_sec": 172,
+   "avg_view_pct": 19.8,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -519,8 +520,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 2,
-   "avg_view_sec": 29,
-   "avg_view_pct": 7.6,
+   "avg_view_sec": 24,
+   "avg_view_pct": 6.3,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -681,8 +682,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 0,
-   "avg_view_pct": 0,
+   "avg_view_sec": 1,
+   "avg_view_pct": 0.4,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -986,9 +987,9 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "minutes": 1,
-   "avg_view_sec": 48,
-   "avg_view_pct": 11.1,
+   "minutes": 8,
+   "avg_view_sec": 179,
+   "avg_view_pct": 40.6,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1420,6 +1421,19 @@
    "subs_lost": 0
   },
   {
+   "vid": "exam-ch01-s8",
+   "id": "HUw-iMhQFFQ",
+   "title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-15",
+   "yt_title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
+   "duration": "PT6M37S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "lecture-agri-municipal-spec",
    "id": "6cfSmKkPIFo",
    "title": "衛星データで農地の見回りを絞る：自治体の仕様書7つの手順",
@@ -1448,7 +1462,12 @@
    "duration": "PT6M30S",
    "views": 2,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 17,
+   "avg_view_pct": 4.6,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-cems-earthquake-damage-grading",
@@ -1497,7 +1516,12 @@
    "duration": "PT9M11S",
    "views": 2,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 9,
+   "avg_view_sec": 286,
+   "avg_view_pct": 52.0,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "usecase-nakaboshi-flooding-check-en",
@@ -1532,6 +1556,24 @@
    "minutes": 11,
    "avg_view_sec": 690,
    "avg_view_pct": 158.8,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "usecase-openet-irrigation-water-use-en",
+   "id": "vcbcdlZL6l8",
+   "title": "Reporting irrigation water use with satellites instead of meters (OpenET)",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-12-08",
+   "yt_title": "Reporting irrigation water use with satellites instead of meters (OpenET)",
+   "duration": "PT7M42S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1608,20 +1650,12 @@
    "duration": "PT6M53S",
    "views": 1,
    "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "exam-ch01-s8",
-   "id": "HUw-iMhQFFQ",
-   "title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-15",
-   "yt_title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
-   "duration": "PT6M37S",
-   "views": 1,
-   "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 9,
+   "avg_view_pct": 2.4,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
    "vid": "lecture-agri-service-selection",
@@ -1817,24 +1851,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-openet-irrigation-water-use-en",
-   "id": "vcbcdlZL6l8",
-   "title": "Reporting irrigation water use with satellites instead of meters (OpenET)",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-12-08",
-   "yt_title": "Reporting irrigation water use with satellites instead of meters (OpenET)",
-   "duration": "PT7M42S",
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 0,
-   "avg_view_pct": 0,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
    "vid": "usecase-wildfire-hotspot-firms-en",
    "id": "4PTn1hmCXfE",
    "title": "Tracking wildfire spread with free NASA satellite data",
@@ -1879,6 +1895,19 @@
    "comments": 0
   },
   {
+   "vid": "exam-ch02-s1",
+   "id": "gu9jsS7FODM",
+   "title": "衛星の役目と軌道、観測・気象・通信｜サテライトデータビジネス検定 第2章①",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-16",
+   "yt_title": "衛星の役目と軌道、観測・気象・通信｜サテライトデータビジネス検定 第2章①",
+   "duration": "PT5M41S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "lecture-codex-4-18-ml-classification",
    "id": "E1SrDnL0c3A",
    "title": "衛星データの機械学習による分類：確認用で99.8%が出たら、答えが漏れている",
@@ -1918,6 +1947,19 @@
    "comments": 0
   },
   {
+   "vid": "lecture-common-data-cost",
+   "id": "pMDSRbVqyDM",
+   "title": "衛星データ入門：費用は3つに分ける｜無償と商用の違い、買う前の5手順",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-16",
+   "yt_title": "衛星データ入門：費用は3つに分ける｜無償と商用の違い、買う前の5手順",
+   "duration": "PT8M50S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "report-forest-world-market-en",
    "id": "zRpmJKsL_jk",
    "title": "Forest carbon from space - how big is the market, and who pays? | Satellite Data",
@@ -1952,6 +1994,19 @@
    "published": "2026-11-27",
    "yt_title": "Mapping coral reef habitats with free satellite data",
    "duration": "PT6M18S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "vid": "usecase-eu-cap-area-monitoring",
+   "id": "m1L99Fn6zEE",
+   "title": "衛星データ入門：アイルランドは農業補助金の約110万区画を3色で判定",
+   "channel": "ja",
+   "kind": "usecase",
+   "published": "2026-12-16",
+   "yt_title": "衛星データ入門：アイルランドは農業補助金の約110万区画を3色で判定",
+   "duration": "PT11M7S",
    "views": 0,
    "likes": 0,
    "comments": 0
