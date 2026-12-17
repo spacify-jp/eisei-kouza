@@ -7,6 +7,7 @@
   python scripts/note_funnel.py check <フォルダ>   1本ずつ点検（止める所があれば終わりのコードが1）
   python scripts/note_funnel.py ab                  形式の比べ（text と lp。同じ型・公開から7日以上）
   python scripts/note_funnel.py check --changed   main と比べて変わった記事を点検（check.yml）
+  python scripts/note_funnel.py magazines         公開済みの記事を、マガジン（data/note/magazines.yaml）ごとに並べる
 
 フォルダの名前は <3けたの番号>-<英字>。番号は plan の n と同じにする。
 """
@@ -27,6 +28,11 @@ SCENES_DONE = 4  # 2026-12-11〜15 に Mac の手元の scenes から出した4�
 BANNERS_MIN = 4  # 末尾に Mac が付ける「試験情報」と冒頭の「書いている人」は数えない
 NOTE_URL = re.compile(r"https://note\.com/s_to_decision/n/(n[0-9a-f]{10,14})")
 BANNER = re.compile(r"（ここに\s*(ban-[\w\-]+\.png)｜(https://satellite-to-decision\.com/[^）\s]*)）")
+STORIES = ROOT / "data" / "note" / "stories.md"
+MAGAZINES = ROOT / "data" / "note" / "magazines.yaml"
+TITLE_MAX = 45  # 2026-12-18：note の一覧・おすすめで2行に収まる目安
+# 2026-12-18：note の中で読まれているタグ。記事ごとに1つは入れる（#衛星データ ＋ 場面 ＋ 分野 ＋ 広いタグ1つ）
+BROAD_TAGS = ["宇宙", "宇宙ビジネス", "宇宙業界", "キャリア", "転職", "資格", "資格勉強", "勉強法", "独学", "DX", "仕事術", "防災", "農業", "GIS"]
 NG = [
     ("非公式", "「非公式」は書かない（2026-12-10 の決定）"),
     ("運営団体とは関係", "注意書きは書かない（2026-12-10 の決定）"),
@@ -158,6 +164,19 @@ def check(folder: Path, c, pub_keys):
             stop.append("型7は series（連載の名前）が要る")
         if t == 12:
             stop.append("販売の記事（型12）は、このリポジトリに置かない（非公開のリポジトリで）")
+        if t == 14:
+            sid = str(meta.get("story") or "")
+            ids = re.findall(r"^### (S\d+)", STORIES.read_text(encoding="utf-8"), flags=re.M) if STORIES.exists() else []
+            if not sid or sid not in ids or sid == "S0":
+                stop.append("型14（体験と気づき）は meta.yaml の story に data/note/stories.md のネタの番号（S1 など）が要る。ネタに無い体験は書かない")
+    # 題名（2026-12-18）：一覧で選ばれる長さと、数字か具体物
+    ttl = lines[0][2:].strip() if lines and lines[0].startswith("# ") else ""
+    if len(ttl) > TITLE_MAX:
+        mark.append(f"題名が長い（{len(ttl)}字。{TITLE_MAX}字まで。だれ向け・数字・得られるものを残して削る）")
+    if ttl and not re.search(r"[0-9０-９一二三四五六七八九十]", ttl):
+        mark.append("題名に数字が無い（本文にある数字か「3つ」などを入れると一覧で選ばれやすい）")
+    if meta.get("tags") and not any(str(x).lstrip("#") in BROAD_TAGS for x in meta["tags"]):
+        mark.append(f"広く読まれているタグが無い（{'・'.join(BROAD_TAGS[:8])} などから中身に合うものを1つ）")
     if meta.get("scene") not in (1, 2, 3, 4):
         stop.append("scene は 1〜4")
     # 次に読む記事
@@ -298,8 +317,30 @@ def ab():
     print(json.dumps({"min_days": md, "min_each": me, "by_type": out}, ensure_ascii=False, indent=1))
 
 
+def magazines():
+    """公開済みの記事を、data/note/magazines.yaml のマガジンに振り分ける（佐藤さんが note の画面で入れる一覧）。"""
+    mags = (yaml.safe_load(MAGAZINES.read_text(encoding="utf-8")) or {}).get("magazines", []) if MAGAZINES.exists() else []
+    notes = {re.sub(r"\s", "", n.get("title", "")): n for n in json.loads(STATS.read_text(encoding="utf-8")).get("notes", [])} if STATS.exists() else {}
+    out = {m["name"]: [] for m in mags}
+    for f in folders(manual=True):
+        mm = yaml.safe_load((f / "meta.yaml").read_text(encoding="utf-8")) if (f / "meta.yaml").exists() else {}
+        mm = mm or {}
+        n = notes.get(re.sub(r"\s", "", title_of(f)))
+        if not n:
+            continue
+        for m in mags:
+            r = m.get("rule") or {}
+            if (mm.get("series") and mm.get("series") == r.get("series")) or \
+               (not r.get("series") and mm.get("scene") in (r.get("scenes") or []) and mm.get("type") not in (r.get("skip_types") or [])):
+                out[m["name"]].append({"title": title_of(f), "url": f"https://note.com/s_to_decision/n/{n.get('key')}"})
+    print(json.dumps(out, ensure_ascii=False, indent=1))
+
+
 def main():
     a = sys.argv[1:]
+    if a and a[0] == "magazines":
+        magazines()
+        return
     if a and a[0] == "ab":
         ab()
         return
