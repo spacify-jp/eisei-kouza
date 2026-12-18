@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1521,
+ "count": 1534,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -1445,6 +1445,30 @@
    "alt": "静止軌道と準天頂軌道は周期が同じ約1日。静止軌道の衛星は赤道の上から動かず、日本からはいつも南の空の同じ位置に見える。準天頂軌道は軌道面を赤道から傾け、少し楕円にした軌道で、地上から見ると8の字を描き、北半球に約13時間とどまる。東京付近から見ると1機が仰角70度以上の高い空に8時間とどまる",
    "used_by": [
     "video/exam-ch02-s4"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s5/height-res",
+   "type": "illust",
+   "alt": "カメラの1画素が見込む角度は決まっているので、真下を撮るとき、地上で1画素が受け持つ幅は衛星の高さにほぼ比例する。同じカメラを高度600kmから300kmに下ろすと、1画素の幅も、一度に撮れる帯の幅である観測幅も、どちらもおよそ半分になる。低く飛ぶほど細かく、そのかわり狭くなる",
+   "used_by": [
+    "video/exam-ch02-s5"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s5/modes",
+   "type": "illust",
+   "alt": "だいち2号のSARには観測モードがいくつかある。最も細かいスポットライトモードは分解能1〜3mで観測幅25km、高分解能モードは分解能3m、6m、10mで観測幅50〜70km、広域観測モードは分解能100mか60mで観測幅350kmか490km。地すべりの1か所を詳しく見るか、県全体の浸水の広がりをつかむかで、選ぶモードが変わる",
+   "used_by": [
+    "video/exam-ch02-s5"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s5/pixel-myth",
+   "type": "illust",
+   "alt": "カタログに書かれた分解能の数字は、1画素が地上で受け持つ幅で示されていることが多く、その大きさの物の形まではっきり見えるという意味ではない。物の形を見分けるには何画素かにまたがる大きさが要るので、見たい物の大きさより余裕をもって細かいデータを選ぶ。細かいデータほど同じ面積でもデータの量が増え、扱う手間もかかる",
+   "used_by": [
+    "video/exam-ch02-s5"
    ]
   },
   {
@@ -12180,6 +12204,106 @@
    "photo": "",
    "used_by": [
     "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/010-exam-kakomon/fig-howto.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "解き方のコツ　正解を覚えるより違う理由を言えるように（先に解く、4つの選択肢の理由を読む、日をあけて解き直す、時間を計る 1問約72秒）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/010-exam-kakomon"
+   ]
+  },
+  {
+   "ref": "note-funnel/010-exam-kakomon/fig-tools.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "過去問の代わりに、無料で解ける問題と道具は4つ（10問力試し、第1〜2章の理解チェック53問と章末テスト20問、弱点診断 約29問、暗記カード）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/010-exam-kakomon"
+   ]
+  },
+  {
+   "ref": "note-funnel/043-coarse-wins/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか　いちばん細かい画像で頼みそうになる（細かいほどよいと思っている、県全体を細かい画像で見ようとしている、粗い画像を選ぶ理由を説明できない）",
+   "photo": "s2d-007-flood.jpg",
+   "used_by": [
+    "note-funnel/043-coarse-wins"
+   ]
+  },
+  {
+   "ref": "note-funnel/043-coarse-wins/p02.png",
+   "type": "note-funnel",
+   "kind": "数字の比べ（出典つき）",
+   "alt": "結論　細かさと引き換えに何かを手放している。低軌道の衛星の分解能は30cm〜100km、Sentinel-2は10mで観測幅290km",
+   "photo": "",
+   "used_by": [
+    "note-funnel/043-coarse-wins"
+   ]
+  },
+  {
+   "ref": "note-funnel/043-coarse-wins/p03.png",
+   "type": "note-funnel",
+   "kind": "棒の比べ（出典つき）",
+   "alt": "場面1　広く見渡す。だいち2号の観測モードの観測幅を棒で比べる（スポットライト25km、高分解能50〜70km、広域観測350〜490km）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/043-coarse-wins"
+   ]
+  },
+  {
+   "ref": "note-funnel/043-coarse-wins/p04.png",
+   "type": "note-funnel",
+   "kind": "数字の比べ（出典つき）",
+   "alt": "場面2　何度も見て変化を追う。Sentinel-2は2機で赤道5日ごと、Landsat 8と9で8日ごと",
+   "photo": "",
+   "used_by": [
+    "note-funnel/043-coarse-wins"
+   ]
+  },
+  {
+   "ref": "note-funnel/043-coarse-wins/p05.png",
+   "type": "note-funnel",
+   "kind": "カード（出典つき）",
+   "alt": "場面3　手間と費用を抑えて試す。無償で使える・データが軽い・商用は足りない所に",
+   "photo": "",
+   "used_by": [
+    "note-funnel/043-coarse-wins"
+   ]
+  },
+  {
+   "ref": "note-funnel/043-coarse-wins/p06.png",
+   "type": "note-funnel",
+   "kind": "2つの対比＋写真",
+   "alt": "反論への答え　ひまわり0.5〜2kmでも台風の雲の渦は追える／建物や車の形を見るなら何画素かにまたがる細かさが要る",
+   "photo": "s2d-007-typhoon.jpg",
+   "used_by": [
+    "note-funnel/043-coarse-wins"
+   ]
+  },
+  {
+   "ref": "note-funnel/043-coarse-wins/p07.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題　県全体の浸水の広がりを一度につかむには、だいち2号のどの観測モードか（答え　広域観測）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/043-coarse-wins"
+   ]
+  },
+  {
+   "ref": "note-funnel/043-coarse-wins/p08.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "まとめ　目的に余裕をもって足りる細かさを選ぶ（広く見渡す、何度も見る、手間と費用）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/043-coarse-wins"
    ]
   },
   {
