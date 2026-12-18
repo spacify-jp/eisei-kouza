@@ -4,7 +4,7 @@
 
 欧州の地球観測計画コペルニクスのデータ配布サイト（Copernicus Data Space Ecosystem）が2026年11月12日に、Sentinel衛星の運用の基準となる文書「Sentinel High Level Operations Plan（HLOP）」の第4版（Issue 4.0）が公開された、と知らせました[1]。文書そのものの日付は2026年9月15日です[2]。HLOPは、Sentinel-1（レーダー）、Sentinel-2（光学）などの衛星ごとに、どの地域を、どのくらいの頻度で、どの観測モードで撮るかという「観測の方針」を定めた文書で、衛星の構成の変化や利用者の要望に合わせて更新されます[1]。
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-11-16-sentinel-hlop4&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-11-16-sentinel-hlop4&utm_content=top#quiz）
 
 第4版の中身は、2025年の見直しの結果として、Sentinel-1とSentinel-2の観測シナリオを更新したものです[2]。日本の読者にとって要点は1つです。Sentinel-1のレーダー観測は、欧州では6日ごとに上昇・下降の両方向で撮りますが、欧州以外の陸地では「2機のうち1機で、12日ごとの干渉SAR向けの再観測」が基本の目標とされています[2]。日本は後者に入ります。
 
@@ -20,7 +20,7 @@
 
 **観測の計画は、地図とファイルで公開されています。** 観測シナリオは、観測モード、偏波、上昇・下降、再観測の間隔を示す地図の形で公開され、実際の観測の区切り（日時、軌道）はKML形式のファイルとしてSentinel-1、Sentinel-2それぞれの観測計画のページで公開されます[1][2]。観測シナリオは定常運用の中で変わっていくことが見込まれ、日々の変更はESAの裁量で行われる、とも書かれています[2]。
 
-**光学のSentinel-2は、2Bと2Cが基本の構成です。** 2機で5日の回帰周期、中緯度では2〜3日で撮れる、とされています[2]。退役を延ばしているSentinel-2Aは「例外的な一時的な延長の観測」と位置づけられ、文書の時点では2026年12月31日まで、欧州と熱帯のアフリカ・南米は10日ごと、それ以外の地域は20日ごとの再観測です[2]。この延長はその後、2027年末まで延ばすと10月9日に発表されています（10月13日の時事解説で取り上げました）[3]【要確認】。文書の日付は9月15日なので、この延長は反映されていません。
+**光学のSentinel-2は、2Bと2Cが基本の構成です。** 2機で5日の回帰周期、中緯度では2〜3日で撮れる、とされています[2]。退役を延ばしているSentinel-2Aは「例外的な一時的な延長の観測」と位置づけられ、文書の時点では2026年12月31日まで、欧州と熱帯のアフリカ・南米は10日ごと、それ以外の地域は20日ごとの再観測です[2]。この延長はその後、2027年末まで延ばすと10月9日に発表されています（10月13日の時事解説で取り上げました）[3]。文書の日付は9月15日なので、この延長は反映されていません。
 
 ## 発注する側にとっての意味
 
@@ -63,19 +63,3 @@
 1. Copernicus Data Space Ecosystem「Sentinel High Level Operations Plan updated to version 4.0」（2026年11月12日） https://dataspace.copernicus.eu/news/2026-11-12-sentinel-high-level-operations-plan-updated-version-40
 2. ESA「Sentinel High Level Operations Plan」Issue 4.0（COPE-S1OP-EOPG-PL-15-0020、2026年9月15日、PDF） https://sentiwiki.copernicus.eu/web/document-library （文書庫の「Sentinel High Level Operations Plan」）
 3. Copernicus Sentinel Online「Sentinel-2A Extension Campaign to Continue Until the End of 2027」（2026年10月9日） https://sentinels.copernicus.eu/-/sentinel-2a-extension-campaign-to-continue-until-the-end-of-2027
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- 公開の知らせの日付（2026年11月12日）、「the reference document for operating the Copernicus Sentinel missions」、観測の方針（どの地域を、どの頻度で、どのモードで）、更新の理由（衛星の構成の変化、利用者の要望、運用の教訓）、Sentinel-1・2の観測計画が別に公開されていることは、出典1の記載です
-- 文書の日付（Date of Issue 15/09/2026）と文書番号、「Issue 4 provides further updates of the Sentinel-1 and Sentinel-2 observation scenarios」「as a result of the 2025 revision process」（1.2節）は、出典2の記載です
-- 「The observation scenario is currently maintained with Sentinel-1C and Sentinel-1D」「in order to provide continuity of the time series」、180度（mean anomaly delta of 180 deg）、6日の回帰周期（4.3.2.2節）、稼働時間の上限（1A・1Bは合計25分、1C・1Dは30分。4.3.2.1節）は、出典2の記載です。25分・30分が「1周回あたり」の上限かどうかは、原文で確かめてください。本文では「衛星1機あたりの上限」とだけ書いています
-- 「Land masses not covered by higher-priority observation strategies are routinely acquired in IWS VV+VH mode」「The baseline objective is to provide a 12-day interferometric revisit using one of the two satellites」（9.2.5節）、欧州の地震・火山地域は両方向で6日の干渉SAR、「Outside Europe, the baseline acquisition plan ensures 12 days interferometric revisit」、「selected high-priority areas, such as regions affected by recent earthquakes or volcanic eruptions」（9.2.6節）は、出典2の記載です。「能力の範囲で」は、この節の趣旨を訳した言い方です。原文の語を確かめてください
-- 観測シナリオが地図（モード、偏波、上昇・下降、再観測の間隔）とKMLで公開されること（9.3節）、「The observation scenario is anticipated to evolve during the course of routine operations」（9.1節）、「day-to-day routine changes during full operations will be done at the discretion of ESA」（8.4節）は、出典2の記載です
-- Sentinel-2の基本の構成（2Bと2C。4.3.3.2節）、5日の回帰周期と中緯度で2〜3日、Sentinel-2Aの「exceptional」「temporary extension campaign」、2025年3月13日からの延長、文書の時点で2026年12月31日まで、欧州と熱帯のアフリカ・南米は10日ごと、それ以外は20日ごと（10.3節）は、出典2の記載です
-- 【要確認】Sentinel-2Aの延長が2027年末まで延びたこと（出典3、2026年10月9日）は、10月13日の時事解説で確かめた内容を引いています。この下書きを作る環境からは出典3のページを開き直せませんでした。公開前に出典3を開いて確かめてください
-- 「日本は欧州の外に入る」は、文書の区分（欧州と欧州の外）からの読みです。文書は日本について個別には書いていません。日本の個別の観測計画は、観測シナリオの地図とKMLで確かめてください
-- 「月に2〜3回の観測で傾向を追うには十分」「動きの向きを分けて知るには両方向のデータが要る」「国内の衛星や商用の衛星と組み合わせる」は、この記事での読みと助言で、出典にそのままの記述はありません。「干渉SARには植生や積雪、観測条件の制約がある」は、出典にはない一般的な補足です
-- 出典2のアドレスは文書庫のページです。PDFへの直接のアドレスは長い識別子を含むので、文書庫から「Sentinel High Level Operations Plan」を開く形にしています
-- この下書きは、原文（英語）を機械で読み取った内容をもとに書いています。数字と言い回しを原文で確かめてください

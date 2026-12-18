@@ -6,7 +6,7 @@
 - 環境省のマニュアルが示す精度の目安と、導入した県の変化
 - データの価格と、費用の試算が公開されている範囲
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-subsidence-wide-area&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-subsidence-wide-area&utm_content=top#quiz>>
 
 ## どんな使い方か
 
@@ -40,7 +40,7 @@
 
 **短い期間の変化は読みにくい。** 短期間の変動には沈下以外の影響が混ざりやすく、沈下が続いている最中のデータでは正確な変動を把握できないとされています[2]。
 
-**衛星が測るのは、視線方向の動き。** 干渉解析で分かるのは、衛星に近づく動きと遠ざかる動きです。上下の量に直すには、軌道の違う観測の組み合わせや水準測量の補正が要ります【要確認】。また、沈下の原因である地下水の水位や地層の状態は、衛星では分かりません【要確認】。
+**衛星が測るのは、視線方向の動き。** 干渉解析で分かるのは、衛星に近づく動きと遠ざかる動きです。上下の量に直すには、軌道の違う観測の組み合わせや水準測量の補正が要ります。また、沈下の原因である地下水の水位や地層の状態は、衛星では分かりません。
 
 ## （仮）自社の業務に入れるなら
 

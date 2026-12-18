@@ -1,0 +1,39 @@
+# note記事「現金給付の対象地域を衛星データの貧困地図で選ぶ」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星の富の推計が行う
+    items:
+    - 約2.4km四方ごとの豊かさを推計する
+    - 郡ごとに人口で重み付けした平均を出す
+    - 郡に貧しさの順位を付ける
+  right:
+    title: 政府と人が行う
+    items:
+    - 何郡を対象にするかを決める
+    - 個人を携帯電話の記録などで選ぶ
+    - 調査で推計と結果を確かめる
+  note: 衛星で選べるのは地域まで。世帯や個人は別のデータで選ぶ
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 分かるのは地域の平均
+    text: 世帯や個人の貧しさは分からない
+    role: none
+  - title: 郡の推計と調査の相関は0.57
+    text: 2018〜19年の家計調査との比較
+    role: none
+  - title: 近隣の国のデータで学習
+    text: その国の実情とずれが残る
+    role: none
+  - title: 携帯電話がないと届かない
+    text: 農村の女性の保有は33%
+    role: none
+  - title: 推計は古くなる
+    text: 更新の間隔を確かめて使う
+    role: none

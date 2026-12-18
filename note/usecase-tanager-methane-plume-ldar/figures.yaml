@@ -1,0 +1,39 @@
+# note記事「メタンの漏れを施設ごとに衛星データで撮る：Carbon MapperのTanager-1」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星とCarbon Mapperが行う
+    items:
+    - 施設の単位でプルームを撮る
+    - 発生源の位置と排出量を見積もる
+    - 検出結果を公開する
+  right:
+    title: 事業者と規制当局が行う
+    items:
+    - どの設備かを現地で突き止める
+    - 修理や運転の変更をする
+    - 報告の数字を見直す
+  note: 位置の誤差は約50m。設備の特定と修理は現地の仕事
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 検出下限は条件つき
+    text: 風速3m/s・反射率25%での値
+    role: none
+  - title: 位置の誤差は約50m
+    text: 設備が密な所は特定できない
+    role: none
+  - title: 使えない画像がある
+    text: 雲、煙、もや、夜
+    role: none
+  - title: 撮った瞬間しか写らない
+    text: 作業のときだけの漏れは逃す
+    role: none
+  - title: 公開は撮影から30日後
+    text: 早く欲しければ契約が要る
+    role: none

@@ -84,3 +84,147 @@ figures:
         text: 個別の量は混ざる
       - title: 消えたフレア
         text: メタン漏れは見えない
+
+  # ここから下は日本語の事例動画（video/usecase-gas-flaring-viirs-tracker）の絵の図（type: illust）
+  - id: v-scheme
+    type: illust
+    alt: ガスフレアの追跡の仕組みを3コマで。1、油田で燃やされるガスの炎の熱を、米国の衛星のVIIRSが夜に捉える。約1,100℃以上の熱源だけを選ぶ。2、熱の放射の強さを、燃やしたガスの量に換算する。3、世界銀行がフレアの地点ごと・国ごとの年間の推定値を毎年公表する
+    note: 出どころ：世界銀行 GFMR「Global Gas Flaring Data」、「Global Gas Flaring Tracker Report」（2026年6月）
+    panels:
+      - bg: night
+        ground: sand
+        caption: 夜、炎の熱を衛星で捉える
+        role: satellite
+        art:
+          - {a: satellite, x: .66, y: .16, size: .8}
+          - {a: moon, x: .14, y: .14, size: .55}
+          - {a: light, from: [.64, .24], to: [.4, .8], size: .45}
+          - {a: factory, x: .74, y: .9, size: .75, smoke: false}
+          - {a: fire, x: .38, y: .84, size: .75}
+          - {a: label, x: .26, y: .42, text: "約1,100℃以上", color: warm}
+      - bg: office
+        ground: floor
+        caption: 熱の強さを、ガスの量に換算
+        role: satellite
+        art:
+          - {a: person, x: .24, y: .98, pose: laptop, face: flat, shirt: "#2f6fb3", hair: short, skin: 1, size: 1.15}
+          - {a: fire, x: .58, y: .62, size: .5}
+          - {a: calendar, x: .86, y: .5, size: .6, text: 毎晩}
+          - {a: board, x: .74, y: .98, size: .7}
+          - {a: say, x: .68, y: .16, text: 熱→ガスの量}
+      - bg: day
+        ground: city
+        caption: 地点ごと・国ごとに毎年公表
+        role: human
+        art:
+          - {a: gov, x: .26, y: .84, size: .75}
+          - {a: map, x: .7, y: .5, size: .8}
+          - {a: pin, x: .62, y: .46, size: .45}
+          - {a: doc, x: .8, y: .8, size: .5, title: 年次報告}
+          - {a: label, x: .4, y: .16, text: 無償で公開, color: navy}
+
+  - id: v-numbers
+    type: illust
+    alt: 2025年の数字を3コマで。1、世界のフレア量は167bcm（10億立方メートル）で、2024年の157bcmから6%増えた。2、ロシア、イラン、イラクなど9か国で世界のフレア量の83%を占め、石油生産は世界の46%にとどまる。3、燃やされたガスの価値は推定540億ドル、排出は二酸化炭素換算で4億2,900万トン
+    note: 出どころ：世界銀行「Global Gas Flaring Tracker Report」（2026年6月）。bcmは10億m³
+    panels:
+      - bg: night
+        ground: sand
+        caption: 2025年は167bcm
+        role: satellite
+        art:
+          - {a: fire, x: .2, y: .9, size: .7}
+          - {a: fire, x: .8, y: .9, size: .55}
+          - {a: factory, x: .5, y: .92, size: .55, smoke: false}
+          - {a: satellite, x: .82, y: .16, size: .5}
+          - {a: big, x: .45, y: .36, text: "167", unit: bcm, size: .85}
+      - bg: day
+        ground: sea
+        caption: 9か国で世界の83%
+        role: none
+        art:
+          - {a: earth, x: .3, y: .56, size: .8}
+          - {a: flag, x: .7, y: .9, size: .6}
+          - {a: fire, x: .84, y: .92, size: .45}
+          - {a: magnifier, x: .5, y: .72, size: .45}
+          - {a: big, x: .68, y: .3, text: "83", unit: "%", size: .8}
+      - bg: dusk
+        ground: sand
+        caption: 燃やした価値は推定540億ドル
+        role: human
+        art:
+          - {a: coins, x: .26, y: .94, size: .9}
+          - {a: fire, x: .7, y: .9, size: .7}
+          - {a: cloud, x: .74, y: .3, size: .7}
+          - {a: person, x: .48, y: .98, pose: think, face: worried, shirt: "#12314f", size: .9, flip: true}
+          - {a: big, x: .34, y: .3, text: "540", unit: 億ドル, size: .7}
+
+  - id: v-split
+    type: illust
+    between: ＋
+    alt: 衛星と人の分担。左、衛星の推定が示すのは、フレアの地点と年間の推定量、国や鉱区ごとの傾向。右、人が行うのは、施設台帳と突き合わせて持ち主を特定し、推定と自己申告の差の大きい施設を現地で実測し、回収設備を入れる順番を決めること
+    panels:
+      - bg: space
+        ground: none
+        caption: 衛星：どこで、年にどれだけ
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .74, size: .75}
+          - {a: satellite, x: .28, y: .2, size: .8}
+          - {a: light, from: [.3, .28], to: [.5, .6], size: .45}
+          - {a: calendar, x: .82, y: .26, size: .85, text: 毎年}
+          - {a: label, x: .5, y: .95, text: 地点と推定量, color: navy}
+      - bg: day
+        ground: sand
+        caption: 人：台帳と照合し、現地で測る
+        role: human
+        art:
+          - {a: person, x: .22, y: .98, pose: hold, face: flat, shirt: "#ff6b2c", hair: bun, skin: 2, size: 1.1}
+          - {a: factory, x: .66, y: .9, size: .7, smoke: false}
+          - {a: fire, x: .88, y: .88, size: .45}
+          - {a: doc, x: .48, y: .74, size: .55, title: 施設台帳}
+          - {a: say, x: .76, y: .14, text: どの施設の炎？}
+
+  - id: v-limits
+    type: illust
+    cols: 2
+    alt: 2026年時点の4つの限界。1、推定値であって、現地の実測ではない。2、画素は約750m四方で、近くのフレアが1つに混ざる。3、2026年に較正の方法が変わり、過去の数字も直された。4、消えて漏れているフレアは熱として見えず、燃えずに漏れるメタンは測れない
+    note: 出どころ：世界銀行「Global Gas Flaring Tracker Report」（2026年6月）、GFMR「Global Gas Flaring Data」
+    panels:
+      - bg: day
+        ground: sand
+        caption: 推定値で、実測ではない
+        role: none
+        art:
+          - {a: factory, x: .3, y: .9, size: 1.1, smoke: false}
+          - {a: magnifier, x: .64, y: .56, size: 1.1}
+          - {a: question, x: .86, y: .26, size: 1.0}
+          - {a: fire, x: .78, y: .92, size: .8}
+      - bg: night
+        ground: sand
+        caption: 約750mの画素で混ざる
+        role: none
+        art:
+          - {a: satellite, x: .78, y: .2, size: 1.1}
+          - {a: fire, x: .2, y: .9, size: .9}
+          - {a: fire, x: .4, y: .9, size: .8}
+          - {a: factory, x: .66, y: .92, size: .8, smoke: false}
+          - {a: label, x: .3, y: .4, text: 約750m, color: warm}
+      - bg: office
+        ground: floor
+        caption: 2026年に換算が変わった
+        role: none
+        art:
+          - {a: calendar, x: .24, y: .36, size: 1.2, text: "2026"}
+          - {a: doc, x: .58, y: .62, size: 1.1, title: 過去の数字}
+          - {a: person, x: .84, y: .98, pose: think, face: surprised, shirt: "#8a949c", size: 1.2, flip: true}
+      - bg: dusk
+        ground: sand
+        caption: 消えた炎の漏れは見えない
+        role: none
+        art:
+          - {a: factory, x: .4, y: .92, size: 1.1, smoke: false}
+          - {a: cloud, x: .5, y: .5, size: 1.0}
+          - {a: label, x: .34, y: .26, text: 燃えずに漏れるガス, to: [.46, .44], color: warm}
+          - {a: satellite, x: .82, y: .18, size: 1.0}
+          - {a: check, x: .82, y: .64, size: .9, ok: false}

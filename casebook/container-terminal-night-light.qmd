@@ -46,7 +46,7 @@ categories: [安全保障・物流, 研究, 国内]
 
 **1枚の範囲は3.5km×2.3kmで、定期観測の仕組みはない。** CE-SAT-IIBの観測範囲は3.5km×2.3km、再訪は約5日です\[2\]。論文は、夜間光を観測できる衛星は少なく、コンステレーション（多数機の群）はまだないとしています\[1\]。今回の画像も、通常は品質を保証できないとして切り落とす端の部分を、特別に含めて提供されたものです\[1\]。
 
-**雲があると撮れない。** 可視光で夜の照明を見る方法なので、雲に覆われた夜は使えません【要確認】。論文に雲の記述はなく、一般的な知識から書いています。
+**雲があると撮れない。** 可視光で夜の照明を見る方法なので、雲に覆われた夜は使えません。論文に雲の記述はなく、一般的な知識から書いています。
 
 ## （仮）自社の業務に入れるなら
 
@@ -116,13 +116,3 @@ categories: [安全保障・物流, 研究, 国内]
 1. Hiroki Murata, Ryuichi Shibasaki, Naoto Imura, Katsuhiro Nishinari "Identifying the operational status of container terminals from high-resolution nighttime-light satellite image for global supply chain network optimization"（Frontiers in Remote Sensing, Vol.4, 2023年7月26日公開、CC BY） <https://www.frontiersin.org/journals/remote-sensing/articles/10.3389/frsen.2023.1229745/full>
 2. 一般財団法人リモート・センシング技術センター「衛星情報データベース CE-SAT-IIB」（地上解像度5.1m、観測範囲3.5km×2.3km、再訪頻度約5日、2026年11月閲覧） <https://www.restec.or.jp/satellite/ce-sat-2b.html>
 3. キヤノン電子株式会社「弊社 超小型人工衛星 3 号機 CE-SAT-ⅡB 軌道投入 成功」（ニュースリリース、2020年10月29日） <https://www.canon-elec.co.jp/files/media/2020/10/20201029_newsrelease.pdf>
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- **雲の影響**：出典1に雲の記述はありません。可視光で夜の照明を見る方法なので雲に遮られるという説明は、一般的な知識から書いています
-- **東京港の取扱量と待ち時間**：486万TEU（2021年）と、トレーラーの待ち時間30分〜2時間47分（2022年12月の調査）は、出典1が東京都港湾局と東京都トラック協会の資料を引いて書いている数字です。原典は確かめていません
-- **衛星の分解能の数字**：DMSP/OLS 3,000m、VIIRS 740m、珞珈一号130m、JL1-3B 0.92mは、出典1の記述です。各衛星の公式資料とは照合していません
-- **AISのデータが有償**：出典1はLloyd's List Intelligenceのデータを使っていますが、費用は書かれていません。「有償のサービスが多い」は一般的な知識から書いています
-- **再訪頻度**：約5日は出典2の記載です。夜間の撮影がその頻度で注文できるかは確かめていません

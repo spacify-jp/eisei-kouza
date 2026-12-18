@@ -1,0 +1,40 @@
+# note記事「小売の決算を駐車場の衛星データで先読みする」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 駐車場の車を数える
+    - 埋まり具合を出す
+    - 前年の同じ店と比べる
+  right:
+    title: 人が行う
+    items:
+    - 数え間違いを確かめる
+    - ほかのデータと並べる
+    - 売買や出店を決める
+  note: 埋まり具合＝車の数÷駐車できる台数。見るのは前年との差
+- id: fig-2
+  type: bar
+  alt: 画像の対象になっていた店の割合
+  unit: '%'
+  source: Katonaほか（2025年）の本文と付録。2011〜2017年、米国の小売44社
+  items:
+  - label: 44社の平均
+    value: 58
+    muted: true
+  - label: エルポヨロコ
+    value: 86
+    note: 飲食
+  - label: ホームデポ
+    value: 61
+    note: 住宅用品
+  - label: ウォルマート
+    value: 18
+    note: 総合
+  - label: スターバックス
+    value: 8
+    note: 飲食

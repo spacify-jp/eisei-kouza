@@ -1,0 +1,104 @@
+# 検定対策の動画「小型衛星と衛星コンステレーション、その打ち上げ方」（exam-ch01-s7）の図。事実は台本と講座の第1章 s7 にあるものだけ。
+# 動画の図は絵で描く（illust。2026-12-10 佐藤さんの決定）
+figures:
+  - id: smallsat
+    type: illust
+    between: "≠"
+    alt: 小型衛星とキューブサットの区別。左は重さで呼ぶ小型衛星。NASAは180kg未満の宇宙機を小型衛星と呼び、100〜180kgをミニ衛星、10〜100kgをマイクロ衛星、1〜10kgをナノ衛星と分けている。右は形の規格のキューブサット。10cm角の立方体を1単位（1U）とし、1999年に大学が教育と宇宙探査のために考えた。1.5U、2U、3U、6U、12Uといった大きさがある
+    note: 出どころ：NASA「What are SmallSats and CubeSats?」
+    panels:
+      - bg: space
+        ground: none
+        caption: "小型衛星は、重さで呼ぶ"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .86, size: 0.9}
+          - {a: satellite, x: .3, y: .3, size: 0.7}
+          - {a: satellite, x: .8, y: .4, size: 0.45, kind: sar}
+          - {a: big, x: .45, y: .6, text: "180", unit: kg未満, size: 0.8}
+          - {a: label, x: .74, y: .16, text: "NASAの分け方", color: navy}
+      - bg: office
+        ground: floor
+        caption: "キューブサットは、形の規格"
+        role: gold
+        art:
+          - {a: books, x: .2, y: .9, size: 0.8}
+          - {a: satellite, x: .55, y: .3, size: 0.5}
+          - {a: person, x: .82, y: .98, pose: point, face: smile, shirt: "#3f8f4a", hair: long, size: 1.15, flip: true}
+          - {a: big, x: .45, y: .64, text: "10", unit: cm角＝1U, size: 0.75, color: navy}
+          - {a: label, x: .3, y: .14, text: "1999年 大学が考案", color: warm}
+
+  - id: constellation
+    type: illust
+    between: "→"
+    alt: 1機の衛星では同じ場所を数日おきにしか見られないが、機数を増やせば撮る回数を増やせる。国内の民間の小型SAR衛星を合わせて、2027年度末までに1日約80回以上の撮影をめざしている。災害の直後や工事の進み具合のように、今の状況を続けて追う使い方ができる
+    note: 出どころ：内閣府 宇宙開発戦略推進事務局「宇宙政策基礎資料」（2026年2月）
+    panels:
+      - bg: day
+        ground: city
+        caption: "1機だと、数日おき"
+        role: none
+        art:
+          - {a: satellite, x: .3, y: .2, size: 0.7, kind: sar}
+          - {a: calendar, x: .75, y: .36, size: 0.85, text: "数日"}
+          - {a: office, x: .3, y: .92, size: 0.7, floors: 3}
+          - {a: person, x: .72, y: .98, pose: think, face: worried, shirt: "#2f6fb3", size: 1.1, flip: true}
+      - bg: dusk
+        ground: city
+        caption: "機数を増やすと、撮る回数が増える"
+        role: satellite
+        art:
+          - {a: satellite, x: .15, y: .16, size: 0.5, kind: sar}
+          - {a: satellite, x: .45, y: .12, size: 0.5, kind: sar}
+          - {a: satellite, x: .78, y: .18, size: 0.5, kind: sar}
+          - {a: big, x: .5, y: .5, text: "約80", unit: 回/日 以上, size: 0.9}
+          - {a: flood, x: .25, y: .95, size: 0.8}
+          - {a: person, x: .8, y: .98, pose: laptop, face: smile, shirt: "#ff6b2c", size: 1.1, flip: true}
+
+  - id: launch
+    type: illust
+    cols: 2
+    nobadge: true
+    height: 210
+    alt: 衛星の打ち上げ方4つ。大型の衛星や決まった軌道が欠かせない衛星は、主として打ち上げると軌道と日程を衛星に合わせて決められる（例 H3ロケット3号機でだいち4号）。相乗りは費用を抑えやすいが軌道と日程は主となる衛星に合わせる（例 H-IIAでしずくと小型の副衛星）。ISSからの放出はISSの軌道から始まる（例 2012年にきぼうから放出）。小型ロケットは小型衛星に合わせて選びやすい（例 QPS研究所の衛星をエレクトロンで）
+    panels:
+      - bg: day
+        ground: sand
+        caption: "大きな衛星を主に"
+        role: satellite
+        art:
+          - {a: rocket, x: .3, y: .95, size: 1.15}
+          - {a: satellite, x: .72, y: .3, size: 0.85}
+          - {a: person, x: .72, y: .98, pose: point, face: smile, shirt: "#12314f", size: 1.0, flip: true}
+          - {a: label, x: .62, y: .1, text: "軌道を選べる", color: navy}
+      - bg: dusk
+        ground: sand
+        caption: "相乗り"
+        role: gold
+        art:
+          - {a: rocket, x: .3, y: .95, size: 1.15}
+          - {a: satellite, x: .7, y: .28, size: 0.8}
+          - {a: satellite, x: .82, y: .55, size: 0.4}
+          - {a: coins, x: .62, y: .95, size: 1.0}
+          - {a: label, x: .55, y: .1, text: "主の衛星に合わせる", color: red}
+      - bg: space
+        ground: none
+        caption: "ISSから放出"
+        role: human
+        art:
+          - {a: earth, x: .5, y: .82, size: 1.1}
+          - {a: iss, x: .38, y: .3, size: 0.5}
+          - {a: satellite, x: .7, y: .45, size: 0.35}
+          - {a: satellite, x: .85, y: .55, size: 0.3}
+          - {a: label, x: .7, y: .12, text: "ISSの軌道から", color: navy}
+      - bg: night
+        ground: sea
+        caption: "小型ロケット"
+        role: satellite
+        art:
+          - {a: rocket, x: .25, y: .62, size: 1.0, fly: true}
+          - {a: satellite, x: .55, y: .2, size: 0.45, kind: sar}
+          - {a: satellite, x: .8, y: .32, size: 0.45, kind: sar}
+          - {a: satellite, x: .3, y: .15, size: 0.45, kind: sar}
+          - {a: boat, x: .78, y: .97, size: 0.7}
+          - {a: label, x: .62, y: .62, text: "時期を決めやすい", color: warm}

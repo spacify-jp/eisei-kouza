@@ -8,7 +8,7 @@
 - 2026年時点の限界。観測の間隔、南北方向の動き、大きな変位、そして前兆のない崩壊は衛星では分からないこと
 - 道路管理者の点検の流れのどこに入れるか、受け取るデータで何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-road-slope-insar-screening&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-road-slope-insar-screening&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -42,7 +42,7 @@
 
 **誤差で「変状あり」と出ることがある。** 電離層の電子密度、大気、地球全体の動きの影響で誤差が出ます。1組の画像だけの解析では沈下と隆起が逆に出ることもあるため、時系列解析で全体の傾向として見ることが勧められています[1]。近くに高い山や防風柵などの障害物があると解析できない場合もあります[1]。
 
-**前兆のない崩壊は、予知できない。** 豪雨や地震で前兆現象なしに起きる斜面崩壊を衛星SARで予知することはできません[1]。衛星が示すのは「動いている場所」で、崩れる時期や、動きの原因が地下水か構造物の劣化かは、現地の調査で確かめることになります【要確認】。
+**前兆のない崩壊は、予知できない。** 豪雨や地震で前兆現象なしに起きる斜面崩壊を衛星SARで予知することはできません[1]。衛星が示すのは「動いている場所」で、崩れる時期や、動きの原因が地下水か構造物の劣化かは、現地の調査で確かめることになります。
 
 ## （仮）自社の業務に入れるなら
 

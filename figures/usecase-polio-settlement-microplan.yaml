@@ -1,0 +1,85 @@
+# ユースケースの記事「予防接種の行き漏れを衛星データの集落地図で減らす」の図。
+figures:
+- id: split
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 集落の場所を拾う
+    - 大きさで分ける
+    - 人が住んでいそうかを見る
+  right:
+    title: 人が行う
+    items:
+    - 集落の名前を集める
+    - チームの担当を割り振る
+    - 接種できたかを確かめる
+  note: 分かるのは、行く場所の漏れまで。接種の記録は別にとる
+- id: borno
+  type: bar
+  alt: ボルノ州の集落の判読の結果
+  unit: 集落
+  source: Higginsほか（2019年）。2017年12月時点、合計1万1,927
+  items:
+  - label: 人が住む
+    value: 8062
+    note: 優先
+  - label: 一部が無人
+    value: 662
+    note: 優先
+  - label: 無人
+    value: 3203
+    note: 後回し
+    muted: true
+- id: limits
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 名前は写らない
+    text: 現地の案内人に聞いて集める
+    role: none
+  - title: 判読は外れる
+    text: 現地の情報との一致は84.3%
+    role: none
+  - title: 地図は古くなる
+    text: ボルノ州の更新は年1回
+    role: none
+  - title: 接種は分からない
+    text: 通っても、済んだとは限らない
+    role: none
+- id: flow
+  type: flow
+  alt: 集落の地図から接種の計画までの流れ
+  steps:
+  - title: 一覧と比べる
+    text: 計画にない集落を数える
+    who: satellite
+  - title: 集落を拾う
+    text: 差の大きい区だけ
+    who: satellite
+  - title: 名前を集める
+    text: 地元の案内人と回る
+    who: human
+  - title: 担当を割振り
+    text: 集落と日付を決める
+    who: human
+  - title: 漏れを追う
+    text: 通っていない集落へ
+    who: human
+- id: scale
+  type: scale
+  alt: 効きやすい条件から、効きにくい条件まで
+  left: 効きやすい
+  right: 効きにくい
+  items:
+  - title: 地図のない農村
+    text: 散らばる集落
+  - title: 入れない地域
+    text: 訪ねる順を決める
+  - title: 移動する人々
+    text: 季節で場所が変わる
+  - title: 密集した都市
+    text: 住民の記録が先

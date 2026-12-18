@@ -1,0 +1,88 @@
+# ユースケースの記事「制裁逃れの石油の荷揚げを衛星データで数える」の図。
+figures:
+- id: split
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 港に船がいるかを写す
+    - 船の長さと形を測る
+    - 施設の増設を記録する
+  right:
+    title: 人が行う
+    items:
+    - 船の名前を割り出す
+    - 登記と書類で持ち主を追う
+    - 取引を止めるか決める
+  note: 積み荷の中身は写らない。量は仮定を置いた推定
+- id: laden
+  type: bar
+  alt: 積んでいた割合の仮定で、推定量が変わる
+  unit: 万バレル
+  source: RUSI、2021年12月。75%と50%の量は、90%の推定からこの記事で計算
+  items:
+  - label: 国連の年間の上限
+    value: 50
+    note: 2017年に決定
+    muted: true
+  - label: 90%積んでいた
+    value: 67
+    note: RUSIの推定
+  - label: 75%積んでいた
+    value: 56
+    note: 上限を超える
+  - label: 50%積んでいた
+    value: 37
+    note: 上限に届かない
+- id: limits
+  type: cards
+  alt: この使い方の4つの限界
+  columns: 2
+  items:
+  - title: 積み荷は見えない
+    text: 量は「何割積んだか」の仮定
+    role: none
+  - title: 写らない日がある
+    text: 画像の間に来た船は数に入らない
+    role: none
+  - title: 名前は写らない
+    text: 形とデータベースで割り出す
+    role: none
+  - title: 違反は決められない
+    text: 信号を切る正当な理由もある
+    role: none
+- id: flow
+  type: flow
+  alt: 航跡の点検から引受けの判断までの流れ
+  steps:
+  - title: 航跡を点検
+    text: 過去のAISの履歴
+    who: satellite
+  - title: 空白を選ぶ
+    text: 危険な海域だけ
+    who: human
+  - title: 画像で確認
+    text: 途切れた日と場所
+    who: satellite
+  - title: 船主に聞く
+    text: 理由と積み荷の書類
+    who: human
+  - title: 判断し記録
+    text: 引き受けるか、断るか
+    who: human
+- id: scale
+  type: scale
+  alt: 効きやすい条件から、効きにくい条件まで
+  left: 効きやすい
+  right: 効きにくい
+  items:
+  - title: 施設の増設
+    text: タンク、桟橋
+  - title: 決まった場所
+    text: 港の荷揚げ
+  - title: 沖合の積み替え
+    text: 場所と時刻が読めない
+  - title: 積み荷と相手
+    text: 書類で調べる

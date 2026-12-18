@@ -1,0 +1,143 @@
+# Figures for the English use-case video (usecase-cems-earthquake-damage-grading-en). Drawn as pictures (type: illust).
+# Facts only from casebook/cems-earthquake-damage-grading.qmd, checked on 2026-12-11 against
+# CEMS Information Bulletin 165 (10 Feb 2023), JRC report JRC133280 (10 Feb 2023) and the IEEE JSTARS review (2025).
+figures:
+  - id: timeline
+    type: illust
+    alt: Three panels in time order. At 01:17 UTC on 6 February 2023 a magnitude 7.8 earthquake strikes south-east Türkiye at night. At 04:43 UTC, under four hours later, the European Commission activates the Copernicus Emergency Management Service on behalf of the Turkish disaster agency AFAD. Forty hours after activation, the first damage grading map is delivered, for the Afşin area.
+    note: "Source: Copernicus EMS, Information Bulletin 165 (10 Feb 2023)"
+    panels:
+      - bg: night
+        ground: city
+        caption: "6 Feb, 01:17 UTC"
+        role: none
+        art:
+          - {a: moon, x: .82, y: .16, size: .7}
+          - {a: house, x: .26, y: .9, size: 1.0}
+          - {a: office, x: .62, y: .92, size: .8, floors: 4}
+          - {a: person, x: .86, y: .98, pose: think, face: worried, shirt: "#8a949c", flip: true}
+          - {a: big, x: .38, y: .3, text: "M7.8", size: .8, color: "#f7c234"}
+      - bg: office
+        ground: floor
+        caption: "04:43 UTC: activated"
+        role: human
+        art:
+          - {a: gov, x: .3, y: .74, size: .75}
+          - {a: phone, x: .1, y: .42, size: .55}
+          - {a: person, x: .72, y: .98, pose: laptop, face: flat, shirt: "#ff6b2c", hair: bun, skin: 1}
+          - {a: laptop, x: .72, y: .82, size: .6}
+          - {a: label, x: .6, y: .2, text: "Under 4 hours", color: red}
+      - bg: space
+        ground: none
+        caption: "+40 h: first map"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .66, size: .75}
+          - {a: satellite, x: .52, y: .22, size: .9}
+          - {a: light, from: [.52, .3], to: [.5, .7], size: .6}
+          - {a: map, x: .82, y: .5, size: .6}
+          - {a: big, x: .2, y: .32, text: "40", unit: hours, size: .75}
+
+  - id: results
+    type: illust
+    alt: Three panels showing the results as of 10 February 2023. 53 maps were delivered in four days, covering 20 areas. About 4,042 buildings or building blocks were estimated as possibly damaged or destroyed. 72 kilometres of road were estimated as possibly damaged or destroyed.
+    note: "As of 10 Feb 2023. Estimates, not confirmed counts. Source: Copernicus EMS Bulletin 165"
+    panels:
+      - bg: office
+        ground: floor
+        caption: "53 maps, 20 areas"
+        role: satellite
+        art:
+          - {a: map, x: .26, y: .56, size: .8}
+          - {a: doc, x: .52, y: .62, size: .55}
+          - {a: person, x: .8, y: .98, pose: hold, face: smile, shirt: "#2f6fb3", hair: long, flip: true}
+          - {a: big, x: .38, y: .2, text: "53", unit: maps, size: .8}
+      - bg: day
+        ground: city
+        caption: "Buildings or blocks"
+        role: none
+        art:
+          - {a: house, x: .22, y: .92, size: .9}
+          - {a: office, x: .55, y: .93, size: .8, floors: 4}
+          - {a: house, x: .85, y: .9, size: .8, roof: "#8a949c"}
+          - {a: pin, x: .55, y: .5, size: .6}
+          - {a: big, x: .5, y: .2, text: "4,042", size: .8}
+      - bg: day
+        ground: grass
+        caption: "Roads"
+        role: none
+        art:
+          - {a: car, x: .3, y: .9, size: .9}
+          - {a: mountain, x: .78, y: .8, size: .8}
+          - {a: pin, x: .62, y: .62, size: .55}
+          - {a: big, x: .42, y: .24, text: "72", unit: km, size: .8}
+
+  - id: roles
+    type: illust
+    alt: Two panels. On the left, the satellite side - very high resolution optical satellites image the damaged area from above, and analysts read the images by eye and map damaged buildings and roads. On the right, the people on the ground - the disaster agency decides which districts get rescue teams and supplies first, and field teams confirm the damage on site.
+    between: "+"
+    panels:
+      - bg: day
+        ground: city
+        caption: "Satellite: image and map"
+        role: satellite
+        art:
+          - {a: satellite, x: .5, y: .14, size: .8}
+          - {a: light, from: [.5, .22], to: [.45, .72], size: .6}
+          - {a: person, x: .2, y: .98, pose: laptop, face: flat, shirt: "#2f6fb3"}
+          - {a: magnifier, x: .8, y: .6, size: .6}
+          - {a: label, x: .7, y: .38, text: "Read by eye", color: navy}
+      - bg: day
+        ground: city
+        caption: "People: decide and check"
+        role: human
+        art:
+          - {a: gov, x: .22, y: .78, size: .6}
+          - {a: car, x: .58, y: .92, size: .7, color: "#e0403a"}
+          - {a: person, x: .86, y: .98, pose: point, face: flat, shirt: "#ff6b2c", flip: true}
+          - {a: map, x: .5, y: .38, size: .5}
+          - {a: label, x: .5, y: .14, text: "Where first?", color: red}
+
+  - id: limits
+    type: illust
+    alt: Four limits in a 2 by 2 grid. Clouds block the view, so many images had to be ordered. The satellite looks from above, so facade and internal damage are not seen. Moderate and heavy damage look alike and are often confused. Only some areas could be assessed building by building.
+    note: "Sources: Copernicus EMS Bulletin 165; JRC133280 (10 Feb 2023); IEEE JSTARS review (2025)"
+    cols: 2
+    height: 230
+    panels:
+      - bg: day
+        ground: city
+        caption: "Clouds: order again"
+        role: none
+        art:
+          - {a: satellite, x: .8, y: .16, size: 1.0}
+          - {a: cloud, x: .5, y: .42, size: 1.8, dark: true}
+          - {a: house, x: .3, y: .92, size: 1.2}
+          - {a: calendar, x: .85, y: .62, size: .8}
+      - bg: day
+        ground: city
+        caption: "Walls, inside: unseen"
+        role: none
+        art:
+          - {a: satellite, x: .45, y: .16, size: .95}
+          - {a: light, from: [.45, .24], to: [.45, .55], size: .8}
+          - {a: office, x: .45, y: .93, size: 1.1, floors: 3}
+          - {a: question, x: .8, y: .55, size: 1.0}
+      - bg: plain
+        ground: city
+        caption: "Moderate or heavy?"
+        role: none
+        art:
+          - {a: house, x: .2, y: .9, size: 1.2}
+          - {a: house, x: .55, y: .9, size: 1.2, roof: "#8a949c"}
+          - {a: person, x: .87, y: .98, pose: think, face: worried, shirt: "#3f8f4a", flip: true, size: 1.4}
+          - {a: magnifier, x: .38, y: .36, size: .9}
+      - bg: day
+        ground: city
+        caption: "Some areas by building"
+        role: none
+        art:
+          - {a: map, x: .3, y: .46, size: 1.1}
+          - {a: house, x: .72, y: .9, size: 1.1}
+          - {a: pin, x: .72, y: .48, size: .8}
+          - {a: check, x: .14, y: .84, size: .7}

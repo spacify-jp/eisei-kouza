@@ -108,8 +108,8 @@ scenes:
   - kind: cta
     heading: 検定の範囲で、力試しを
     action: 無料の10問力試しで、今の理解を確かめる
-    url: spacify-jp.github.io/sdb-course/learn/#quiz
-    url_full: https://spacify-jp.github.io/sdb-course/learn/#quiz
+    url: satellite-to-decision.com/learn/#quiz
+    url_full: https://satellite-to-decision.com/learn/#quiz
     credits:
       - "出典：Frontex「Copernicus programme」、同「Frontex to implement border surveillance services…」（2015年12月17日）"
       - "出典：Copernicus「10 years of Copernicus at Frontex」（2025年9月25日） https://www.copernicus.eu/pt-pt/node/100344"

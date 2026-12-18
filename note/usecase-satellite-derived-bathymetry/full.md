@@ -8,7 +8,7 @@
 - 2026年時点の限界。推定できるのは透明度の良い所で水深約20m、多くは5〜15m[1]。深さの平均誤差は約10mまで±2m程度で、国際水路機関（IHO）の測量基準S-44には届かない[2]
 - 水路当局、港湾の管理者、建設会社の業務のどこに入れるか、受け取る水深の図で何を決めるか、費用はどこにかかるか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-satellite-derived-bathymetry&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-satellite-derived-bathymetry&utm_content=top#quiz）
 
 ## どんな使い方か
 

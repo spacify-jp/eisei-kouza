@@ -1,0 +1,39 @@
+# note記事「果樹農家の干ばつ保険を衛星データの雨量で払う」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星の推定雨量が行う
+    items:
+    - 地域ごとの雨量を推定する
+    - 過去約20年分と比べられる
+    - 基準を下回ったかを示す
+  right:
+    title: 保険会社と銀行が行う
+    items:
+    - 基準と保険金の段階を決める
+    - 融資とあわせて売る
+    - 払う額を確かめて払う
+  note: 衛星が推定するのは雨量で、損害ではない
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 園地ごとの雨の違いは表せない
+    text: 推定は格子ごとの値
+    role: none
+  - title: 雨以外の被害は対象外
+    text: 指標は雨量だけ
+    role: none
+  - title: 指標と被害はずれる
+    text: かんがいの有無などで差が出る
+    role: none
+  - title: 1単位の定義が非公表
+    text: 保険金の額が比べにくい
+    role: none
+  - title: 加入と支払いの実績が非公表
+    text: 指標の良し悪しを外から測れない
+    role: none

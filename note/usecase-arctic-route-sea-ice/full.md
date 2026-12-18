@@ -8,7 +8,7 @@
 - 6月の見通しと実際の開通日がどれだけずれたか、公表されている数字
 - 衛星の海氷分布では分からないことと、配船の判断に残る確認
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-arctic-route-sea-ice&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-arctic-route-sea-ice&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -42,7 +42,7 @@
 
 **氷の厚さと流動は、画像だけでは読みにくい。** 同社は、東シベリア海が全面結氷していても「流動が大きく厚くない」と判断して見通しに反映したと説明しています[1]。この判断には、画像に加えて海氷の動きや厚さの知識が要ります。利用者が海氷の画像だけを受け取っても、同じ判断はできません。
 
-なお、衛星の見通しは航路全体の開通を示すもので、個々の船の航海計画に必要な局所の氷況や気象は、別の情報源と合わせて確かめることになります【要確認】。
+なお、衛星の見通しは航路全体の開通を示すもので、個々の船の航海計画に必要な局所の氷況や気象は、別の情報源と合わせて確かめることになります。
 
 ## （仮）自社の業務に入れるなら
 

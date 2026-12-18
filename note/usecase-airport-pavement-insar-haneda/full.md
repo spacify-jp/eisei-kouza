@@ -8,7 +8,7 @@
 - 測量との差がRMSE約1cmという結果と、勾配の管理に要る4mmには届かない限界[1]
 - 3年に1回の実測を残し、その間の地盤沈下の管理を衛星に置き換える、段階的な導入の考え方
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-airport-pavement-insar-haneda&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-airport-pavement-insar-haneda&utm_content=top#quiz）
 
 ## どんな使い方か
 

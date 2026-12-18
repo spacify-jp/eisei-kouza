@@ -3,6 +3,13 @@
 
 公開されている数字（ログイン不要）：記事ごとのスキ・コメント・題名・公開日・ハッシュタグ、フォロワー数。
 閲覧数（pv）はログインが要るので、利用者の Mac の投稿スクリプトが data/note/pv.json に書く（あれば合わせる）。
+2026-12-13：note のプレミアムで、Mac の note_dashboard.py がダッシュボードの数字も pv.json に入れる。
+  notes{key: 全期間の閲覧}（前からの形）に加えて、detail[key].{all,d28,d7}.{pv,imp,likes,comments,sales}、
+  periods.{all,d28,d7}.total、referrers.{all,d28,d7}（note の流入元）、sales.{this_month_yen,unpaid_yen}、membership.plans。
+  記事ごとに pv_7d・pv_28d を、全体に periods（期間の合計）・referrers を載せる。
+  売上（sales）とメンバーシップは公開のこのリポジトリに載せない（2026-12-13 佐藤さん）。Mac は売上を非公開の
+  spacify-jp/sdb-course-private の ops/metrics/note_sales.json に送る。pv.json に混ざっていても、ここで捨てる。
+  どれも無ければ載せない（null）。前の形の pv.json でもそのまま動く。
 
 出力：
   data/note/stats.json    いまの数字（記事ごと。folder は note/ のフォルダ名。post.md・full.md・article.md の題名と updates.json から突き合わせる）
@@ -63,6 +70,27 @@ def series(folder):
     return "その他"
 
 
+def period(detail, key, span, field):
+    """pv.json の detail[key][span][field]。無い・形が違うときは None"""
+    v = ((detail.get(key) or {}).get(span) or {}) if isinstance(detail, dict) else {}
+    v = v.get(field) if isinstance(v, dict) else None
+    return v if isinstance(v, (int, float)) else None
+
+
+def totals(periods):
+    """periods.{all,d28,d7}.total → {all: {pv, imp, ...}, ...}。total が数だけなら閲覧（pv）とみなす"""
+    if not isinstance(periods, dict):
+        return None
+    out = {}
+    for span in ("all", "d28", "d7"):
+        t = (periods.get(span) or {}).get("total") if isinstance(periods.get(span), dict) else None
+        if isinstance(t, (int, float)):
+            t = {"pv": t}
+        if isinstance(t, dict):
+            out[span] = {k: v for k, v in t.items() if isinstance(v, (int, float)) and k != "sales"}
+    return out or None
+
+
 def main():
     creator = get(f"https://note.com/api/v2/creators/{CREATOR}")["data"]
     notes, page = [], 1
@@ -73,10 +101,12 @@ def main():
             break
         page += 1
         time.sleep(1)
-    pv = {}
+    pvj = {}
     pvf = OUT / "pv.json"
     if pvf.exists():
-        pv = json.loads(pvf.read_text(encoding="utf-8")).get("notes", {})
+        pvj = json.loads(pvf.read_text(encoding="utf-8")) or {}
+    pv = pvj.get("notes") or {}
+    detail = pvj.get("detail") or {}
     by_title, by_key = folders_by_title()
     rows = []
     for n in notes:
@@ -91,12 +121,17 @@ def main():
             "likes": n.get("likeCount", 0),
             "comments": n.get("commentCount", 0),
             "pv": pv.get(key),
+            "pv_7d": period(detail, key, "d7", "pv"),
+            "pv_28d": period(detail, key, "d28", "pv"),
             "hashtags": [h.get("hashtag", {}).get("name") for h in n.get("hashtags") or []],
             "images": n.get("imageCount"),
         })
     now = datetime.now(JST).strftime("%Y-%m-%d")
     stats = {"updated": now, "creator": CREATOR, "followers": creator.get("followerCount"),
              "note_count": creator.get("noteCount"), "pv_source": "pv.json" if pv else "なし（Mac の投稿スクリプトが入れる）",
+             "pv_updated": pvj.get("updated"),
+             "periods": totals(pvj.get("periods")),
+             "referrers": pvj.get("referrers") if isinstance(pvj.get("referrers"), dict) else None,
              "notes": rows}
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "stats.json").write_text(json.dumps(stats, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

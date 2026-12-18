@@ -1,0 +1,38 @@
+# note記事「制裁逃れの石油の荷揚げを衛星データで数える」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星と解析に任せる
+    items:
+    - 港に船がいるかを写す
+    - 船の長さと形を測る
+    - 施設の増設を記録する
+  right:
+    title: 人が行う
+    items:
+    - 船の名前を割り出す
+    - 登記と書類で持ち主を追う
+    - 取引を止めるか決める
+  note: 積み荷の中身は写らない。量は仮定を置いた推定
+- id: fig-2
+  type: bar
+  alt: 積んでいた割合の仮定で、推定量が変わる
+  unit: 万バレル
+  source: RUSI、2021年12月。75%と50%の量は、90%の推定からこの記事で計算
+  items:
+  - label: 国連の年間の上限
+    value: 50
+    note: 2017年に決定
+    muted: true
+  - label: 90%積んでいた
+    value: 67
+    note: RUSIの推定
+  - label: 75%積んでいた
+    value: 56
+    note: 上限を超える
+  - label: 50%積んでいた
+    value: 37
+    note: 上限に届かない

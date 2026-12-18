@@ -1,10 +1,319 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-18",
  "creator": "s_to_decision",
- "followers": 4,
- "note_count": 56,
- "pv_source": "なし（Mac の投稿スクリプトが入れる）",
+ "followers": 5,
+ "note_count": 70,
+ "pv_source": "pv.json",
+ "pv_updated": "2026-12-13T23:54+09:00",
+ "periods": {
+  "all": {
+   "imp": 2738,
+   "pv": 305,
+   "likes": 29,
+   "comments": 1
+  },
+  "d28": {
+   "imp": 2430,
+   "pv": 259,
+   "likes": 29,
+   "comments": 1
+  },
+  "d7": {
+   "imp": 661,
+   "pv": 49,
+   "likes": 1,
+   "comments": 0
+  }
+ },
+ "referrers": {
+  "all": {
+   "no referrer": 173,
+   "note.com": 84,
+   "www.bing.com": 23,
+   "Google": 20,
+   "teams.public.onecdn.static.microsoft": 2,
+   "duckduckgo.com": 1,
+   "safe.menlosecurity.com": 1,
+   "www.aocr.org": 1
+  },
+  "d28": {
+   "no referrer": 160,
+   "note.com": 61,
+   "www.bing.com": 21,
+   "Google": 14,
+   "duckduckgo.com": 1,
+   "safe.menlosecurity.com": 1,
+   "www.aocr.org": 1
+  },
+  "d7": {
+   "note.com": 24,
+   "Google": 9,
+   "no referrer": 8,
+   "www.bing.com": 7,
+   "www.aocr.org": 1
+  }
+ },
  "notes": [
+  {
+   "key": "nc5401106faeb",
+   "title": "Satellite to Decision とは　衛星データを「使う側」の学び場を作った理由と、読者に約束すること",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-17T19:27:50+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#自己紹介",
+    "#衛星データ",
+    "#サテライトデータビジネス検定",
+    "#衛星データ入門"
+   ],
+   "images": 14
+  },
+  {
+   "key": "n8e0317fab5eb",
+   "title": "衛星データは何から勉強する？　社内に聞ける人がいない人の最初の1週間",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-17T17:25:58+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#独学",
+    "#衛星データ",
+    "#リモートセンシング",
+    "#衛星データ入門"
+   ],
+   "images": 18
+  },
+  {
+   "key": "n36a7ab46fcac",
+   "title": "サテライトデータビジネス検定の勉強法　6科目の範囲と、何から始めるか",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-15T19:26:27+09:00",
+   "likes": 2,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#資格",
+    "#勉強法",
+    "#衛星データ",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 8
+  },
+  {
+   "key": "n813d4fa9efa5",
+   "title": "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-15T12:26:46+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#独学",
+    "#衛星データ",
+    "#サテライトデータビジネス検定",
+    "#衛星データ入門"
+   ],
+   "images": 11
+  },
+  {
+   "key": "n7696e7b3eb7d",
+   "title": "会社の研修がない人の、衛星データ独学4週間　範囲・順番・解く練習を自分で決める",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-15T07:26:21+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#宇宙ビジネス",
+    "#衛星データ",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 7
+  },
+  {
+   "key": "n6226068caf0f",
+   "title": "空間分解能とは　「30cm」と「10m」で見えるもの・見えないもの",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-15T01:22:52+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#衛星データ",
+    "#リモートセンシング",
+    "#空間分解能",
+    "#衛星データ入門"
+   ],
+   "images": 12
+  },
+  {
+   "key": "nc2a73f265f6f",
+   "title": "衛星データの提案書、社内に聞ける人がいないときの読み方　「分解能」「回帰日数」「再訪間隔」の3つの読み違い",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-14T07:25:51+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#宇宙ビジネス",
+    "#衛星データ",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 4
+  },
+  {
+   "key": "n8d49bfe81f81",
+   "title": "衛星データの仕事、「どこまで分かっているか」をどう伝えますか",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-14T01:25:32+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#資格",
+    "#リスキリング",
+    "#宇宙ビジネス",
+    "#衛星データ",
+    "#リモートセンシング"
+   ],
+   "images": 0
+  },
+  {
+   "key": "nedeec984b595",
+   "title": "担当業界の衛星データの事例が見つからないとき　水道と農地、2つの事例を並べて分かる「自分の業界への移し方」",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-13T22:20:45+09:00",
+   "likes": 2,
+   "comments": 2,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#宇宙ビジネス",
+    "#衛星データ",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 4
+  },
+  {
+   "key": "nf5c66b771ebf",
+   "title": "サテライトデータビジネス検定、名刺や履歴書にどう書く？　書き方の例と、資格名の横に添える一行",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-11T12:11:03+09:00",
+   "likes": 0,
+   "comments": 0,
+   "pv": 0,
+   "pv_7d": 0,
+   "pv_28d": 0,
+   "hashtags": [
+    "#宇宙ビジネス",
+    "#衛星データ",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 3
+  },
+  {
+   "key": "n42908ac5eb28",
+   "title": "衛星データの買い方 2026年12月版：アーカイブとタスキング、価格の目安、使用許諾、発注書の書き方",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-11T00:28:52+09:00",
+   "likes": 0,
+   "comments": 0,
+   "pv": 1,
+   "pv_7d": 1,
+   "pv_28d": 1,
+   "hashtags": [],
+   "images": 11
+  },
+  {
+   "key": "n602d04e5cbbd",
+   "title": "衛星データ活用の業界別市場 - 業務の量から積み上げた独自推計（国内版と世界版）",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-11T00:27:33+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": 2,
+   "pv_7d": 2,
+   "pv_28d": 2,
+   "hashtags": [
+    "#衛星画像",
+    "#衛星データ",
+    "#衛星コンステレーション",
+    "#SAR衛星",
+    "#衛星データ解析",
+    "#衛星データ利活用",
+    "#衛星データ活用",
+    "#衛星データ分析",
+    "#人工衛星データ"
+   ],
+   "images": 15
+  },
+  {
+   "key": "nf448e1ddd7f7",
+   "title": "衛星データ事業者マップ 2026年12月版：だれに、何を相談すればいいか",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-11T00:26:44+09:00",
+   "likes": 0,
+   "comments": 0,
+   "pv": 1,
+   "pv_7d": 1,
+   "pv_28d": 1,
+   "hashtags": [],
+   "images": 6
+  },
+  {
+   "key": "n92b1d6fcd844",
+   "title": "宇宙業界に転職すると、なぜ周りの見る目が変わるのか",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-10T19:58:57+09:00",
+   "likes": 0,
+   "comments": 0,
+   "pv": 1,
+   "pv_7d": 1,
+   "pv_28d": 1,
+   "hashtags": [
+    "#転職",
+    "#キャリア",
+    "#宇宙ビジネス",
+    "#衛星データ",
+    "#宇宙業界",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 9
+  },
   {
    "key": "n71de15ae8f3f",
    "title": "【宇宙業界の転職マップ】衛星データの仕事20種と、今の経験からの入り方",
@@ -13,14 +322,16 @@
    "published": "2026-12-10T17:30:18+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 2,
+   "pv_7d": 2,
+   "pv_28d": 2,
    "hashtags": [
     "#転職",
     "#宇宙産業",
     "#衛星データ",
     "#宇宙業界"
    ],
-   "images": 17
+   "images": 21
   },
   {
    "key": "n1df42c91d471",
@@ -30,7 +341,9 @@
    "published": "2026-12-10T17:29:22+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": 1,
+   "pv_28d": 1,
    "hashtags": [
     "#転職",
     "#宇宙産業",
@@ -39,7 +352,7 @@
     "#宇宙業界",
     "#衛星データ利活用"
    ],
-   "images": 16
+   "images": 20
   },
   {
    "key": "n774c3135276e",
@@ -49,7 +362,9 @@
    "published": "2026-12-10T17:21:01+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 5,
+   "pv_7d": 5,
+   "pv_28d": 5,
    "hashtags": [
     "#仕事",
     "#転職",
@@ -61,7 +376,7 @@
     "#宇宙業界",
     "#宇宙系"
    ],
-   "images": 17
+   "images": 21
   },
   {
    "key": "n3456db0b7634",
@@ -71,14 +386,16 @@
    "published": "2026-12-10T15:03:35+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 2,
+   "pv_7d": 2,
+   "pv_28d": 2,
    "hashtags": [
     "#データ",
     "#画像",
     "#衛星",
     "#光学"
    ],
-   "images": 21
+   "images": 25
   },
   {
    "key": "nb533dbedaa01",
@@ -88,7 +405,9 @@
    "published": "2026-12-10T10:21:59+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 2,
+   "pv_7d": 2,
+   "pv_28d": 2,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -97,7 +416,7 @@
     "#sar",
     "#農地調査"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "n72f59bb53776",
@@ -107,7 +426,9 @@
    "published": "2026-12-10T10:21:17+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 0,
+   "pv_7d": 0,
+   "pv_28d": 0,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -116,7 +437,7 @@
     "#sar",
     "#災害データ"
    ],
-   "images": 3
+   "images": 8
   },
   {
    "key": "n230cdd1c275a",
@@ -126,13 +447,15 @@
    "published": "2026-12-08T16:52:56+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 3,
+   "pv_7d": 3,
+   "pv_28d": 3,
    "hashtags": [
     "#インフラ",
     "#水道",
     "#衛星データ"
    ],
-   "images": 13
+   "images": 10
   },
   {
    "key": "n3b34034f7e5e",
@@ -142,7 +465,9 @@
    "published": "2026-11-29T22:26:20+09:00",
    "likes": 7,
    "comments": 0,
-   "pv": null,
+   "pv": 7,
+   "pv_7d": 1,
+   "pv_28d": 7,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -151,7 +476,7 @@
     "#sar",
     "#インフラ監視"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "n49b0b2b31c98",
@@ -159,9 +484,11 @@
    "folder": "2026-11-27-osaka-water-joint-leak-screening",
    "series": "時事解説",
    "published": "2026-11-29T22:25:35+09:00",
-   "likes": 7,
+   "likes": 8,
    "comments": 0,
-   "pv": null,
+   "pv": 2,
+   "pv_7d": 1,
+   "pv_28d": 2,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -170,7 +497,7 @@
     "#sar",
     "#インフラ監視"
    ],
-   "images": 3
+   "images": 8
   },
   {
    "key": "n7a6a396ed141",
@@ -180,7 +507,9 @@
    "published": "2026-11-28T22:47:45+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 6,
+   "pv_7d": 2,
+   "pv_28d": 6,
    "hashtags": [
     "#防災",
     "#GIS",
@@ -189,7 +518,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "n35051efd2386",
@@ -199,7 +528,9 @@
    "published": "2026-11-28T22:47:02+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 0,
+   "pv_7d": 0,
+   "pv_28d": 0,
    "hashtags": [
     "#GIS",
     "#カーボンクレジット",
@@ -208,7 +539,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "n86878610c1ac",
@@ -218,7 +549,9 @@
    "published": "2026-11-27T07:26:59+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": 0,
+   "pv_28d": 1,
    "hashtags": [
     "#防災",
     "#GIS",
@@ -227,7 +560,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 6
   },
   {
    "key": "n161d636eb2c3",
@@ -237,7 +570,9 @@
    "published": "2026-11-27T07:26:15+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 3,
+   "pv_7d": 1,
+   "pv_28d": 3,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -246,7 +581,7 @@
     "#sar",
     "#インフラ監視"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "nd8f9763d2b25",
@@ -256,7 +591,9 @@
    "published": "2026-11-26T10:35:52+09:00",
    "likes": 1,
    "comments": 1,
-   "pv": null,
+   "pv": 10,
+   "pv_7d": 0,
+   "pv_28d": 10,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -265,7 +602,7 @@
     "#sar",
     "#災害データ"
    ],
-   "images": 3
+   "images": 8
   },
   {
    "key": "ne91d8d057508",
@@ -275,7 +612,9 @@
    "published": "2026-11-25T01:36:52+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 5,
+   "pv_7d": 1,
+   "pv_28d": 5,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -284,7 +623,7 @@
     "#森林管理",
     "#sar"
    ],
-   "images": 3
+   "images": 9
   },
   {
    "key": "n1dc574dce440",
@@ -294,7 +633,9 @@
    "published": "2026-11-22T07:26:14+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 18,
+   "pv_7d": 3,
+   "pv_28d": 18,
    "hashtags": [
     "#防災",
     "#GIS",
@@ -303,7 +644,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 10
   },
   {
    "key": "n5dee5262035a",
@@ -313,7 +654,9 @@
    "published": "2026-11-21T23:05:21+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": 0,
+   "pv_28d": 1,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -322,7 +665,7 @@
     "#sar",
     "#インフラ監視"
    ],
-   "images": 3
+   "images": 8
   },
   {
    "key": "n188951fe40ef",
@@ -332,7 +675,9 @@
    "published": "2026-11-21T09:35:44+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 4,
+   "pv_7d": 0,
+   "pv_28d": 4,
    "hashtags": [
     "#防災",
     "#GIS",
@@ -341,7 +686,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 9
   },
   {
    "key": "n84358a213bb3",
@@ -351,7 +696,9 @@
    "published": "2026-11-20T11:55:22+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": 0,
+   "pv_28d": 1,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -360,7 +707,7 @@
     "#sar",
     "#作付け確認"
    ],
-   "images": 3
+   "images": 12
   },
   {
    "key": "n14b4420fdda7",
@@ -370,7 +717,9 @@
    "published": "2026-11-17T21:26:45+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 3,
+   "pv_7d": 2,
+   "pv_28d": 3,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -379,7 +728,7 @@
     "#sar",
     "#災害データ"
    ],
-   "images": 3
+   "images": 9
   },
   {
    "key": "n7bf872d3ccab",
@@ -389,16 +738,20 @@
    "published": "2026-11-17T18:20:28+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 9,
+   "pv_7d": 1,
+   "pv_28d": 9,
    "hashtags": [
+    "#独学",
     "#GIS",
     "#衛星画像",
     "#衛星データ",
     "#リモートセンシング",
     "#sar",
-    "#インフラ監視"
+    "#インフラ監視",
+    "#衛星データ入門"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "nc0f3d95bdb01",
@@ -408,7 +761,9 @@
    "published": "2026-11-16T00:12:33+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 2,
+   "pv_7d": null,
+   "pv_28d": 2,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -417,7 +772,7 @@
     "#sar",
     "#北極海航路"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "n83715f443108",
@@ -427,7 +782,9 @@
    "published": "2026-11-16T00:11:49+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 0,
+   "pv_7d": 0,
+   "pv_28d": 0,
    "hashtags": [
     "#GIS",
     "#養殖",
@@ -436,7 +793,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "n50143b7dd730",
@@ -446,7 +803,9 @@
    "published": "2026-11-16T00:11:05+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 0,
+   "pv_7d": null,
+   "pv_28d": 0,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -455,7 +814,7 @@
     "#sar",
     "#資源探査"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "nef061366dd2b",
@@ -465,15 +824,19 @@
    "published": "2026-11-16T00:10:10+09:00",
    "likes": 2,
    "comments": 0,
-   "pv": null,
+   "pv": 4,
+   "pv_7d": 0,
+   "pv_28d": 4,
    "hashtags": [
+    "#インフラ",
     "#GIS",
     "#衛星画像",
     "#衛星データ",
     "#リモートセンシング",
-    "#sar"
+    "#sar",
+    "#衛星データ入門"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "n5857b7f4dced",
@@ -483,7 +846,9 @@
    "published": "2026-11-16T00:09:27+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": 1,
+   "pv_28d": 1,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -493,7 +858,7 @@
     "#情報化施工",
     "#衛星測位"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "ne7fe03d7aa9d",
@@ -503,16 +868,21 @@
    "published": "2026-11-16T00:08:42+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 4,
+   "pv_7d": 0,
+   "pv_28d": 4,
    "hashtags": [
+    "#転職",
+    "#宇宙ビジネス",
     "#GIS",
     "#衛星画像",
     "#衛星データ",
     "#リモートセンシング",
     "#sar",
+    "#宇宙業界",
     "#インフラ監視"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "ne7c2753a333a",
@@ -522,7 +892,9 @@
    "published": "2026-11-16T00:07:48+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 6,
+   "pv_7d": 0,
+   "pv_28d": 6,
    "hashtags": [
     "#農業",
     "#GIS",
@@ -531,7 +903,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "n7881e51ef784",
@@ -541,7 +913,9 @@
    "published": "2026-11-16T00:07:03+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 4,
+   "pv_7d": 0,
+   "pv_28d": 4,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -550,7 +924,7 @@
     "#sar",
     "#農地調査"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "ne47239d2dafb",
@@ -560,7 +934,9 @@
    "published": "2026-11-16T00:06:19+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 20,
+   "pv_7d": 1,
+   "pv_28d": 20,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -569,7 +945,7 @@
     "#sar",
     "#地盤変位"
    ],
-   "images": 3
+   "images": 6
   },
   {
    "key": "nd943eb8f98f4",
@@ -579,7 +955,9 @@
    "published": "2026-11-16T00:05:23+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 4,
+   "pv_7d": null,
+   "pv_28d": 4,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -588,7 +966,7 @@
     "#sar",
     "#地盤変位"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "nd8cdc2022b7c",
@@ -598,16 +976,21 @@
    "published": "2026-11-16T00:04:39+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 16,
+   "pv_7d": 2,
+   "pv_28d": 16,
    "hashtags": [
+    "#独学",
     "#GIS",
     "#衛星画像",
     "#衛星データ",
     "#リモートセンシング",
     "#sar",
+    "#Sentinel2",
+    "#衛星データ入門",
     "#農地調査"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "n6cfb56bc506a",
@@ -617,7 +1000,9 @@
    "published": "2026-11-16T00:03:55+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 15,
+   "pv_7d": 0,
+   "pv_28d": 15,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -626,7 +1011,7 @@
     "#sar",
     "#インフラ監視"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "nc314921e86a3",
@@ -636,7 +1021,9 @@
    "published": "2026-11-16T00:03:01+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 6,
+   "pv_7d": 0,
+   "pv_28d": 6,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -645,7 +1032,7 @@
     "#sar",
     "#インフラ監視"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "n10e1c82feebd",
@@ -655,17 +1042,21 @@
    "published": "2026-11-16T00:02:17+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": 0,
+   "pv_28d": 1,
    "hashtags": [
+    "#防災",
     "#2",
     "#GIS",
     "#衛星画像",
     "#衛星データ",
     "#リモートセンシング",
     "#sar",
-    "#災害データ"
+    "#災害データ",
+    "#衛星データ入門"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "n2e28517020a3",
@@ -675,7 +1066,9 @@
    "published": "2026-11-16T00:01:33+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 0,
+   "pv_7d": 0,
+   "pv_28d": 0,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -684,7 +1077,7 @@
     "#sar",
     "#地盤変位"
    ],
-   "images": 3
+   "images": 8
   },
   {
    "key": "n79233e1192f4",
@@ -694,7 +1087,9 @@
    "published": "2026-11-16T00:00:39+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 0,
+   "pv_7d": 0,
+   "pv_28d": 0,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -703,7 +1098,7 @@
     "#sar",
     "#災害データ"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "nacd188f69c54",
@@ -713,7 +1108,9 @@
    "published": "2026-11-15T23:59:54+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 6,
+   "pv_7d": 0,
+   "pv_28d": 6,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -722,7 +1119,7 @@
     "#sar",
     "#災害データ"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "n76049c32fa51",
@@ -732,16 +1129,20 @@
    "published": "2026-11-15T23:59:10+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 0,
+   "pv_7d": 0,
+   "pv_28d": 0,
    "hashtags": [
+    "#独学",
     "#GIS",
     "#浸水",
     "#衛星画像",
     "#衛星データ",
     "#リモートセンシング",
-    "#sar"
+    "#sar",
+    "#衛星データ入門"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "n35fee7947c8e",
@@ -751,7 +1152,9 @@
    "published": "2026-11-15T23:58:17+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": 0,
+   "pv_28d": 1,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -760,7 +1163,7 @@
     "#sar",
     "#地盤変位"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "n9ccc159d431a",
@@ -770,7 +1173,9 @@
    "published": "2026-11-15T23:57:32+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 7,
+   "pv_7d": 2,
+   "pv_28d": 7,
    "hashtags": [
     "#自治体",
     "#GIS",
@@ -779,7 +1184,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 6
   },
   {
    "key": "nb99e9b22fc1a",
@@ -789,16 +1194,21 @@
    "published": "2026-11-15T23:56:48+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 3,
+   "pv_7d": 0,
+   "pv_28d": 3,
    "hashtags": [
+    "#インフラ",
+    "#自治体",
     "#GIS",
     "#衛星画像",
     "#衛星データ",
     "#リモートセンシング",
     "#sar",
-    "#インフラ管理"
+    "#インフラ管理",
+    "#衛星データ入門"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "nac97cc660a21",
@@ -808,7 +1218,9 @@
    "published": "2026-11-15T23:55:54+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 15,
+   "pv_7d": 3,
+   "pv_28d": 15,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -816,7 +1228,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "nad00a6d69ec5",
@@ -826,7 +1238,9 @@
    "published": "2026-11-15T23:55:11+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 4,
+   "pv_7d": 0,
+   "pv_28d": 4,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -836,7 +1250,7 @@
     "#sar",
     "#衛星測位"
    ],
-   "images": 3
+   "images": 6
   },
   {
    "key": "ncf023ccf0c3d",
@@ -846,7 +1260,9 @@
    "published": "2026-11-15T23:54:27+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 6,
+   "pv_7d": 0,
+   "pv_28d": 6,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -855,7 +1271,7 @@
     "#sar",
     "#農地の現地確認"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "nfa4c01a77aed",
@@ -865,7 +1281,9 @@
    "published": "2026-11-15T23:53:32+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": 1,
+   "pv_28d": 1,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -873,7 +1291,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 7
   },
   {
    "key": "n7217993837f1",
@@ -883,7 +1301,9 @@
    "published": "2026-11-15T23:52:49+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 2,
+   "pv_7d": 0,
+   "pv_28d": 2,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -892,7 +1312,7 @@
     "#sar",
     "#だいち2号"
    ],
-   "images": 3
+   "images": 6
   },
   {
    "key": "ndced2027f575",
@@ -902,16 +1322,20 @@
    "published": "2026-11-15T23:52:05+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
+   "pv": 29,
+   "pv_7d": 1,
+   "pv_28d": 29,
    "hashtags": [
+    "#独学",
     "#GIS",
     "#衛星画像",
     "#衛星データ",
     "#リモートセンシング",
     "#sar",
-    "#地表面温度"
+    "#地表面温度",
+    "#衛星データ入門"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "nfb3b91e1e9e1",
@@ -921,7 +1345,9 @@
    "published": "2026-11-15T23:19:04+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": 0,
+   "pv_28d": 1,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -930,7 +1356,7 @@
     "#sar",
     "#宇宙戦略基金"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "n57ecf3383d0c",
@@ -940,7 +1366,9 @@
    "published": "2026-11-15T23:15:39+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 3,
+   "pv_7d": 2,
+   "pv_28d": 3,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -950,7 +1378,7 @@
     "#衛星測位",
     "#港湾工事"
    ],
-   "images": 3
+   "images": 4
   },
   {
    "key": "n07af93b97909",
@@ -960,7 +1388,9 @@
    "published": "2026-11-15T23:13:01+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 1,
+   "pv_7d": null,
+   "pv_28d": 1,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -968,7 +1398,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 4
   },
   {
    "key": "n2220952ce326",
@@ -978,7 +1408,9 @@
    "published": "2026-10-27T07:26:33+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 14,
+   "pv_7d": 1,
+   "pv_28d": 2,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -986,7 +1418,7 @@
     "#リモートセンシング",
     "#sar"
    ],
-   "images": 3
+   "images": 5
   },
   {
    "key": "n023d45b35b7e",
@@ -996,13 +1428,15 @@
    "published": "2026-10-24T13:56:21+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 4,
+   "pv_7d": 0,
+   "pv_28d": 0,
    "hashtags": [
     "#衛星データ",
     "#衛星データ解析",
     "#衛星データ利活用"
    ],
-   "images": 1
+   "images": 2
   },
   {
    "key": "n7233edfa2a8e",
@@ -1012,9 +1446,11 @@
    "published": "2026-10-22T01:47:00+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 22,
+   "pv_7d": 3,
+   "pv_28d": 4,
    "hashtags": [],
-   "images": 3
+   "images": 7
   },
   {
    "key": "nefe9d191df52",
@@ -1024,13 +1460,15 @@
    "published": "2026-10-21T19:10:48+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 5,
+   "pv_7d": 0,
+   "pv_28d": 1,
    "hashtags": [
     "#衛星データ",
     "#衛星データ解析",
     "#営農"
    ],
-   "images": 1
+   "images": 2
   },
   {
    "key": "n257002d2178e",
@@ -1040,11 +1478,13 @@
    "published": "2026-10-13T22:55:58+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": null,
+   "pv": 8,
+   "pv_7d": 0,
+   "pv_28d": 0,
    "hashtags": [
     "#衛星データ"
    ],
-   "images": 3
+   "images": 4
   }
  ]
 }

@@ -6,7 +6,7 @@
 - それぞれの事例が、実証の段階か、実装の段階か
 - 事例に共通する使い方の型
 
-<<IMG: ban-sdb-quiz.png | https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=report-infra-cases-japan&utm_content=top#quiz>>
+<<IMG: ban-sdb-quiz.png | https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=report-infra-cases-japan&utm_content=top#quiz>>
 
 ## 結論
 

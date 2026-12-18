@@ -1,0 +1,178 @@
+# 講義動画「衛星データの入手方法と費用の考え方」（video/lecture-common-data-cost）の図。
+# 2026-12-10 の決定に従い、絵を描く型（illust）で描く。章の図（figures/common-data-cost.yaml）は箱の図なので使わない。
+# 事実と数字は章（learn/common/common-data-cost.qmd）にあるものだけ。
+# 町の工業団地の場面は、章のケース問題 問1（架空）。
+# 14日前の発注とアーカイブでの補い：防衛研究所の仕様書（章の出典15）。56日・年に最大4回：ALOS-2基本観測シナリオ 第4版（章の出典13）。
+
+figures:
+  - id: archive
+    type: illust
+    between: VS
+    alt: 5年前に造成した工業団地の沈下を調べる場面の比べ。左は、今から新しく撮る場合で、今日の地面しか写らず、5年前の高さとは比べられない。右は、すでに撮られて蓄積されたデータ、アーカイブを探す場合で、5年前から今までの地面を並べて比べられる
+    note: 章のケース問題 問1（場面は架空）
+    panels:
+      - bg: day
+        ground: grass
+        caption: "今から撮る：今日の地面だけ"
+        role: none
+        art:
+          - {a: satellite, x: .3, y: .16, size: 1}
+          - {a: light, from: [.3, .24], to: [.32, .84], size: .9}
+          - {a: factory, x: .34, y: .9, size: .9}
+          - {a: person, x: .82, y: .98, pose: think, face: worried, shirt: "#2f6fb3", size: 1.15, flip: true}
+          - {a: say, x: .72, y: .3, text: 5年前は写らない, tail: [.5, 1]}
+      - bg: office
+        ground: floor
+        caption: "アーカイブ：過去と比べられる"
+        role: satellite
+        art:
+          - {a: calendar, x: .2, y: .3, size: 1.1, text: "過去"}
+          - {a: calendar, x: .5, y: .3, size: 1.1, text: 今}
+          - {a: map, x: .2, y: .62, size: .95}
+          - {a: map, x: .5, y: .62, size: .95}
+          - {a: magnifier, x: .36, y: .62, size: .9}
+          - {a: person, x: .83, y: .98, pose: point, face: happy, shirt: "#ff6b2c", hair: long, size: 1.15, flip: true}
+
+  - id: library
+    type: illust
+    between: VS
+    alt: 無償データと商用データを、図書館と書店にたとえた比べ。左の無償データは図書館で、誰でも読めるが、読みたい本を新しく入れてもらうことはできない。右の商用データは書店で、欲しいものを選んで注文できるが、お金がかかり、条件は契約で決まる
+    note: 章のたとえ。どちらも利用条件がある
+    panels:
+      - bg: dusk
+        ground: floor
+        caption: "無償：図書館のように使う"
+        role: satellite
+        art:
+          - {a: books, x: .17, y: .9, size: 1.15}
+          - {a: books, x: .17, y: .68, size: 1.15}
+          - {a: books, x: .45, y: .9, size: 1.15}
+          - {a: person, x: .78, y: .98, pose: hold, face: smile, shirt: "#3f8f4a", hair: bun, size: 1.2, flip: true}
+          - {a: satellite, x: .28, y: .2, size: .85, kind: sar}
+          - {a: label, x: .66, y: .3, text: 撮る場所は頼めない, color: navy}
+      - bg: day
+        ground: city
+        caption: "商用：書店のように買う"
+        role: human
+        art:
+          - {a: satellite, x: .74, y: .18, size: .95}
+          - {a: person, x: .2, y: .98, pose: point, face: happy, shirt: "#ff6b2c", size: 1.2}
+          - {a: coins, x: .5, y: .95, size: 1.1}
+          - {a: doc, x: .8, y: .72, size: 1, stamp: true, title: 契約}
+          - {a: label, x: .34, y: .22, text: 新しく撮る注文も, color: warm}
+
+  - id: order
+    type: illust
+    alt: 衛星は頼めばいつでも撮れるわけではないことを3コマで。1コマ目、防衛研究所の仕様書では、新規撮像は撮像日の14日前までに発注する。2コマ目、天候で撮れないときは、アーカイブで補うと決めている。3コマ目、だいち2号の3mのモードは、日本域を抜けなく撮るのに最短56日かかり、年に最大4回の計画
+    note: 出典：防衛研究所「画像データの購入 仕様書」（2025年9月）、JAXA「ALOS-2基本観測シナリオ（第4版）」（2025年10月）
+    panels:
+      - bg: office
+        ground: floor
+        caption: "14日前までに発注"
+        role: human
+        art:
+          - {a: calendar, x: .34, y: .3, size: 1.3, text: 発注}
+          - {a: label, x: .34, y: .55, text: 撮る14日前, color: warm}
+          - {a: person, x: .72, y: .98, pose: laptop, face: smile, shirt: "#2f6fb3", size: 1.2}
+          - {a: doc, x: .26, y: .78, size: 1.1, stamp: true}
+      - bg: day
+        ground: city
+        caption: "撮れない日は過去の画像で"
+        role: none
+        art:
+          - {a: satellite, x: .5, y: .17, size: .95}
+          - {a: cloud, x: .36, y: .42, size: 1.3, dark: true}
+          - {a: cloud, x: .7, y: .46, size: 1.2}
+          - {a: house, x: .24, y: .94, size: .8}
+          - {a: person, x: .74, y: .98, pose: stand, face: surprised, shirt: "#3f8f4a", hair: long, size: 1, flip: true}
+      - bg: space
+        ground: none
+        caption: "3mのモードは年に最大4回"
+        role: satellite
+        art:
+          - {a: earth, x: .34, y: .82, size: 1.25}
+          - {a: satellite, x: .66, y: .2, size: 1.1, kind: sar}
+          - {a: radar, from: [.62, .3], to: [.42, .62], size: .8}
+          - {a: calendar, x: .8, y: .76, size: 1.1, text: "4回"}
+          - {a: label, x: .74, y: .5, text: だいち2号, color: blue}
+
+  - id: cost
+    type: illust
+    alt: 衛星データの費用を3つに分けた絵。1つ目はデータ代で、無償か商用か、何枚か、単位は何かで決まる。2つ目は解析で、自社で行うか、解析会社に頼むか。3つ目は確認で、現地で何か所を見に行くか
+    note: 章の「実務ではここだけ押さえる」から。金額は条件で変わるので、見積もりは3つに分けて出してもらう
+    panels:
+      - bg: space
+        ground: none
+        caption: "データ代"
+        role: satellite
+        art:
+          - {a: satellite, x: .5, y: .22, size: 1.3}
+          - {a: map, x: .32, y: .72, size: 1.25}
+          - {a: coins, x: .68, y: .92, size: 1.3}
+          - {a: label, x: .5, y: .47, text: 何枚？単位は？, color: blue}
+      - bg: office
+        ground: floor
+        caption: "解析"
+        role: gold
+        art:
+          - {a: laptop, x: .3, y: .94, size: 1.35}
+          - {a: person, x: .74, y: .98, pose: think, face: flat, shirt: "#12314f", size: 1.2, flip: true}
+          - {a: coins, x: .28, y: .6, size: .9}
+          - {a: label, x: .42, y: .26, text: 自社？外注？, color: navy}
+      - bg: day
+        ground: grass
+        caption: "現地の確認"
+        role: human
+        art:
+          - {a: pin, x: .16, y: .7, size: 1.1}
+          - {a: pin, x: .38, y: .62, size: 1.1}
+          - {a: car, x: .32, y: .95, size: 1.2}
+          - {a: coins, x: .57, y: .95, size: .7}
+          - {a: person, x: .8, y: .98, pose: point, face: smile, shirt: "#ff6b2c", hair: long, size: 1.15, flip: true}
+          - {a: label, x: .5, y: .2, text: 何か所見る？, color: warm}
+
+  - id: license
+    type: illust
+    cols: 2
+    nobadge: true
+    height: 205
+    alt: 買う前に確かめる4つの利用条件。左上は使う人の範囲で、組織の中だけか、顧客にも渡せるか。右上は使う目的の範囲で、内部で見るだけか、外に公開するか。左下は外に出せる形で、元の画像か、解析した結果の地図か。右下は出所の表示で、無償データでも書く
+    panels:
+      - bg: office
+        ground: floor
+        caption: "使う人：顧客にも渡せるか"
+        role: human
+        art:
+          - {a: person, x: .16, y: .98, pose: hold, face: smile, shirt: "#2f6fb3", size: 1.35}
+          - {a: person, x: .36, y: .98, pose: stand, face: smile, shirt: "#2f6fb3", hair: bun, size: 1.35}
+          - {a: question, x: .58, y: .5, size: 1.1}
+          - {a: person, x: .82, y: .98, pose: wave, face: happy, shirt: "#ff6b2c", hair: long, size: 1.35, flip: true}
+      - bg: day
+        ground: city
+        caption: "目的：内部だけか、公開か"
+        role: satellite
+        art:
+          - {a: lock, x: .22, y: .4, size: 1.7}
+          - {a: laptop, x: .22, y: .95, size: 1.5}
+          - {a: person, x: .56, y: .98, pose: think, face: worried, shirt: "#12314f", size: 1.35}
+          - {a: phone, x: .84, y: .6, size: 2}
+      - bg: dusk
+        ground: floor
+        caption: "形：元の画像か、結果の地図か"
+        role: gold
+        art:
+          - {a: satellite, x: .18, y: .2, size: 1.1}
+          - {a: doc, x: .2, y: .68, size: 1.6}
+          - {a: arrow, from: [.3, .7], to: [.42, .7]}
+          - {a: map, x: .6, y: .7, size: 1.6}
+          - {a: check, x: .86, y: .62, size: 1.1}
+          - {a: label, x: .62, y: .22, text: 結果なら渡せる例, color: navy}
+      - bg: night
+        ground: grass
+        caption: "出所の表示：無償でも書く"
+        role: none
+        art:
+          - {a: board, x: .28, y: .97, size: 1.7}
+          - {a: satellite, x: .66, y: .22, size: 1.2, kind: sar}
+          - {a: person, x: .82, y: .98, pose: point, face: smile, shirt: "#3f8f4a", size: 1.35, flip: true}
+          - {a: label, x: .28, y: .17, text: "提供：JAXA", color: blue}

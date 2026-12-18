@@ -1,0 +1,258 @@
+# ユースケースの記事「係争海域の埋立てと拠点の増設を衛星データで記録する：米CSISのAMTI」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星画像で分かる
+      items:
+        - 埋立ての広がり
+        - 港や滑走路の形
+        - 建物やアンテナの増減
+        - 変化があった時期の幅
+    right:
+      title: 人が行う
+      items:
+        - 施設の用途を推定する
+        - ほかの情報で裏付ける
+        - 何を公表するかを決める
+    note: 画像が示すのは形と変化まで。用途は推定で、裏付けが要る
+
+  - id: outposts
+    type: bar
+    alt: AMTIの記録にある、拠点の数
+    unit: 拠点
+    source: CSIS AMTI「Island Tracker」（中国・ベトナムのページ）。全体では5つの国と地域で90を超える
+    items:
+      - label: 中国
+        value: 27
+        note: 西沙諸島20、南沙諸島7
+      - label: ベトナム
+        value: 49
+        note: 49〜51
+
+  - id: limits
+    type: cards
+    alt: この使い方の4つの限界
+    columns: 2
+    items:
+      - title: 装備の見分けは難しい
+        text: 分かるのは形まで
+        role: none
+      - title: 覆いの下は見えない
+        text: 迷彩の覆いで隠れる
+        role: none
+      - title: 用途は推定
+        text: 「可能性が高い」まで
+        role: none
+      - title: 撮れる日が限られる
+        text: 雲の多い熱帯の海域
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 調査の報告に、衛星画像の比較を入れる流れ
+    steps:
+      - title: 拠点を決める
+        text: 顧客の航路の近く
+        who: human
+      - title: 画像を集める
+        text: 公開の記録から
+        who: satellite
+      - title: 前回と比べる
+        text: 地形、港、施設
+        who: satellite
+      - title: 用途を推定
+        text: ほかの情報で裏付け
+        who: human
+      - title: 報告に書く
+        text: 推定と事実を分ける
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 埋立てや港
+        text: 大きな地形の変化
+      - title: 建物やアンテナ
+        text: 高分解能の画像で
+      - title: 施設の用途
+        text: 推定になる
+      - title: 覆いの下や中
+        text: 見えない
+
+  # ここから下は日本語の事例動画（video/usecase-amti-island-tracker-reclamation）の絵の図（type: illust）
+  - id: v-tracker
+    type: illust
+    alt: Island Trackerの仕組みを3コマで。1、南シナ海の係争海域の岩礁には、研究者や記者はほぼ立ち入れない。2、商用の衛星が同じ拠点を時期を変えて撮る。3、米国のシンクタンクCSISのAMTIが、拠点ごとの画像と関連情報をウェブで公開し、変化をまとめて公表する
+    note: 出どころ：AMTI（CSIS）「Island Tracker」
+    panels:
+      - bg: day
+        ground: sea
+        caption: 現地には、ほぼ行けない
+        role: none
+        art:
+          - {a: field, x: .68, y: .84, size: 1.0, color: "#ecd9b0"}
+          - {a: flag, x: .74, y: .62, size: .9}
+          - {a: person, x: .24, y: .9, pose: think, face: worried, shirt: "#2f6fb3", hair: short, size: .7}
+          - {a: boat, x: .24, y: .97, size: 1.1}
+          - {a: question, x: .46, y: .3, size: 1.1}
+      - bg: space
+        ground: none
+        caption: 同じ拠点を、時期を変えて撮る
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .86, size: 1.0}
+          - {a: satellite, x: .3, y: .2, size: 1.0}
+          - {a: light, from: [.32, .28], to: [.5, .62], size: .45}
+          - {a: calendar, x: .8, y: .3, size: 1.0, text: 前と後}
+      - bg: office
+        ground: floor
+        caption: 拠点ごとに画像を公開
+        role: human
+        art:
+          - {a: person, x: .26, y: .98, pose: laptop, face: flat, shirt: "#ff6b2c", hair: long, skin: 1, size: 1.0}
+          - {a: map, x: .7, y: .46, size: 1.0}
+          - {a: doc, x: .78, y: .84, size: .7, title: 記録}
+          - {a: label, x: .5, y: .12, text: ウェブで公開, color: navy}
+
+  - id: v-numbers
+    type: illust
+    alt: AMTIの記録にある数字を3コマで。1、南シナ海で5つの国と地域が占める、約70の係争の岩礁と小島。2、そこに作られた拠点は90を超える。3、中国は2013年以降、浚渫と人工島の造成で5,460エーカー（約22平方キロメートル）の土地を作ったと記録されている
+    note: "出どころ：AMTI（CSIS）「Island Tracker」「Island Tracker: China」"
+    panels:
+      - bg: day
+        ground: sea
+        caption: 係争の岩礁と小島
+        role: none
+        art:
+          - {a: field, x: .26, y: .92, size: .6, color: "#ecd9b0"}
+          - {a: field, x: .76, y: .94, size: .5, color: "#ecd9b0"}
+          - {a: satellite, x: .8, y: .14, size: .7}
+          - {a: magnifier, x: .52, y: .66, size: .8}
+          - {a: big, x: .44, y: .36, text: "約70", unit: か所, size: .8}
+      - bg: day
+        ground: sea
+        caption: 5つの国と地域の拠点
+        role: none
+        art:
+          - {a: field, x: .5, y: .94, size: .85, color: "#ecd9b0"}
+          - {a: house, x: .36, y: .86, size: .7}
+          - {a: flag, x: .56, y: .86, size: .7}
+          - {a: station, x: .74, y: .88, size: .7}
+          - {a: big, x: .5, y: .34, text: "90超", unit: 拠点, size: .8}
+      - bg: dusk
+        ground: sea
+        caption: 中国が2013年以降に造成
+        role: satellite
+        art:
+          - {a: field, x: .4, y: .94, size: 1.0, color: "#ecd9b0"}
+          - {a: ship, x: .8, y: .96, size: .5}
+          - {a: satellite, x: .84, y: .14, size: .7}
+          - {a: big, x: .4, y: .3, text: "約22", unit: km², size: .75}
+          - {a: label, x: .4, y: .58, text: "5,460エーカー", color: navy}
+
+  - id: v-change
+    type: illust
+    alt: 画像で記録された変化を3コマで。1、2021年3月、西沙諸島の島で港の入口が幅175mから200mに広げられた。2、2023〜2024年、南沙諸島の大きな3つの拠点に、アンテナを並べた舗装の区画が少なくとも6か所作られた。3、2025年初め、レーダーの覆い（レドーム）の対が完成した。用途は推定にとどまる
+    note: "出どころ：AMTI（CSIS）の2022年7月8日と2025年12月2日の記事"
+    panels:
+      - bg: day
+        ground: sea
+        caption: 2021年3月 港の入口を拡張
+        role: satellite
+        art:
+          - {a: field, x: .42, y: .9, size: .9, color: "#ecd9b0"}
+          - {a: boat, x: .8, y: .97, size: .8}
+          - {a: satellite, x: .82, y: .14, size: .7}
+          - {a: big, x: .44, y: .34, text: "175→200", unit: m, size: .6}
+      - bg: day
+        ground: sand
+        caption: 2023〜24年 アンテナの区画
+        role: satellite
+        art:
+          - {a: station, x: .2, y: .94, size: .8}
+          - {a: station, x: .48, y: .94, size: .8}
+          - {a: station, x: .76, y: .94, size: .8}
+          - {a: satellite, x: .84, y: .14, size: .7}
+          - {a: big, x: .4, y: .3, text: "6", unit: か所以上, size: .7}
+      - bg: dusk
+        ground: sand
+        caption: 2025年初め 覆いの対が完成
+        role: satellite
+        art:
+          - {a: office, x: .24, y: .94, size: .7, floors: 2}
+          - {a: station, x: .56, y: .94, size: .7}
+          - {a: station, x: .82, y: .94, size: .7}
+          - {a: calendar, x: .26, y: .48, size: .8, text: "2025"}
+          - {a: label, x: .6, y: .2, text: レドームの対, color: navy}
+
+  - id: v-split
+    type: illust
+    between: ＋
+    alt: 衛星と人の分担。左、衛星画像が示すのは、埋立ての広がり、港や滑走路の形、建物やアンテナの増減と、その時期。右、人が行うのは、形から施設の用途を推定し、政府の発表や報道などほかの情報で裏付け、何を公表するかを決めること
+    panels:
+      - bg: space
+        ground: none
+        caption: 衛星：何が、いつ変わったか
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .78, size: .75}
+          - {a: satellite, x: .26, y: .2, size: .8}
+          - {a: light, from: [.28, .28], to: [.5, .6], size: .4}
+          - {a: calendar, x: .8, y: .26, size: .8, text: 前と後}
+          - {a: label, x: .5, y: .96, text: 形と変化, color: navy}
+      - bg: office
+        ground: floor
+        caption: 人：用途を推定し、裏付ける
+        role: human
+        art:
+          - {a: person, x: .22, y: .98, pose: think, face: flat, shirt: "#ff6b2c", hair: bun, skin: 2, size: 1.05}
+          - {a: doc, x: .54, y: .7, size: .8, title: 発表・報道}
+          - {a: magnifier, x: .8, y: .72, size: .8}
+          - {a: say, x: .7, y: .16, text: 何のための施設？}
+
+  - id: v-limits
+    type: illust
+    cols: 2
+    alt: 2026年時点の4つの限界。1、特定の装備を見分けるのは、空からの写真でも難しい。2、迷彩の覆いの下にあるものは、上からは見えない。3、施設の用途は形からの推定で、裏付けは別の情報に頼る。4、光学の画像は雲があると地表が写らず、変化の時期は2枚の画像の間という幅でしか言えない
+    note: "出どころ：AMTI「China's Spratly ISR and EW Upgrades」（2025年12月2日）。雲については一般的な知識"
+    panels:
+      - bg: day
+        ground: sand
+        caption: 装備の見分けは難しい
+        role: none
+        art:
+          - {a: station, x: .28, y: .94, size: 1.5}
+          - {a: magnifier, x: .64, y: .5, size: 1.6}
+          - {a: question, x: .86, y: .26, size: 1.5}
+      - bg: day
+        ground: sand
+        caption: 覆いの下は見えない
+        role: none
+        art:
+          - {a: car, x: .32, y: .92, size: 1.7, color: "#6b7b5a"}
+          - {a: satellite, x: .8, y: .2, size: 1.4}
+          - {a: check, x: .78, y: .6, size: 1.3, ok: false}
+          - {a: label, x: .3, y: .46, text: 迷彩の覆い, color: warm}
+      - bg: office
+        ground: floor
+        caption: 用途は推定にとどまる
+        role: none
+        art:
+          - {a: person, x: .22, y: .98, pose: think, face: worried, shirt: "#8a949c", size: 1.5}
+          - {a: doc, x: .56, y: .66, size: 1.4, title: 推定}
+          - {a: question, x: .84, y: .6, size: 1.3}
+      - bg: dusk
+        ground: sea
+        caption: 雲で撮れる日が限られる
+        role: none
+        art:
+          - {a: cloud, x: .46, y: .44, size: 1.8, dark: true}
+          - {a: satellite, x: .84, y: .18, size: 1.3}
+          - {a: field, x: .36, y: .96, size: .9, color: "#ecd9b0"}
+          - {a: calendar, x: .82, y: .72, size: 1.1, text: "?"}

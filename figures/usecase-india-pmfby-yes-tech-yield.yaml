@@ -1,0 +1,88 @@
+# ユースケースの記事「作物保険の保険金を、坪刈りと衛星データなどの収量推定で決める：インドのYES-TECH」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星などの技術に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星などの技術が行う
+      items:
+        - 地区ごとの収量を推定する
+        - 坪刈りの地点を選ぶ
+        - 損害の広がりを示す
+    right:
+      title: 州政府と保険会社が行う
+      items:
+        - 坪刈りで収量を量る
+        - 技術と坪刈りの重みを決める
+        - 地区の収量を確定して払う
+    note: 衛星が測るのは生育の様子で、実の重さではない
+
+  - id: premium
+    type: bar
+    alt: 農家が払う保険料の上限
+    unit: ％（保険金額に対する上限）
+    source: インド政府 報道情報局（2025年2月）。残りの保険料は政府が補助する
+    items:
+      - label: 雨季の食用・油糧作物
+        value: 2
+      - label: 乾季の食用・油糧作物
+        value: 1.5
+      - label: 商品作物・園芸作物
+        value: 5
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 坪刈りと大きく食い違う地区
+        text: 州の担当者が指摘
+        role: none
+      - title: 農家の不満の報告
+        text: 支払いの遅れと額
+        role: none
+      - title: 衛星の名前と精度が非公表
+        text: 外から良し悪しを測れない
+        role: none
+      - title: 雨季は雲が多い
+        text: 光学では見えない日が続く
+        role: none
+      - title: 小さな畑は画素に混ざる
+        text: 作物を分けにくい
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 技術の収量推定を保険金の計算に入れる手順
+    steps:
+      - title: 作物と地区
+        text: 推定が効くもの
+        who: human
+      - title: 生育期に推定
+        text: 地区ごとの収量
+        who: satellite
+      - title: 坪刈りの地点
+        text: 推定で選ぶ
+        who: satellite
+      - title: 重みを決めて混ぜる
+        text: 地区の収量を確定
+        who: human
+      - title: 食い違いを調べる
+        text: 払う前に確認
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 大きな区画で同じ作物
+        text: 画素に混ざりにくい
+      - title: 坪刈りの記録が多い
+        text: 答え合わせができる
+      - title: 雨季の雲の多い時期
+        text: 光学が欠ける
+      - title: 小さな畑が混ざる
+        text: 作物を分けにくい

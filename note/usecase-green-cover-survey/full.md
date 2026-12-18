@@ -8,7 +8,7 @@
 - 衛星画像と空中写真で、分解能と費用がどう違うか（国の手引きの数字）
 - 前回の調査と比べるときに、数字が合わなくなる条件
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-green-cover-survey&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-green-cover-survey&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -42,7 +42,7 @@
 
 **手法を変えると、前回と比べられない。** 緑被地の定義、対象範囲、画像の種類と撮影日、判読方法、最小抽出単位が異なると、数値は比較できません[2]。葛飾区の例でも、9m²から1m²への変更が、面積の増加に効いています[4]。政令指定都市20市への調査では、費用の理由で衛星に変えた1市が、解像度とデータの統一性の問題で航空写真に戻しています[3]。
 
-**緑の質や高さは分からない。** 緑被率は平面の量です。緑の見え方（緑視率）や、公的に担保された緑地の割合とは別の指標で、混同しないよう注意されています[2]。樹木の高さや健全さは、画像だけでは分かりません【要確認】。
+**緑の質や高さは分からない。** 緑被率は平面の量です。緑の見え方（緑視率）や、公的に担保された緑地の割合とは別の指標で、混同しないよう注意されています[2]。樹木の高さや健全さは、画像だけでは分かりません。
 
 ## （仮）自社の業務に入れるなら
 

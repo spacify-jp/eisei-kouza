@@ -1,6 +1,6 @@
 {
  "how": "X の下書きの image に「eisei-kouza:<ref>」と書く。alt は画像の代わりの文に使える。新しく図を作る前にここから探す（scripts/figure_library.py <言葉> で検索）",
- "count": 1153,
+ "count": 1521,
  "items": [
   {
    "ref": "figures/agri-abandoned-farmland/conclusion",
@@ -457,16 +457,16 @@
   },
   {
    "ref": "figures/career-s3/map",
-   "type": "cards",
-   "alt": "今の経験と、近い衛星データの仕事。法人営業は衛星データ・解析サービスの営業、企画・事業開発は新しい用途の事業づくり、データ分析・GISは解析と成果物づくり、法務・調達・購買は契約とライセンス",
+   "type": "illust",
+   "alt": "今の経験と、近い衛星データの仕事。法人営業は衛星データ・解析サービスの営業、企画・事業開発は新しい用途の事業づくりと実証の企画、データ分析・GISは解析と成果物づくり、法務・調達・購買は契約、ライセンス、国の制度への対応",
    "used_by": [
     "video/career-s3"
    ]
   },
   {
    "ref": "figures/career-s3/split",
-   "type": "split",
-   "alt": "対応表の見方。近い仕事は今の経験で話せること、足しておきたい知識は自分で学ぶこと。法人営業の例では、課題を聞いて提案する力はすでにあり、足りないのはデータの種類と価格の決まり方",
+   "type": "illust",
+   "alt": "対応表の見方。近い仕事は今の経験で話せること、足しておきたい知識は自分で学ぶこと。法人営業の例では、課題を聞いて提案する力はすでにあり、足りないのはデータの種類と選び方、価格の決まり方",
    "used_by": [
     "video/career-s3"
    ]
@@ -1193,47 +1193,47 @@
   },
   {
    "ref": "figures/exam-ch01-s4/start",
-   "type": "flow",
-   "alt": "実利用の始まり。1972年にランドサット1号、1977年にひまわり打ち上げ、1978年にひまわりの本格観測、2015年にひまわり8号が観測を引き継ぎ日本付近を2.5分ごとに撮る",
+   "type": "illust",
+   "alt": "実利用の始まりを3コマで。1972年、ランドサット1号が陸地を見守る初めての衛星として打ち上がる。1977年、静止気象衛星ひまわりが打ち上がり、1978年に本格観測。2015年、ひまわり8号が観測を引き継ぎ、日本付近を2.5分ごとに撮る",
    "used_by": [
     "video/exam-ch01-s4"
    ]
   },
   {
    "ref": "figures/exam-ch01-s4/price",
-   "type": "bar",
-   "alt": "ランドサットのデータが無償になる前と後で、保管庫から出ていくシーンの数は1日あたり53から5,775に増えた",
+   "type": "illust",
+   "alt": "ランドサットのデータの値段と使われ方。民間に運用を移した1980年代、1シーンの値段は650ドルから4,400ドルに上がり、研究に使いにくくなった。2008年に全アーカイブを無償にすると、保管庫から出ていくシーンの数は1日あたり53から5,775に増えた",
    "used_by": [
     "video/exam-ch01-s4"
    ]
   },
   {
    "ref": "figures/exam-ch01-s4/disaster",
-   "type": "split",
-   "alt": "災害のときの2つの枠組み。国際災害チャータは2000年から、加盟機関が要請に応じて無償でデータを出し合う。センチネルアジアは2006年から、アジア太平洋の約30か国・地域の130機関が参加し、事務局はJAXA",
+   "type": "illust",
+   "alt": "災害のときに衛星データを出し合う2つの枠組み。国際災害チャータは2000年から、世界の宇宙機関が要請に応じて無償で出し合う（JAXAは2005年に加盟）。センチネルアジアは2006年から、アジア太平洋の約30か国・地域の130機関が参加し、事務局はJAXA",
    "used_by": [
     "video/exam-ch01-s4"
    ]
   },
   {
    "ref": "figures/exam-ch01-s5/nasa",
-   "type": "flow",
-   "alt": "NASAが輸送を民間から買うようになるまで。2006年に開発支援の協定、2008年に物資輸送の契約、2011年にスペースシャトルが最後の飛行、2012年に民間の補給船が運用に入る、2014年に宇宙飛行士の輸送の契約、2020年にスペースX社の宇宙船が認定を受けた",
+   "type": "illust",
+   "alt": "NASAが輸送を民間から買うまでを3コマで。2006年に物資を運ぶ機体の開発を支える協定、2008年に物資の輸送を民間に任せる契約。2011年にスペースシャトルが最後の飛行、2012年に民間の補給船が運用へ。2014年に宇宙飛行士を運ぶ宇宙船の契約、2020年にスペースX社の宇宙船が人を乗せてよい認定を受けた。物資が先、人があと",
    "used_by": [
     "video/exam-ch01-s5"
    ]
   },
   {
    "ref": "figures/exam-ch01-s5/cots",
-   "type": "bar",
-   "alt": "NASAのCOTSでの支払い。スペースX社は40の節目を終えて3億9,600万ドル、オービタル社は29の節目を終えて2億8,800万ドル。開発費の半分以上は企業が自分で出した",
+   "type": "illust",
+   "alt": "NASAのCOTSでの支払い。先に決めた節目を達成するたびに決まった額を払う。スペースX社は40の節目を終えて3億9,600万ドル、オービタル社は29の節目を終えて2億8,800万ドル。開発費の半分以上は企業が自分で出した",
    "used_by": [
     "video/exam-ch01-s5"
    ]
   },
   {
    "ref": "figures/exam-ch01-s5/then-now",
-   "type": "split",
+   "type": "illust",
    "alt": "同じ民間へでも、1980年代と今は違う。1980年代のランドサットの民営化は値段が上がって使う人が離れ、続かなかった。今は国が輸送やデータを買う客になって需要の一部を約束し、打ち上げの費用が下がり、小さな衛星を数多く並べられるようになった",
    "used_by": [
     "video/exam-ch01-s5"
@@ -1241,10 +1241,210 @@
   },
   {
    "ref": "figures/exam-ch01-s5/japan",
-   "type": "flow",
-   "alt": "日本のロケットの民間への移行。2007年にH-IIAの13号機から打ち上げ輸送サービスを三菱重工業に移した。H3は試験機の6号機を除き4号機から三菱重工業が輸送サービスを提供したが、打ち上げを行う者はJAXAのままだった。2026年11月の発表で、22形態は三菱重工業が打ち上げの実施まで担うことで合意。ほかの形態は段階的に移す",
+   "type": "illust",
+   "alt": "日本のロケットの民間への移行を3コマで。2007年、H-IIAの13号機から打ち上げ輸送サービスを三菱重工業に移し、JAXAは安全を監理する役に。H3は4号機から三菱重工業が輸送サービスを提供（試験機の6号機を除く）。打ち上げを行う者はJAXAのままだった。2026年11月、22形態は打ち上げの実施まで三菱重工業が担うことで合意。ほかの形態も段階的に",
    "used_by": [
     "video/exam-ch01-s5"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s6/policy",
+   "type": "illust",
+   "alt": "日本の宇宙政策の歩みを3コマで。2003年に情報収集衛星を打ち上げた。2008年の宇宙基本法で、開発中心から利用中心へ向きが変わった（宇宙基本計画は2009年に最初につくられ、2023年の第5次まで）。2016年に宇宙活動法と衛星リモセン法ができ、宇宙ビジネスの環境が整った",
+   "used_by": [
+    "video/exam-ch01-s6"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s6/market",
+   "type": "illust",
+   "alt": "国内の宇宙機器と宇宙ソリューションの市場。2020年に4.0兆円。2023年6月の宇宙基本計画は、2030年代の早い時期に8.0兆円へ倍にする目標を掲げた",
+   "used_by": [
+    "video/exam-ch01-s6"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s6/laws",
+   "type": "illust",
+   "alt": "名前の似た条約と法律の区別。宇宙条約は1967年発効で、民間の活動にも国が責任を負う国際的な原則。宇宙基本法は2008年で、日本の宇宙政策の基本（戦略本部と基本計画）。宇宙活動法は2016年で、打ち上げの許可、ロケットの型式認定、人工衛星の管理の許可など。衛星リモセン法は2016年で、高分解能の観測装置を使う許可とデータを扱う者の認定",
+   "used_by": [
+    "video/exam-ch01-s6"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s6/ppp",
+   "type": "illust",
+   "alt": "国と民間が組む仕組み。J-SPARCは2018年にJAXAが始めた共同の事業化プログラム。宇宙戦略基金は最大10年、技術開発から商業化まで支える。国は民間の衛星データを関係省庁で積極的に買う方針。防衛の衛星コンステレーションは民間が衛星を持って動かすPFIの事業",
+   "used_by": [
+    "video/exam-ch01-s6"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s7/smallsat",
+   "type": "illust",
+   "alt": "小型衛星とキューブサットの区別。左は重さで呼ぶ小型衛星。NASAは180kg未満の宇宙機を小型衛星と呼び、100〜180kgをミニ衛星、10〜100kgをマイクロ衛星、1〜10kgをナノ衛星と分けている。右は形の規格のキューブサット。10cm角の立方体を1単位（1U）とし、1999年に大学が教育と宇宙探査のために考えた。1.5U、2U、3U、6U、12Uといった大きさがある",
+   "used_by": [
+    "video/exam-ch01-s7"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s7/constellation",
+   "type": "illust",
+   "alt": "1機の衛星では同じ場所を数日おきにしか見られないが、機数を増やせば撮る回数を増やせる。国内の民間の小型SAR衛星を合わせて、2027年度末までに1日約80回以上の撮影をめざしている。災害の直後や工事の進み具合のように、今の状況を続けて追う使い方ができる",
+   "used_by": [
+    "video/exam-ch01-s7"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s7/launch",
+   "type": "illust",
+   "alt": "衛星の打ち上げ方4つ。大型の衛星や決まった軌道が欠かせない衛星は、主として打ち上げると軌道と日程を衛星に合わせて決められる（例 H3ロケット3号機でだいち4号）。相乗りは費用を抑えやすいが軌道と日程は主となる衛星に合わせる（例 H-IIAでしずくと小型の副衛星）。ISSからの放出はISSの軌道から始まる（例 2012年にきぼうから放出）。小型ロケットは小型衛星に合わせて選びやすい（例 QPS研究所の衛星をエレクトロンで）",
+   "used_by": [
+    "video/exam-ch01-s7"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s8/cost",
+   "type": "illust",
+   "alt": "低い軌道へ1kgを運ぶ費用の比較。NASAの研究者の2018年の論文によると、スペースシャトルは27,500kgを約15億ドルで、1kgあたり約54,500ドル。スペースX社のファルコン9は公表で22,800kgを6,200万ドルで、1kgあたり約2,720ドル。商業の打ち上げで、およそ20分の1になった。どちらも当時の公表価格をもとにした計算",
+   "used_by": [
+    "video/exam-ch01-s8"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s8/site",
+   "type": "illust",
+   "alt": "射場の場所の理由。地球は西から東へ自転しているので、東向きに打ち上げると自転の速度を上乗せでき、種子島のあたりではその速さが秒速約400m。打ち上げる方向に民家や定期の航空路、航路がないことも射場を選ぶ条件",
+   "used_by": [
+    "video/exam-ch01-s8"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-s8/h3",
+   "type": "illust",
+   "alt": "H3ロケットの打ち上げと衛星への影響を3コマで。2023年3月7日の試験機1号機は第2段エンジンが点火せず、だいち3号が失われた。2024年2月17日の試験機2号機で計画どおりの飛行に成功。2025年12月22日の8号機は第2段エンジンの2回目の燃焼が正しく始まらず、みちびき5号機を予定の軌道に入れられなかった",
+   "used_by": [
+    "video/exam-ch01-s8"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-tf/iss",
+   "type": "illust",
+   "alt": "ISSは米国が単独でつくったという思い込みは誤り。1998年に15か国の政府がISSの政府間協定に署名し、各国が分担して建設と運用をしている。日本は実験棟「きぼう」を担当している",
+   "used_by": [
+    "video/exam-ch01-tf"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-tf/constellation",
+   "type": "illust",
+   "alt": "衛星コンステレーションを、大型の静止衛星1機で地球全体を常に観測する仕組みと考えるのは誤り。多数の衛星を組み合わせて動かす仕組みで、最近の商業のものは比較的小さな衛星を低い軌道（高度2,000km以内）に数多く並べ、撮る回数を増やす",
+   "used_by": [
+    "video/exam-ch01-tf"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch01-tf/nasa",
+   "type": "illust",
+   "alt": "NASAがISSへの輸送を民間から買う形に移した流れを3コマで。2008年に物資輸送の最初の契約を民間と結んだ。2012年から民間の補給船が物資を運んでいる。宇宙飛行士はシャトルの引退後しばらくロシアのソユーズで運ばれ、2020年にスペースX社の宇宙船が認定を受けてから民間の輸送を使うようになった",
+   "used_by": [
+    "video/exam-ch01-tf"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s1/roles",
+   "type": "illust",
+   "alt": "衛星の役目の例を4つの絵で。地球観測衛星は多くが低軌道から地表や海を細かく測る。気象衛星ひまわりは静止軌道から同じ範囲を見続ける（地球観測衛星の一種）。通信衛星は地上どうしの通信や放送を宇宙で中継する。測位衛星は位置を測るための電波を送り、GPSなどがある",
+   "used_by": [
+    "video/exam-ch02-s1"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s1/optical-sar",
+   "type": "illust",
+   "alt": "観測する衛星の2つの種類。光学衛星は太陽の光で撮り、画像は人の目で見た景色に近く読み取りやすいが、雲に隠れた所や夜は撮れない。SAR衛星は自分で電波を出して測るので雲を通して夜でも撮れるが、画像の見え方が写真と違い、読み取りに慣れが要る",
+   "used_by": [
+    "video/exam-ch02-s1"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s1/geo-delay",
+   "type": "illust",
+   "alt": "通信衛星の2つの置き方。静止軌道の通信衛星は見渡しが利くが、地上から静止衛星を経て別の地上局に届くまで電波は少なくとも約7万2千km走り、1回の中継で約0.24秒かかる。低軌道の通信網は地面に近いので遅れが小さい一方、1機から見える範囲が狭く通り過ぎていくので、多数の衛星を網のように並べる",
+   "used_by": [
+    "video/exam-ch02-s1"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s2/heights",
+   "type": "illust",
+   "alt": "軌道の高さの3つの区分を3コマで。低軌道は高度2,000kmより下で約90分で1周し、ISSや地球観測衛星の多くが使う。中軌道は低軌道と静止軌道の間で、GPSは高度約20,200kmを約12時間で1周する。静止軌道は赤道上空35,786kmで約1日（23時間56分4秒）で1周し、ひまわりや通信・放送衛星が使う",
+   "used_by": [
+    "video/exam-ch02-s2"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s2/fine-or-watch",
+   "type": "illust",
+   "alt": "データを使う側から見た違い。低軌道の衛星は地面に近いので細かく撮れるが、ある場所の上空を短い時間で通り過ぎ、1回の通過で撮れる範囲が限られる。静止軌道の衛星は同じ場所を見続けられるが、細かさでは低軌道にかなわない",
+   "used_by": [
+    "video/exam-ch02-s2"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s2/high-latitude",
+   "type": "illust",
+   "alt": "高緯度の見え方の違い。静止軌道の衛星は赤道の上から見下ろすので、北や南の高緯度はいつも視野の端になり、斜めに見るぶん1画素が受け持つ地上の範囲が広がる。中軌道の測位衛星（GPS・Galileo）は高緯度の空にも来る",
+   "used_by": [
+    "video/exam-ch02-s2"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s3/inclination",
+   "type": "illust",
+   "alt": "軌道の傾きで、衛星の真下の点が届く緯度が決まることを3コマで。熱帯の雨を測るTRMMは傾き35度で赤道の近くを集中して回った。ISSは傾き約51.6度で、真下の点はおおむね北緯51.6度と南緯51.6度の間を行き来し、日本の上空は通るが北極圏の上は通らない。極軌道は北極と南極の近くを通り、衛星の下で地球が自転するので、やがて地球全体の上を通る",
+   "used_by": [
+    "video/exam-ch02-s3"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s3/same-time",
+   "type": "illust",
+   "alt": "太陽同期軌道では、同じ緯度の上空を毎回同じ地方時に通るので、日の当たり方がほぼ同じになる。去年と今年の同じ季節の畑の画像を比べると、影の向きや明るさがそろう。たとえばSentinel-2は赤道を南へ横切る時刻が、いつも地方時の10時30分",
+   "used_by": [
+    "video/exam-ch02-s3"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s3/sso-vs-geo",
+   "type": "illust",
+   "alt": "静止軌道と太陽同期軌道は合わせる相手が違う。静止軌道は地球の自転に合わせて回るので、いつも同じ場所の上にいる。太陽同期軌道は太陽に対する軌道面の向きを保っているだけで、衛星は低軌道を100分ほどで回り、ある場所の上には決まった時刻に短い間しかいない",
+   "used_by": [
+    "video/exam-ch02-s3"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s4/four-sats",
+   "type": "illust",
+   "alt": "衛星測位では、受信機は電波が届くまでの時間から衛星までの距離を出す。東西、南北、高さに加えて受信機の時計のずれも分からない数なので、同時に4機以上の衛星が見えていないと位置が決まらない。GPSは高度約20,200kmの6つの軌道面に4機ずつを基本に並べ、地球上のほぼどこからでも4機以上が見えるように設計されている",
+   "used_by": [
+    "video/exam-ch02-s4"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s4/city-help",
+   "type": "illust",
+   "alt": "日本でGPSだけに頼ると、ビル街や山あいでは空の一部が建物や山でふさがれ、見える衛星が足りなくなることがある。みちびきはGPSと互換性のある信号を出し、日本のほぼ真上に長くいるので、GPSと一緒に使うと衛星の数の不足を補え、電波も遮られにくい。補正情報や災害・危機管理通報も送っている",
+   "used_by": [
+    "video/exam-ch02-s4"
+   ]
+  },
+  {
+   "ref": "figures/exam-ch02-s4/qzo-vs-geo",
+   "type": "illust",
+   "alt": "静止軌道と準天頂軌道は周期が同じ約1日。静止軌道の衛星は赤道の上から動かず、日本からはいつも南の空の同じ位置に見える。準天頂軌道は軌道面を赤道から傾け、少し楕円にした軌道で、地上から見ると8の字を描き、北半球に約13時間とどまる。東京付近から見ると1機が仰角70度以上の高い空に8時間とどまる",
+   "used_by": [
+    "video/exam-ch02-s4"
    ]
   },
   {
@@ -1277,6 +1477,214 @@
    "alt": "現地で見る一覧を作る5つの手順。人が行ける件数と順位の決まりを決め、AIが順位付きの一覧を作り、AIが問題なし側から無作為に抜き取り、AIが現地で見る一覧を1つにまとめ、人が現地の結果を戻して偏りと見逃しを確かめる",
    "used_by": [
     "video/lecture-codex-6-22-field-check-combo"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-23-maps-and-tables/aggregate",
+   "type": "illust",
+   "alt": "区画の中の画素を1つの数にするまとめ方は、問いで決まる。1コマ目は平均で、畑の生育のような面の状態を知りたいとき。2コマ目は最大で、道路ののり面の地盤変位のように、1か所でも危ない変状を知りたいとき。3コマ目は割合で、浸水した町のように、区画のどれだけの部分かを知りたいとき",
+   "used_by": [
+    "video/lecture-codex-6-23-maps-and-tables"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-23-maps-and-tables/errors",
+   "type": "illust",
+   "alt": "AIのコードにある4つの誤りを絵で。左上は座標系をそろえていないこと。筆ポリゴンは経緯度、画像はUTMで、位置が合わない。右上は縁の画素を入れて最大を取ること。隣の道路や家の画素が、筆の最大になる。左下は雲で欠けた筆を0で埋めること。0は耕作されている側の値なので、最低の段階に塗られる。右下は去年のIDで、両方にある行だけを残す結合。形が同じ筆でも結合できず、落ちた行が消える",
+   "used_by": [
+    "video/lecture-codex-6-23-maps-and-tables"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-23-maps-and-tables/join",
+   "type": "illust",
+   "alt": "台帳800筆と解析の結果を番号で突き合わせた結果を、3つの件数で数える。両方にある行は210筆、台帳にだけある行は590筆、解析の結果にだけある行は604筆。両方を残す結合なら、表の行は800に604を足した1404行になる。AIが返した表は、両方にある210行だけだった",
+   "used_by": [
+    "video/lecture-codex-6-23-maps-and-tables"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-23-maps-and-tables/classes",
+   "type": "illust",
+   "alt": "同じ800筆を、2つの塗り方で色分けした地図。左は最大値を等間隔の5段階で自動に分けた地図。最大値0.98の1筆が幅を決め、798筆が最低の段階に入って、ほぼ全部が同じ薄い色になる。右は業務の基準で境界を0.3、0.5、0.7に固定し、平均で塗り直した地図。0.5以上の筆は63筆で、3つの地区に分かれて見える",
+   "used_by": [
+    "video/lecture-codex-6-23-maps-and-tables"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-24-what-can-be-said/layers",
+   "type": "illust",
+   "alt": "報告の文の根拠は3つの層に分かれ、原因はどの層にも無い。左上は測った値で、衛星が電波を当てて記録した位相の差。右上は計算した数で、決まった手順で出した視線方向の変化。左下は推定で、沈下や耕作放棄のように、しきい値と仮定を添えて業務の言葉に置き換えたもの。右下は原因で、盛土の圧密か地下水かは衛星のデータに入っておらず、現地の確認や工事の記録が要る",
+   "used_by": [
+    "video/lecture-codex-6-24-what-can-be-said"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-24-what-can-be-said/errors",
+   "type": "illust",
+   "alt": "AIのコードにある4つの誤りを絵で。左上は3・4行目で、値が無い区画を変状なしにしている。木の茂った場所で干渉せず、計測できていないのに丸が付く。右上は7行目で、視線方向の変化を沈下と書き、確認と書いている。斜めの電波の向きの変化は、上下の沈下と同じではない。左下は8行目で、表に無い原因、盛土の圧密を全部の行に同じ文字列で付けている。右下は9行目で、要約に期間、画像の枚数、しきい値、除外の件数が無い",
+   "used_by": [
+    "video/lecture-codex-6-24-what-can-be-said"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-24-what-can-be-said/counts",
+   "type": "illust",
+   "alt": "のり面300か所の結果を3つの区分で数える。1コマ目は変化の候補で20か所、視線方向の変化が年10ミリを超えた区画。2コマ目は変化は検出されずで235か所、計測できてしきい値未満の区画。3コマ目は計測できずで45か所、干渉した画像の割合が低く値が無い区画。AIの要約の変状なし280か所は、235か所と45か所を足した数だった",
+   "used_by": [
+    "video/lecture-codex-6-24-what-can-be-said"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-24-what-can-be-said/periods",
+   "type": "illust",
+   "alt": "候補の上位の1区画を、2つの期間の結果で比べる。左は夏の画像が多い期間で、視線方向の変化が年32ミリと大きい。水蒸気のムラによる見掛けの変化が疑われる。右は別の期間で、同じ区画の値は年8ミリ、向きも逆だった。向きがそろわないので、原因は書かず、候補として現地で確かめる",
+   "used_by": [
+    "video/lecture-codex-6-24-what-can-be-said"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/mapping",
+   "type": "illust",
+   "alt": "同じ7つの要素を、違う粒度で書く。左はAIへの指示文で、パソコンの前の担当者がAIに、関数の名前や計算の順番まで手順を書く。右は事業者への依頼文で、役所が事業者と握手し、手順は書かずに、許せる誤りと検収の方法、つまり要求水準を書く",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/proposals",
+   "type": "illust",
+   "alt": "依頼文の許せる誤りを「精度95%以上」とだけ書いたら、3社の提案が比べられなかった。1コマ目はA社で95%、2コマ目はB社で90%、どちらも母数を自分で決めて書いた。3コマ目はC社で、較差の標準偏差0.6cmと指標で答えた。何と何の差を、どの点で数えたかがそろっていない",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/ten-days",
+   "type": "illust",
+   "alt": "検収で見ることと、検収で見ないこと。左は納品から10日以内の検収で、事務所で納品物の形式と属性、精度検証の表と照査の記録を確かめる。右は現地の確認で、10日では終わらないので検収の条件にせず、見つかった不一致は契約不適合の条文で、受託者の負担による補足修正として扱う",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/errors",
+   "type": "illust",
+   "alt": "AIが作った依頼文の下書きの4つの誤りを絵で。左上は4行目で、最新のデータを3年分とだけ書き、シーン数の下限と同一の衛星の条件が無い。右上は5行目で、指示文の手順をそのまま要求事項にしている。左下は6行目で、精度95%以上に指標と母数が無い。右下は8行目で、検収を納品から30日以内とし、現地確認の結果との照合を条件にしている。法律は10日以内",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-25-briefing-vendors/missing",
+   "type": "illust",
+   "alt": "区画300か所のうち、納品物の計測点は250か所にしか無かった。左は計測点のある250か所で、衛星の電波が返ってくる斜面。右は計測点の無い50か所で、植生や造成で干渉せず、どの事業者でも計測点が出ない。成果物の別表に欠ける場所の一覧が無いと、納品漏れか仕様どおりかを検収で決められない",
+   "used_by": [
+    "video/lecture-codex-6-25-briefing-vendors"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-26-common-failures/neighbor",
+   "type": "illust",
+   "alt": "正解データの分け方の比べ。左は画素で分けた場合で、同じ畑の中に学習用と確認用の画素が隣り合い、となりの答えを見ながらテストを受けるのと同じになる。右は筆、つまり畑の1区画ごとに分けた場合で、学習用の畑と確認用の畑が別になり、初めて見る畑で当たるかを確かめられる",
+   "used_by": [
+    "video/lecture-codex-6-26-common-failures"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-26-common-failures/farmland",
+   "type": "illust",
+   "alt": "演習1、遊休農地の候補310筆に重なった4つの誤りを絵で。左上は値の倍率で、ずらしを足さずに10000で割った。右上は雲と影で、薄い雲と雲の影が残ったまま。左下は比べる条件で、前の年の5月と今年の9月を比べている。右下は欠けた値で、雲で見えない所を0にして平均に混ぜた",
+   "used_by": [
+    "video/lecture-codex-6-26-common-failures"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-26-common-failures/flood",
+   "type": "illust",
+   "alt": "演習2、浸水の地図を3コマで読む。1コマ目は山の片側の斜面だけに細長い浸水が並ぶ。前と後で衛星の飛ぶ向きが違うため。2コマ目は市街地に浸水がほとんど無い。レーダーでは市街地の浸水を検出できない場所があり、無いとは言えない。3コマ目は画像の読み込みに失敗しても0で埋めて、浸水なしの表ができてしまう",
+   "used_by": [
+    "video/lecture-codex-6-26-common-failures"
+   ]
+  },
+  {
+   "ref": "figures/lecture-codex-6-26-common-failures/upstream",
+   "type": "illust",
+   "alt": "直す順番の比べ。左は下流から直した場合で、面積の表を先に直し、あとから分類をやり直したので、もう一度面積を直すことになる。右は上流から直した場合で、正解率の根拠を先に直してから面積を出すので、1回で済む",
+   "used_by": [
+    "video/lecture-codex-6-26-common-failures"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/archive",
+   "type": "illust",
+   "alt": "5年前に造成した工業団地の沈下を調べる場面の比べ。左は、今から新しく撮る場合で、今日の地面しか写らず、5年前の高さとは比べられない。右は、すでに撮られて蓄積されたデータ、アーカイブを探す場合で、5年前から今までの地面を並べて比べられる",
+   "used_by": [
+    "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/library",
+   "type": "illust",
+   "alt": "無償データと商用データを、図書館と書店にたとえた比べ。左の無償データは図書館で、誰でも読めるが、読みたい本を新しく入れてもらうことはできない。右の商用データは書店で、欲しいものを選んで注文できるが、お金がかかり、条件は契約で決まる",
+   "used_by": [
+    "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/order",
+   "type": "illust",
+   "alt": "衛星は頼めばいつでも撮れるわけではないことを3コマで。1コマ目、防衛研究所の仕様書では、新規撮像は撮像日の14日前までに発注する。2コマ目、天候で撮れないときは、アーカイブで補うと決めている。3コマ目、だいち2号の3mのモードは、日本域を抜けなく撮るのに最短56日かかり、年に最大4回の計画",
+   "used_by": [
+    "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/cost",
+   "type": "illust",
+   "alt": "衛星データの費用を3つに分けた絵。1つ目はデータ代で、無償か商用か、何枚か、単位は何かで決まる。2つ目は解析で、自社で行うか、解析会社に頼むか。3つ目は確認で、現地で何か所を見に行くか",
+   "used_by": [
+    "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-data-cost/license",
+   "type": "illust",
+   "alt": "買う前に確かめる4つの利用条件。左上は使う人の範囲で、組織の中だけか、顧客にも渡せるか。右上は使う目的の範囲で、内部で見るだけか、外に公開するか。左下は外に出せる形で、元の画像か、解析した結果の地図か。右下は出所の表示で、無償データでも書く",
+   "used_by": [
+    "video/lecture-common-data-cost"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-optical-sar/typhoon",
+   "type": "illust",
+   "alt": "台風の翌日、厚い雲の下の川沿いの集落を2つの衛星で見る比べ。左の光学衛星は太陽の光の反射を写すので、厚い雲で跳ね返り、浸水した家は見えない。右のSAR衛星は自分で電波を出し、雲と雨を通り抜けて、集落に広がった水面まで届く",
+   "used_by": [
+    "video/lecture-common-optical-sar"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-optical-sar/reading",
+   "type": "illust",
+   "alt": "SARの画像の読み方を3コマで。1コマ目、平らな水面は電波をよそへ逃がすので、画像では黒く写る。2コマ目、建物の角は電波を強く返すので、白く写る。3コマ目、同じ場所を2回撮った電波の差から、cm単位の地面の動きが分かる",
+   "used_by": [
+    "video/lecture-common-optical-sar"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-optical-sar/wavelength",
+   "type": "illust",
+   "alt": "山の森にSARの電波が届く様子を、波長の違う3つのバンドで比べた絵。Xバンド（約3cm）とCバンド（約6cm）は枝葉で跳ね返り、Lバンド（約24cm）は草木を通り抜けて地面まで届く。国土交通省の研究で、山地部で干渉の質が一定以上だった割合は、Xが0%、Cが約30%、Lが約80%",
+   "used_by": [
+    "video/lecture-common-optical-sar"
+   ]
+  },
+  {
+   "ref": "figures/lecture-common-optical-sar/tradeoff",
+   "type": "illust",
+   "alt": "同じだいち2号でも、撮り方で細かさと幅が入れ替わる比べ。左は細かい撮り方で、画像の1つの点が3m、一度に撮れる幅は50km、日本全域は年に最大4回の計画。右は広い撮り方で、1つの点が100m、幅は350km、年に最大6回の計画",
+   "used_by": [
+    "video/lecture-common-optical-sar"
    ]
   },
   {
@@ -2247,6 +2655,158 @@
    ]
   },
   {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/lawsuits",
+   "type": "bar",
+   "alt": "アマゾン保護の期ごとの提訴の件数",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/flow",
+   "type": "flow",
+   "alt": "衛星の伐採地図を立件の業務に入れる手順",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/amazon-protege-deforestation-lawsuits.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/v-scheme",
+   "type": "illust",
+   "alt": "アマゾン保護の仕組みを3コマで。1、国立宇宙研究所の衛星の伐採地図（PRODES）で、伐られた区画の場所と面積を示す。2、農村の土地の登録や登記と重ねて、土地の持ち主を割り出す。3、現地に行く前に、数百件の民事の訴訟をまとめて起こす",
+   "used_by": [
+    "video/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/v-phases",
+   "type": "illust",
+   "alt": "提訴の件数と結果。第1〜3期（2017〜2020年）に1,125件、1,414件、1,023件、合わせて3,500件超を提訴。2024年までに、伐採者の責任を認める確定判決が700件を超えた。第4期は2024年末に193件で、2020〜2022年の伐採が対象。一審で審理中",
+   "used_by": [
+    "video/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/v-split",
+   "type": "illust",
+   "alt": "衛星と人の分担。左、衛星の伐採地図が示すのは、伐られた区画の場所と面積、伐採の時期を年単位で。右、検察と人が行うのは、公的な登録と重ねて持ち主を割り出し、訴える相手と求める賠償を決め、裁判で証拠として説明すること",
+   "used_by": [
+    "video/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amazon-protege-deforestation-lawsuits/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、名義を貸しただけの人が被告になり、資金を出した人や首謀者は名前が出ないことがある。2、Imazonの2022年の調べで、訴訟の78%が中身の判断に入らずに退けられた。3、伐採地図は年1回で、何月に伐ったかは示せない。4、一定の広さを超える伐採が対象で、小さな伐採は対象になりにくい",
+   "used_by": [
+    "video/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/outposts",
+   "type": "bar",
+   "alt": "AMTIの記録にある、拠点の数",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/flow",
+   "type": "flow",
+   "alt": "調査の報告に、衛星画像の比較を入れる流れ",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/amti-island-tracker-reclamation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-tracker",
+   "type": "illust",
+   "alt": "Island Trackerの仕組みを3コマで。1、南シナ海の係争海域の岩礁には、研究者や記者はほぼ立ち入れない。2、商用の衛星が同じ拠点を時期を変えて撮る。3、米国のシンクタンクCSISのAMTIが、拠点ごとの画像と関連情報をウェブで公開し、変化をまとめて公表する",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-numbers",
+   "type": "illust",
+   "alt": "AMTIの記録にある数字を3コマで。1、南シナ海で5つの国と地域が占める、約70の係争の岩礁と小島。2、そこに作られた拠点は90を超える。3、中国は2013年以降、浚渫と人工島の造成で5,460エーカー（約22平方キロメートル）の土地を作ったと記録されている",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-change",
+   "type": "illust",
+   "alt": "画像で記録された変化を3コマで。1、2021年3月、西沙諸島の島で港の入口が幅175mから200mに広げられた。2、2023〜2024年、南沙諸島の大きな3つの拠点に、アンテナを並べた舗装の区画が少なくとも6か所作られた。3、2025年初め、レーダーの覆い（レドーム）の対が完成した。用途は推定にとどまる",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-split",
+   "type": "illust",
+   "alt": "衛星と人の分担。左、衛星画像が示すのは、埋立ての広がり、港や滑走路の形、建物やアンテナの増減と、その時期。右、人が行うのは、形から施設の用途を推定し、政府の発表や報道などほかの情報で裏付け、何を公表するかを決めること",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "figures/usecase-amti-island-tracker-reclamation/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、特定の装備を見分けるのは、空からの写真でも難しい。2、迷彩の覆いの下にあるものは、上からは見えない。3、施設の用途は形からの推定で、裏付けは別の情報に頼る。4、光学の画像は雲があると地表が写らず、変化の時期は2枚の画像の間という幅でしか言えない",
+   "used_by": [
+    "video/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
    "ref": "figures/usecase-aquaculture-ocean-data/split",
    "type": "split",
    "alt": "衛星と海洋モデルに任せることと、養殖事業者が行うこと",
@@ -2396,6 +2956,38 @@
    ]
   },
   {
+   "ref": "figures/usecase-cems-earthquake-damage-grading-en/timeline",
+   "type": "illust",
+   "alt": "Three panels in time order. At 01:17 UTC on 6 February 2023 a magnitude 7.8 earthquake strikes south-east Türkiye at night. At 04:43 UTC, under four hours later, the European Commission activates the Copernicus Emergency Management Service on behalf of the Turkish disaster agency AFAD. Forty hours after activation, the first damage grading map is delivered, for the Afşin area.",
+   "used_by": [
+    "video/usecase-cems-earthquake-damage-grading-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cems-earthquake-damage-grading-en/results",
+   "type": "illust",
+   "alt": "Three panels showing the results as of 10 February 2023. 53 maps were delivered in four days, covering 20 areas. About 4,042 buildings or building blocks were estimated as possibly damaged or destroyed. 72 kilometres of road were estimated as possibly damaged or destroyed.",
+   "used_by": [
+    "video/usecase-cems-earthquake-damage-grading-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cems-earthquake-damage-grading-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite side - very high resolution optical satellites image the damaged area from above, and analysts read the images by eye and map damaged buildings and roads. On the right, the people on the ground - the disaster agency decides which districts get rescue teams and supplies first, and field teams confirm the damage on site.",
+   "used_by": [
+    "video/usecase-cems-earthquake-damage-grading-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cems-earthquake-damage-grading-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. Clouds block the view, so many images had to be ordered. The satellite looks from above, so facade and internal damage are not seen. Moderate and heavy damage look alike and are often confused. Only some areas could be assessed building by building.",
+   "used_by": [
+    "video/usecase-cems-earthquake-damage-grading-en"
+   ]
+  },
+  {
    "ref": "figures/usecase-cems-earthquake-damage-grading/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -2490,6 +3082,86 @@
    "alt": "衛星の一次判定が効く条件から、効きにくい条件まで",
    "used_by": [
     "casebook/city-planning-landuse-survey.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/verified",
+   "type": "bar",
+   "alt": "2023年に現場で確かめた2,464件の結果",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/flow",
+   "type": "flow",
+   "alt": "見回りの前に、衛星の通報を入れる流れ",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/cleanseanet-oil-spill-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-scheme",
+   "type": "illust",
+   "alt": "通報の仕組みを3コマで。1、レーダー衛星が夜でも雲があっても海へ電波を当てる。2、油の膜がある所はさざ波が抑えられ、電波の戻りが弱く、画像に黒い影として写る。3、沿岸国の当番に、通常は衛星の通過から20分以内に通報が届く",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-check",
+   "type": "illust",
+   "alt": "欧州会計検査院が調べた2022〜2023年の結果。加盟国が確かめた通報は半分に満たず、汚染を確認できたのは7%。理由の1つは、撮影から確認までに時間がたつこと",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-split",
+   "type": "illust",
+   "alt": "左は衛星と解析の仕事。広い海を昼も夜も見て、黒い影を探し、近くの船の信号と重ねる。右は人の仕事。現場へ行って油かどうかを確かめ、船を調べ、処分を決める",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-flow",
+   "type": "illust",
+   "alt": "（仮）業務に入れる流れを3コマで。1、夜間と休日も通報を受ける当番を決める。2、風速・近くの船・海岸までの距離で順位を付ける。3、数時間以内に船や航空機で現場を確かめ、結果を記録する",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cleanseanet-oil-spill-alerts/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、黒い影は油とは限らず、氷や藻、魚や植物の油でも似た影になる。2、風が弱すぎても強すぎても見つけにくい。3、海の上の油は数時間のうちに見えなくなることがある。4、衛星が通らない時間の排出は写らない",
+   "used_by": [
+    "video/usecase-cleanseanet-oil-spill-alerts"
    ]
   },
   {
@@ -2756,6 +3428,38 @@
    ]
   },
   {
+   "ref": "figures/usecase-cyan-lake-bloom-monitoring-en/how",
+   "type": "illust",
+   "alt": "How lake blooms are watched from space, in three panels. First, the Sentinel-3 satellites photograph large lakes every day with 300-metre pixels. Second, the colour of the water is turned into an estimate of cyanobacteria, and the highest value over seven days is kept. Third, the result is shown lake by lake in a free web app.",
+   "used_by": [
+    "video/usecase-cyan-lake-bloom-monitoring-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cyan-lake-bloom-monitoring-en/utah",
+   "type": "illust",
+   "alt": "What happened at Utah Lake in June 2017, in three panels. On 12 June a field test found no cyanobacteria. On 20 June the satellite images showed a bloom developing. Researchers assumed that without the satellite the warning would have come seven days later, and estimated about 370,000 US dollars of health costs avoided.",
+   "used_by": [
+    "video/usecase-cyan-lake-bloom-monitoring-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cyan-lake-bloom-monitoring-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite shows which lakes are turning green, week by week. On the right, people take water samples, test for toxins and decide on the warning.",
+   "used_by": [
+    "video/usecase-cyan-lake-bloom-monitoring-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-cyan-lake-bloom-monitoring-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. Only about 0.6 percent of US water bodies are large enough to measure. The shoreline, where people swim, is hard to measure. Toxins cannot be detected from space. From December to mid-March, about 70 percent of the lakes had no valid data.",
+   "used_by": [
+    "video/usecase-cyan-lake-bloom-monitoring-en"
+   ]
+  },
+  {
    "ref": "figures/usecase-cyan-lake-bloom-monitoring/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -3001,6 +3705,102 @@
    "alt": "最も効く条件から、効きにくい条件まで",
    "used_by": [
     "casebook/emissions-independent-estimate.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/signal",
+   "type": "cards",
+   "alt": "区画の判定から支払いまで",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/small",
+   "type": "bar",
+   "alt": "0.5ha未満で「黄」になった区画の割合（件数）",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/flow",
+   "type": "flow",
+   "alt": "交付金の確認に、衛星の監視を入れる流れ",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/eu-cap-area-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-scope",
+   "type": "illust",
+   "alt": "左はこれまで。農家の約5%を抜き出して現地で検査し、残りの農家はその年の現地の検査を受けない。右は2023年から義務になった面積監視システム。衛星が申告された全区画を、年間を通して数日おきに見る",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-signal",
+   "type": "illust",
+   "alt": "区画の判定を3コマで。緑は条件を満たし、支払いへ進む。黄はまだ判定できないが、農家の対応は要らず、支払いも進む。赤は条件を満たさず、解決するまでその区画の支払いが止まる",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-split",
+   "type": "illust",
+   "alt": "左は衛星と解析の仕事。全区画を数日おきに見て、耕作や草刈りの有無から3色に分ける。右は人の仕事。農家が位置付きの写真で説明し、担当者が疑わしい区画を調べて、支払いを決める",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-flow",
+   "type": "illust",
+   "alt": "（仮）国や自治体の交付金の確認に入れる流れを3コマで。1、申請と区画の形を結び付け、条件を「衛星・写真・現地」に分ける。2、衛星で3色に分け、赤の区画だけを農家に知らせる。3、残りを現地で見て、緑の区画も一部を抜き取る",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-small",
+   "type": "illust",
+   "alt": "デンマークの例。0.5ha未満で黄色になった区画は、件数では全区画の5.7%、面積では0.3%。面積ではわずかでも、件数では確認の手間が残る",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "figures/usecase-eu-cap-area-monitoring/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、1画素が10mなので小さな区画は判定しにくい。2、雲が多い地域では光学の画像がそろわない。3、牧草地の放牧は見分けにくい。4、面積の測定には向かず、植えた作物の種類の数や細い生け垣も見えない",
+   "used_by": [
+    "video/usecase-eu-cap-area-monitoring"
    ]
   },
   {
@@ -3429,6 +4229,38 @@
    ]
   },
   {
+   "ref": "figures/usecase-frontex-copernicus-border-surveillance-en/how",
+   "type": "illust",
+   "alt": "How ships are found at sea from space, in three panels. First, a radar satellite images the sea, even at night. Second, ships seen in the image are compared with AIS, the position signal ships send themselves. Third, national border and coast guard authorities receive the result.",
+   "used_by": [
+    "video/usecase-frontex-copernicus-border-surveillance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-frontex-copernicus-border-surveillance-en/rescue",
+   "type": "illust",
+   "alt": "A rescue in the Mediterranean in 2015, in three panels. A satellite scan detected four objects that did not match any known vessel. A naval ship went to the area. In total 370 people were rescued.",
+   "used_by": [
+    "video/usecase-frontex-copernicus-border-surveillance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-frontex-copernicus-border-surveillance-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite side covers the wide sea and lists ships worth checking. On the right, people go to the ship, confirm what it is, and rescue or arrest.",
+   "used_by": [
+    "video/usecase-frontex-copernicus-border-surveillance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-frontex-copernicus-border-surveillance-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. A 12-metre rubber boat covered only 1 to 5 pixels in free radar images. Between satellite passes nothing is seen. The boat was tested only in calm water, not in rough sea. The image does not show the cargo or who is on board.",
+   "used_by": [
+    "video/usecase-frontex-copernicus-border-surveillance-en"
+   ]
+  },
+  {
    "ref": "figures/usecase-frontex-copernicus-border-surveillance/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -3473,6 +4305,38 @@
    ]
   },
   {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker-en/how",
+   "type": "illust",
+   "alt": "How gas flares are measured from space, in three panels. First, at night the VIIRS sensor on US satellites picks up the heat of a flare at an oil field, and only very hot sources above about 1,100 degrees Celsius are kept. Second, the strength of the heat is converted into a volume of gas. Third, the World Bank publishes yearly estimates per flare site and per country.",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker-en/numbers",
+   "type": "illust",
+   "alt": "The 2025 results in three panels. First, global flaring was an estimated 167 billion cubic metres, up 6 percent from 157 in 2024. Second, nine countries accounted for 83 percent of flaring while producing 46 percent of the world's oil. Third, the gas burned was worth an estimated 54 billion US dollars.",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite shows where each flare is and roughly how much gas it burned in a year. On the right, people match the flare with a facility register to find out whose it is, and go to the site to measure it.",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. The volumes are estimates, not site measurements. One pixel is about 750 metres across, so flares close together are hard to separate. The method changed in 2026, so earlier figures changed too. An unlit flare that is leaking gas gives off no flame heat to measure.",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker-en"
+   ]
+  },
+  {
    "ref": "figures/usecase-gas-flaring-viirs-tracker/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -3510,6 +4374,126 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/gas-flaring-viirs-tracker.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker/v-scheme",
+   "type": "illust",
+   "alt": "ガスフレアの追跡の仕組みを3コマで。1、油田で燃やされるガスの炎の熱を、米国の衛星のVIIRSが夜に捉える。約1,100℃以上の熱源だけを選ぶ。2、熱の放射の強さを、燃やしたガスの量に換算する。3、世界銀行がフレアの地点ごと・国ごとの年間の推定値を毎年公表する",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker/v-numbers",
+   "type": "illust",
+   "alt": "2025年の数字を3コマで。1、世界のフレア量は167bcm（10億立方メートル）で、2024年の157bcmから6%増えた。2、ロシア、イラン、イラクなど9か国で世界のフレア量の83%を占め、石油生産は世界の46%にとどまる。3、燃やされたガスの価値は推定540億ドル、排出は二酸化炭素換算で4億2,900万トン",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker/v-split",
+   "type": "illust",
+   "alt": "衛星と人の分担。左、衛星の推定が示すのは、フレアの地点と年間の推定量、国や鉱区ごとの傾向。右、人が行うのは、施設台帳と突き合わせて持ち主を特定し、推定と自己申告の差の大きい施設を現地で実測し、回収設備を入れる順番を決めること",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gas-flaring-viirs-tracker/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、推定値であって、現地の実測ではない。2、画素は約750m四方で、近くのフレアが1つに混ざる。3、2026年に較正の方法が変わり、過去の数字も直された。4、消えて漏れているフレアは熱として見えず、燃えずに漏れるメタンは測れない",
+   "used_by": [
+    "video/usecase-gas-flaring-viirs-tracker"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/detect",
+   "type": "bar",
+   "alt": "アマゾンの10地点で、森林の減少を検出できた割合",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/flow",
+   "type": "flow",
+   "alt": "アラートから取引の判断までの流れ",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/gfw-integrated-forest-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-why",
+   "type": "illust",
+   "alt": "左はこれまで。現地の巡回や年1回の地図では、気づいたときに伐採が終わっていることがある。右は衛星のアラート。新しい画像が届くたびに前の状態と比べ、木が減ったらしい場所に印を付ける",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-three",
+   "type": "illust",
+   "alt": "アマゾンの10地点で、2021年に起きた森林の減少を検出できた割合。Landsatを使う30mの光学の方式は38.3%、Sentinel-2を使う10mの光学の方式は85.7%、Sentinel-1を使う10mのレーダーの方式は60.2%、3つを重ねると平均97%",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-confidence",
+   "type": "illust",
+   "alt": "確からしさの3段階。はじめの印は「低い」。観測が重なると「高い」になり、平均26日かかる。2つ以上の方式が同じ場所で見つけると「最高」になり、平均45日かかる",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-flow",
+   "type": "illust",
+   "alt": "（仮）食品メーカーの調達部門に入れる流れを3コマで。1、調達先の農園と工場の位置を登録する。2、確度の高い順に、細かい画像で伐採か収穫かを見る。3、調達先に日付と画像を示して説明を求め、取引を判断して記録する",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-split",
+   "type": "illust",
+   "alt": "左は衛星と解析の仕事。木が減った場所と時期を知らせ、確からしさを付ける。右は人の仕事。原因を調べ、伐採の許可の書類を確かめて、取引を決める",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gfw-integrated-forest-alerts/v-limits",
+   "type": "illust",
+   "alt": "2026年時点の4つの限界。1、伐採か災害か、原因は分からない。2、光学の方式は雲で遅れる。3、「最高」になるまで平均45日待つ。4、熱帯の外では4つのうち1つの方式しか届かず、重なりで確かめられない",
+   "used_by": [
+    "video/usecase-gfw-integrated-forest-alerts"
    ]
   },
   {
@@ -3625,6 +4609,38 @@
    ]
   },
   {
+   "ref": "figures/usecase-gsmap-weather-index-insurance-en/how",
+   "type": "illust",
+   "alt": "How satellite rainfall insurance pays, in three panels. First, satellites estimate rainfall for the whole globe on a grid of about 10 kilometres, every hour (JAXA's GSMaP). Second, after the rainy season, the total rainfall for the farmer's grid cell is compared with a threshold set in advance; in a drought it falls below. Third, the farmer receives a fixed payout, with no one visiting to assess the loss.",
+   "used_by": [
+    "video/usecase-gsmap-weather-index-insurance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gsmap-weather-index-insurance-en/roles",
+   "type": "illust",
+   "alt": "Two panels. On the left, the satellite side - JAXA's GSMaP estimates rainfall from several satellites, and RESTEC calculates the rainy-season index for each grid cell and passes it to the insurer and the sales network. On the right, the people - the insurer designs the threshold and premium, banks and microfinance institutions sell the policy together with loans, and farmers use an app to record where their field is, which links it to a grid cell.",
+   "used_by": [
+    "video/usecase-gsmap-weather-index-insurance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gsmap-weather-index-insurance-en/compare",
+   "type": "illust",
+   "alt": "The same insurer's two rainfall products. Left, Thailand - sold since 2010 in the north-east, the index is the Thai Meteorological Department's rain-gauge rainfall, sold to borrowers of the agricultural bank BAAC; in the 2012 drought it paid over 80 percent of insured farmers. Right, Myanmar - developed in December 2014 with satellite rainfall (GSMaP) for rice and sesame farmers in the Central Dry Zone, and piloted from December 2018 to January 2021; subscriber and payout numbers are not published.",
+   "used_by": [
+    "video/usecase-gsmap-weather-index-insurance-en"
+   ]
+  },
+  {
+   "ref": "figures/usecase-gsmap-weather-index-insurance-en/limits",
+   "type": "illust",
+   "alt": "Four limits in a 2 by 2 grid. One grid cell is about 10 kilometres, so differences between villages inside it are not seen. Basis risk - rainfall and the real crop loss can disagree, for example pests or floods. The rainfall is a satellite estimate, not a rain-gauge reading. Subscriber numbers, premiums and payouts for Myanmar are not published.",
+   "used_by": [
+    "video/usecase-gsmap-weather-index-insurance-en"
+   ]
+  },
+  {
    "ref": "figures/usecase-gsmap-weather-index-insurance/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -3694,6 +4710,46 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/hdmap-satellite-lanes.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/payout",
+   "type": "bar",
+   "alt": "ケニアとエチオピアの支払額",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/flow",
+   "type": "flow",
+   "alt": "衛星の植生指数を家畜の保険に入れる手順",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-ibli-livestock-insurance-ndvi/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/ibli-livestock-insurance-ndvi.qmd"
    ]
   },
   {
@@ -3822,6 +4878,46 @@
    "alt": "衛星の監視が効く対象から、効きにくい対象まで",
    "used_by": [
     "casebook/illegal-fill-monitoring.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/split",
+   "type": "split",
+   "alt": "衛星などの技術に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/premium",
+   "type": "bar",
+   "alt": "農家が払う保険料の上限",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/flow",
+   "type": "flow",
+   "alt": "技術の収量推定を保険金の計算に入れる手順",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-india-pmfby-yes-tech-yield/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/india-pmfby-yes-tech-yield.qmd"
    ]
   },
   {
@@ -4204,6 +5300,86 @@
    "alt": "この使い方が効く条件の目安",
    "used_by": [
     "casebook/logging-reforestation-check.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/payout",
+   "type": "bar",
+   "alt": "干ばつの程度に応じた保険金の3段階",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/flow",
+   "type": "flow",
+   "alt": "衛星の雨量を保険の設計と支払いに入れる手順",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-longan-gsmap-drought-insurance/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/longan-gsmap-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/split",
+   "type": "split",
+   "alt": "衛星とモデルに任せることと、人が行うこと",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/money",
+   "type": "bar",
+   "alt": "2015/16年のマラウイの保険と、干ばつの対応費用",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/flow",
+   "type": "flow",
+   "alt": "雨季の前から支払いのあとまでの流れ",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-malawi-arc-drought-insurance/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/malawi-arc-drought-insurance.qmd"
    ]
   },
   {
@@ -4703,6 +5879,46 @@
    "used_by": []
   },
   {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/cushing",
+   "type": "bar",
+   "alt": "クッシングの原油タンクの容量の内訳",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/flow",
+   "type": "flow",
+   "alt": "毎週の需給の会議に入れる流れ",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-oil-tank-floating-roof-sar/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/oil-tank-floating-roof-sar.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-openet-irrigation-water-use/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -4780,6 +5996,46 @@
    "alt": "最も効く条件から、効きにくい条件まで",
    "used_by": [
     "casebook/paddy-soil-fertility-map.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-parking-lot-retail-earnings/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-parking-lot-retail-earnings/coverage",
+   "type": "bar",
+   "alt": "画像の対象になっていた店の割合",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-parking-lot-retail-earnings/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-parking-lot-retail-earnings/flow",
+   "type": "flow",
+   "alt": "対象を選んでから決算の後に見直すまでの流れ",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-parking-lot-retail-earnings/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/parking-lot-retail-earnings.qmd"
    ]
   },
   {
@@ -4884,6 +6140,46 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/pm25-exposure-satpm.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/borno",
+   "type": "bar",
+   "alt": "ボルノ州の集落の判読の結果",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/flow",
+   "type": "flow",
+   "alt": "集落の地図から接種の計画までの流れ",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-polio-settlement-microplan/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/polio-settlement-microplan.qmd"
    ]
   },
   {
@@ -5044,6 +6340,38 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/powerline-vegetation-satellite-risk.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-red-sea-construction-monthly-imagery/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/red-sea-construction-monthly-imagery.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-red-sea-construction-monthly-imagery/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/red-sea-construction-monthly-imagery.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-red-sea-construction-monthly-imagery/flow",
+   "type": "flow",
+   "alt": "月ごとの衛星画像を工事の管理に入れる手順",
+   "used_by": [
+    "casebook/red-sea-construction-monthly-imagery.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-red-sea-construction-monthly-imagery/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/red-sea-construction-monthly-imagery.qmd"
    ]
   },
   {
@@ -5447,6 +6775,46 @@
    ]
   },
   {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/laden",
+   "type": "bar",
+   "alt": "積んでいた割合の仮定で、推定量が変わる",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/flow",
+   "type": "flow",
+   "alt": "航跡の点検から引受けの判断までの流れ",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-sandstone-nampo-sanctions/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/sandstone-nampo-sanctions.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-sar-landslide-screening/split",
    "type": "split",
    "alt": "衛星に任せることと、砂防部局が行うこと",
@@ -5795,6 +7163,46 @@
    ]
   },
   {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/mdl",
+   "type": "bar",
+   "alt": "公表されている検出下限（毎時のメタンの量）",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/flow",
+   "type": "flow",
+   "alt": "漏えいの点検と修理に、衛星の検出を入れる流れ",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-tanager-methane-plume-ldar/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/tanager-methane-plume-ldar.qmd"
+   ]
+  },
+  {
    "ref": "figures/usecase-telecom-5g-3d-map/split",
    "type": "split",
    "alt": "衛星に任せることと、人が行うこと",
@@ -5896,6 +7304,46 @@
    "alt": "長時間の洪水予測が効く条件から、効きにくい条件まで",
    "used_by": [
     "casebook/todays-earth-flood-forecast.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/exclusion",
+   "type": "bar",
+   "alt": "選び方ごとの、最貧層の取りこぼしの割合",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/flow",
+   "type": "flow",
+   "alt": "衛星の貧困地図を給付の設計に入れる手順",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-togo-novissi-poverty-targeting/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/togo-novissi-poverty-targeting.qmd"
    ]
   },
   {
@@ -6512,6 +7960,94 @@
    "alt": "効きやすい条件から、効きにくい条件まで",
    "used_by": [
     "casebook/wildfire-spread-alerts.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/estimate",
+   "type": "bar",
+   "alt": "カサイ・オリエンタル州の2024年の人口の推計と幅",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/limits",
+   "type": "cards",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/flow",
+   "type": "flow",
+   "alt": "予防接種の計画に、格子の人口推計を入れる流れ",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-worldpop-grid3-bottomup-population/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/worldpop-grid3-bottomup-population.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/split",
+   "type": "split",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/funnel",
+   "type": "funnel",
+   "alt": "調べる場所を絞り込んだ流れ",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/breakdown",
+   "type": "bar",
+   "alt": "特定した428か所の内訳",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/limits",
+   "type": "cards",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/flow",
+   "type": "flow",
+   "alt": "調査の初期に、衛星画像を入れる流れ",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
+   ]
+  },
+  {
+   "ref": "figures/usecase-xinjiang-facility-investigation/scale",
+   "type": "scale",
+   "alt": "効きやすい条件から、効きにくい条件まで",
+   "used_by": [
+    "casebook/xinjiang-facility-investigation.qmd"
    ]
   },
   {
@@ -7459,6 +8995,358 @@
    ]
   },
   {
+   "ref": "note/2026-12-14-wakato-bridge-sar/ban-sdb-exam.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（ban-sdb-exam）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
+   "ref": "note/2026-12-14-wakato-bridge-sar/fig-1.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（fig-1）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
+   "ref": "note/2026-12-14-wakato-bridge-sar/fig-2.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（fig-2）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
+   "ref": "note/2026-12-14-wakato-bridge-sar/fig-actions.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（fig-actions）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
+   "ref": "note/2026-12-14-wakato-bridge-sar/fig-roles.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：SAR衛星で吊橋の「わずかな動き」を測る実証が若戸大橋で開始——干渉SARは橋のセンサーの代わりになるか（fig-roles）",
+   "used_by": [
+    "note/2026-12-14-wakato-bridge-sar"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/ban-sdb-career.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（ban-sdb-career）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/fig-1.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（fig-1）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/fig-2.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（fig-2）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/fig-actions.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（fig-actions）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-ihi-sar-assembly-lab/fig-roles.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星の「組立・試験」が国内で始まる——IHIが本社にSAR衛星の実証ラボ、技術者ら5名が約5週間の研修（fig-roles）",
+   "used_by": [
+    "note/2026-12-15-ihi-sar-assembly-lab"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-jaxa-eumetsat-amsr3/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "雨の衛星データは、なぜ国をまたいで交換するのか：JAXAと欧州気象衛星開発機構が協定を更新、いぶきGWのAMSR3も提供へ｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/2026-12-15-jaxa-eumetsat-amsr3"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-jaxa-eumetsat-amsr3/fig-1.png",
+   "type": "note",
+   "alt": "雨の衛星データは、なぜ国をまたいで交換するのか：JAXAと欧州気象衛星開発機構が協定を更新、いぶきGWのAMSR3も提供へ｜衛星データ入門（fig-1）",
+   "used_by": [
+    "note/2026-12-15-jaxa-eumetsat-amsr3"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-jaxa-eumetsat-amsr3/fig-2.png",
+   "type": "note",
+   "alt": "雨の衛星データは、なぜ国をまたいで交換するのか：JAXAと欧州気象衛星開発機構が協定を更新、いぶきGWのAMSR3も提供へ｜衛星データ入門（fig-2）",
+   "used_by": [
+    "note/2026-12-15-jaxa-eumetsat-amsr3"
+   ]
+  },
+  {
+   "ref": "note/2026-12-15-jaxa-eumetsat-amsr3/fig-actions.png",
+   "type": "note",
+   "alt": "雨の衛星データは、なぜ国をまたいで交換するのか：JAXAと欧州気象衛星開発機構が協定を更新、いぶきGWのAMSR3も提供へ｜衛星データ入門（fig-actions）",
+   "used_by": [
+    "note/2026-12-15-jaxa-eumetsat-amsr3"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-dam-operation-flood-model/ban-sdb-career.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（ban-sdb-career）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-dam-operation-flood-model/fig-1.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（fig-1）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-dam-operation-flood-model/fig-2.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（fig-2）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-dam-operation-flood-model/fig-actions.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（fig-actions）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-dam-operation-flood-model/fig-num.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：衛星が見るのは「ダムの水位」、放流の判断はモデルで補う——ベトナムの洪水で約30時間前の再予報が浸水域の8割以上、をどう読むか（fig-num）",
+   "used_by": [
+    "note/2026-12-16-dam-operation-flood-model"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/fig-1.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（fig-1）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/fig-2.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（fig-2）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/fig-actions.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（fig-actions）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
+   "ref": "note/2026-12-16-terra-observation-end/fig-time.png",
+   "type": "note",
+   "alt": "何年分もの衛星画像を比べるとき、何をそろえる？：NASAの衛星Terraが約27年の観測を終了、軌道のずれで変わった「撮影時刻」｜衛星データ入門（fig-time）",
+   "used_by": [
+    "note/2026-12-16-terra-observation-end"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-sar-terrain-correction/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-sar-terrain-correction/fig-1.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（fig-1）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-sar-terrain-correction/fig-2.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（fig-2）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-sar-terrain-correction/fig-actions.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（fig-actions）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-sar-terrain-correction/fig-why.png",
+   "type": "note",
+   "alt": "SAR画像で山の斜面が明るいのは、地面が変わったから？：欧州のデータ基盤が「地形補正」つきの計算に対応｜衛星データ入門（fig-why）",
+   "used_by": [
+    "note/2026-12-17-sar-terrain-correction"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/ban-sdb-career.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（ban-sdb-career）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/fig-1.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（fig-1）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/fig-actions.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（fig-actions）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/fig-bars.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（fig-bars）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
+   "ref": "note/2026-12-17-space-skill-standard-analysis/fig-roles.png",
+   "type": "note",
+   "alt": "宇宙業界の仕事で言うと：今のスキルは通用する？——「宇宙スキル標準」の164スキル、約82%は業界の外でも身につくという分析を読む｜衛星データの仕事（fig-roles）",
+   "used_by": [
+    "note/2026-12-17-space-skill-standard-analysis"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/fig-1.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（fig-1）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/fig-actions.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（fig-actions）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/fig-gap.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（fig-gap）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-jaxa-paddy-methane-mrv/fig-mrv.png",
+   "type": "note",
+   "alt": "水田のメタン削減は、衛星データだけで証明できる？：JAXAが東南アジアとの連携を紹介、「測る・報告する・確かめる」の役割分担｜衛星データ入門（fig-mrv）",
+   "used_by": [
+    "note/2026-12-18-jaxa-paddy-methane-mrv"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/ban-sdb-exam.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（ban-sdb-exam）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/fig-1.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（fig-1）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/fig-100m.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（fig-100m）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/fig-actions.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（fig-actions）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
+   "ref": "note/2026-12-18-quake-water-leak-satellite/fig-time.png",
+   "type": "note",
+   "alt": "サテライトデータビジネス検定の範囲で読む：地震のあと、衛星データで水道の漏水を探せるのはいつから？——東北4県15の水道事業体が契約、解析の開始は「水が通ってから」（fig-time）",
+   "used_by": [
+    "note/2026-12-18-quake-water-leak-satellite"
+   ]
+  },
+  {
    "ref": "note/report-infra-cases-japan/fig-1.png",
    "type": "note",
    "alt": "実装が進んだ分野と、実証が中心の分野",
@@ -7520,6 +9408,38 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-alteration-mapping-exploration"
+   ]
+  },
+  {
+   "ref": "note/usecase-amazon-protege-deforestation-lawsuits/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "note/usecase-amazon-protege-deforestation-lawsuits/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-amazon-protege-deforestation-lawsuits"
+   ]
+  },
+  {
+   "ref": "note/usecase-amti-island-tracker-reclamation/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-amti-island-tracker-reclamation"
+   ]
+  },
+  {
+   "ref": "note/usecase-amti-island-tracker-reclamation/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "note/usecase-amti-island-tracker-reclamation"
    ]
   },
   {
@@ -7632,6 +9552,30 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-city-planning-landuse-survey"
+   ]
+  },
+  {
+   "ref": "note/usecase-cleanseanet-oil-spill-alerts/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "衛星が見つけた「油流出の疑い」は、どこまで当たるのか。欧州の2,464件の確認結果から読む、通報の使い方｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "note/usecase-cleanseanet-oil-spill-alerts/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-cleanseanet-oil-spill-alerts"
+   ]
+  },
+  {
+   "ref": "note/usecase-cleanseanet-oil-spill-alerts/fig-2.png",
+   "type": "note",
+   "alt": "2023年に現場で確かめた2,464件の結果",
+   "used_by": [
+    "note/usecase-cleanseanet-oil-spill-alerts"
    ]
   },
   {
@@ -7843,6 +9787,22 @@
    ]
   },
   {
+   "ref": "note/usecase-eu-cap-area-monitoring/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
+   "ref": "note/usecase-eu-cap-area-monitoring/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "note/usecase-eu-cap-area-monitoring"
+   ]
+  },
+  {
    "ref": "note/usecase-eudr-plot-check/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -8051,6 +10011,30 @@
    ]
   },
   {
+   "ref": "note/usecase-gfw-integrated-forest-alerts/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "森林減少のアラートは、どれを信じればよいのか。3つの衛星の方式を重ねると検出率は97%、ただしアマゾンの検証で｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "note/usecase-gfw-integrated-forest-alerts/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
+   "ref": "note/usecase-gfw-integrated-forest-alerts/fig-2.png",
+   "type": "note",
+   "alt": "アマゾンの10地点で、森林の減少を検出できた割合",
+   "used_by": [
+    "note/usecase-gfw-integrated-forest-alerts"
+   ]
+  },
+  {
    "ref": "note/usecase-gfw-untracked-fishing-sar/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -8131,6 +10115,22 @@
    ]
   },
   {
+   "ref": "note/usecase-ibli-livestock-insurance-ndvi/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-ibli-livestock-insurance-ndvi"
+   ]
+  },
+  {
+   "ref": "note/usecase-ibli-livestock-insurance-ndvi/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-ibli-livestock-insurance-ndvi"
+   ]
+  },
+  {
    "ref": "note/usecase-illegal-building-satellite-review/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -8192,6 +10192,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-illegal-fill-monitoring"
+   ]
+  },
+  {
+   "ref": "note/usecase-india-pmfby-yes-tech-yield/fig-1.png",
+   "type": "note",
+   "alt": "衛星などの技術に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-india-pmfby-yes-tech-yield"
+   ]
+  },
+  {
+   "ref": "note/usecase-india-pmfby-yes-tech-yield/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-india-pmfby-yes-tech-yield"
    ]
   },
   {
@@ -8368,6 +10384,46 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-logging-reforestation-check"
+   ]
+  },
+  {
+   "ref": "note/usecase-longan-gsmap-drought-insurance/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-longan-gsmap-drought-insurance"
+   ]
+  },
+  {
+   "ref": "note/usecase-longan-gsmap-drought-insurance/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-longan-gsmap-drought-insurance"
+   ]
+  },
+  {
+   "ref": "note/usecase-malawi-arc-drought-insurance/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "衛星の雨量は合っていたのに、なぜ干ばつ保険は当初、払われなかったのか。マラウイの470万ドルの保険から読む、指標の落とし穴｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-malawi-arc-drought-insurance"
+   ]
+  },
+  {
+   "ref": "note/usecase-malawi-arc-drought-insurance/fig-1.png",
+   "type": "note",
+   "alt": "衛星とモデルに任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-malawi-arc-drought-insurance"
+   ]
+  },
+  {
+   "ref": "note/usecase-malawi-arc-drought-insurance/fig-2.png",
+   "type": "note",
+   "alt": "2015/16年のマラウイの保険と、干ばつの対応費用",
+   "used_by": [
+    "note/usecase-malawi-arc-drought-insurance"
    ]
   },
   {
@@ -8611,6 +10667,30 @@
    ]
   },
   {
+   "ref": "note/usecase-oil-tank-floating-roof-sar/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "原油の在庫は、宇宙からどこまで測れるのか。世界1.2万基のタンクの「浮き屋根」を読む仕組みと、測れない7%｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-oil-tank-floating-roof-sar"
+   ]
+  },
+  {
+   "ref": "note/usecase-oil-tank-floating-roof-sar/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-oil-tank-floating-roof-sar"
+   ]
+  },
+  {
+   "ref": "note/usecase-oil-tank-floating-roof-sar/fig-2.png",
+   "type": "note",
+   "alt": "クッシングの原油タンクの容量の内訳",
+   "used_by": [
+    "note/usecase-oil-tank-floating-roof-sar"
+   ]
+  },
+  {
    "ref": "note/usecase-openet-irrigation-water-use/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -8640,6 +10720,30 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-paddy-soil-fertility-map"
+   ]
+  },
+  {
+   "ref": "note/usecase-parking-lot-retail-earnings/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "駐車場の車を宇宙から数えると、決算は先に分かるのか。米国44社・470万件の研究と、写っていない4割の店｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-parking-lot-retail-earnings"
+   ]
+  },
+  {
+   "ref": "note/usecase-parking-lot-retail-earnings/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-parking-lot-retail-earnings"
+   ]
+  },
+  {
+   "ref": "note/usecase-parking-lot-retail-earnings/fig-2.png",
+   "type": "note",
+   "alt": "画像の対象になっていた店の割合",
+   "used_by": [
+    "note/usecase-parking-lot-retail-earnings"
    ]
   },
   {
@@ -8688,6 +10792,30 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-pm25-exposure-satpm"
+   ]
+  },
+  {
+   "ref": "note/usecase-polio-settlement-microplan/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "地図にない村へ、どうやってワクチンを届けるのか。訪ねた村が無人だった割合を64%から32%に下げた、ナイジェリアの集落地図｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-polio-settlement-microplan"
+   ]
+  },
+  {
+   "ref": "note/usecase-polio-settlement-microplan/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-polio-settlement-microplan"
+   ]
+  },
+  {
+   "ref": "note/usecase-polio-settlement-microplan/fig-2.png",
+   "type": "note",
+   "alt": "ボルノ州の集落の判読の結果",
+   "used_by": [
+    "note/usecase-polio-settlement-microplan"
    ]
   },
   {
@@ -8752,6 +10880,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-powerline-vegetation-satellite-risk"
+   ]
+  },
+  {
+   "ref": "note/usecase-red-sea-construction-monthly-imagery/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-red-sea-construction-monthly-imagery"
+   ]
+  },
+  {
+   "ref": "note/usecase-red-sea-construction-monthly-imagery/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-red-sea-construction-monthly-imagery"
    ]
   },
   {
@@ -8931,6 +11075,30 @@
    ]
   },
   {
+   "ref": "note/usecase-sandstone-nampo-sanctions/ban-sdb-quiz.png",
+   "type": "note",
+   "alt": "制裁下の石油の荷揚げは、宇宙からどこまで数えられるのか。北朝鮮の南浦港、画像45枚で36回。見えない積み荷の話｜衛星データ入門（ban-sdb-quiz）",
+   "used_by": [
+    "note/usecase-sandstone-nampo-sanctions"
+   ]
+  },
+  {
+   "ref": "note/usecase-sandstone-nampo-sanctions/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-sandstone-nampo-sanctions"
+   ]
+  },
+  {
+   "ref": "note/usecase-sandstone-nampo-sanctions/fig-2.png",
+   "type": "note",
+   "alt": "積んでいた割合の仮定で、推定量が変わる",
+   "used_by": [
+    "note/usecase-sandstone-nampo-sanctions"
+   ]
+  },
+  {
    "ref": "note/usecase-sar-landslide-screening/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、砂防部局が行うこと",
@@ -9091,6 +11259,22 @@
    ]
   },
   {
+   "ref": "note/usecase-tanager-methane-plume-ldar/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-tanager-methane-plume-ldar"
+   ]
+  },
+  {
+   "ref": "note/usecase-tanager-methane-plume-ldar/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-tanager-methane-plume-ldar"
+   ]
+  },
+  {
    "ref": "note/usecase-telecom-5g-3d-map/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、人が行うこと",
@@ -9136,6 +11320,22 @@
    "alt": "この使い方の5つの限界",
    "used_by": [
     "note/usecase-todays-earth-flood-forecast"
+   ]
+  },
+  {
+   "ref": "note/usecase-togo-novissi-poverty-targeting/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-togo-novissi-poverty-targeting"
+   ]
+  },
+  {
+   "ref": "note/usecase-togo-novissi-poverty-targeting/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-togo-novissi-poverty-targeting"
    ]
   },
   {
@@ -9395,6 +11595,38 @@
    ]
   },
   {
+   "ref": "note/usecase-worldpop-grid3-bottomup-population/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-worldpop-grid3-bottomup-population"
+   ]
+  },
+  {
+   "ref": "note/usecase-worldpop-grid3-bottomup-population/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の5つの限界",
+   "used_by": [
+    "note/usecase-worldpop-grid3-bottomup-population"
+   ]
+  },
+  {
+   "ref": "note/usecase-xinjiang-facility-investigation/fig-1.png",
+   "type": "note",
+   "alt": "衛星に任せることと、人が行うこと",
+   "used_by": [
+    "note/usecase-xinjiang-facility-investigation"
+   ]
+  },
+  {
+   "ref": "note/usecase-xinjiang-facility-investigation/fig-2.png",
+   "type": "note",
+   "alt": "この使い方の4つの限界",
+   "used_by": [
+    "note/usecase-xinjiang-facility-investigation"
+   ]
+  },
+  {
    "ref": "note/usecase-yukyu-nochi-screening/fig-1.png",
    "type": "note",
    "alt": "衛星に任せることと、農業委員会が行うこと",
@@ -9408,6 +11640,872 @@
    "alt": "この使い方の4つの限界",
    "used_by": [
     "note/usecase-yukyu-nochi-screening"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/fig-ch01.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "無料の第1章「宇宙開発の歴史と今のトレンド」の8つのステップ。仕事で使う人に特に大事なのは4（無償データ）・5（国が民間から買う）・7（小型衛星とコンステレーション）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/fig-ch02.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "無料の第2章「人工衛星の種類と軌道」の8つのステップ。読み違えやすいのは5（空間分解能と観測幅）と6（回帰日数と再訪間隔）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/fig-limits.png",
+   "type": "note-funnel",
+   "kind": "思い込みと本当の対比（図）",
+   "alt": "よくある思い込みと本当のところ：天候・細かさ・頻度・納期の4つの制約",
+   "photo": "",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-flow.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "つくる（衛星を設計・組み立て・試験）／打ち上げる（ロケットで宇宙へ運ぶ）／受け取る（地上局でデータを受信）／使う（売る・解析する・業務に使う）",
+   "photo": "s2d-001-flow.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-history.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "第2段　宇宙開発の流れ：「国がつくる」から、 「国が民間から買う」へ",
+   "photo": "s2d-001-history.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-limits.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "第4段　できないこと：雲の下は、光学の衛星では写らない。天候・細かさ・頻度・納期の4つを、先に確かめる",
+   "photo": "s2d-001-limits.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-orbit.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "第3段　衛星の種類と軌道：高さで、撮れるものと 撮れる頻度が変わる",
+   "photo": "s2d-001-orbit.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-practice.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "第5段　解いて確かめる：読み返すより、解く。1つ読んだら、1問解く。1文で説明してみる。",
+   "photo": "s2d-001-practice.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-quiz.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "練習問題：「毎日、工場を撮ってほしい」 最初に確かめることは？",
+   "photo": "s2d-001-quiz.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/001-flagship-map/img-roadmap.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "まとめ：5つの段を、ひとつずつ。どの段も、無料の教材で歩けます",
+   "photo": "s2d-001-roadmap.jpg",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/002-exam-study/fig-subjects.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "出題の範囲：シラバス（2026年1月20日版）の6科目をひとことで。技術は科目2・3、ビジネスは科目4〜6",
+   "photo": "",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/002-exam-study/img-exam.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "試験について：分かっていること・ 分かっていないこと。日程・形式は、必ず公式サイトで確かめる",
+   "photo": "s2d-002-exam.jpg",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/002-exam-study/img-steps.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "勉強法：4つのステップで進める。① 10問解く　② 順に読む　③ 7割を目安に解き直す　④ 通して解く",
+   "photo": "s2d-002-steps.jpg",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/002-exam-study/img-subjects.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "出題の範囲：シラバスの6科目。歴史 ／ 人工衛星 ／ 地球観測データ ／ 社会への価値 ／ ビジネス環境 ／ 法律・プラットフォーム",
+   "photo": "s2d-002-subjects.jpg",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/002-exam-study/img-tips.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "3つのコツ：解く・説明する・2つ比べる。そして、できないことも一緒に覚える",
+   "photo": "s2d-002-tips.jpg",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：衛星データの担当になったが、社内に聞ける人がいない（詳しい先輩がいない、本の最初の章で止まった、何から覚えるか分からない）",
+   "photo": "s2d-007-desk.jpg",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p02.png",
+   "type": "note-funnel",
+   "kind": "図解（手順）",
+   "alt": "最初の1週間の地図：1日目 10問解く／2日目 衛星の役目／3日目 軌道の高さ／4〜5日目 最初の用語／6〜7日目 流れをつかみ説明する",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p03.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "1日目：読む前に、まず10問解く。間違えた問題が、次に読む場所",
+   "photo": "s2d-001-quiz.jpg",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p04.png",
+   "type": "note-funnel",
+   "kind": "2つの対比",
+   "alt": "衛星を役目で分ける：光学衛星（読み取りやすいが雲の下と夜は撮れない）とSAR衛星（雲も夜も撮れるが見え方が写真と違う）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p05.png",
+   "type": "note-funnel",
+   "kind": "数字の比べ",
+   "alt": "軌道の高さ：低軌道は高度2,000km未満・約90分で1周、静止軌道は35,786km・いつも同じ範囲が見える",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p06.png",
+   "type": "note-funnel",
+   "kind": "用語カード",
+   "alt": "最初に覚える4つの言葉：空間分解能・回帰日数・観測幅・アーカイブデータ",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p07.png",
+   "type": "note-funnel",
+   "kind": "年表カード",
+   "alt": "宇宙開発の流れを3つの年で：1957年スプートニク、1970年おおすみ（世界で4番目）、2003年JAXAの発足",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p08.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：気象衛星ひまわりが遠い静止軌道にいる理由は？（答え：同じ範囲を途切れずに見続けられるから）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/003-study-first/p09.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "7日目：自分の言葉で説明してみる。言えなければ、そこが2週目に読む場所",
+   "photo": "",
+   "used_by": [
+    "note-funnel/003-study-first"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-learn.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "していること：学ぶ・続ける・示す。1ステップ約5分の本文と練習問題で、基礎を順に",
+   "photo": "s2d-004-learn.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-name.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "Satellite（宇宙から、地球を測る）／データ（選んで、読み解く）／Decision（業務の判断に使う）",
+   "photo": "s2d-004-name.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-neutral.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "中立性の方針：特定の事業者を勧めない。掲載料や紹介料は受け取りません。根拠を示します。",
+   "photo": "s2d-004-neutral.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-promise.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "読者に約束すること：出典のない数字は書かない。 できないことも書く。。合格・転職・年収は約束しません",
+   "photo": "s2d-004-promise.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/004-about-s2d/img-scenes.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "1 社内に聞ける人がいない／2 ひとりで学ぶしかない／3 名刺や履歴書に書きたい／4 業界の事例が少ない",
+   "photo": "s2d-004-scenes.jpg",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/005-space-jobs/fig-flow.png",
+   "type": "note-funnel",
+   "kind": "番号つきの一覧（図）",
+   "alt": "宇宙業界の仕事は「つくる・打ち上げる・受け取る・使う」の4つの流れ。衛星データの仕事はおもに受け取る・使う側",
+   "photo": "",
+   "used_by": [
+    "note-funnel/005-space-jobs"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：「無料の衛星データ」、どれを使えばいい？（種類が多すぎる、いきなり有料の見積もり、雲で写っていない）",
+   "photo": "s2d-001-hero.jpg",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p02.png",
+   "type": "note-funnel",
+   "kind": "数字の比べ（出典つき）",
+   "alt": "無償にしたら利用が100倍を超えた：ランドサットの保管庫から出ていくシーンは1日53から5,775に（USGS）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p03.png",
+   "type": "note-funnel",
+   "kind": "比較カード（出典つき）",
+   "alt": "4つの入り口：Sentinel-2（光学・10〜60m・2機で5日）、Sentinel-1（レーダー・幅250km・5m×20m）、Landsat（1972年から・30m・16日）、だいち2号・4号（災害時の枠組みで緊急観測。個人は直接使えない）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p04.png",
+   "type": "note-funnel",
+   "kind": "選び方の表",
+   "alt": "目的別の選び方：植物・土地の色→Sentinel-2、雲の日・夜・浸水・地面の動き→Sentinel-1、何十年前と比べる→Landsat、大きな災害の直後→国際災害チャータ・センチネルアジア",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p05.png",
+   "type": "note-funnel",
+   "kind": "写真＋見出し",
+   "alt": "よくある失敗：光学だけで探して雲で写っていない。雨の多い時期はレーダーも候補に",
+   "photo": "s2d-001-limits.jpg",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p06.png",
+   "type": "note-funnel",
+   "kind": "数字（出典つき）",
+   "alt": "できないこと：Sentinel-2はいちばん細かくても10m、Sentinel-1は1機で12日ごと。より細かく頻繁にが要るなら商用を検討",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p07.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：梅雨どきに水田に水が入ったかを確かめたい（答え：Sentinel-1のレーダー画像を前後で比べる）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/006-free-data/p08.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "まとめ：無料の衛星データは3つの問いで選ぶ（色か形・水か、雲の日でも要るか、足りなければ商用）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/006-free-data"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：RTK・CLAS・MADOCA-PPPの違いを説明できない、どれも数cmに見える、現場で精度が出なかった",
+   "photo": "s2d-007-aerial.jpg",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p02.png",
+   "type": "note-funnel",
+   "kind": "段階の一覧（出典つき）",
+   "alt": "精度の3段階：メートル級（誤差10m程度）、サブメートル級（誤差1m）、センチメートル級（誤差数cm）。方式を比べるのはセンチメートル級",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p03.png",
+   "type": "note-funnel",
+   "kind": "しくみの手順（出典つき）",
+   "alt": "RTKの仕組み：基準局と求めたい点で同時に測り、基準局のデータを無線などで送って数cmで位置を決める。ネットワーク型RTKは電子基準点の網を使う",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p04.png",
+   "type": "note-funnel",
+   "kind": "特徴のカード（出典つき）",
+   "alt": "CLAS：誤差数cmが目安、専用受信機（L6D）が要り測量機材・車載が前提、補正の遅れは十数秒",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p05.png",
+   "type": "note-funnel",
+   "kind": "数字（出典つき）",
+   "alt": "MADOCA-PPP：アジア・オセアニアで使える、高い精度まで収束に20〜30分程度",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p06.png",
+   "type": "note-funnel",
+   "kind": "比較の表（出典つき）",
+   "alt": "RTK・CLAS・MADOCA-PPPを、補正の届け方・精度・待ち時間・使える場所・要る物で比べた表（会社名・価格は入れない）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p07.png",
+   "type": "note-funnel",
+   "kind": "よくある失敗の一覧",
+   "alt": "よくある失敗：ビルの谷間、屋内・地下、電源を入れてすぐ使う。備えは前もって現場で試し、止まったときの手順を決める",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p08.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：通信が届きにくい山あいの造成工事で候補に入れる方式（答え：CLAS）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/008-rtk-clas-madoca/p09.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "まとめ：精度の段階、使う場所、すぐ要るか、通信回線が使えるかの4つの問いで方式をしぼる",
+   "photo": "",
+   "used_by": [
+    "note-funnel/008-rtk-clas-madoca"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：会社の研修がなく、範囲・順番が分からず、読み返しても覚えた気がしない",
+   "photo": "s2d-001-roadmap.jpg",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p02.png",
+   "type": "note-funnel",
+   "kind": "科目の一覧",
+   "alt": "範囲はサテライトデータビジネス検定のシラバスの6科目を目安に（第1〜2章は無料）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p03.png",
+   "type": "note-funnel",
+   "kind": "手順",
+   "alt": "学ぶ順番：宇宙業界の仕事入門 → 第1〜2章 → 第8章 → 残りの章",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p04.png",
+   "type": "note-funnel",
+   "kind": "対比（出典つき）",
+   "alt": "学び方：読み返す・線を引くより、練習問題を解く・日をあけて繰り返すほうが効果が高いとされる（Dunlosky ほか 2013、学生対象）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p05.png",
+   "type": "note-funnel",
+   "kind": "カード（出典つき）",
+   "alt": "示し方の3つ：検定（材料の1つ）、自分の言葉での説明、小さな分析（Landsat の無償データ）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p06.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：ひとりで学ぶとき範囲の目安にしやすいもの（答え：シラバスの6科目）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/009-self-study-1/p07.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "まとめ：研修の代わりに範囲・順番・学び方・示し方の4つを自分で決める",
+   "photo": "",
+   "used_by": [
+    "note-funnel/009-self-study-1"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p01.png",
+   "type": "note-funnel",
+   "kind": "チェックリスト＋写真",
+   "alt": "こんなこと、ありませんか：「分解能50cm」と書いてあるけれど…（何が見えるか説明できない、いちばん細かいデータを選びそう、足りるか答えられない）",
+   "photo": "s2d-007-desk.jpg",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p02.png",
+   "type": "note-funnel",
+   "kind": "図解",
+   "alt": "空間分解能＝どのくらいの大きさまで見分けられるか。1つのマス（画素）が地上で受け持つ幅の図",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p03.png",
+   "type": "note-funnel",
+   "kind": "図解（模式図）",
+   "alt": "マスが粗いほど形が消えていく：同じ絵を4段階に粗くした模式図（実際の衛星画像ではない）",
+   "photo": "s2d-007-aerial.jpg",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p04.png",
+   "type": "note-funnel",
+   "kind": "図解",
+   "alt": "よくある誤解：「50cm」＝50cmの物がはっきり見える、ではない。1マスでは点、何マスもまたがると形が分かる",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p05.png",
+   "type": "note-funnel",
+   "kind": "図解",
+   "alt": "低く飛ぶほど細かく、そのぶん狭くなる：高さ600kmと300kmで1画素の幅も観測幅もおよそ半分",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p06.png",
+   "type": "note-funnel",
+   "kind": "図解（数字・出典つき）",
+   "alt": "だいち2号の観測モード：スポットライト1〜3m・幅25km、高分解能3〜10m・幅50〜70km、広域観測60m・100m・幅350〜490km",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p07.png",
+   "type": "note-funnel",
+   "kind": "写真2枚の対比",
+   "alt": "使い分け：1か所を詳しく（地すべり・細かいモード）と、広がりを一度に（県全体の浸水・広域モード）",
+   "photo": "s2d-007-landslide.jpg, s2d-007-flood.jpg",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p08.png",
+   "type": "note-funnel",
+   "kind": "写真＋数字",
+   "alt": "軌道でも違う：低軌道30cm〜100km、静止軌道500m〜2km（ひまわり0.5〜2km）。静止軌道の衛星は建物1棟は見分けられない",
+   "photo": "s2d-007-typhoon.jpg",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p09.png",
+   "type": "note-funnel",
+   "kind": "練習問題",
+   "alt": "練習問題：県全体の浸水を一度につかむなら、だいち2号のどのモード？（答え：広域観測）",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_manual/007-resolution/p10.png",
+   "type": "note-funnel",
+   "kind": "まとめ",
+   "alt": "まとめ：数字は1マスの幅／細かさと広さは引き換え／細かいほど重い",
+   "photo": "",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-aerial.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "真上から見た日本の郊外。直線の道路と車、住宅の屋根、区画のはっきりした田畑。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-desk.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "明るいオフィスで、提案書とノートパソコンの航空写真を見比べる会社員。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-flood.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "大雨で川があふれ、広い平野の田畑と集落が浸水した様子を上空から見渡した写真。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-landslide.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "山の斜面の一か所で起きた地すべりを、上空から斜めに見た写真。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-007-typhoon.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "宇宙船の窓から見た、日本付近の台風の雲の渦。手前に人の後ろ姿。",
+   "used_by": [
+    "note-funnel/_manual/007-resolution"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-flow.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "2×2の4コマに分かれた1枚の画像（コマの間に細い白い線）。左上：クリーンルームで白い防塵服の技術者が人工衛星を組み立てている。右上：ロケットが炎を上げて打ち上がる。左下：夕暮れの丘に立つ大きなパラボラアンテナの地上局。右下：オフィスで数人が大型モニターの衛星画像（農地の地図）を見ながら話し合う後ろ姿。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-hero.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜明けの地球を周回する地球観測衛星を、宇宙から見た写実的なシーン。下には日本列島の海岸線と、朝の光に照らされた雲。左側3分の1は暗い宇宙の余白（あとで文字を重ねるため）。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-history.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "左から右へ時代が流れる構図。古いロケット、大型の地球観測衛星、連なって周回する小型衛星。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-limits.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "飛行機の高さから見下ろした、厚い雲に覆われた田園地帯。雲の切れ間に水田。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-orbit.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "地球の周りの高さの違う軌道の輪と、それぞれを回る小さな人工衛星。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-practice.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "朝のカフェの窓際で、スマートフォンで問題を解きながらノートにメモを取る人の手元。机にコーヒー。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-quiz.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "机の上のタブレットに、工場と雲が写った衛星画像が表示されている。その横で鉛筆を持った手が、丸い選択肢が並んだマークシートに印をつけている。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-001-roadmap.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜明けの山へ続く曲がりくねった一本道。道沿いに間隔をあけて5本の小さな旗が立つ。空には星と、人工衛星の光の軌跡。",
+   "used_by": [
+    "note-funnel/001-flagship-map"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-exam.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "自宅のデスクでノートパソコンに向かって試験を受けている人の後ろ姿。机に卓上カレンダーと置き時計。落ち着いた夜の照明。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-hero.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜の自宅の机。ノートパソコンの画面に地球の衛星画像、横に開いたノートとペン、窓の外に街の灯り。左側3分の1は暗い余白。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-steps.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜明けの空へ向かって上る4段の大きな石の階段。最上段の先に朝日、空に人工衛星の光。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-subjects.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "木の机の上に6つの物を一列に並べた静物写真：ロケットの模型、人工衛星の模型、小さな地球儀、衛星画像の地図の印刷、分厚い法律の本、棒グラフの書類。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-002-tips.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "机の上に、無地の暗記カードの束、ペン、付箋、スマートフォン。上から見た構図。",
+   "used_by": [
+    "note-funnel/002-exam-study"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-hero.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "宇宙の人工衛星から、地上の会議室へ一本の光の線が降りてくる幻想的な構図。会議室では数人が地図を囲んでいる（後ろ姿）。左側3分の1は暗い余白。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-learn.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "開いた本から光の階段が空へ伸び、その先に地球と人工衛星が浮かんでいる幻想的な絵。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-name.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "3つのコマを横に並べた1枚の画像（コマの間に細い白い線）：左は宇宙を飛ぶ人工衛星、中央はモニターに映る色分けされた衛星画像、右は会議室の机で握手する二人の手元。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-neutral.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "紺色の宇宙を背景にした金色の天秤。両側の皿に小さな人工衛星の模型が1つずつ載り、釣り合っている。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-promise.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "夜明けの海辺の岩の上に置かれた真鍮の古いコンパス（方位磁針）のアップ。空に人工衛星の光。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-004-scenes.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "2×2の4コマ（コマの間に細い白い線）：左上はオフィスで一人資料を前に悩む人の後ろ姿、右上は夜の自宅で一人勉強する人、左下は名刺入れと白紙の履歴書が置かれた机、右下は農地と港を上空から見た衛星写真のような景色。",
+   "used_by": [
+    "note-funnel/004-about-s2d"
+   ]
+  },
+  {
+   "ref": "note-funnel/_photos/s2d-cta-quiz.jpg",
+   "type": "ai-photo",
+   "kind": "生成AIの写真（文字なし）",
+   "alt": "手に持ったスマートフォンの画面に、4つの丸い選択肢ボタンのような図形が光っている。背景は夜の地球の衛星写真のようにぼけている。画面の右半分は暗い余白。",
+   "used_by": [
+    "note-funnel/001-flagship-map",
+    "002-exam-study"
    ]
   }
  ]

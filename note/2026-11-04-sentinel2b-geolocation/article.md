@@ -4,7 +4,7 @@
 
 欧州の地球観測計画コペルニクスの光学衛星 Sentinel-2B で、2026年10月20日から22日に撮った一部の画像に、位置の大きなずれ（geolocation error）があることが分かりました[1][2]。データの配布元であるコペルニクス・データ・スペース・エコシステム（CDSE）が11月3日に知らせ、該当する画像を配布から削除しているところだとしています[1]。欧州宇宙機関（ESA）の Sentinel Online にも、11月2日付で同じ内容が載っています[2]。影響のある撮影の一覧は、111件の識別子として公開されています[3]。
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-11-04-sentinel2b-geolocation&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-11-04-sentinel2b-geolocation&utm_content=top#quiz）
 
 Sentinel-2 は、地表を10mの細かさで撮る無償の光学衛星です[5]。農地の作付け確認や遊休農地の候補の絞り込み、森林や土地利用の変化の把握に広く使われています。画像の位置が正しいことは、同じ場所を時期を変えて比べる使い方の土台です。10月20日から22日の画像を、すでにダウンロードして解析に使った人は、何を確かめればよいかを整理します。
 
@@ -64,17 +64,3 @@ Sentinel-2 は、地表を10mの細かさで撮る無償の光学衛星です[5]
 3. Copernicus Data Space Ecosystem「影響のある撮影（datatake）の一覧」（テキストファイル） https://dataspace.copernicus.eu/sites/default/files/media/files/2026-11/s2b_20-22_10_2026_datatakes.txt
 4. Copernicus Data Space Ecosystem「Delay in publication of Sentinel-1, Sentinel-2 and Sentinel-3 data on 01-11-2026」（2026年11月3日） https://dataspace.copernicus.eu/news/2026-11-3-delay-publication-sentinel-1-sentinel-2-and-sentinel-3-data-01-11-2026
 5. ESA SentiWiki「S2 Mission」（解説ページ。分解能、観測頻度、衛星の体制、レベル1製品の位置精度の要求） https://sentiwiki.copernicus.eu/web/s2-mission
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- 「2026年10月20日から22日に取得された Sentinel-2B の一部の製品に大きな位置のずれ」「CDSE から削除中」「回復の方法を調査中、専用の再処理を含む」は出典1と2の記述です。出典1の掲載日は11月3日、出典2の掲載日は11月2日と読み取れました。日付のずれは掲載先の違いによるものと見ていますが、原文で確かめてください
-- 「111件」は出典3のファイルの行数を機械で数えた値です。識別子の意味（撮影の単位 datatake）は、出典1と2のリンクの文言によります。公開前に、ファイルを開いて行数を確かめてください
-- ずれの大きさ、原因、処理レベルは、出典1と2に書かれていません。本文でも書いていません
-- 「11月1日10時46分（世界時）ごろから、Sentinel-1、2、3 の取得データの一部で配信の遅れ」「原因は調査中」「影響は Sentinel Operations Dashboard のイベント欄に翌営業日に掲載」は出典4の記述です
-- 「10m」「2機で5日、1機で10日の観測頻度」「2Bは2017年、2Cは2024年9月5日に打ち上げ、2機が通常の体制」「2Aは2025年3月から延長運用」「位置精度の要求：基準点なし20m（2σ）、基準点あり12.5m（2σ）、重ね合わせ0.3画素（2σ）」は出典5の記述です。「10mの画素で0.3画素は3m」は本文での換算です
-- 「この水準を超えるずれが出た、と読めます」は、出典1と2の「significant」という表現と、出典5の要求値からの読みです。出典にそのままの記述はありません
-- 「位置がずれると隣の区画の値を拾う」「何も変わっていない場所が変化ありになる」は、解析の一般的な説明で、出典にそのままの記述はありません
-- 「別の日（10月19日以前か23日以降）」は、出典1と2の対象期間からの読みです。23日以降の画像に問題がないことを、出典は明言していません
-- この下書きは、原文を機械で読み取った内容をもとに書いています。数字と言い回しを原文で確かめてください

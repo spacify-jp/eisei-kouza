@@ -2389,6 +2389,7 @@ usecases:
   verified: true
 - 'no': 120
   name: 牧草指数による家畜保険
+  slug: ibli-livestock-insurance-ndvi
   theme: 保険・金融
   field: 保険
   stage: 商用
@@ -2468,6 +2469,7 @@ usecases:
   verified: true
 - 'no': 124
   name: 現金給付の対象地域の絞り込み
+  slug: togo-novissi-poverty-targeting
   theme: 公衆衛生・人道支援
   field: 人道支援・国際開発
   stage: 商用
@@ -2487,6 +2489,7 @@ usecases:
   verified: true
 - 'no': 125
   name: 違法伐採の民事訴訟の証拠
+  slug: amazon-protege-deforestation-lawsuits
   theme: 生活・文化・その他
   field: その他
   stage: 商用
@@ -2506,6 +2509,7 @@ usecases:
   verified: true
 - 'no': 126
   name: 果樹農家の天候指数保険
+  slug: longan-gsmap-drought-insurance
   theme: 農業・食料
   field: 農業
   stage: 商用
@@ -2525,6 +2529,7 @@ usecases:
   verified: true
 - 'no': 127
   name: AISを出さない船の候補抽出
+  skip: true  # no.117（gfw-untracked-fishing-sar）と同じ事例（Global Fishing Watch、Nature 2024）のため、記事にしない
   theme: 水産・海洋
   field: 海洋・船舶
   stage: 商用
@@ -2544,6 +2549,7 @@ usecases:
   verified: true
 - 'no': 128
   name: 大規模開発の工事進捗の月次確認
+  slug: red-sea-construction-monthly-imagery
   theme: インフラ・建設
   field: 建設・土木
   stage: 商用
@@ -2563,6 +2569,7 @@ usecases:
   verified: true
 - 'no': 129
   name: 作物保険の収量推定
+  slug: india-pmfby-yes-tech-yield
   theme: 保険・金融
   field: 保険
   stage: 商用
@@ -2582,6 +2589,7 @@ usecases:
   verified: true
 - 'no': 130
   name: 施設単位のメタン漏えい検知
+  slug: tanager-methane-plume-ldar
   theme: エネルギー・資源
   field: エネルギー
   stage: 商用
@@ -2601,6 +2609,7 @@ usecases:
   verified: true
 - 'no': 131
   name: 熱帯林の伐採の早期警戒
+  skip: true  # no.116（jjfast-tropical-forest-alert）と同じ事例（JICA・JAXAのJJ-FAST）のため、記事にしない
   theme: 環境・水
   field: 環境・気候
   stage: 商用
@@ -2620,6 +2629,7 @@ usecases:
   verified: true
 - 'no': 132
   name: 係争海域の埋立てと拠点の追跡
+  slug: amti-island-tracker-reclamation
   theme: 安全保障・物流
   field: 安全保障
   stage: 商用
@@ -2639,6 +2649,7 @@ usecases:
   verified: true
 - 'no': 133
   name: 国勢調査のない地域の人口推計
+  slug: worldpop-grid3-bottomup-population
   theme: 公衆衛生・人道支援
   field: 人道支援・国際開発
   stage: 商用
@@ -2658,6 +2669,7 @@ usecases:
   verified: true
 - 'no': 134
   name: 立ち入れない施設の調査報道
+  slug: xinjiang-facility-investigation
   theme: 生活・文化・その他
   field: 報道・調査
   stage: 商用
@@ -2677,6 +2689,7 @@ usecases:
   verified: true
 - 'no': 135
   name: 農業補助金の全区画監視
+  slug: eu-cap-area-monitoring
   theme: 農業・食料
   field: 農業
   stage: 商用
@@ -2696,6 +2709,7 @@ usecases:
   verified: true
 - 'no': 136
   name: 油流出の検知と通報
+  slug: cleanseanet-oil-spill-alerts
   theme: 水産・海洋
   field: 海洋・船舶
   stage: 商用
@@ -2715,6 +2729,7 @@ usecases:
   verified: true
 - 'no': 137
   name: 国向けの干ばつ保険
+  slug: malawi-arc-drought-insurance
   theme: 保険・金融
   field: 保険
   stage: 商用
@@ -2734,6 +2749,7 @@ usecases:
   verified: true
 - 'no': 138
   name: 原油タンクの在庫の推定
+  slug: oil-tank-floating-roof-sar
   theme: エネルギー・資源
   field: エネルギー
   stage: 商用
@@ -2753,6 +2769,7 @@ usecases:
   verified: true
 - 'no': 139
   name: 森林減少アラートの統合監視
+  slug: gfw-integrated-forest-alerts
   theme: 環境・水
   field: 環境・気候
   stage: 商用
@@ -2789,6 +2806,7 @@ usecases:
   source_url: https://www.rusi.org/explore-our-research/projects/project-sandstone
   source_type: 研究機関の報告
   verified: true
+  slug: sandstone-nampo-sanctions
 - 'no': 141
   name: 予防接種の巡回用の集落地図
   theme: 公衆衛生・人道支援
@@ -2808,6 +2826,7 @@ usecases:
   source_url: https://grid3.org/news/outside-the-box-how-nigeria-won-the-fight-against-polio
   source_type: 研究機関の報告
   verified: true
+  slug: polio-settlement-microplan
 - 'no': 142
   name: 駐車場の車の数で売上を予測
   theme: 生活・文化・その他
@@ -2827,6 +2846,7 @@ usecases:
   source_url: https://newsroom.haas.berkeley.edu/how-hedge-funds-use-satellite-images-to-beat-wall-street-and-main-street/
   source_type: 研究機関の報告
   verified: true
+  slug: parking-lot-retail-earnings
 - 'no': 143
   name: パーム油調達の森林監視
   theme: 農業・食料

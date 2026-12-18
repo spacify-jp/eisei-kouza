@@ -147,11 +147,3 @@ AIが出した波長帯ごとの値の分布の表と、コードの抜粋から
 6. 米国地質調査所（USGS）「What are the band designations for the Landsat satellites?」（Landsat 8-9のBand 4が赤（0.64〜0.67μm）、Band 5が近赤外（0.85〜0.88μm）、Band 6と7が短波赤外。いずれも30m） <https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites>
 7. NASA Earth Observatory「Measuring Vegetation (NDVI & EVI)」（健康な植物は目に見える光の大半を吸収し、近赤外の大部分を反射する。葉緑素が0.4〜0.7μmを吸収し、葉の構造が0.7〜1.1μmを反射する） <https://science.nasa.gov/earth/earth-observatory/measuring-vegetation-ndvi-evi/>
 8. NASA Earth Observatory「Why is that Forest Red and that Cloud Blue? How to Interpret a False-Color Satellite Image」（水は近赤外と短波赤外を吸収して暗く写る。植物は近赤外を強く反射する。裸の土は短波赤外を反射する） <https://science.nasa.gov/earth/earth-observatory/how-to-interpret-a-false-color-satellite-image/>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **ずらしの具体的な値**：出典2と3は、ずらしが波長帯ごとの負の定数であることまでしか書いていません。具体的な値は製品の仕様書（PSD）にあるとされています\[4\]。この章では値を書かず、「付属情報から読む」とだけ書いています
-- **「森の赤が近赤外と同じくらい高い」の例2**：ずらしの足し忘れで値が一律に高く出る、という筋道で書いています。実際の画像でどの程度の差になるかは、この章では確かめていません
-- **Sentinel-2Bの中心波長**：出典1の表にはSentinel-2Bの値も別にあります（B4が664.9nmなど）。本文の「約」付きの値はSentinel-2Aの値を丸めたものです

@@ -8,7 +8,7 @@
 - 東京港の8ターミナルを、分解能5.1mの夜間画像1枚で判定した研究の方法と数字[1]
 - 画像1枚・港1つの検証、照明と荷役は別、無償の夜間光では粗すぎる、といった限界と、費用の考え方
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-container-terminal-night-light&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-container-terminal-night-light&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -44,7 +44,7 @@
 
 **1枚の範囲は3.5km×2.3kmで、定期観測の仕組みはない。** CE-SAT-IIBの観測範囲は3.5km×2.3km、再訪は約5日です[2]。論文は、夜間光を観測できる衛星は少なく、コンステレーション（多数機の群）はまだないとしています[1]。今回の画像も、通常は品質を保証できないとして切り落とす端の部分を、特別に含めて提供されたものです[1]。
 
-**雲があると撮れない。** 可視光で夜の照明を見る方法なので、雲に覆われた夜は使えません【要確認】。論文に雲の記述はなく、一般的な知識から書いています。
+**雲があると撮れない。** 可視光で夜の照明を見る方法なので、雲に覆われた夜は使えません。論文に雲の記述はなく、一般的な知識から書いています。
 
 ## （仮）自社の業務に入れるなら
 

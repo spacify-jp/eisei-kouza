@@ -8,7 +8,7 @@
 - 無償で使える国の仕組みと、検出できる大きさや季節の限界
 - 衛星が示すのは「木がなくなった場所」までで、無断かどうかは人が決めること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-mudan-bassai-check&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-mudan-bassai-check&utm_content=top#quiz）
 
 ## どんな使い方か
 

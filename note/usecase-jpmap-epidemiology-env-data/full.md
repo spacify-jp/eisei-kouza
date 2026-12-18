@@ -8,7 +8,7 @@
 - 対象の期間は2002〜2016年分で、格子は5〜25km。地表面温度、NDVI、エアロゾルは雲があると欠ける。家や集落の単位の解析はできない[1]
 - JAXAの2022年の検討では、公衆衛生分野の研究事例は多いが、現場のリスク評価や対策に使う社会実装にはさらなる研究の蓄積が要るとされた。衛星が測るのはエアロゾルや地表面温度で、疫学で使うPM2.5濃度や気温とは別の量[2]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-jpmap-epidemiology-env-data&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-jpmap-epidemiology-env-data&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -50,7 +50,7 @@ JAXA地球観測研究センターの大吉慶氏らは、JPMAPの開発を2019�
 
 **物理的に衛星では分からないこと**
 
-- 患者がいつ、どこで、何人出たかは衛星では分かりません。患者数のデータは保健機関から別に集め、匿名化と位置の付与を自分で行います【要確認】
+- 患者がいつ、どこで、何人出たかは衛星では分かりません。患者数のデータは保健機関から別に集め、匿名化と位置の付与を自分で行います
 - 蚊の密度や感染率そのものは測れません。衛星の変数は、媒介生物の生息に適した条件の代理の指標です[2]
 - 人の行動（屋内にいる時間、蚊帳の使用、移動）は分かりません。曝露の推定には、位置情報や調査のデータとの組み合わせが要るとJAXAの提言も述べています[2]
 

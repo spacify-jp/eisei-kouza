@@ -8,7 +8,7 @@
 - 候補地の検出精度が約75%[1]という数字の中身と、小さな区画や未検証の地域で残る限界
 - 営業計画の工程に入れるときの手順、受け取るデータで決められること、高分解能データの費用がどこに効くか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-parking-space-detection&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-parking-space-detection&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -44,7 +44,7 @@
 
 **高分解能データの費用が、壁になる。** ASNARO-1は国内で最も分解能の高い衛星の1つですが、データの費用が高いことが課題とされています[2]。対策として、6m分解能の画像をAIで約3m相当に見えるように変換する超解像の技術を試しており、安い中分解能のデータで代替できるかを検討しています[2]。無償で広く使える10m級の画像では、拡大すると区画がぼやけて判読できないと説明されています[2]。
 
-このほか、光学衛星は雲の下を写せず、撮影の時刻や季節で見え方が変わります【要確認】。実証の資料には、雲や撮影時期の影響についての記述はありません。
+このほか、光学衛星は雲の下を写せず、撮影の時刻や季節で見え方が変わります。実証の資料には、雲や撮影時期の影響についての記述はありません。
 
 ## （仮）自社の業務に入れるなら
 

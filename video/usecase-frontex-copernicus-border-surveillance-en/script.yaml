@@ -1,0 +1,127 @@
+# English use-case video. Same facts as casebook/frontex-copernicus-border-surveillance.qmd; English narration & slides.
+# Facts checked on 2026-12-18 against: Frontex (Copernicus programme page, releases of 9 Oct 2015 and 17 Dec 2015), Copernicus OBSERVER
+# (21 Jun 2019 and 25 Sep 2025), Copernicus In Situ State of Play Report 2024, Lanz et al. 2021 (full text).
+# Left out because they could not be confirmed this time: the 20-minute delivery time of EMSA, the roles of EMSA and SatCen in detail,
+# the JRC campaign on small boats, and that national authorities "request" each product. The number and type of boats in the 2015 rescue
+# differs between sources (4 boats / 3 rubber boats), so the script says only "four objects", as in the Copernicus article.
+lang: en
+voice: Ryan
+title: "Watching sea borders with satellites"
+yt_title: "Satellite data for border surveillance: how Frontex uses SAR and AIS"
+series: CASEBOOK
+kicker: Use case
+number: 112
+total: 221
+thumb: Ships with no signal
+scene: 1
+issue: 1
+summary: How the EU border agency Frontex uses Copernicus satellite data and ship position signals (AIS) to show coast guards where to look at sea. 8,759 products in ten years, a 2015 rescue of 370 people, why small rubber boats are hard to see in free radar images, what decisions the data supports, and where the costs sit. About 7 minutes.
+tags: [border surveillance, maritime surveillance, Frontex, Copernicus, SAR, AIS, vessel detection]
+figure_plan:  # what to show as figures (patterns/outputs/video.md, "図解の設計"). All drawn as pictures (type: illust)
+  - "How it works: image the sea, compare with AIS, send it to the authority (3 panels)"
+  - "A rescue in 2015: four unknown objects, a ship goes to help, 370 people rescued (3 panels)"
+  - "Satellite (where to look) + people (check and act) (2 panels)"
+  - "Four limits: small boats, gaps between passes, rough sea, cargo (2 x 2)"
+scenes:
+  - kind: cover
+    heading: Watching sea borders with satellites
+    sub: Frontex and the EU's Copernicus programme
+    say: Can a satellite find a ship that sends no signal? Often, yes, if the ship is large enough. But it cannot tell you who is on board. In this video, you will see how Europe uses satellites to watch its sea borders, what that lets you decide, and where it fails.
+
+  - kind: bullets
+    heading: Where, who, and why
+    items:
+      - "Where: the EU's external borders (here, the sea)"
+      - "Who runs it: Frontex, the EU border and coast guard agency"
+      - "Users: national border and coast guard authorities"
+      - "Data: radar and optical satellites, plus ship signals"
+      - "In ten years: 8,759 products, about 2.7 million sq km"
+    say: Imagine you are in charge of a coast guard. You have a few ships, a few aircraft, and a very large sea. Somewhere out there, a boat may be in trouble, or a ship may be smuggling goods. Where do you send your crew tonight? That is the question here. In 2015, the European Commission gave this job to Frontex, the EU border and coast guard agency, as part of Copernicus, the EU's Earth observation programme. This is a service in real operation, not a trial. Over ten years, Frontex provided 8,759 products, such as reports and maps, covering about two point seven million square kilometres.
+
+  - kind: figure
+    heading: How a ship is found from space
+    image: figures/usecase-frontex-copernicus-border-surveillance-en/how.svg
+    say: Here is the basic idea, in three steps. First, a satellite images the sea. Radar satellites, called SAR, short for synthetic aperture radar, send out their own radio waves, so they work at night and through clouds. Second, the ships in the image are compared with AIS, the automatic identification system. That is the position signal that ships send out themselves. So if there is a ship in the image, but no signal at that spot, you have a question to answer. Third, the result goes to the border and coast guard authorities, through a European information system called Eurosur. Finding ships is only one part. A 2024 report lists eleven services, from watching a stretch of coast to automatic alerts when a ship moves in an unusual way.
+
+  - kind: figure
+    heading: "A rescue in the Mediterranean, 2015"
+    image: figures/usecase-frontex-copernicus-border-surveillance-en/rescue.svg
+    say: Let's look at one real case. On the left, a satellite scan of the Mediterranean in 2015 showed four objects that did not match any known vessel. In the middle, a ship from a European naval operation went to help. On the right, the result. In total, three hundred seventy people were rescued. Did the satellite rescue them? No. It told people where to look. There are law enforcement cases too. In July 2017, a ship was tracked with the support of these services, and six containers of smuggled cigarettes were seized, worth twelve million euros. These are cases chosen by the programme itself, so they show what is possible, not how often it works.
+
+  - kind: figure
+    heading: What satellites do, what people do
+    image: figures/usecase-frontex-copernicus-border-surveillance-en/roles.svg
+    say: So who does what? On the left, the satellite side looks at a wide area and gives you a short list of ships worth checking. On the right is the part that only people can do. They go to the ship, see who is on board, and decide whether this is a rescue, an inspection, or nothing at all. For example, a ship without a signal may be hiding. But it may also be a small boat that has no AIS equipment. A missing signal is a reason to look, not proof of a crime.
+
+  - kind: steps
+    heading: How it could fit a patrol plan
+    items:
+      - List the sea areas and hours your patrols miss
+      - Decide the smallest boat you need to see
+      - Image the area and compare with AIS
+      - Send a ship or aircraft to check
+      - Record what you found, then adjust
+    say: How would this fit into a patrol plan? This is an assumed workflow, not a real procedure. The Frontex products are not open to the public, so elsewhere you would work with your own agencies or with commercial suppliers. Start with the gaps. Which areas, and which hours, do your patrols miss? Then comes the most important question. What is the smallest boat you need to see? That decides which images you need, and it has a big effect on the cost. After that, compare the images with AIS, and send someone to check. The last step is easy to forget. Write down what the crew actually found, including the false alarms. Without that record, you never learn how far you can trust the list.
+
+  - kind: table
+    heading: What decisions it supports
+    columns: [What you receive, What you can decide]
+    widths: [0.46, 0.54]
+    rows:
+      - [Position of ships in the image, Which area to patrol]
+      - [Ships with and without AIS, Which ship to check first]
+      - [Alert on unusual movement, "Which ship to image again, or check"]
+      - [Images of the coast, Which departure points to watch]
+    say: What can you decide with this? The ship positions tell you which area to patrol. The comparison with AIS tells you which ship to check first. An alert about unusual movement tells you which ship to image again, or where to send someone. And images of the coast show which departure points need attention. Notice that every line ends with where to look. None of them ends with who is guilty.
+
+  - kind: figure
+    heading: Limits as of 2026
+    image: figures/usecase-frontex-copernicus-border-surveillance-en/limits.svg
+    say: Now the limits. First, small boats. In a study published in 2021, researchers put a twelve metre rubber boat on a lake, and looked at it with Sentinel-1, the free European radar satellite. The boat covered only one to five pixels. In calm water, a computer could still detect it, but in one of the four data sets, they could not identify it at all. Second, time. A satellite passes over, takes an image, and moves on. Between passes, you see nothing, so it cannot follow a ship continuously. Third, waves. That lake was calm. The researchers had no rough sea to test, and they expect worse results there. Fourth, the image shows a ship, but not its cargo, and not the people on board. One more thing. In the public documents I checked, I found no figure for how long these border products take to arrive. If hours matter to you, ask that first.
+
+  - kind: table
+    heading: Where the costs sit
+    columns: [Item, What it involves (assumed)]
+    widths: [0.26, 0.74]
+    rows:
+      - [Images, "Sentinel-1 is free. Small boats may need paid, finer images"]
+      - [Analysis, "Finding ships, comparing with AIS, reading the images"]
+      - [System, "Getting the result to the duty officer"]
+      - [Operations, "Duty staff, ships and aircraft, as before"]
+      - [Published figure, "EUR 47.6 million announced for 2015 to 2020"]
+    say: What does it cost? In 2015, the European Commission announced forty-seven point six million euros for Frontex to run these services from 2015 to 2020. That is for all of Europe, so do not use it as a price for your own project. The rest of this table is an assumption. If you only need large ships, the free Sentinel-1 images are a place to start, and the main cost is the people who compare and judge. If you need small boats, you will probably have to buy finer images, and the cost grows with every extra image and every extra area. And your ships, aircraft and crews are still needed.
+
+  - kind: table
+    heading: When it fits, and when it does not
+    columns: [Factor, Fits, Does not fit]
+    widths: [0.2, 0.4, 0.4]
+    rows:
+      - [Target, Large ships without AIS, Small rubber or wooden boats]
+      - [Sea (small boats), Calm water, High waves]
+      - [Use, Choosing where to patrol, Following a ship nonstop]
+      - [Area, Wide areas far from shore, Small movements in a port]
+      - [Your team, Can go out and check, No one to send]
+    say: Which side is your case on? It fits when you are looking for larger ships over a wide area, and when you have a crew that can go and check. It does not fit if your target is a small rubber boat in high waves, or if you need to follow one ship without a break. If you are advising a client, never promise that no boat will be missed. Say instead that it narrows down where to send the patrol.
+
+  - kind: bullets
+    heading: The same principle in fishing
+    items:
+      - "Borders: ships in the image, compared with AIS"
+      - "Fishing: lights at night, compared with AIS"
+      - "In common: the mismatch shows where to look"
+      - "Your turn: \"No signal, so a smuggler.\" Your answer?"
+    say: One last idea. Global Fishing Watch, a non-profit organisation, did something similar with fishing. They took lights seen at night by satellite, and compared them with AIS. From 2017 to 2021, only a little over one fifth of the lights could be matched to a ship sending AIS. That does not mean the rest were illegal, because not every ship has to carry AIS. Borders and fishing look like different worlds, but the principle is the same. You compare what the satellite sees with what reports itself, and the difference tells you where to look. So here is a question for you. Your manager says, this ship has no signal, so it must be a smuggler. What would you answer? Try explaining it in your own words.
+
+  - kind: cta
+    heading: Planning maritime monitoring?
+    action: For an RFP and competitive quotes, contact us from the form
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
+    credits:
+      - "Ten-year figures: Copernicus OBSERVER, 10 years of Copernicus at Frontex, 25 Sep 2025 (eu-space.europa.eu)"
+      - "Cases: Copernicus OBSERVER, 21 Jun 2019 https://www.copernicus.eu/en/observer-copernicus-eyes-on-EU-external-borders"
+      - "Services: Copernicus In Situ, Border Surveillance State of Play Report 2024. Budget: Frontex release, 17 Dec 2015"
+      - "Rubber boat test: Lanz et al., Remote Sensing 13(8), 1487, 2021, doi 10.3390/rs13081487"
+      - "Fishing lights: Global Fishing Watch, 6 Apr 2022 https://globalfishingwatch.org/data/ais-viirs-reveals-dark-fleet/"
+      - "Cost: the table is an assumption, not a quote, except the published budget. No public image price is used"
+    say: To consider this for your own region or client, here is the next step. We help you write the RFP and gather competitive quotes, independent of any satellite operator or analytics company. Use the form in the description to get in touch. Thanks for watching.

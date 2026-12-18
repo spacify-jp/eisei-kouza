@@ -145,11 +145,3 @@ AIの説明は、どちらも自信のある口調でした。番号の表も、
 2. ESA、Copernicus Data Space Ecosystem「Sentinel-2 L2A processing baseline」（処理の版04.00の観測日は2022年1月25日から） <https://documentation.dataspace.copernicus.eu/Data/Others/Sentinel2_L2A_baseline.html>
 3. ESA「S2 Processing」SentiWiki（Level-2Aのシーン分類の表。3が雲の影、4が植物、5が植物以外、6が水、8と9が雲、10が薄い雲） <https://sentiwiki.copernicus.eu/web/s2-processing>
 4. 農研機構 農村工学研究部門「Sentinel-2衛星データを用いた水田の取水開始時期の把握手法」（2019年8月。2018年4月8日〜6月7日に24回の観測、うち晴天8回） <https://www.naro.go.jp/publicity_report/publication/files/Sentinel-2_man_2.pdf>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **ずらしが入った時期**：出典2は処理の版04.00の観測日の範囲を「2022年1月25日〜」としています。版04.00でずらしが入ったことは出典1の記述から書いています。それより前の観測分も、後の再処理で新しい版になっていることがあるので、「2022年1月25日以降」を本文に残すかどうか確認してください
-- **「反射率はおおむね0から1の間」**：反射率の性質として書いています。地表の条件によっては1を超える画素があるので、「おおむね」の範囲を確認してください
-- **水の指数の向き（湖が高く、森が低い）**：緑と近赤外から計算する一般的な水の指数の性質として書いています。計算式の出典は、水と雪の指数の章で付けるので、この章では式を書いていません

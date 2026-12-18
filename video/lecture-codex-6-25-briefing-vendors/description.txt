@@ -1,0 +1,56 @@
+衛星データ解析の依頼文：AIの「精度95%・検収30日」の落とし穴
+
+▶ まず無料の10問力試し（約5分・登録なし）：サテライトデータビジネス検定 対策講座
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-25-briefing-vendors&utm_content=quiz#quiz
+▶ 衛星データ解析を、AIに書かせて人が確かめる：衛星データ解析エンジニア講座（当社の独自資格の講座）
+https://satellite-to-decision.com/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-25-briefing-vendors&utm_content=top
+
+■ この動画の内容
+自分でAIに解析させた指示文を、事業者に出す依頼文に直す章。手順は書かずに要求水準を書くこと、精度は指標・母数・線の3つで書くこと、検収は納品から10日で確かめられる項目に絞ることを、のり面300か所の作例と、AIが書いた依頼文の下書きの誤り4つで一緒に確かめます。宿題つき。
+
+▶ AIへの指示文の例とケース問題の解説は、章のページで
+https://spacify-jp.github.io/eisei-kouza/learn/codex/codex-6-25-briefing-vendors.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-25-briefing-vendors
+
+▶ 衛星データ解析エンジニア講座（AIに書かせて、人が確かめる）と、当社の独自資格 SD認定 衛星データ解析実技
+https://satellite-to-decision.com/courses/analysis/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-25-briefing-vendors&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-25-briefing-vendors&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-25-briefing-vendors&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-25-briefing-vendors&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-25-briefing-vendors&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-codex-6-25-briefing-vendors&utm_content=about
+
+■ 章立て
+0:00 衛星データの解析を外に頼むときの依頼文
+0:27 Satellite to Decision とは
+0:53 できるようになること
+1:40 業務の場面：依頼文で答える3つの問い
+2:23 しくみ：同じ要素を、違う粒度で書く
+3:22 指示文の7項目を、依頼文の7項目に移す
+4:09 許せる誤り：「精度95%以上」では比べられない
+5:15 検収：納品から10日で確かめられる項目に絞る
+6:16 一緒に：AIの下書きを読む
+6:56 衛星データの独自資格
+7:12 一緒に：誤りを判定する
+8:13 一緒にやってみよう：依頼文の数字に、3つがそろっているか
+9:04 もう1つの例：計測点が300か所のうち250か所にしか無い
+9:48 よくある誤解：依頼文がそろえば、同じ結果が返ってくる？
+10:31 手順のまとめ
+11:24 宿題：ケース問題 問2（短答）
+12:07 宿題を解いたら、章のページで答え合わせ
+12:20 解析を、AIと進めるなら
+
+■ 出典と表記
+出典：川崎市「令和7年度 土砂災害警戒区域等の監視における衛星SAR解析業務委託に関する仕様書」（10km×21km、36シーン以上、同一の衛星、補足修正は受託者の負担）
+出典：環境省「地盤沈下観測等における衛星活用マニュアル」令和8年3月改訂版（要求水準を示す方針、較差の標準偏差0.5cmの精度指標）
+出典：政府契約の支払遅延防止等に関する法律（昭和24年法律第256号）第5条・第14条（検査は工事14日、その他10日以内。地方公共団体に準用）
+のり面300か所・250か所、A社95%・B社90%・C社0.6cm、誤りを仕込んだ下書きは、章の作例です（会社は架空）
+計算（章の作例から）：300−250＝50（計測点の無い区画）
+音声：AivisSpeech: Lux（ACML 1.0）/ Style-Bert-VITS2　案内役：Lux
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。

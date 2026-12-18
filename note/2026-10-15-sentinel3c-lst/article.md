@@ -4,7 +4,7 @@
 
 欧州の地球観測計画コペルニクスの衛星 Sentinel-3C が、打ち上げ後の最初の画像と計測結果を送ってきました。2026年10月13日に、コペルニクスの公式サイトで公開されています[1]。
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-10-15-sentinel3c-lst&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=2026-10-15-sentinel3c-lst&utm_content=top#quiz）
 
 Sentinel-3Cは、2026年9月14日（現地時間）に南米の仏領ギアナからVega Cロケットで打ち上げられた、Sentinel-3シリーズの3機目の衛星です[2]。Sentinel-3は、海と陸の色、海面と地表の温度、海面の高さを測る衛星で、データは無償で公開されています[2]。
 
@@ -58,17 +58,3 @@ Sentinel-3Cは、2026年9月14日（現地時間）に南米の仏領ギアナ�
 2. 欧州委員会 防衛産業・宇宙総局「Countdown to Launch: Copernicus Sentinel-3C Takes Flight on 14 September」（2026年7月30日） https://defence-industry-space.ec.europa.eu/countdown-launch-copernicus-sentinel-3c-takes-flight-14-september-2026-07-30_en
 3. 欧州連合宇宙プログラム庁（EUSPA）「OBSERVER: New satellite to carry the Copernicus Sentinel-3 record into the next decade」（2026年8月27日） https://eu-space.europa.eu/news/observer-new-satellite-carry-copernicus-sentinel-3-record-next-decade
 4. Copernicus Sentinel Online「Sentinel-3 Level-2 Land Surface Temperature now available in Copernicus Browser」（2026年10月7日） https://sentinels.copernicus.eu/web/sentinel/-/sentinel-3-level-2-land-surface-temperature-now-available-in-copernicus-browser
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- 打ち上げの日時。出典2は「9月14日22時21分（クールー時間）、協定世界時では9月15日1時21分」です。本文では「9月14日（現地時間）」としています。日本時間では9月15日になります
-- 出典2は打ち上げ前（7月30日）に書かれた予告の記事です。打ち上げが予定どおり行われたことは、出典1の「打ち上げの直後に最初の画像を送ってきた」という記述から読んでいます。打ち上げ結果の発表を別に確かめてください
-- 3Aと3Bの打ち上げ年（2016年、2018年）、3Dの打ち上げ見込み（2029年）、3Cが3Aの役目を引き継ぐという説明は、出典3（EUSPAの解説記事、8月）によります。ESAの公式の計画と一致するかを確かめてください
-- 地表面温度データの細かさ（1km）、観測時刻（現地の太陽時でおよそ10時と22時）、データの中身（不確かさ、雲の確率、NDVI）、用途（農業、公衆衛生、水文）は出典4によります
-- 「1枚の田や1本の道路の温度は分からない」「午後の高温の時間帯の値ではない」は、出典4の数字からの読みです。出典にそのままの記述はありません
-- 「土壌の温度であり、気温と混同しないこと」は、出典2の英文（LST is the temperature of the soil - not be confused with air temperature）の訳です
-- 「データは無償で公開されています」は、出典2の「free and reliable data」の記述によります。利用条件の詳しい内容は、本編の章を参照してください
-- 「Sentinel-3は、海と陸の色、海面と地表の温度、海面の高さを測る衛星」は、出典2と出典3の計測項目の説明をまとめたものです
-- この下書きは、原文を機械で読み取った内容をもとに書いています。数字と言い回しを原文で確かめてください

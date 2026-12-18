@@ -1,0 +1,16 @@
+# note のマガジン（2026-12-18 note の読まれ方の改善）。
+# マガジンを作る・記事を入れるのは佐藤さん（note の画面で。自動投稿はマガジンに触らない）。
+# `python scripts/note_funnel.py magazines` が、公開済みの記事をここの rule で振り分けた一覧を出す。
+# 毎週の「note の改善」が、まだ入れていない新しい記事を報告で知らせる。
+# 名前は読者の困りごと側で書く（4つの場面）。series があればそれを優先（連載のマガジン）。
+magazines:
+  - name: "衛星データ入門｜社内に聞ける人がいない人へ"
+    rule: {scenes: [1], skip_types: [7]}
+  - name: "宇宙業界の仕事と、ひとりで学ぶ道筋"
+    rule: {scenes: [2], skip_types: [7]}
+  - name: "サテライトデータビジネス検定の勉強法"
+    rule: {scenes: [3]}
+  - name: "業界別・衛星データの活用事例"
+    rule: {scenes: [4]}
+  - name: "【連載】独学の道筋"
+    rule: {series: "独学の道筋"}

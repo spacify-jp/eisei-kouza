@@ -8,7 +8,7 @@
 - 海洋保護区の区域案や沿岸開発の環境配慮で、地図をどの工程に入れるか
 - 地図は無料だが、費用はどこにかかるか。商用で使うときの利用条件
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coral-reef-habitat-atlas&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coral-reef-habitat-atlas&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -40,7 +40,7 @@ Allen Coral Atlasは、米国のVulcan社の出資で始まり、アリゾナ州
 
 **濁った海と、緯度30度より極側は対象外。** 地図は澄んだ浅い海が対象で、濁りの強い海域と深い海域は礁の範囲から除かれています[2]。北緯30度から南緯30度の外にある冷水のサンゴも対象外です[2]。日本の本州沿岸の多くは、この範囲の外になります。
 
-**画像は2018〜2020年で、最新の状態ではない。** 地図のもとになった画像は2018〜2020年のものです[3]。その後の白化、台風、埋立てによる変化は反映されていません。地図を作る方法は繰り返せるため、定期的な更新が可能だとされていますが[5]、更新の予定は確かめられませんでした【要確認】。
+**画像は2018〜2020年で、最新の状態ではない。** 地図のもとになった画像は2018〜2020年のものです[3]。その後の白化、台風、埋立てによる変化は反映されていません。地図を作る方法は繰り返せるため、定期的な更新が可能だとされていますが[5]、更新の予定は確かめられませんでした。
 
 ## （仮）自社の業務に入れるなら
 

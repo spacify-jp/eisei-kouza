@@ -54,18 +54,3 @@
 2. Copernicus Data Space Ecosystem「New openEO Community Example: Analyse Earthquake-Induced Deformation with Sentinel-1 Interferograms」（2026年10月15日） https://dataspace.copernicus.eu/news/2026-10-15-new-openeo-community-example-analyse-earthquake-induced-deformation-sentinel-1
 3. Copernicus Data Space Ecosystem Documentation「openEO」（Free tier limitations の節） https://documentation.dataspace.copernicus.eu/APIs/openEO/openEO.html
 4. Copernicus Data Space Ecosystem Documentation「Credit usage」 https://documentation.dataspace.copernicus.eu/APIs/openEO/credit_usage.html
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- 公開日（10月14日、10月15日）は、出典1と出典2のページに表示された日付です
-- 「しきい値による信号はほかの地表の変化にも反応する」「結果は探索的で、業務で使う前に現地の観測や参照データと照合する」は、出典1の英文（a threshold-based signal can also respond to other surface changes ほか）の訳です
-- 収穫の手本が使う偏波（VH）と、2016年のイタリア中部（アマトリーチェ・ノルチャ）の地震、6日間隔のペア、VV偏波は、出典1と出典2によります。本文では偏波の名前を省いています
-- 「求めた傾向は手順を示すためのもので、確定した地盤の速度ではない」は、出典2の illustrative per-pixel linear deformation trend の説明の訳です
-- 「ノイズ、大気の影響、コヒーレンスの低下、視線方向の幾何に敏感」は、出典2の限界の記述の訳です
-- 毎月1万クレジットの無料枠は、出典4の記述によります。出典4は、この数字を2024年9月3日に発表した一時的な増量と書いています。公開時点で同じ数字か確かめてください。クレジットがどれだけの処理に相当するかは、記事に書いていません
-- 「同時に動かせる処理は2つまで」は、出典3の Free tier limitations の節（同期リクエスト2つ、バッチジョブ2つ）によります
-- 「衛星の生データを自分の計算機に落として、専門のソフトで処理する必要がない」「出荷の計画や、作付けと収穫の確認の下調べに向く」「日本の畑や地形で同じように読めるかは、別に確かめる必要がある」は、出典の記述からの読みです。出典にそのままの記述はありません
-- Copernicus Data Space Ecosystem を「公式データ基盤」と書いていますが、運営の体制は出典のページには書かれていません
-- この下書きは、原文を機械で読み取った内容をもとに書いています。数字と言い回しを原文で確かめてください

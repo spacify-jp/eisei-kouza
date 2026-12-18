@@ -1,0 +1,156 @@
+# 講義動画「光学とSARの違いと選び方」（video/lecture-common-optical-sar）の図。
+# 2026-12-10 の決定に従い、絵を描く型（illust）で描く。章の図（figures/common-optical-sar.yaml）は箱の図なので使わない。
+# 事実と数字は章（learn/common/common-optical-sar.qmd）にあるものだけ。
+# 台風の翌日の場面は、章のケース問題 問1（架空）。
+# 干渉の質の割合：国土交通省 道路局のマニュアル（案）（章の出典11）。細かさと幅：だいち2号のプレスキット（出典2）。年に最大4回・6回：ALOS-2基本観測シナリオ 第4版（出典10）。
+
+figures:
+  - id: typhoon
+    type: illust
+    between: VS
+    alt: 台風の翌日、厚い雲の下の川沿いの集落を2つの衛星で見る比べ。左の光学衛星は太陽の光の反射を写すので、厚い雲で跳ね返り、浸水した家は見えない。右のSAR衛星は自分で電波を出し、雲と雨を通り抜けて、集落に広がった水面まで届く
+    note: 章のケース問題 問1（場面は架空）
+    panels:
+      - bg: dusk
+        ground: city
+        caption: "光学：雲の下は写らない"
+        role: none
+        art:
+          - {a: sun, x: .13, y: .13, size: .8}
+          - {a: satellite, x: .62, y: .14, size: .95}
+          - {a: arrow, from: [.2, .2], to: [.34, .4], color: gold}
+          - {a: arrow, from: [.44, .4], to: [.57, .23], color: gold}
+          - {a: cloud, x: .24, y: .5, size: 1.4, dark: true}
+          - {a: cloud, x: .6, y: .52, size: 1.8, dark: true, rain: true}
+          - {a: house, x: .3, y: .93, size: .72}
+          - {a: flood, x: .4, y: .95, size: 1.3}
+          - {a: person, x: .85, y: .98, pose: think, face: worried, shirt: "#2f6fb3", size: .85, flip: true}
+      - bg: dusk
+        ground: city
+        caption: "SAR：雲の下の水面まで届く"
+        role: satellite
+        art:
+          - {a: cloud, x: .16, y: .5, size: 1, dark: true}
+          - {a: cloud, x: .52, y: .46, size: 1.7, dark: true, rain: true}
+          - {a: satellite, x: .36, y: .14, size: 1, kind: sar}
+          - {a: radar, from: [.38, .18], to: [.52, 1.08], size: 1}
+          - {a: house, x: .24, y: .93, size: .72}
+          - {a: house, x: .74, y: .93, size: .72, roof: "#2f6fb3"}
+          - {a: flood, x: .5, y: .95, size: 1.9}
+          - {a: check, x: .86, y: .2, size: 1}
+
+  - id: reading
+    type: illust
+    nobadge: true
+    alt: SARの画像の読み方を3コマで。1コマ目、平らな水面は電波をよそへ逃がすので、画像では黒く写る。2コマ目、建物の角は電波を強く返すので、白く写る。3コマ目、同じ場所を2回撮った電波の差から、cm単位の地面の動きが分かる
+    note: 写っているのは「電波がどのくらい強く跳ね返ったか」。動きを測る方法を、干渉SARと呼ぶ
+    panels:
+      - bg: night
+        ground: sea
+        caption: "平らな水面は黒く写る"
+        role: none
+        art:
+          - {a: satellite, x: .24, y: .16, size: .85, kind: sar}
+          - {a: radar, from: [.28, .25], to: [.5, .78], size: .7}
+          - {a: arrow, from: [.53, .78], to: [.84, .3], color: "#ffffff"}
+          - {a: boat, x: .24, y: .93, size: .8}
+          - {a: moon, x: .86, y: .14, size: .7}
+          - {a: label, x: .7, y: .92, text: 逃げる, color: navy}
+      - bg: night
+        ground: city
+        caption: "建物の角は白く写る"
+        role: satellite
+        art:
+          - {a: satellite, x: .24, y: .16, size: .85, kind: sar}
+          - {a: radar, from: [.26, .26], to: [.56, .86], size: .7}
+          - {a: office, x: .78, y: .95, size: .95}
+          - {a: moon, x: .86, y: .14, size: .7}
+          - {a: arrow, from: [.6, .72], to: [.4, .26], color: "#ffffff"}
+          - {a: label, x: .26, y: .92, text: 強く返る, color: warm}
+      - bg: day
+        ground: sand
+        caption: "2回撮ると、動きが分かる"
+        role: human
+        art:
+          - {a: satellite, x: .24, y: .15, size: .75, kind: sar}
+          - {a: satellite, x: .66, y: .15, size: .75, kind: sar}
+          - {a: radar, from: [.26, .24], to: [.34, .66], size: .6}
+          - {a: radar, from: [.68, .24], to: [.74, .66], size: .6}
+          - {a: label, x: .24, y: .33, text: 1回目, color: navy}
+          - {a: label, x: .66, y: .33, text: 2回目, color: navy}
+          - {a: mountain, x: .44, y: .86, size: .85, snow: false}
+          - {a: label, x: .36, y: .91, text: 差はcm単位, color: warm}
+          - {a: person, x: .85, y: .98, pose: point, face: surprised, shirt: "#ff6b2c", hair: long, size: .8, flip: true}
+
+  - id: wavelength
+    type: illust
+    nobadge: true
+    alt: 山の森にSARの電波が届く様子を、波長の違う3つのバンドで比べた絵。Xバンド（約3cm）とCバンド（約6cm）は枝葉で跳ね返り、Lバンド（約24cm）は草木を通り抜けて地面まで届く。国土交通省の研究で、山地部で干渉の質が一定以上だった割合は、Xが0%、Cが約30%、Lが約80%
+    note: ％は、山地部のうち、動きを測るための干渉の質が一定以上だった割合。出典：国土交通省 道路局「SARの道路土構造物の維持管理への活用マニュアル（案）」（2021年7月）
+    panels:
+      - bg: day
+        ground: forest
+        caption: "Xバンド 約3cm"
+        role: none
+        art:
+          - {a: satellite, x: .3, y: .14, size: .85, kind: sar}
+          - {a: radar, from: [.33, .22], to: [.48, .78], size: .6}
+          - {a: arrow, from: [.54, .62], to: [.7, .42], color: navy}
+          - {a: tree, x: .16, y: .97, size: 1.5}
+          - {a: tree, x: .5, y: .98, size: 1.75}
+          - {a: tree, x: .84, y: .97, size: 1.5}
+          - {a: big, x: .76, y: .3, text: "0", unit: "%", size: .8, color: "#5b6673"}
+      - bg: day
+        ground: forest
+        caption: "Cバンド 約6cm"
+        role: gold
+        art:
+          - {a: satellite, x: .3, y: .14, size: .85, kind: sar}
+          - {a: radar, from: [.33, .22], to: [.48, .84], size: .8}
+          - {a: arrow, from: [.54, .64], to: [.7, .44], color: navy}
+          - {a: tree, x: .16, y: .97, size: 1.5}
+          - {a: tree, x: .5, y: .98, size: 1.75}
+          - {a: tree, x: .84, y: .97, size: 1.5}
+          - {a: big, x: .74, y: .3, text: "約30", unit: "%", size: .7}
+      - bg: day
+        ground: forest
+        caption: "Lバンド 約24cm"
+        role: satellite
+        art:
+          - {a: tree, x: .16, y: .97, size: 1.5}
+          - {a: tree, x: .5, y: .98, size: 1.75}
+          - {a: tree, x: .84, y: .97, size: 1.5}
+          - {a: satellite, x: .3, y: .14, size: .85, kind: sar}
+          - {a: radar, from: [.33, .22], to: [.52, 1.06], size: 1.1}
+          - {a: big, x: .74, y: .3, text: "約80", unit: "%", size: .7, color: "#ff6b2c"}
+
+  - id: tradeoff
+    type: illust
+    between: か
+    alt: 同じだいち2号でも、撮り方で細かさと幅が入れ替わる比べ。左は細かい撮り方で、画像の1つの点が3m、一度に撮れる幅は50km、日本全域は年に最大4回の計画。右は広い撮り方で、1つの点が100m、幅は350km、年に最大6回の計画
+    note: 出典：JAXA「だいち2号プレスキット」、JAXA「ALOS-2基本観測シナリオ（第4版）」（2025年10月）。回数は日本を撮る計画の、最大の値
+    panels:
+      - bg: day
+        ground: city
+        caption: "1点3m：年に最大4回"
+        role: human
+        art:
+          - {a: satellite, x: .46, y: .13, size: 1, kind: sar}
+          - {a: light, from: [.46, .22], to: [.46, .86], size: .55}
+          - {a: house, x: .46, y: .93, size: .55}
+          - {a: magnifier, x: .46, y: .7, size: 1.15}
+          - {a: person, x: .84, y: .98, pose: point, face: happy, shirt: "#ff6b2c", size: .9, flip: true}
+          - {a: big, x: .2, y: .5, text: "50", unit: km幅, size: .75}
+      - bg: day
+        ground: grass
+        caption: "1点100m：年に最大6回"
+        role: satellite
+        art:
+          - {a: satellite, x: .5, y: .13, size: 1, kind: sar}
+          - {a: light, from: [.5, .22], to: [.5, .86], size: 1.75}
+          - {a: mountain, x: .18, y: .9, size: .6}
+          - {a: house, x: .4, y: .93, size: .4}
+          - {a: office, x: .58, y: .93, size: .38}
+          - {a: tree, x: .74, y: .93, size: .45}
+          - {a: factory, x: .88, y: .93, size: .38}
+          - {a: big, x: .5, y: .5, text: "350", unit: km幅, size: .95, color: "#ff6b2c"}

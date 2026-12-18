@@ -1,0 +1,88 @@
+# ユースケースの記事「果樹農家の干ばつ保険を衛星データの雨量で払う：タイのロンガン」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星の推定雨量が行う
+      items:
+        - 地域ごとの雨量を推定する
+        - 過去約20年分と比べられる
+        - 基準を下回ったかを示す
+    right:
+      title: 保険会社と銀行が行う
+      items:
+        - 基準と保険金の段階を決める
+        - 融資とあわせて売る
+        - 払う額を確かめて払う
+    note: 衛星が推定するのは雨量で、損害ではない
+
+  - id: payout
+    type: bar
+    alt: 干ばつの程度に応じた保険金の3段階
+    unit: バーツ（1単位あたり）
+    source: Bangkok Post（2019年2月）。保険料は借入1万バーツあたり299バーツ。「1単位」の定義は公表されていない
+    items:
+      - label: 干ばつ・軽
+        value: 900
+      - label: 干ばつ・中
+        value: 1200
+      - label: 干ばつ・重
+        value: 2100
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 園地ごとの雨の違いは表せない
+        text: 推定は格子ごとの値
+        role: none
+      - title: 雨以外の被害は対象外
+        text: 指標は雨量だけ
+        role: none
+      - title: 指標と被害はずれる
+        text: かんがいの有無などで差が出る
+        role: none
+      - title: 1単位の定義が非公表
+        text: 保険金の額が比べにくい
+        role: none
+      - title: 加入と支払いの実績が非公表
+        text: 指標の良し悪しを外から測れない
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 衛星の雨量を保険の設計と支払いに入れる手順
+    steps:
+      - title: 作物と時期
+        text: 3〜4月
+        who: human
+      - title: 基準を作る
+        text: 約20年の雨量
+        who: satellite
+      - title: 融資と売る
+        text: 銀行の窓口
+        who: human
+      - title: 雨量を見る
+        text: 期間中の集計
+        who: satellite
+      - title: 払う
+        text: 査定なしで定額
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 雨量計が足りない地域
+        text: 雨不足の干ばつ
+      - title: 融資と売れる作物
+        text: 販売網がある
+      - title: かんがいのある園地
+        text: 雨と被害がずれる
+      - title: 病気や虫の被害
+        text: 雨量では払えない

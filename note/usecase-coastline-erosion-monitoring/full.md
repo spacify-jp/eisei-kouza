@@ -8,7 +8,7 @@
 - 無償の約10mの画像で何が捉えられ、高分解能の画像にしても測量の精度に届かない理由
 - 国の工程表で、この方法が今どの段階にあり、全国での調査と情報提供がいつ予定されているか
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coastline-erosion-monitoring&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-coastline-erosion-monitoring&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -44,7 +44,7 @@
 
 **標高と海底の地形は分からない。** 衛星画像から標高や海底の地形を把握するのは難しいとされています[1]。砂浜の後退は分かっても、砂の量がどれだけ減ったか、前浜の勾配がどう変わったかは、測量で測る必要があります。
 
-**雲のある日の画像は使えず、1枚の画像の時刻は選べない。** 光学衛星は雲の下を写せません。また、衛星は決まった時刻に上空を通るため、潮位が低い時刻を選んで撮ることはできません【要確認】。公開されているSentinel-2の観測の間隔は2機で約5日とされていますが、国総研の報告には間隔の記載はありません【要確認】。
+**雲のある日の画像は使えず、1枚の画像の時刻は選べない。** 光学衛星は雲の下を写せません。また、衛星は決まった時刻に上空を通るため、潮位が低い時刻を選んで撮ることはできません。公開されているSentinel-2の観測の間隔は2機で約5日とされていますが、国総研の報告には間隔の記載はありません。
 
 ## （仮）自社の業務に入れるなら
 

@@ -1,0 +1,137 @@
+# Figures for the English use-case video (usecase-gsmap-weather-index-insurance-en). Drawn as pictures (type: illust).
+# Facts only from casebook/gsmap-weather-index-insurance.qmd, checked on 2026-12-15 against the Cabinet Office award sheet (FY2015),
+# the Ministry of the Environment good-practice sheet (2016), the A-PLAT entry (updated 8 Jul 2022) and the Sompo Japan slides (16 Mar 2018).
+figures:
+  - id: how
+    type: illust
+    alt: How satellite rainfall insurance pays, in three panels. First, satellites estimate rainfall for the whole globe on a grid of about 10 kilometres, every hour (JAXA's GSMaP). Second, after the rainy season, the total rainfall for the farmer's grid cell is compared with a threshold set in advance; in a drought it falls below. Third, the farmer receives a fixed payout, with no one visiting to assess the loss.
+    note: "Sources: Sompo Japan Nipponkoa slides (Mar 2018); Cabinet Office (FY2015)"
+    panels:
+      - bg: space
+        ground: none
+        caption: "1. Rain from space"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .68, size: .7}
+          - {a: satellite, x: .5, y: .2, size: .9}
+          - {a: light, from: [.5, .28], to: [.5, .62], size: .6}
+          - {a: cloud, x: .2, y: .44, size: .55, rain: true}
+          - {a: big, x: .8, y: .44, text: "10", unit: km grid, size: .6}
+      - bg: day
+        ground: sand
+        caption: "2. Season total vs line"
+        role: satellite
+        art:
+          - {a: sun, x: .82, y: .16, size: .9}
+          - {a: field, x: .45, y: .92, size: .8, color: "#d9b45a"}
+          - {a: calendar, x: .2, y: .36, size: .6}
+          - {a: person, x: .86, y: .98, pose: think, face: worried, shirt: "#3f8f4a", flip: true, skin: 2}
+          - {a: label, x: .5, y: .56, text: "Below threshold", color: red}
+      - bg: day
+        ground: farm
+        caption: "3. Fixed payout"
+        role: human
+        art:
+          - {a: person, x: .3, y: .98, pose: cheer, face: happy, shirt: "#3f8f4a", skin: 2}
+          - {a: doc, x: .72, y: .62, size: .8}
+          - {a: phone, x: .88, y: .86, size: .6}
+          - {a: label, x: .62, y: .2, text: "No loss survey", color: navy}
+
+  - id: roles
+    type: illust
+    alt: Two panels. On the left, the satellite side - JAXA's GSMaP estimates rainfall from several satellites, and RESTEC calculates the rainy-season index for each grid cell and passes it to the insurer and the sales network. On the right, the people - the insurer designs the threshold and premium, banks and microfinance institutions sell the policy together with loans, and farmers use an app to record where their field is, which links it to a grid cell.
+    between: "+"
+    note: "Source: Sompo Japan Nipponkoa, ADB event slides (16 Mar 2018)"
+    panels:
+      - bg: office
+        ground: floor
+        caption: "Satellite: the index"
+        role: satellite
+        art:
+          - {a: satellite, x: .78, y: .16, size: .7}
+          - {a: light, from: [.78, .24], to: [.6, .52], size: .5}
+          - {a: person, x: .3, y: .98, pose: laptop, face: flat, shirt: "#2f6fb3", hair: bun}
+          - {a: map, x: .72, y: .72, size: .8}
+          - {a: label, x: .3, y: .2, text: "Rain per grid cell", color: navy}
+      - bg: day
+        ground: farm
+        caption: "People: sell and design"
+        role: human
+        art:
+          - {a: office, x: .2, y: .84, size: .85, floors: 3}
+          - {a: handshake, x: .5, y: .55, size: 1.1}
+          - {a: person, x: .82, y: .98, pose: hold, face: smile, shirt: "#3f8f4a", skin: 2, flip: true}
+          - {a: phone, x: .55, y: .88, size: .7}
+          - {a: label, x: .5, y: .2, text: "Sold with a loan", color: red}
+
+  - id: compare
+    type: illust
+    alt: The same insurer's two rainfall products. Left, Thailand - sold since 2010 in the north-east, the index is the Thai Meteorological Department's rain-gauge rainfall, sold to borrowers of the agricultural bank BAAC; in the 2012 drought it paid over 80 percent of insured farmers. Right, Myanmar - developed in December 2014 with satellite rainfall (GSMaP) for rice and sesame farmers in the Central Dry Zone, and piloted from December 2018 to January 2021; subscriber and payout numbers are not published.
+    between: VS
+    note: "Sources: Ministry of the Environment (2016); A-PLAT, NIES (updated 8 Jul 2022)"
+    panels:
+      - bg: day
+        ground: farm
+        caption: "Thailand: rain gauges"
+        role: human
+        art:
+          - {a: office, x: .2, y: .84, size: .8, floors: 3}
+          - {a: cloud, x: .5, y: .2, size: .55, rain: true}
+          - {a: person, x: .78, y: .98, pose: cheer, face: happy, shirt: "#ff6b2c", flip: true}
+          - {a: big, x: .5, y: .5, text: "80%+", unit: paid in 2012, size: .6}
+      - bg: day
+        ground: sand
+        caption: "Myanmar: satellite rain"
+        role: satellite
+        art:
+          - {a: satellite, x: .75, y: .16, size: .8}
+          - {a: field, x: .4, y: .92, size: .7, color: "#d9b45a"}
+          - {a: person, x: .85, y: .98, pose: think, face: flat, shirt: "#3f8f4a", skin: 2, flip: true}
+          - {a: question, x: .32, y: .5, size: 1.3}
+          - {a: label, x: .4, y: .22, text: "Not published", color: red}
+
+  - id: limits
+    type: illust
+    alt: Four limits in a 2 by 2 grid. One grid cell is about 10 kilometres, so differences between villages inside it are not seen. Basis risk - rainfall and the real crop loss can disagree, for example pests or floods. The rainfall is a satellite estimate, not a rain-gauge reading. Subscriber numbers, premiums and payouts for Myanmar are not published.
+    note: "Sources: Sompo Japan Nipponkoa slides (16 Mar 2018); A-PLAT, NIES (2022)"
+    cols: 2
+    height: 230
+    panels:
+      - bg: day
+        ground: farm
+        caption: "One 10 km cell"
+        role: none
+        art:
+          - {a: house, x: .22, y: .9, size: .9}
+          - {a: house, x: .72, y: .9, size: .9, roof: "#8a949c"}
+          - {a: cloud, x: .25, y: .3, size: .7, rain: true}
+          - {a: sun, x: .75, y: .22, size: .7}
+          - {a: label, x: .5, y: .6, text: "Same index", color: navy}
+      - bg: day
+        ground: farm
+        caption: "Basis risk"
+        role: none
+        art:
+          - {a: field, x: .35, y: .92, size: .8}
+          - {a: flood, x: .7, y: .92, size: 1.0}
+          - {a: person, x: .88, y: .98, pose: think, face: worried, shirt: "#3f8f4a", skin: 2, flip: true}
+          - {a: cloud, x: .3, y: .3, size: .6}
+          - {a: label, x: .45, y: .55, text: "Rain OK, crop lost", color: red}
+      - bg: space
+        ground: none
+        caption: "An estimate"
+        role: none
+        art:
+          - {a: satellite, x: .3, y: .25, size: .8}
+          - {a: earth, x: .62, y: .7, size: .6}
+          - {a: magnifier, x: .82, y: .3, size: .6}
+          - {a: label, x: .5, y: .5, text: "Not a rain gauge", color: gold}
+      - bg: office
+        ground: floor
+        caption: "No public results"
+        role: none
+        art:
+          - {a: doc, x: .25, y: .6, size: 1.1}
+          - {a: question, x: .52, y: .35, size: 1.3}
+          - {a: person, x: .8, y: .98, pose: think, face: flat, shirt: "#2f6fb3", hair: long, flip: true, size: 1.3}
+          - {a: calendar, x: .5, y: .8, size: .8}

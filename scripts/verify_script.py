@@ -17,6 +17,7 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
 
 # 言い換えの決まり（左を書かない。右に直す）。日本語の台本だけ
 BANNED = [
@@ -24,6 +25,7 @@ BANNED = [
      "波長の「帯」は「帯域」と書く（帯状の意味なら「帯状」「帯の形」と書く）"),
     (re.compile(r"短波赤外"), "「短波長赤外」に統一"),
     (re.compile(r"一律にずれ"), "ずらしの誤りは「一律」ではなく「0に向かって縮む」。数字は実際の値で計算して置く"),
+    (re.compile(r"非公式|主催者とは関係|運営団体とは関係"), "「非公式」「主催者とは関係ありません」の注意書きは入れない（2026-12-10 佐藤さんの決定。12/14「つぎから非公式ですって言ってなければいい」）。公式・公認と読める書き方もしない"),
 ]
 # 図解の決まり（patterns/outputs/video.md の「図解の設計」）。2026-12-09 より前からある台本は対象外（video/figure_exempt.txt）
 FIG_MIN = {"exam": 2, "lecture": 3, "usecase": 3, "codex": 2, "report": 2}
@@ -54,9 +56,35 @@ def figure_check(path, doc):
         if not spec.exists():
             stop.append(f"図の定義がありません：figures/{m.group(1)}.yaml")
             continue
-        ids = [f.get("id") for f in (yaml.safe_load(spec.read_text(encoding="utf-8")) or {}).get("figures", [])]
-        if m.group(2) not in ids:
+        defs = {f.get("id"): f for f in (yaml.safe_load(spec.read_text(encoding="utf-8")) or {}).get("figures", [])}
+        if m.group(2) not in defs:
             stop.append(f"figures/{m.group(1)}.yaml に id「{m.group(2)}」の図がありません")
+            continue
+        a_stop, a_mark = art_check_fig(defs[m.group(2)], posted=(path.parent / "youtube.json").exists())
+        stop += a_stop
+        mark += a_mark
+    return stop, mark
+
+
+def art_check_fig(f, posted=False):
+    """絵の決まり（2026-12-10 佐藤さん「箱と矢印だけの図は禁止。ちゃんと絵を描く。アイコンも多用する」）。
+    まだ投稿していない動画の図は、type: illust（scripts/illust.py）で、1枚の絵の面に絵の部品を3つ以上置く"""
+    if posted:
+        return [], []
+    stop, mark = [], []
+    fid, t = f.get("id"), f.get("type")
+    if t != "illust":
+        stop.append(f"図「{fid}」は type: {t}（箱と矢印・左右の箱の図）です。動画の図は type: illust で絵を描く（scripts/illust.py の先頭、patterns/outputs/video.md の「絵を描く」）")
+        return stop, mark
+    import illust
+    for k, p in enumerate(f.get("panels") or []):
+        arts = [d for d in (p.get("art") or []) if d.get("a") in illust.ART]
+        kinds = {d.get("a") for d in arts}
+        if len(arts) < 3 or len(kinds) < 2:
+            stop.append(f"図「{fid}」の{k + 1}枚目の絵が少ない（絵の部品 {len(arts)} 個・{len(kinds)} 種類）。人・衛星・建物・道具などを3つ以上、2種類以上置く")
+        texts = [d for d in (p.get("art") or []) if d.get("a") in ("label", "say", "big")]
+        if len(texts) > 3:
+            mark.append(f"図「{fid}」の{k + 1}枚目は文字の札が多い（{len(texts)}個）。文字は2つまでにし、絵で見せる")
     return stop, mark
 
 
@@ -66,6 +94,51 @@ MIXED = [
     (("NDWI", "MNDWI"), ("水の指数",)),
     (("NBR", "dNBR"), ("焼け跡の指数",)),
 ]
+
+
+# 字幕は say をそのまま出す（声だけ video/readings.yaml で読みに直す）。say に読み仮名（ナサ、ジーピーエス）を書くと、
+# 字幕が読み仮名になる（2026-12-16 佐藤さん「読み方をそのまま字幕に書いてどうするの？ここはJAXAって書かないとダメでしょ？」）。
+# 略語は元の表記（NASA、GPS、SAR）で書き、読みが無ければ readings.yaml に足す
+_LETTERS = "ダブリュー|エックス|エイチ|ジェー|キュー|アール|ディー|ティー|エー|ビー|シー|イー|エフ|ジー|アイ|ケー|エル|エム|エヌ|オー|ピー|エス|ユー|ブイ|ワイ|ゼット"
+_SPELLED = re.compile(r"(?<![ァ-ヶー・])(?:%s)(?:・?(?:%s))+(?:ワン|ツー|スリー)?(?![ァ-ヶー])" % (_LETTERS, _LETTERS))
+_NUMBERED = re.compile(r"(?<![ァ-ヶー・])[ァ-ヶー]{2,}(?:ワン|ツー|スリー)(?:エー|ビー|シー|ディー)?(?:(?=ロケット|号|衛星)|(?![ァ-ヶー]))")
+
+
+def reading_words():
+    """readings.yaml の略語（大文字の英字）の読み → 元の表記。say にこの読みが単独で出たら止める"""
+    path = ROOT / "video" / "readings.yaml"
+    rows = (yaml.safe_load(path.read_text(encoding="utf-8")) or {}).get("readings", []) if path.exists() else []
+    out = {}
+    for r in rows:
+        if not isinstance(r, dict) or r.get("regex"):
+            continue
+        a, b = str(r.get("from", "")), str(r.get("to", ""))
+        # 略語・型番（大文字が2つ以上か、数字を含む。Xバンドのような英字と日本語の組も）だけ。Terra、Landsat のような
+        # カタカナで書くのがふつうの名前と、HAND（ハンド）は見ない
+        latin = re.findall(r"[A-Z]", a)
+        abbr = len(latin) >= 2 or (re.search(r"[0-9０-９σ]", a) and a != b) or (latin and re.search(r"[^\x00-\x7f]", a))
+        if abbr and re.fullmatch(r"[ァ-ヶー・ ]+", b) and a not in ("HAND",):
+            out[b.replace(" ", "")] = a
+    return out
+
+
+def kana_spellings(say, words=None):
+    """say の中の、英字の略語を読み仮名で書いた所（ナサ、ジーピーエス、センチネルワン）を [(読み, 元の表記の候補)] で返す"""
+    words = reading_words() if words is None else words
+    found = []
+    for k in sorted(words, key=len, reverse=True):
+        for m in re.finditer(r"(?<![ァ-ヶー・])%s(?![ァ-ヶー])" % re.escape(k), say):
+            found.append((m.group(0), words[k]))
+        say = re.sub(r"(?<![ァ-ヶー・])%s(?![ァ-ヶー])" % re.escape(k), "＃", say)
+    for m in _SPELLED.finditer(say):
+        found.append((m.group(0), "英字"))
+    say = _SPELLED.sub("＃", say)
+    for m in _NUMBERED.finditer(say):
+        found.append((m.group(0), "数字（1、2）"))
+    return found
+
+
+LEN_MARK, LEN_STOP = 2300, 2600   # 5分前後（2026-12-18）
 
 
 def scripts_to_check():
@@ -117,7 +190,7 @@ def check(path):
     # 1. 決まりに反する語
     for pat, why in BANNED:
         for i, s in enumerate(scenes):
-            blob = str(s.get("say", "")) + "\n" + "\n".join(map(str, s.get("items", []) or [])) + "\n" + "\n".join("\n".join(map(str, r)) for r in (s.get("rows") or []))
+            blob = str(s.get("say", "")) + "\n" + "\n".join(map(str, s.get("items", []) or [])) + "\n" + "\n".join("\n".join(map(str, r)) for r in (s.get("rows") or [])) + "\n" + "\n".join(map(str, s.get("credits", []) or []))
             m = pat.search(blob)
             if m:
                 ctx = blob[max(0, m.start() - 10):m.end() + 10].replace("\n", " ")
@@ -179,10 +252,45 @@ def check(path):
     if re.search(r"作例|例として置いた", creds) is None and re.search(r"たとえば.*\d", text_all):
         mark.append("作例の数字がありますが、締めの credits に「作例」「例として置いた値」と計算の根拠が書かれていません")
 
+    # 9. 字幕に読み仮名が出ないか（say は字幕にそのまま出る）。投稿済みの台本は直さないので見ない
+    if not (path.parent / "youtube.json").exists():
+        words = reading_words()
+        for i, s in enumerate(scenes):
+            hits = kana_spellings(str(s.get("say", "")), words)
+            if hits:
+                shown = "、".join(f"{a}→{b}" for a, b in hits[:5])
+                stop.append(f"場面{i + 1}「{s.get('heading', '')}」：say に読み仮名が書かれています（{shown}）。say は字幕にそのまま出るので、元の表記（NASA、GPS、センチネル1 など）で書き、読みは video/readings.yaml か台本の readings: に足す")
+
+    # 10. 長さ（2026-12-18 佐藤さん「講義は5分くらいにしよう」）。講義は1本5分前後で、長い章は「その1」「その2」に分ける。
+    #     ナレーションの字数で見る（exam の台本の約2,000〜2,300字が約5〜6分）。事例・転職・検定対策は印だけ。投稿済みの台本は見ない
+    if not (path.parent / "youtube.json").exists() and path.parent.name.startswith(("lecture-", "usecase-", "career-", "exam-")):
+        n = sum(len(str(s.get("say", ""))) for s in scenes)
+        if path.parent.name.startswith("lecture-") and n > LEN_STOP:
+            stop.append(f"講義のナレーションが長い（{n}字）。1本5分前後（{LEN_STOP}字まで）にする。場面を絞るか、「その1」「その2」の2本に分ける")
+        elif n > LEN_MARK:
+            mark.append(f"ナレーションがやや長い（{n}字）。5分前後（{LEN_MARK}字まで）が目安")
+
     return stop, mark
 
 
+def art_only(paths):
+    """動画を作る前の「絵の点検」（video ワークフローが1本ごとに呼ぶ）。箱だけの図が残っていたら終了コード1"""
+    bad = 0
+    for p in paths:
+        doc = yaml.safe_load(p.read_text(encoding="utf-8")) or {}
+        if doc.get("lang", "ja") != "ja":
+            continue
+        stop, _ = figure_check(p, doc)
+        stop = [x for x in stop if x.startswith("図「")]
+        for x in stop:
+            print(f"::error::{p.parent.name}：{x}")
+        bad += len(stop)
+    sys.exit(1 if bad else 0)
+
+
 def main():
+    if "--art" in sys.argv:
+        return art_only([ROOT / a for a in sys.argv[1:] if not a.startswith("--")])
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     if args:
         targets = [ROOT / a for a in args]

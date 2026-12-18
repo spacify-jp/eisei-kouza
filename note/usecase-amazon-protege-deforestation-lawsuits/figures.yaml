@@ -1,0 +1,39 @@
+# note記事「違法伐採の責任を衛星データの伐採地図で裁判に問う」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星に任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星の伐採地図が行う
+    items:
+    - 伐採された区画を示す
+    - 伐採の面積を測る
+    - 伐採の時期を年単位で示す
+  right:
+    title: 検察と人が行う
+    items:
+    - 公的な登録と重ねて持ち主を割り出す
+    - 訴える相手と求める賠償を決める
+    - 裁判で証拠として説明する
+  note: 衛星で分かるのは「どこで、どれだけ」。「誰が」は登録と調べで決める
+- id: fig-2
+  type: cards
+  alt: この使い方の5つの限界
+  columns: 2
+  items:
+  - title: 誰が伐ったかは登録頼み
+    text: 衛星で分かるのは場所と面積
+    role: none
+  - title: 名義を借りた人しか訴えにくい
+    text: 首謀者や出資者は名前が出ない
+    role: none
+  - title: 78%は中身の判断前に退けられた
+    text: Imazonの2022年の調べ
+    role: none
+  - title: 伐採の時期は年単位
+    text: 月や日は別の画像が要る
+    role: none
+  - title: 対象は広い伐採
+    text: 小さな伐採は対象になりにくい
+    role: none

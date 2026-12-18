@@ -8,7 +8,7 @@
 - 火点の画素は375m〜1kmで、建物1棟の被害や焼けた面積の確定には使えないこと
 - 自治体、消防、損害保険の初動に入れるときの工程と、お金がかかる所（データは無料、費用は取り込みと後から買う画像に残る）
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-wildfire-hotspot-firms&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-wildfire-hotspot-firms&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -44,8 +44,8 @@ NASAのFAQと属性の説明に、使い方の注意が書かれています[4][
 
 **衛星では分からないこと**
 
-- **焼けた面積は、火点から出せない**。NASAは、観測の抜けがあるため、火点から焼損面積を推定しないよう求めています[4]。面積の確定には、高分解能の光学画像か現地の調査が要ります【要確認】
-- **被害の中身は分からない**。火点は「その画素が熱い」という情報です。建物が全壊か半壊か、木材として使えるかは、現地で確かめます【要確認】
+- **焼けた面積は、火点から出せない**。NASAは、観測の抜けがあるため、火点から焼損面積を推定しないよう求めています[4]。面積の確定には、高分解能の光学画像か現地の調査が要ります
+- **被害の中身は分からない**。火点は「その画素が熱い」という情報です。建物が全壊か半壊か、木材として使えるかは、現地で確かめます
 
 ## （仮）自社の業務に入れるなら
 

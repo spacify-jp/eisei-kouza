@@ -1,0 +1,162 @@
+# 講義動画「衛星データの解析結果から報告の文を下書きする」（video/lecture-codex-6-24-what-can-be-said）の図。
+# 2026-12-10 の決定に従い、絵を描く型（illust）で描く。章の図（figures/codex-6-24-what-can-be-said.yaml の layers・not-detected）は箱の図なので、中身を絵に描き直した。
+# 事実と数字は章（learn/codex/codex-6-24-what-can-be-said.qmd）とケース問題にあるものだけ。
+# 300か所・280か所・20か所・45か所・235か所・年10mm・年32mm・年8mmは章の作例。
+# 視線方向の1次元、沈下は水平の動きをゼロと仮定した換算、非干渉では計測できない：国土地理院「旧干渉SARのQ&A」（章の出典1）。
+# 水蒸気による数cm程度の見掛けの変化：国土地理院「干渉SARの誤差と補正」（章の出典2）。同じ向きなら地表の変動の可能性が高い：同「干渉SARのQ&A Q4」（章の出典3）。
+
+figures:
+  - id: layers
+    type: illust
+    cols: 2
+    alt: 報告の文の根拠は3つの層に分かれ、原因はどの層にも無い。左上は測った値で、衛星が電波を当てて記録した位相の差。右上は計算した数で、決まった手順で出した視線方向の変化。左下は推定で、沈下や耕作放棄のように、しきい値と仮定を添えて業務の言葉に置き換えたもの。右下は原因で、盛土の圧密か地下水かは衛星のデータに入っておらず、現地の確認や工事の記録が要る
+    note: 視線方向の1次元、沈下は水平の動きをゼロと仮定した換算：国土地理院「旧干渉SARのQ&A」
+    panels:
+      - bg: space
+        ground: none
+        caption: "1 測った値"
+        role: satellite
+        art:
+          - {a: satellite, x: .3, y: .25, size: 1.2, kind: sar}
+          - {a: radar, from: [.36, .34], to: [.7, .74], size: 1}
+          - {a: earth, x: .78, y: .82, size: .9}
+          - {a: moon, x: .86, y: .18, size: .6}
+          - {a: label, x: .3, y: .7, text: 位相の差, color: navy}
+      - bg: office
+        ground: floor
+        caption: "2 計算した数"
+        role: satellite
+        art:
+          - {a: laptop, x: .3, y: .92, size: 1.2}
+          - {a: board, x: .74, y: .5, size: 1.1, kind: bar}
+          - {a: person, x: .55, y: .98, pose: laptop, face: smile, shirt: "#2f6fb3", size: 1.1}
+          - {a: label, x: .3, y: .2, text: 視線方向の変化, color: navy}
+      - bg: day
+        ground: grass
+        caption: "3 推定：仮定を添える"
+        role: human
+        art:
+          - {a: mountain, x: .66, y: .86, size: 1.1, snow: false}
+          - {a: person, x: .18, y: .98, pose: hold, face: flat, shirt: "#ff6b2c", hair: long, skin: 1, size: 1.2}
+          - {a: car, x: .82, y: .97, size: .8, flip: true}
+          - {a: label, x: .6, y: .2, text: 沈下（仮定つき）, color: warm}
+      - bg: dusk
+        ground: sand
+        caption: "4 原因：データに無い"
+        role: none
+        art:
+          - {a: question, x: .5, y: .38, size: 1.3}
+          - {a: mountain, x: .3, y: .9, size: .9, snow: false}
+          - {a: person, x: .82, y: .98, pose: think, face: worried, shirt: "#8a949c", size: 1.15, flip: true}
+          - {a: label, x: .5, y: .12, text: 圧密？地下水？, color: gray}
+
+  - id: errors
+    type: illust
+    cols: 2
+    nobadge: true
+    height: 200
+    alt: AIのコードにある4つの誤りを絵で。左上は3・4行目で、値が無い区画を変状なしにしている。木の茂った場所で干渉せず、計測できていないのに丸が付く。右上は7行目で、視線方向の変化を沈下と書き、確認と書いている。斜めの電波の向きの変化は、上下の沈下と同じではない。左下は8行目で、表に無い原因、盛土の圧密を全部の行に同じ文字列で付けている。右下は9行目で、要約に期間、画像の枚数、しきい値、除外の件数が無い
+    note: 非干渉では計測できない、視線方向の1次元：国土地理院「旧干渉SARのQ&A」
+    panels:
+      - bg: day
+        ground: forest
+        caption: "3・4行目 値が無いのに変状なし"
+        role: none
+        art:
+          - {a: satellite, x: .2, y: .2, size: .9, kind: sar}
+          - {a: radar, from: [.26, .28], to: [.55, .72], size: .9}
+          - {a: tree, x: .5, y: .92, size: 1.1}
+          - {a: tree, x: .68, y: .94, size: .9}
+          - {a: check, x: .84, y: .4, size: .9, ok: true}
+          - {a: label, x: .6, y: .16, text: 値が無い, color: red}
+      - bg: day
+        ground: grass
+        caption: "7行目 視線方向を「沈下」に"
+        role: satellite
+        art:
+          - {a: satellite, x: .18, y: .18, size: .9, kind: sar}
+          - {a: radar, from: [.24, .26], to: [.6, .76], size: .9}
+          - {a: mountain, x: .66, y: .9, size: 1, snow: false}
+          - {a: doc, x: .86, y: .44, size: .9, stamp: true}
+          - {a: label, x: .56, y: .16, text: 沈下を確認？, color: red}
+      - bg: office
+        ground: floor
+        caption: "8行目 表に無い原因を全行に"
+        role: human
+        art:
+          - {a: doc, x: .16, y: .55, size: .8}
+          - {a: doc, x: .34, y: .6, size: .8}
+          - {a: doc, x: .52, y: .65, size: .8}
+          - {a: person, x: .82, y: .98, pose: laptop, face: smile, shirt: "#ff6b2c", hair: bun, size: 1.2, flip: true}
+          - {a: say, x: .38, y: .2, text: 原因は圧密, tail: [.4, 1]}
+      - bg: office
+        ground: floor
+        caption: "9行目 要約に条件が無い"
+        role: gold
+        art:
+          - {a: board, x: .3, y: .48, size: 1.1, kind: bar}
+          - {a: calendar, x: .64, y: .4, size: 1.2, text: "？"}
+          - {a: person, x: .84, y: .98, pose: think, face: worried, shirt: "#2f6fb3", size: 1.2, flip: true}
+          - {a: question, x: .48, y: .2, size: 1}
+
+  - id: counts
+    type: illust
+    alt: のり面300か所の結果を3つの区分で数える。1コマ目は変化の候補で20か所、視線方向の変化が年10ミリを超えた区画。2コマ目は変化は検出されずで235か所、計測できてしきい値未満の区画。3コマ目は計測できずで45か所、干渉した画像の割合が低く値が無い区画。AIの要約の変状なし280か所は、235か所と45か所を足した数だった
+    note: 章の作例（ケース問題 問1）。20＋235＋45＝300、235＋45＝280
+    panels:
+      - bg: day
+        ground: grass
+        caption: "変化の候補"
+        role: human
+        art:
+          - {a: mountain, x: .62, y: .9, size: .95, snow: false}
+          - {a: magnifier, x: .66, y: .55, size: .65}
+          - {a: person, x: .16, y: .98, pose: point, face: surprised, shirt: "#ff6b2c", size: .95}
+          - {a: big, x: .42, y: .28, text: "20", unit: か所}
+      - bg: day
+        ground: grass
+        caption: "変化は検出されず"
+        role: satellite
+        art:
+          - {a: satellite, x: .8, y: .16, size: .7, kind: sar}
+          - {a: radar, from: [.76, .24], to: [.58, .74], size: .7}
+          - {a: mountain, x: .5, y: .9, size: .9, snow: false}
+          - {a: check, x: .2, y: .62, size: .6, ok: true}
+          - {a: big, x: .38, y: .28, text: "235", unit: か所}
+      - bg: dusk
+        ground: forest
+        caption: "計測できず"
+        role: none
+        art:
+          - {a: tree, x: .3, y: .92, size: .9}
+          - {a: tree, x: .52, y: .94, size: .8}
+          - {a: flood, x: .78, y: .9, size: .6}
+          - {a: question, x: .78, y: .55, size: .6}
+          - {a: big, x: .4, y: .28, text: "45", unit: か所}
+
+  - id: periods
+    type: illust
+    between: VS
+    alt: 候補の上位の1区画を、2つの期間の結果で比べる。左は夏の画像が多い期間で、視線方向の変化が年32ミリと大きい。水蒸気のムラによる見掛けの変化が疑われる。右は別の期間で、同じ区画の値は年8ミリ、向きも逆だった。向きがそろわないので、原因は書かず、候補として現地で確かめる
+    note: 章の作例（例2）。水蒸気による数cm程度の見掛けの変化：国土地理院「干渉SARの誤差と補正」。同じ向きなら地表の変動の可能性が高い：同「干渉SARのQ&A Q4」
+    panels:
+      - bg: day
+        ground: grass
+        caption: "夏の画像が多い期間"
+        role: none
+        art:
+          - {a: sun, x: .14, y: .16, size: .9}
+          - {a: cloud, x: .5, y: .3, size: 1.1}
+          - {a: satellite, x: .84, y: .14, size: .7, kind: sar}
+          - {a: mountain, x: .55, y: .92, size: .95, snow: false}
+          - {a: big, x: .35, y: .66, text: "32", unit: mm/年}
+      - bg: day
+        ground: grass
+        caption: "別の期間：向きが逆"
+        role: human
+        art:
+          - {a: calendar, x: .2, y: .32, size: 1.1}
+          - {a: satellite, x: .8, y: .14, size: .7, kind: sar}
+          - {a: mountain, x: .55, y: .92, size: .95, snow: false}
+          - {a: person, x: .88, y: .98, pose: think, face: flat, shirt: "#ff6b2c", hair: bun, size: .85, flip: true}
+          - {a: big, x: .38, y: .66, text: "8", unit: mm/年}

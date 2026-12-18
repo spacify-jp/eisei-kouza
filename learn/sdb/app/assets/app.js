@@ -94,7 +94,7 @@ window.addEventListener("hashchange", route);
 
 // ---- 講座トップ ----
 // 第3〜11章と模擬試験は、新しいサイト（会員プラン）へ移した
-const NEW_SITE = "https://spacify-jp.github.io/sdb-course/courses/sdb/";
+const NEW_SITE = "https://satellite-to-decision.com/courses/sdb/";
 function card(c){
   const s = load(SUMMARY_KEY, {})[c.id] || {}, open = !!c.file || !!(c.mocks && c.mocks.length);
   return `<li class="chcard ${open ? "" : "soon"} ${c.kind === "exam" ? "exam" : ""}">

@@ -1,0 +1,121 @@
+# English use-case video. Same facts as casebook/cems-earthquake-damage-grading.qmd; English narration & slides.
+# Facts checked on 2026-12-11 against CEMS Information Bulletin 165 (10 Feb 2023), JRC report JRC133280 (10 Feb 2023)
+# and the IEEE JSTARS review by Taskin et al. (2025).
+# Left out because they could not be re-checked today: the per-area table (Kahramanmaras 927 etc.), "10 of 20 areas by building",
+# "32% analysed on 8 Feb", and the Pleiades image details (0.5 m, 33 degrees off-nadir, 9% cloud) from the map PDF.
+lang: en
+voice: Joe
+title: "Mapping earthquake damage from space in 40 hours"
+yt_title: "Satellite data maps earthquake damage: Türkiye 2023, 53 maps in 4 days"
+series: CASEBOOK
+kicker: Use case
+number: 108
+total: 221
+thumb: Damage map in 40h
+scene: 1
+issue: 1
+summary: How Europe's Copernicus Emergency Management Service mapped damage after the February 2023 earthquake in Türkiye - the first damage map 40 hours after activation, 53 maps for 20 areas in four days, and about 4,042 buildings or blocks and 72 km of roads flagged as possibly damaged. Where it fits in a disaster agency's first days, what decisions it supports, its limits as of 2026, and where the costs sit. 6 minutes.
+figure_plan:  # what to show as figures (patterns/outputs/video.md, "図解の設計"). All drawn as pictures (type: illust)
+  - "From quake to first map: 01:17 UTC, activated 04:43 UTC, first map +40 h (3 panels, timeline)"
+  - "Results by 10 Feb: 53 maps, 4,042 buildings or blocks, 72 km of roads (3 panels, big numbers)"
+  - "Satellite side versus people on the ground (2 panels)"
+  - "Four limits: clouds, top view only, moderate vs heavy, some areas only by building (2 x 2)"
+scenes:
+  - kind: cover
+    heading: Mapping earthquake damage from space
+    sub: Türkiye, February 2023 - Copernicus Emergency Management Service
+    say: After a huge earthquake, can satellites tell a disaster agency which districts were hit hardest? Yes, within days, not hours. After the February 2023 earthquake in Türkiye, Europe's emergency mapping service delivered its first damage map forty hours after it was activated, and fifty-three maps within four days. In this video, we look at who uses it, where it fits, what it lets you decide, its limits, and what it costs.
+
+  - kind: bullets
+    heading: Where, who, and why
+    items:
+      - "Where: south-east Türkiye, 20 areas, about 3.95 million people"
+      - "Who: the Copernicus Emergency Management Service (CEMS), run by the EU"
+      - "For: Türkiye's disaster agency, AFAD"
+      - "Why: decide which districts get rescue teams and supplies first"
+    say: On the sixth of February 2023, at one seventeen in the morning, UTC, a magnitude seven point eight earthquake struck south-east Türkiye, followed later by a magnitude seven point five. The service that responded is the Copernicus Emergency Management Service, run by the European Union. It was activated on behalf of AFAD, Türkiye's disaster and emergency agency. Twenty areas were mapped, home to about three point nine five million people. Why does an agency need this? Reports from the worst-hit districts arrive last, because roads and phones are down. Yet the agency has to decide, right away, where to send rescue teams and supplies first.
+
+  - kind: figure
+    heading: From the quake to the first map
+    image: figures/usecase-cems-earthquake-damage-grading-en/timeline.svg
+    say: Here is the timeline. In the first panel, the quake hits at night. In the second, at four forty-three UTC, less than four hours later, the European Commission's humanitarian aid and civil protection department activates the service. In the third, the first damage grading map arrives forty hours after activation, for the Afşin area. Why so long? The satellites had to take new pictures after the quake, and people then read those pictures by eye. All the maps were based on very high resolution optical images taken on the seventh, eighth and ninth of February.
+
+  - kind: figure
+    heading: What the maps showed by 10 February
+    image: figures/usecase-cems-earthquake-damage-grading-en/results.svg
+    say: By three p.m. UTC on the tenth of February, the team had delivered fifty-three maps. The twenty areas covered six hundred sixty-four square kilometres, and by the ninth, all of it had been analysed. In the middle panel, about four thousand and forty-two buildings, or building blocks, were flagged as possibly damaged or destroyed. On the right, seventy-two kilometres of road. Notice the words. Possibly damaged. Buildings or blocks. So is this the same as a count of collapsed houses? No. AFAD itself announced on the seventh of February six thousand four hundred forty-four collapsed buildings confirmed, and eleven thousand three hundred two reported. Those numbers are counted differently, so you cannot compare them one to one.
+
+  - kind: figure
+    heading: Satellite side versus people
+    image: figures/usecase-cems-earthquake-damage-grading-en/roles.svg
+    say: So who does what? On the left is the satellite side. Satellites take new pictures of the affected areas, and analysts read the images by eye and map damaged buildings and roads. The maps and vector data are then published on the service's website for viewing and download. On the right are the people on the ground. The agency decides which districts get rescue teams and supplies first, and field teams confirm the damage. For example, if one district shows hundreds of flagged buildings and many people, it moves up the list. But the map does not say whether anyone is trapped inside. That needs people on site.
+
+  - kind: steps
+    heading: How an agency could build it in
+    items:
+      - "Before a disaster: agree the request route and the map format"
+      - "After the quake: request imagery as early as possible"
+      - "Receive the maps and total the damage by district"
+      - "Set the order for rescue teams and supplies"
+      - "Check on site, and feed the results back"
+    say: Here is how an agency could build it into its first days. This is an assumed workflow, not a real procedure. First, before any disaster, agree how you will request the service and what format the maps come in. Second, after the quake, request it as early as possible. In Türkiye, activation came less than four hours after the shock. Third, when the maps arrive, total the damaged buildings, area and blocked roads by district, and put them next to population. Fourth, set the order for rescue teams and supplies. Fifth, check on site and feed the results back. In Türkiye, new images were planned for the eleventh of February to confirm the first results, and very high resolution radar images for some areas.
+
+  - kind: table
+    heading: What decisions it supports
+    columns: [What you receive, What you can decide]
+    widths: [0.46, 0.54]
+    rows:
+      - [Damage grade of buildings or blocks, Which districts get rescue teams first]
+      - [Damaged roads and their length, Supply routes and likely road closures]
+      - [Damage totals by area, Scale of supplies and shelter needed]
+      - [Image date and conditions, How far to trust the map; whether to re-image]
+    say: Here is what you receive, and what it lets you decide. The damage grade of buildings or blocks tells you which districts get rescue teams first. Damaged roads tell you which supply routes to use and which roads may be closed. Damage totals by area help you size supplies and shelter. And the image date and conditions tell you how far to trust the map, and whether new images are needed. Remember, the map ranks districts. Confirming the damage is done on the ground.
+
+  - kind: figure
+    heading: Limits as of 2026
+    image: figures/usecase-cems-earthquake-damage-grading-en/limits.svg
+    say: Now the limits. First, clouds. The JRC report says that because of cloud cover, many satellite images had to be ordered to cover all the areas. Second, the satellite looks from above. A 2025 review of this earthquake states that roof-level or overhead images cannot capture facade damage or internal structural failure, so remote-only assessments need ground checks or oblique views. Third, the same review says moderate and heavy damage look alike and are often confused. Fourth, damage could be assessed building by building only in some of the areas. And remember the timing. The first map came forty hours after activation, too late for the first hours of rescue.
+
+  - kind: bullets
+    heading: How far do free satellites go?
+    items:
+      - "This case used new, very high resolution optical images"
+      - "The maps and vector data are published for anyone to view and download"
+      - "Free 10 m imagery is much coarser than one house (our reading, not a tested result)"
+      - "Radar sees through cloud; very high resolution radar was planned for some areas"
+    say: So how far do free satellites go? This case relied on new, very high resolution optical images taken after the quake. The results themselves are open. The maps and vector data were published on the service's website for anyone to view and download. Free ten metre imagery is a different matter. A single house is often smaller than one pixel, so we would not expect building-by-building grading from it. That is our reading of the resolution, not a tested result. Radar can see through cloud, and in Türkiye, very high resolution radar images were planned for some areas to complement the optical maps.
+
+  - kind: table
+    heading: Where the costs sit (assumption)
+    columns: [Item, What it involves]
+    widths: [0.26, 0.74]
+    rows:
+      - [Imagery, "Arranged by the EU service; what the EU paid is not published"]
+      - [Analysis, "Visual reading by contracted map producers; cost not published"]
+      - [Your side, "Request routes, base maps, GIS staff to total the data"]
+      - [Operations, "Rescue teams, supplies and field checks: not reduced by the map"]
+      - [Assumption, "An agency that receives the maps from a public service buys no imagery"]
+    say: What does it cost? No amounts are published, so here is the shape, under an assumption. Assume an agency receives the maps through a public service like this one. Then it buys no imagery and pays for no analysis. Its costs are on its own side. Setting up the request route before a disaster, keeping building and road base maps, and having GIS staff who can open the vector data and total it by district. The rescue teams, supplies and field checks still cost what they cost. The map decides the order. It does not make the response cheaper. If you buy commercial imagery yourself, that is a separate cost, and the source gives no price for it.
+
+  - kind: table
+    heading: When it fits, and when it does not
+    columns: [Factor, Fits, Does not fit]
+    widths: [0.22, 0.39, 0.39]
+    rows:
+      - [Question, Which districts are hit hardest, "Facade or inside damage, people trapped"]
+      - [Timing, "Planning days 2 to 5", The first hours of rescue]
+      - [Weather, Clear skies after the quake, Persistent cloud]
+      - [Preparation, Request route agreed in advance, Looking for a provider after the quake]
+    say: Finally, where it fits. It fits when the question is which districts were hit hardest and where roads are blocked, when you are planning the second to fifth days, when skies are clear, and when the request route was agreed in advance. It does not fit questions about facade or internal damage or people trapped, the first hours of rescue, persistent cloud, or an agency that starts looking for a provider only after the quake. If you are proposing this, three points matter. Fix the request route before any disaster. Never say the satellite counts collapsed buildings. And give the time frame in numbers, forty hours to the first map.
+
+  - kind: cta
+    heading: Planning this for your agency?
+    action: For an RFP and competitive quotes, contact us from the form
+    url: spacify-jp.github.io/eisei-kouza/en/register.html
+    url_full: https://spacify-jp.github.io/eisei-kouza/en/register.html
+    credits:
+      - "Copernicus EMS, Information Bulletin 165 (10 Feb 2023), activation EMSR648"
+      - "JRC, Türkiye and Syria earthquakes, Update#3, JRC133280 (10 Feb 2023)"
+      - "Taskin et al., IEEE JSTARS review of the 2023 Türkiye earthquake (2025)"
+      - "Cost: no amounts are published. The cost table is an assumption"
+    say: To plan this for your own agency or client, here is the next step. We help you write the RFP and gather competitive quotes, independent of any satellite operator or analytics company. Use the form in the description to get in touch. Thanks for watching.

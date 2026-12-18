@@ -8,7 +8,7 @@
 - 推定の精度の数字は公表されていないこと。生物については「いる」ことの確認ではなく、生息しやすさの推定であることなど、2026年時点の限界[1][4]
 - 自然に関する開示（TNFD）の作業のどこに入れるか、受け取る成果物、公表されている価格
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nature-capital-site-monitoring&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-nature-capital-site-monitoring&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -45,8 +45,8 @@ NTTドコモビジネス、NTTドコモソリューションズ、バイオー�
 
 **衛星では分からないこと**
 
-- **上から見えない場所の生き物は、画像に写らない**。林の下の草、土の中、水の中の生き物は、衛星の光学画像には写りません。これらは観察記録と環境の条件からの推定になります【要確認】
-- **観察記録の少ない場所では、推定の根拠が弱くなる**。生物のデータは、市民が参加する調査アプリで集めたものです[4]。人が入りにくい場所では記録が少なくなりやすいと考えられます【要確認】
+- **上から見えない場所の生き物は、画像に写らない**。林の下の草、土の中、水の中の生き物は、衛星の光学画像には写りません。これらは観察記録と環境の条件からの推定になります
+- **観察記録の少ない場所では、推定の根拠が弱くなる**。生物のデータは、市民が参加する調査アプリで集めたものです[4]。人が入りにくい場所では記録が少なくなりやすいと考えられます
 
 ## （仮）自社の業務に入れるなら
 

@@ -1,0 +1,89 @@
+# ユースケースの記事「国勢調査ができない地域の人口を衛星データで推計する：WorldPopとGRID3」の図。
+figures:
+  - id: split
+    type: split
+    alt: 衛星に任せることと、人が行うこと
+    link: ＋
+    left:
+      title: 衛星画像と模型が行う
+      items:
+        - 建物の輪郭を地図にする
+        - 格子ごとに建物を数える
+        - 人口と推計の幅を出す
+    right:
+      title: 人が行う
+      items:
+        - 小さな区域で全員を数える
+        - 推計を現地の記録と照らす
+        - 配分や区割りを決める
+    note: 衛星で分かるのは建物の分布まで。何人住むかは調査と模型の推計
+
+  - id: estimate
+    type: bar
+    alt: カサイ・オリエンタル州の2024年の人口の推計と幅
+    unit: 万人
+    source: Boo ほか（PLOS Global Public Health、2025年）。2021年の213区域の全数調査と建物の分布から推計
+    items:
+      - label: 推計の下限
+        value: 340
+      - label: 推計の中央
+        value: 410
+        note: 約410万人
+      - label: 推計の上限
+        value: 480
+
+  - id: limits
+    type: cards
+    alt: この使い方の5つの限界
+    columns: 2
+    items:
+      - title: 建物の用途は分からない
+        text: 住宅も倉庫も同じに数える
+        role: none
+      - title: 推計には幅がある
+        text: 州全体で340万〜480万人
+        role: none
+      - title: 農村部は偏りが大きい
+        text: 遠い区域で少なめに出た
+        role: none
+      - title: 急な人の移動は追えない
+        text: 避難や季節の移動
+        role: none
+      - title: 国勢調査の代わりではない
+        text: 年齢や世帯の数字は調査で
+        role: none
+
+  - id: flow
+    type: flow
+    alt: 予防接種の計画に、格子の人口推計を入れる流れ
+    steps:
+      - title: 取り寄せる
+        text: 100m格子と幅
+        who: satellite
+      - title: 区域で合計
+        text: 保健区域ごと
+        who: human
+      - title: 量を決める
+        text: 幅のどこで見込むか
+        who: human
+      - title: 現地と照らす
+        text: 接種の記録
+        who: human
+      - title: 次で見直す
+        text: 調査の候補に
+        who: human
+
+  - id: scale
+    type: scale
+    alt: 効きやすい条件から、効きにくい条件まで
+    left: 効きやすい
+    right: 効きにくい
+    items:
+      - title: 州や区域の配分
+        text: 合計で使う
+      - title: 調査の区域が近い
+        text: 推計が強い
+      - title: 農村や遠い地域
+        text: 偏りが大きい
+      - title: 避難や移動の直後
+        text: 建物と人がずれる

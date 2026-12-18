@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<link rel="stylesheet" href="../../design/note/base.css">
+<style>
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:30px}
+.way{border-radius:22px;padding:22px 24px 24px;border:3px solid}
+.way.g{border-color:var(--main);background:var(--pale)}
+.way.s{border-color:var(--warm);background:var(--warm-pale)}
+.way .wl{font-size:19px;font-weight:800;color:#6b7686}
+.way .wt{font-size:30px;font-weight:900;line-height:1.25;margin-top:4px}
+.way.g .wt{color:var(--main)} .way.s .wt{color:var(--warm-deep)}
+.way .wd{font-size:19px;line-height:1.55;color:#3b4757;margin-top:10px}
+.way .who{display:inline-block;margin-top:12px;font-size:17px;font-weight:800;color:#fff;border-radius:99px;padding:4px 14px}
+.way.g .who{background:var(--main)} .way.s .who{background:var(--warm)}
+.way .big{font-size:40px;font-weight:900;line-height:1.1;margin-top:12px}
+.way.g .big{color:var(--main)} .way.s .big{color:var(--warm-deep)}
+.way .big small{font-size:19px;color:#4a5668;font-weight:700;display:block;margin-top:4px}
+.scene{margin-top:26px;border-radius:22px;overflow:hidden;background:linear-gradient(#eaf1f9,#f7fafd)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+.tile{background:var(--gray-pale);border-radius:16px;padding:14px 18px}
+.tile .tn{font-size:40px;font-weight:900;color:var(--main);line-height:1.1}
+.tile .tn small{font-size:20px}
+.tile .td{font-size:17px;line-height:1.45;color:#4a5668;margin-top:6px}
+.roles{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:28px}
+.role{border-radius:20px;padding:18px 16px 20px;border:3px solid var(--main);background:#fff;text-align:center}
+.role.hl{border-color:var(--warm)}
+.role .rn{font-size:26px;font-weight:900;color:var(--deep);line-height:1.3}
+.role .rt{display:inline-block;margin-top:8px;font-size:15px;font-weight:800;color:#fff;background:var(--main);border-radius:99px;padding:3px 12px}
+.role.hl .rt{background:var(--warm)}
+.role .rd{font-size:17px;line-height:1.5;color:#3b4757;margin-top:10px;text-align:left}
+.role svg{display:block;margin:0 auto 8px}
+.bar24{display:grid;grid-template-columns:repeat(12,1fr);gap:8px;margin-top:18px}
+.bar24 i{aspect-ratio:1;border-radius:8px;background:#e3e7ee;display:block}
+.bar24 i.a{background:var(--warm)} .bar24 i.b{background:var(--main)}
+</style></head>
+<body>
+
+<!-- ================= THUMBNAIL ================= -->
+<section class="fig" id="thumbnail">
+  <svg class="stars" width="1280" height="670"><g fill="#fff" opacity=".5"><circle cx="700" cy="60" r="1.6"/><circle cx="840" cy="140" r="1.2"/><circle cx="1180" cy="120" r="1.8"/><circle cx="1010" cy="40" r="1.1"/><circle cx="620" cy="30" r="1"/><circle cx="960" cy="220" r="1.4"/></g></svg>
+  <svg class="art" viewBox="0 0 600 670">
+    <defs><filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="8"/></filter></defs>
+    <!-- 部屋の床 -->
+    <path d="M40 600 L560 600 L600 670 L0 670 Z" fill="#12355c"/>
+    <rect x="40" y="250" width="520" height="350" fill="#0f2742" opacity=".7"/>
+    <g stroke="#2f5d94" stroke-width="2" opacity=".6"><line x1="40" y1="250" x2="560" y2="250"/><line x1="300" y1="250" x2="300" y2="600"/></g>
+    <!-- 衛星2基（組立台の上） -->
+    <g transform="translate(170 430)">
+      <circle r="70" fill="#7fb0ff" opacity=".18" filter="url(#glow)"/>
+      <rect x="-40" y="-55" width="80" height="90" rx="8" fill="#e9eef5"/>
+      <rect x="-110" y="-30" width="66" height="34" rx="4" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/>
+      <rect x="44" y="-30" width="66" height="34" rx="4" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/>
+      <rect x="-70" y="40" width="140" height="18" rx="4" fill="#6b7686"/>
+      <rect x="-8" y="58" width="16" height="110" fill="#6b7686"/>
+    </g>
+    <g transform="translate(430 430)">
+      <circle r="70" fill="#7fb0ff" opacity=".18" filter="url(#glow)"/>
+      <rect x="-40" y="-55" width="80" height="90" rx="8" fill="#e9eef5"/>
+      <rect x="-110" y="-30" width="66" height="34" rx="4" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/>
+      <rect x="44" y="-30" width="66" height="34" rx="4" fill="#2f5d94" stroke="#9cc1f0" stroke-width="2"/>
+      <rect x="-70" y="40" width="140" height="18" rx="4" fill="#6b7686"/>
+      <rect x="-8" y="58" width="16" height="110" fill="#6b7686"/>
+    </g>
+    <!-- 作業者 -->
+    <g transform="translate(300 520)">
+      <circle cx="0" cy="-60" r="18" fill="#ffd166"/>
+      <rect x="-22" y="-40" width="44" height="70" rx="14" fill="#ff6b2c"/>
+    </g>
+    <g font-family="Noto Sans CJK JP" font-weight="900" font-size="24" text-anchor="middle">
+      <text x="300" y="200" fill="#ffe3a3">2基を同時に組立・試験</text>
+      <text x="300" y="232" fill="#9fb3cc" font-size="19">東京・豊洲の本社の実証ラボ</text>
+    </g>
+  </svg>
+  <div class="txt">
+    <div class="tag"><b>◆ NEWS</b><span>時事解説 ｜ 宇宙業界の仕事 × SAR</span></div>
+    <div class="place"><svg width="30" height="30" viewBox="0 0 40 40"><path d="M20 3 C11 3 6 10 6 17 C6 27 20 37 20 37 C20 37 34 27 34 17 C34 10 29 3 20 3 Z" fill="#ff6b2c"/><circle cx="20" cy="17" r="6" fill="#0b1524"/></svg>東京・豊洲 ｜ IHI</div>
+    <h1>衛星の組立・試験が<br><em>国内で</em>始まる</h1>
+    <div class="sub">宇宙業界の仕事で言うと、<br>どんな人が働いているか</div>
+    <div class="statchip"><b>5名・約5週間</b><span>フィンランドで<br>座学と実習の研修</span></div>
+  </div>
+  <div class="brand">Satellite <em>to</em> Decision</div>
+</section>
+
+<!-- ================= FIG 1 ================= -->
+<section class="fig" id="fig-1"><div class="pad">
+  <div class="eyebrow">発表の要点</div>
+  <h2>海外で学び、<em>国内のラボ</em>で<br>組み立てて試験する</h2>
+  <div class="scene">
+    <svg width="888" height="250" viewBox="0 0 888 250">
+      <g font-family="Noto Sans CJK JP" font-weight="900" text-anchor="middle">
+        <!-- 1 研修 -->
+        <g transform="translate(140 0)">
+          <rect x="-110" y="30" width="220" height="150" rx="18" fill="#fff" stroke="#2f5d94" stroke-width="3"/>
+          <g transform="translate(-40 80)"><circle r="12" fill="#2f5d94"/><rect x="-14" y="14" width="28" height="30" rx="8" fill="#2f5d94"/></g>
+          <g transform="translate(0 80)"><circle r="12" fill="#2f5d94"/><rect x="-14" y="14" width="28" height="30" rx="8" fill="#2f5d94"/></g>
+          <g transform="translate(40 80)"><circle r="12" fill="#2f5d94"/><rect x="-14" y="14" width="28" height="30" rx="8" fill="#2f5d94"/></g>
+          <text y="160" font-size="18" fill="#4a5668">フィンランドの本社</text>
+          <text y="216" font-size="22" fill="#0b1524">① 2026年7月 ICEYEで研修</text>
+          <text y="242" font-size="16" fill="#4a5668">5名・約5週間</text>
+        </g>
+        <path d="M262 105 L318 105" stroke="#ff6b2c" stroke-width="5"/><path d="M314 93 L332 105 L314 117 Z" fill="#ff6b2c"/>
+        <!-- 2 ラボ -->
+        <g transform="translate(444 0)">
+          <rect x="-110" y="30" width="220" height="150" rx="18" fill="#fff" stroke="#ff6b2c" stroke-width="3"/>
+          <g transform="translate(-45 95)"><rect x="-16" y="-20" width="32" height="38" rx="5" fill="#0b1524"/><rect x="-46" y="-10" width="28" height="14" rx="3" fill="#2f5d94"/><rect x="18" y="-10" width="28" height="14" rx="3" fill="#2f5d94"/></g>
+          <g transform="translate(45 95)"><rect x="-16" y="-20" width="32" height="38" rx="5" fill="#0b1524"/><rect x="-46" y="-10" width="28" height="14" rx="3" fill="#2f5d94"/><rect x="18" y="-10" width="28" height="14" rx="3" fill="#2f5d94"/></g>
+          <text y="160" font-size="18" fill="#4a5668">東京・豊洲の本社</text>
+          <text y="216" font-size="22" fill="#c2410c">② 10月下旬 組立・試験</text>
+          <text y="242" font-size="16" fill="#4a5668">2基を同時にできるラボ</text>
+        </g>
+        <path d="M566 105 L622 105" stroke="#ff6b2c" stroke-width="5"/><path d="M618 93 L636 105 L618 117 Z" fill="#ff6b2c"/>
+        <!-- 3 打ち上げ -->
+        <g transform="translate(748 0)">
+          <rect x="-110" y="30" width="220" height="150" rx="18" fill="#fff" stroke="#2f5d94" stroke-width="3" stroke-dasharray="10 7"/>
+          <g transform="translate(0 100)"><path d="M0 -50 Q16 -30 16 10 L-16 10 Q-16 -30 0 -50 Z" fill="#e9eef5" stroke="#6b7686" stroke-width="2"/><path d="M-6 12 L0 30 L6 12 Z" fill="#ff6b2c"/></g>
+          <text y="160" font-size="18" fill="#4a5668">この2基</text>
+          <text y="216" font-size="22" fill="#0b1524">③ 打ち上げ</text>
+          <text y="242" font-size="16" fill="#4a5668">2026年度中の予定</text>
+        </g>
+      </g>
+    </svg>
+  </div>
+  <div class="src">出典：株式会社IHI「SAR衛星の実証ラボをIHI本社内に新設、国内で組立・試験を開始」（2026年11月12日）をもとに作図。絵はイメージ</div>
+</div></section>
+
+<!-- ================= FIG ROLES ================= -->
+<section class="fig" id="fig-roles"><div class="pad">
+  <div class="eyebrow">宇宙業界の仕事で読む</div>
+  <h2>1つの発表に、<em>4つの仕事</em>が並ぶ</h2>
+  <div class="roles">
+    <div class="role">
+      <svg width="70" height="56" viewBox="0 0 70 56"><rect x="22" y="8" width="26" height="34" rx="5" fill="#0b1524"/><rect x="2" y="18" width="18" height="12" rx="2" fill="#2f5d94"/><rect x="50" y="18" width="18" height="12" rx="2" fill="#2f5d94"/><path d="M30 52 L40 42" stroke="#ff6b2c" stroke-width="5" stroke-linecap="round"/></svg>
+      <div class="rn">組立</div><span class="rt">作業者</span>
+      <div class="rd">部品を組み上げる</div>
+    </div>
+    <div class="role">
+      <svg width="70" height="56" viewBox="0 0 70 56"><rect x="8" y="8" width="54" height="36" rx="6" fill="#0b1524"/><path d="M14 34 L26 22 L36 30 L56 14" stroke="#5b8fd0" stroke-width="4" fill="none"/><rect x="26" y="44" width="18" height="8" fill="#6b7686"/></svg>
+      <div class="rn">試験</div><span class="rt">技術者</span>
+      <div class="rd">組み上げた衛星が動くかを確かめる</div>
+    </div>
+    <div class="role hl">
+      <svg width="70" height="56" viewBox="0 0 70 56"><circle cx="18" cy="16" r="9" fill="#ff6b2c"/><rect x="8" y="27" width="20" height="24" rx="6" fill="#ff6b2c"/><circle cx="52" cy="22" r="7" fill="#2f5d94"/><rect x="44" y="31" width="16" height="20" rx="5" fill="#2f5d94"/><path d="M30 20 L42 20" stroke="#ffb400" stroke-width="4"/></svg>
+      <div class="rn">教える</div><span class="rt">トレーナー</span>
+      <div class="rd">トレーナー資格を取り、国内でほかの人に教える</div>
+    </div>
+    <div class="role hl">
+      <svg width="70" height="56" viewBox="0 0 70 56"><circle cx="28" cy="24" r="16" fill="none" stroke="#ff6b2c" stroke-width="5"/><path d="M40 36 L56 52" stroke="#ff6b2c" stroke-width="6" stroke-linecap="round"/></svg>
+      <div class="rn">使い道を探す</div><span class="rt">需要・ユースケース</span>
+      <div class="rd">需要を掘り起こし、使い道をつくる</div>
+    </div>
+  </div>
+  <div class="tip"><svg width="44" height="44" viewBox="0 0 44 44"><circle cx="22" cy="22" r="20" fill="#ff6b2c"/><text x="22" y="30" text-anchor="middle" font-size="24" font-weight="900" fill="#fff" font-family="Noto Sans CJK JP">!</text></svg><span>ものづくりの組立・品質の試験、社内教育、新しい用途の営業・企画の経験は、<b>どれかに近い</b>。ただし通用するかは会社と職種による</span></div>
+  <div class="src">出典：株式会社IHIの発表（2026年11月12日）。4つの仕事への分け方は筆者の整理</div>
+</div></section>
+
+<!-- ================= FIG 2 ================= -->
+<section class="fig" id="fig-2"><div class="pad">
+  <div class="eyebrow">最大24基の計画と、2つの半分</div>
+  <h2>衛星を<em>作って運用する仕事</em>と、<br>使い道を作る仕事は対になる</h2>
+  <div class="bar24">
+    <i class="a"></i><i class="a"></i><i class="b"></i><i class="b"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+  </div>
+  <div class="legend"><span><i style="background:var(--warm)"></i>国内のラボで組立・試験中の2基</span><span><i style="background:var(--main)"></i>軌道上で運用中の2基</span><span><i style="background:#e3e7ee"></i>オプションの追加20基</span></div>
+  <div class="two">
+    <div class="way s">
+      <div class="wl">今回の発表 ｜ 2026年11月</div>
+      <div class="wt">作って運用する</div>
+      <div class="big">2基<small>国内で組立・試験を開始</small></div>
+      <div class="wd">量産の拠点と国内のサプライチェーンは「検討」の段階</div>
+      <span class="who">前の半分</span>
+    </div>
+    <div class="way g">
+      <div class="wl">時事解説 ｜ 2026年12月14日</div>
+      <div class="wt">使い道を作る</div>
+      <div class="big">若戸大橋<small>同じIHIのSAR衛星で見守る実証</small></div>
+      <div class="wd">橋に付けたセンサーと比べて、使える条件を確かめる</div>
+      <span class="who">後ろの半分</span>
+    </div>
+  </div>
+  <div class="src">出典：株式会社IHIの発表（2026年11月12日）、Satellite to Decision 時事解説「SAR衛星で吊橋の『わずかな動き』を測る実証が若戸大橋で開始」</div>
+</div></section>
+
+<!-- ================= FIG ACTIONS ================= -->
+<section class="fig" id="fig-actions"><div class="pad">
+  <div class="eyebrow">今、できること</div>
+  <h2>衛星づくりの仕事を<br>自分ごとにする<em>3つの練習</em></h2>
+  <div class="acts">
+    <div class="act h"><div class="num">1</div><span class="who">当てはめる</span>
+      <h4>4つの仕事に<br>自分の経験を</h4>
+      <p>組立、試験、教える、使い道を探す。いちばん近いものに印を付ける</p>
+      <div class="chk">理由を1行で書く</div></div>
+    <div class="act p"><div class="num">2</div><span class="who">そろえる</span>
+      <h4>3つの言葉を<br>1文で説明</h4>
+      <p>SAR、コンステレーション、サプライチェーンを、自分の言葉で</p>
+      <div class="chk">面接で言えるかを試す</div></div>
+    <div class="act p"><div class="num">3</div><span class="who">見分ける</span>
+      <h4>発表の<br>「段階」</h4>
+      <p>開始・予定・検討・構想のどれか。今回の量産は「検討」</p>
+      <div class="chk">言葉の違いに印を付ける</div></div>
+  </div>
+</div></section>
+
+<!-- ================= LINK: QUIZ ================= -->
+<section class="link l-course" id="link-quiz">
+  <div class="shot">
+    <div class="page" style="height:300px;-webkit-mask-image:none">
+      <div class="bar"><i></i><i></i><i></i><span>サテライトデータビジネス検定 対策講座</span></div>
+      <div class="pc">
+        <div class="pk">10問力試し ｜ 無料</div>
+        <div class="pt">サテライトデータビジネス検定<br>10問力試し</div>
+        <div id="qgrid" style="display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:16px"></div>
+      </div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="kind">検定対策講座 ｜ 無料</div>
+    <div class="ttl">業界の基礎を<br>4択の10問で試す</div>
+    <div class="desc">オリジナルの4択10問。転職の前に、業界の言葉をどこまで説明できるかを確かめる</div>
+    <div class="tap"><span class="hand">👆</span>ここをタップ！ 力試しをする</div>
+  </div>
+</section>
+
+<!-- ================= LINK: NEWS ================= -->
+<section class="link l-case" id="link-news">
+  <div class="shot" style="background:linear-gradient(160deg,#eef4fb,#dbe7f5)">
+    <div class="page" style="height:300px;-webkit-mask-image:none">
+      <div class="bar"><i></i><i></i><i></i><span>Satellite <em>to</em> Decision ｜ 時事解説</span></div>
+      <div class="pc">
+        <div class="pk" style="color:#c2410c">インフラ ／ SAR ／ 2026年12月</div>
+        <div class="pt">SAR衛星で吊橋の<br>わずかな動きを測る実証</div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:16px">
+          <div style="background:var(--pale);border-radius:10px;padding:10px"><div style="font-size:24px;font-weight:900;color:var(--main)">12月7日</div><div style="font-size:12px;color:#4a5668;font-weight:700">技術実証を開始</div></div>
+          <div style="background:#eef1f3;border-radius:10px;padding:10px"><div style="font-size:24px;font-weight:900;color:#4b5563">3社</div><div style="font-size:12px;color:#4a5668;font-weight:700">役割を分けて進める</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="body">
+    <div class="kind">時事解説 ｜ 無料</div>
+    <div class="ttl">同じ衛星の<br>「使い道を作る」側</div>
+    <div class="desc">若戸大橋で、橋のセンサーと比べて使える条件を確かめる実証</div>
+    <div class="tap"><span class="hand">👆</span>ここをタップ！ 記事を読む</div>
+  </div>
+</section>
+
+<script>
+(function(){let o='';for(let i=1;i<=10;i++){o+=`<div style="aspect-ratio:1;border-radius:8px;background:${i<=6?'var(--main)':'#e3e7ee'};color:#fff;font-size:15px;font-weight:900;display:flex;align-items:center;justify-content:center">${i}</div>`;}document.getElementById('qgrid').innerHTML=o;})();
+</script>
+</body></html>

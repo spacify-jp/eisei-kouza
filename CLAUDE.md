@@ -24,18 +24,24 @@ Satellite to Decisionの教材を作るリポジトリ。章立てとパター�
   - 講座の章：**noteには出さない**（サイトだけ。note用のフォルダも作らない）
   - ユースケース集か市場レポートを書いたら、`python scripts/build.py notefull` を実行し、できた `full.md` も一緒にコミットする
 - `news/`（時事解説）も `nav` が `note/<日付>-<話題>/article.md` から作る
-- **図の在庫**（2026-12-09）：動画・講座・記事のために作った図は、`data/figure_library.json`（`python scripts/figure_library.py` が作る。main で図が変わると `figure-library` ワークフローが自動で作り直す）に目録として残る。**新しく図を作る前に、ここから探す**（`python scripts/figure_library.py <言葉>`）。X の下書きでは `image: eisei-kouza:<ref>` と書くと、その図を投稿のときに PNG にして付ける（spacify-jp/sdb-course-private の `ops/x/post.py`）。note でも、同じ中身の図があれば作り直さずに使う
+- **図の在庫**（2026-12-09）：動画・講座・記事のために作った図は、`data/figure_library.json`（`python scripts/figure_library.py` が作る。main で図が変わると `figure-library` ワークフローが自動で作り直す）に目録として残る。**新しく図を作る前に、ここから探す**（`python scripts/figure_library.py <言葉>`）。note の購買段階の記事（`note-funnel/`）の図（`meta.yaml` の `figures` に説明）と、生成AIで作った文字なしの写真（`note-funnel/_photos/`、`photos.yaml`）も載る（2026-12-15 佐藤さんの依頼「図リストに保存して講座制作や動画制作に活用」）。生成AIの写真は「イメージ（生成AI）」と添えて挿絵・背景に使い、数字・地図・衛星画像の代わりにはしない。X の下書きでは `image: eisei-kouza:<ref>` と書くと、その図を投稿のときに PNG にして付ける（spacify-jp/sdb-course-private の `ops/x/post.py`）。note でも、同じ中身の図があれば作り直さずに使う
 - **動画は図解を中心にする**（2026-12-09）：すべての動画で、台本を書く前に何を図解するかを決める（`patterns/outputs/video.md` の「図解の設計」。`figure_plan:` と、種類ごとの最低枚数。`verify_script.py` が点検する）
+- **動画の図は絵で描く**（2026-12-10 佐藤さんの決定。日本語・英語のすべての動画）：箱と矢印だけの図（flow・split・cards など）は動画に使わない。図は `type: illust`（人・衛星・建物・乗り物などの部品で描く絵のコマ。`scripts/illust.py`、書き方は `patterns/figures.md` の「illust の書き方」）。台本を書く前に**絵を描く工程**を挟む：`figures/<id>.yaml` を illust で書く → `python scripts/figures.py <id>` → SVG を1枚ずつ見て直す → `python scripts/verify_script.py --art video/<id>/script.yaml` を通す。`video` ワークフローも動画を作る直前に同じ点検をし、通らない動画は作らない。サムネイルはその絵から毎回違う形で自動で描く（`scripts/thumb_figs.py`）。試しに作るだけなら Actions の video を `privacy: none` で動かす（投稿せず、動画とサムネイルが成果物 videos に入る）
 
 ## 発信の読者（2026-12-08 決定）
 
-**メインのターゲットは3つの場面**（佐藤さんの決定。絶対）。すべての発信（note・YouTube 日英・X・LINE・Udemy・メール）、SEO の言葉、決め台詞・コピーをこの3つに寄せる。決め台詞・場面ごとの SEO の言葉・プロフィール文は `patterns/persona.md` の先頭。台本・記事には `scene:`（1〜3）を書く。
+**メインのターゲットは3つの場面**（佐藤さんの決定。絶対）。すべての発信（note・YouTube 日英・X・LINE・Udemy・メール）、SEO の言葉、決め台詞・コピーをこの3つに寄せる。決め台詞・場面ごとの SEO の言葉・プロフィール文は `patterns/persona.md` の先頭。台本・記事には `scene:`（1〜4）を書く。
 
 | 場面 | 課題 | 役割 |
 |---|---|---|
 | 1 新しい分野 | 社内に教えられる先輩がいない | 先輩の代わり |
 | 2 転職 | 社内育成の外に出て、自分で学ぶしかない | 自習の道筋 |
-| 3 評価の物差しがない | できる人を見分けられない | 認定という物差し（サテライトデータビジネス検定は外部の検定で、この講座は非公式の対策。独自資格は当社） |
+| 3 評価の物差しがない | できる人を見分けられない | 認定という物差し（サテライトデータビジネス検定は外部の検定。独自資格は当社で、検定とは別のもの） |
+| 4 担当業界の事例が少ない | 担当業界の最新の活用事例が見つからない | 市場を読む（sdb-course の `articles/` と業界のページ） |
+
+「非公式」「運営団体とは関係ありません」の注意書きは、動画・記事・説明欄に書かない（2026-12-10 佐藤さんの決定。sdb-course と同じ）。そのかわり、公式・公認・監修と読める書き方もしない。独自資格の名前は「衛星データビジネス活用」（2026-12-10 に「衛星データマーケッター」から改名。中の名前 `marketer` は変えない）。
+
+**YouTube（日本語）の行き先**（2026-12-11）：説明欄の先頭のリンク（`scripts/video.py` の `TOP_LINKS`）と最後の案内（`END_CARDS`）は、台本の `scene` で決まる。場面4は `industry:`（sdb-course の `data/industries.json` の id。agri、fish、public など）で業界のページ `articles/industry/<id>/` へ。解析の実務者向け（AIで解析のシリーズ、`lecture-codex-*`）は `route: analysis` で解析エンジニア講座 `courses/analysis/` へ。場面1以外の動画は、行き先の前に10問力試しの行（`QUIZ_LINK`、`utm_content=quiz`）も置く（2026-12-13 佐藤さんの決定。投稿済みの分は `scripts/desc_quiz_line.py` で足す。1回に25本まで）。投稿済みの動画の説明欄は `scripts/desc_refresh.py` で直す（投稿済みの台本には scene などを書き足さない。台本の点検が古い台本の中身で止まるため、行き先の対応表は desc_refresh.py の中に持つ）
 
 
 note・YouTube（日本語）・X の題材選びと言葉づかい、毎週の改善（`video_playbook.md`・`note_playbook.md`）は、次の2人に向ける。定義・課題マップ（32件、根拠の区分 A/B/C）・優先5課題・教材と発信の8原則・検索される言葉は `patterns/persona.md`（正本）。台本・記事には、解く課題を `issue:` で書く。区分C の課題は断定しない。
@@ -63,7 +69,7 @@ note・YouTube（日本語）・X の題材選びと言葉づかい、毎週の�
 8. 章立ての `status` を `done` にする
 9. `python scripts/build.py check` と `nav` を実行し、通ることを確かめる
 9-2. 「公開前の点検」の手順を行う（`python scripts/verify.py`）。**講座の章は note に出さないので、note用のフォルダ（`note/<id>/`）は作らない。`notefull` も実行しない**
-10. ブランチ（毎朝の自動実行では `learn/<日付>`）を作ってプルリクエストを出す。説明欄に、章ごとの「要確認」の件数と内容、点検の「印」の一覧を書く
+10. ブランチ（毎朝の自動実行では `learn/<日付>`）を作ってプルリクエストを出す。説明欄に、章ごとの確かめきれずに外した記述、点検の「印」の一覧を書く
 
 ### 毎朝の自動実行で作る章の順番
 
@@ -83,7 +89,7 @@ note・YouTube（日本語）・X の題材選びと言葉づかい、毎週の�
 
 - 対象は `codex-*` の `status: todo` だけ。`courses/codex.yaml` の並び順（第0部から）に作る。1回に2章まで
 - **テキストベース**：コードは「AIへの指示文」と「誤りを仕込んだ抜粋（10行以内、擬似コードでよい）」で示す。実行環境を前提にしない。動くことを保証する文を書かない
-- 衛星の仕様（波長帯の番号、処理の段階の名前）は公式資料で確かめて出典を付ける。確かめられなければ【要確認】
+- 衛星の仕様（波長帯の番号、処理の段階の名前）は公式資料で確かめて出典を付ける。確かめられなければ書かない（本文に印を付けない）
 - 図は `figures/<id>.yaml` に1〜2枚（しくみの図、おかしな結果の例）
 - ケース問題（`learn/quiz/<id>.qmd`）は、誤りを仕込んだコードか結果から問題を見つける形で、四肢択一1問＋短答1問
 - 2級（第0〜3部）が揃ったら（`python scripts/build.py cert`）、`syllabus/codex.yaml` の1級（`hold`）を `todo` に変えてから続ける
@@ -98,12 +104,27 @@ note・YouTube（日本語）・X の題材選びと言葉づかい、毎週の�
 3-3. `python scripts/note_course_link.py <フォルダ名>` で、冒頭（最初の段落の後）に講座のサイトへのバナーを入れる（場面は `sns.md` の1行目の `scene:`。場面1は10問力試し、場面2は宇宙業界の仕事入門、場面3は試験情報と勉強法）。投稿のとき、Mac の投稿の仕組みがこのバナーを「この記事を書いている人」（紹介文＋サイトのトップへの画像 `design/note/banners/ban-author.png`）に入れ替える（2026-12-10）。記事に紹介文を自分で書かない
 4. 「公開前の点検」の手順を行う（`python scripts/verify.py`、`sns.md` の作成）。結果の「印」の一覧をプルリクエストの説明欄に貼る
 4-2. `python scripts/build.py nav` を実行し、サイトの時事解説のページ（`news/`、自動で作られる）ができることを確かめる。`article.md` の形は `patterns/outputs/news.md` の「サイトへの掲載」に従う
-5. ブランチ `note/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、出典、要確認の件数を書く
+5. ブランチ `note/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、出典、確かめきれずに外した記述を書く
 6. 最後に、作った本数と題名、プルリクエストの場所を短く報告する
+
+**note は表を使わず図に、URL つきのバナーを多く**（2026-12-15 佐藤さんの指摘「Noteの記事この表はひどいよ。がぞうにして」「NoteはURL付与されたバナーを多用するようにして。仕組みにくわえて」）：note は表（| … |）に対応していないので、note に出す記事（時事解説・ユースケース・市場レポートの note 用、`note-funnel/`）には表を書かず、`scripts/note_panels.py` の `table`・`steps` で図にする。文字だけの長い一覧も図にする。バナー（「（ここに ban-xxx.png｜URL）」）は節ごとに置き、「質問はありますか？」と「AIに聞く」（ban-ai、`/ai/`）を入れる。決まりの本体は `patterns/outputs/note_funnel.md` の「表・一覧・バナー」
 
 **講座のサイトへのリンクを積極的に貼る**（2026-12-10、佐藤さんの依頼）：note は冒頭に「この記事を書いている人」（紹介文と、押すと講座のサイトのトップへ飛ぶ画像。文面は佐藤さんの確定版で、Mac の `run_queue.py` の `AUTHOR_TEXT`。投稿のときに自動で入り、投稿済みの記事にも毎朝少しずつ差し込む。画像の作り直しは `design/note/author.html`）。冒頭の講座のバナー1枚（`scripts/note_course_link.py`。ユースケース集・市場レポートの full.md は `notefull` が自動で入れる）と、最後のバナーの先頭2枚（`build.py` の `NOTE_BANNERS`。10問力試しと宇宙業界の仕事入門）。YouTube は説明欄の題名のすぐ下に、場面に合う講座のページ（`video.py` の `TOP_LINKS`。投稿済みの分は `scripts/desc_top_link.py` で直した）。行き先は spacify-jp/sdb-course のページだけにし、utm を付ける。X は非公開のリポジトリの `ops/x/post.py`（`auto_link`）
 
-noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投稿」が行う（`note/<フォルダ>/article.md` と画像を使う。「（ここに 名前.png｜URL）」は押すと飛ぶ画像になり、figures.html のある記事には最後のバナーが付く。スクリプトは利用者の Mac の `Documents/note_autopost`）。Claudeはこの手順の中では投稿しない。プルリクエストが main に入ると、同じ記事がサイトの「時事解説」に公開される（要確認の節は載らない）。
+noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投稿」が行う（`note/<フォルダ>/article.md` と画像を使う。「（ここに 名前.png｜URL）」は押すと飛ぶ画像になり、figures.html のある記事には最後のバナーが付く。スクリプトは利用者の Mac の `Documents/note_autopost`）。Claudeはこの手順の中では投稿しない。プルリクエストが main に入ると、同じ記事がサイトの「時事解説」に公開される。
+
+## 「note の購買段階の記事を書いて」と頼まれたら（毎日の自動実行「note の購買段階の記事」も同じ。2026-12-14）
+
+note に、購買段階（認知 → 興味 → 信頼 → 検討 → 購入 → 継続）の13種類の記事を、毎日2〜3本出す（佐藤さんの依頼）。決まりは `patterns/outputs/note_funnel.md`、設定と公開順は `data/note/funnel.yaml`、点検は `scripts/note_funnel.py`。記事は `note-funnel/<番号>-<英字>/`（`note/` の時事解説とは別。サイトには出ない）。Mac の自動投稿（queue.yaml の funnel）が番号の順に1日3回、1本ずつ公開する。
+
+1. `python scripts/note_funnel.py status` と `next` で、段階と今日書く記事を確かめる（待ちが6本以上なら書かない）。plan が足りなければ、段階の mix と slots に合わせて案を足す
+2. `patterns/outputs/note_learnings.md`・`persona.md` を読み、`src` の根拠（無料の章・用語集・仕事入門・試験情報・`casebook/` など、公開しているものだけ）を読んで書く。会員の章・模擬試験は使わない
+3. どの記事にも、`## 次に読む記事`（公開済みの note の URL）と、サイトの無料の入口への URL つきバナー（utm つき）を**節ごとに4枚以上**、「## 質問はありますか？」と「AIに聞く」のバナー（ban-ai）を入れる。表は書かず、表と長い一覧は `panels.yaml` の `table`・`steps` で図にする（`note_funnel.md` の「表・一覧・バナー」）。`meta.yaml` を書く
+3-2. 形式は `next` の `format`（text か lp。A/B で比べる）。lp は `panels.yaml` を書いて `python scripts/note_panels.py note-funnel/<フォルダ>` で図を作る（`note_funnel.md` の「形式の比べ」）
+4. `python scripts/note_funnel.py check note-funnel/<フォルダ>` と `python scripts/verify.py note-funnel/<フォルダ>/article.md` を通す
+5. 別の目の点検（サブエージェント）：事実が根拠と合うか、型の構成になっているか、次に読む記事とサイトの入口が話の続きになっているか、約束・公式と読める書き方・非公式・マーケッターが無いか
+6. ブランチ `note/<日付>-funnel` でプルリクエスト（自動マージの対象）
+7. 2026-12-18 から型14「体験と気づき」（`data/note/stories.md` の佐藤さんのネタだけで書く）と読み物の型2を混ぜ、題名は45字まで・数字入り、タグに広く読まれているタグを1つ入れる（`note_funnel.md` の「note の中で見つけてもらう」）。マガジンは `data/note/magazines.yaml`
 
 ## 「今日の市場レポートを作って」と頼まれたら（毎朝の自動実行も同じ）
 
@@ -114,7 +135,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 5. 図を `figures/report-<テーマのid>-<切り口>.yaml` に書き、`python scripts/figures.py report-<テーマのid>-<切り口>` で作る。1枚ずつ見て確かめる
 6. note用の要約を `note/report-<テーマのid>-<切り口>/` に作る（`article.md` と `figures.yaml`。`python scripts/figures.py report-<テーマのid>-<切り口>` で、見出し画像と図のPNGもできる）。note の見出し画像は `figures.html` の `thumbnail` で作り直す（`patterns/outputs/note_figures.md`。`python scripts/note_figs.py report-<テーマのid>-<切り口>`）
 7. `python scripts/build.py check` と `nav` を通す
-8. ブランチ `landscape/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、主な出典、要確認の件数と内容を書く
+8. ブランチ `landscape/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、主な出典、確かめきれずに外した記述を書く
 9. 最後に、作った本数と題名、残りの本数、プルリクエストの場所を短く報告する
 
 市場レポートの読者はコンサルタント。価格表、有料の報告書の中身、非公開の契約金額は書かない。
@@ -129,7 +150,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 5. 図を `figures/usecase-<slug>.yaml` に書き、`python scripts/figures.py usecase-<slug>` で作る。1枚ずつ見て確かめる
 6. note用の要約を `note/usecase-<slug>/` に作る（`article.md` と `figures.yaml`）。同じコマンドで、見出し画像と図のPNGもできる。note の見出し画像は `figures.html` の `thumbnail` で作り直す（`patterns/outputs/note_figures.md`。`python scripts/note_figs.py usecase-<slug>`）
 7. `python scripts/build.py check` と `nav` を通す
-8. ブランチ `casebook/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、主な出典、要確認の件数と内容を書く
+8. ブランチ `casebook/<日付>` を作り、プルリクエストを出す。説明欄に、記事ごとの題名、主な出典、確かめきれずに外した記述を書く
 9. 最後に、作った本数と題名、残りの本数、プルリクエストの場所を短く報告する
 
 ## 「今日の英語の事例動画を作って」と頼まれたら（毎朝の自動実行も同じ）
@@ -138,7 +159,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 2. 先頭の候補を1つ選ぶ。もとの日本語記事（`casebook/<slug>.qmd`）と `data/usecases.yaml` の行を読む。`source_url` を開いて、事例・数字・費用を確かめる
 3. `video/usecase-<slug>-en/script.yaml` を、`patterns/outputs/video.md` の「英語の事例動画」と手本に従って書く（英語、US発音の声。図は英語で2枚以上、`patterns/outputs/video.md` の「図解の設計」）
 4. `python scripts/video.py usecase-<slug>-en --slides` でスライドだけ作り、文字のはみ出しや折り返しを1枚ずつ見て直す（動画の生成と投稿は GitHub 側で行うので、ここでは作らない）
-5. ブランチ `video-en/<日付>` を作って台本をコミットし、プッシュしてプルリクエストを出す。説明欄に、題名・もとの事例・主な出典・要確認を書く
+5. ブランチ `video-en/<日付>` を作って台本をコミットし、プッシュしてプルリクエストを出す。説明欄に、題名・もとの事例・主な出典・確かめきれずに外した記述を書く
 6. 英語チャンネルへの投稿は自動。台本が main に入ると、`video` ワークフロー（毎時の見回り）が未投稿の台本を見つけて動画を生成し、英語チャンネルに**公開（public）**で投稿する。こちらから投稿操作はしない
 7. 作った本数と題名、プルリクエストのURLを短く報告する
 
@@ -157,7 +178,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 
 1. `python scripts/build.py javideos` の「講義動画」で、作る候補（公開済みの章で、動画が未作成）を確かめる。1回に1本。無ければ作らず報告して終わる
 2. 先頭の候補を1つ選ぶ。章の原稿（`learn/<シリーズ>/<章のid>.qmd`）、同じ章のケース問題（`learn/quiz/<章のid>.qmd`）、章の図（`figures/<章のid>.yaml`）を読む。`{{< var >}}` の値は `_variables.yml` で確かめる
-3. `video/lecture-<章のid>/script.yaml` を、`patterns/outputs/video.md` の「日本語の講義動画」「題名（SEO）と、資格の案内」と手本に従って書く（声は台本に書かない（`video/voices.yaml` から動画ごとに自動で選ばれる）、「一緒にやってみよう」と「宿題」を必ず入れる。図は3枚以上（「図解の設計」）。題名はキーワードを先頭近くに・40字以内。資格の案内は自動で最後に入る）
+3. `video/lecture-<章のid>/script.yaml` を、`patterns/outputs/video.md` の「日本語の講義動画」「題名（SEO）と、資格の案内」と手本に従って書く（声は台本に書かない（`video/voices.yaml` から動画ごとに自動で選ばれる）、「一緒にやってみよう」と「宿題」を必ず入れる。図は3枚以上（「図解の設計」）。題名はキーワードを先頭近くに・40字以内。資格の案内は自動で最後に入る。**長さは1本5分前後**（2026-12-18 佐藤さんの決定。ナレーション2,600字まで。長い章は `lecture-<章のid>-1`・`-2` の2本に分け、題名に「その1」「その2」）
 4. `python scripts/video.py lecture-<章のid> --slides` でスライドだけ作り、文字のはみ出しや折り返しを1枚ずつ見て直す（動画の生成と投稿は GitHub 側で自動）
 4-2. **別の目で点検する**：`python scripts/verify_script.py video/lecture-<章のid>/script.yaml` を通したあと、サブエージェント（台本を書いていない Claude）に、台本・章・ケース問題と `patterns/outputs/video_review.md` を渡して点検させ、A（事実・数値）は全部、B（分かりやすさ）は可能な限り直す。直したら `verify_script.py` をもう一度通す。点検の件数（A・B）をプルリクエストの説明欄に書く
 5. ブランチ `learn/<日付>-video` を作って台本をコミットし、プッシュしてプルリクエストを出す（講座の章から作るので `learn/` の下。自動マージの対象）。説明欄に、題名・もとの章・宿題に使ったケース問題を書く。マージ（自動）後、日本語チャンネルに public で投稿される
@@ -175,7 +196,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 
 ## 「今日の検定対策の動画を作って」と頼まれたら（毎日の自動実行も同じ）
 
-サテライトデータビジネス検定 対策講座（非公式。サイトは spacify-jp/sdb-course）の、無料の範囲（第1〜2章）を1ステップ1本の動画にする。原稿の正本は sdb-course の `course/chapters/ch01.js`・`ch02.js`（会員の章 第3章以降は**動画にしない**。原稿を公開の場所に出さないため）。
+サテライトデータビジネス検定 対策講座（サイトは spacify-jp/sdb-course）の、無料の範囲（第1〜2章）を1ステップ1本の動画にする。原稿の正本は sdb-course の `course/chapters/ch01.js`・`ch02.js`（会員の章 第3章以降は**動画にしない**。原稿を公開の場所に出さないため）。
 
 1. `video/exam-ch*/` を見て、まだ台本の無い最初のステップを選ぶ（ch01 の s1 → s8 → tf、次に ch02 の s1 → s8 → tf）。1回に1本。全部あれば作らず報告して終わる
 2. `patterns/outputs/video_learnings.md`（数字から分かったこと）を読む。章のファイルから、そのステップの lead・body・checks（4択）・sources を読む。**台本の事実は章にあるものだけ**（年・数字・順番・解釈を足さない）
@@ -183,10 +204,12 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
    - `series: EXAM`、`kicker: サテライトデータビジネス検定 対策講座`、`number`（通し番号）、`total: 106`、`intro: false`、`promo: false`、`cert: false`
    - `playlist: サテライトデータビジネス検定 対策講座（第1〜2章・無料）`
    - `release:` は、今ある exam の台本のいちばん遅い release の翌日（毎日1本ずつ出る。その日の朝の見回りで作って投稿）
-   - `links:` に無料の講座のトップ（`https://spacify-jp.github.io/sdb-course/`。そのステップへのリンクは cta に書く）と Kindle 版（`https://spacify-jp.github.io/sdb-course/book/`）。題名は「〜｜サテライトデータビジネス検定 第N章①」の形（`yt_title`）
-   - **図解**：`patterns/outputs/video.md` の「図解の設計」に従う。台本の先頭に `figure_plan:`、本文の要点は図を2〜3枚（年表は `flow`、原則・要点は `cards`、対比は `split`、数字は `bar`）。図は `figures/exam-<章>-<ステップ>.yaml` に作る（先に `python scripts/figure_library.py <言葉>` で在庫を探す）。手本：`video/exam-ch01-s3/script.yaml` と `figures/exam-ch01-s3.yaml`
+   - `links:` に無料の講座のトップ（`https://satellite-to-decision.com/`。そのステップへのリンクは cta に書く）と Kindle 版（`https://satellite-to-decision.com/book/`）。題名は「〜｜サテライトデータビジネス検定 第N章①」の形（`yt_title`）
+   - **図解（絵を描く工程）**：`patterns/outputs/video.md` の「図解の設計」に従う。台本の先頭に `figure_plan:`、本文の要点は図を2〜3枚。図は**絵で描く**（`type: illust`。年表は3コマ、対比は2コマ、4つの区別は2×2、数字は大きな数字＋絵。箱と矢印の flow・cards・split は使わない）。`figures/exam-<章>-<ステップ>.yaml` に書き、`python scripts/figures.py exam-<章>-<ステップ>` で作って1枚ずつ見て直し、`python scripts/verify_script.py --art video/exam-<章>-<ステップ>/script.yaml` を通す。手本：`figures/exam-ch01-s4.yaml`・`exam-ch01-s6.yaml`
    - 場面：表紙（問いと答え）→ この動画で押さえること → 本文の要点2〜4場面（図を中心に。表・箇条書きは図にしにくいものだけ）→ 練習問題（checks から1問、ア〜エ、正解の位置は前の動画と変える）→ 正解と理由 → 宿題（別の1問。答えは言わず無料の講座へ）→ cta（無料の講座のそのステップ）
-   - credits の1行目は「この講座はサテライトデータビジネス検定の非公式の対策講座です。検定の主催者とは関係ありません」。出典名は章の sources のとおり
+   - credits は出典名（章の sources のとおり）。「非公式」「主催者とは関係ありません」の注意書きは入れない（2026-12-10 佐藤さんの決定）
+   - `say` は字幕にそのまま出る。略語・型番は元の表記（NASA、JAXA、GPS、H-IIA）で書き、読み仮名（ナサ、ジーピーエス）にしない。読みは `video/readings.yaml` に足す（2026-12-16 佐藤さんの指摘。`verify_script.py` が止める）
+   - `scene: 1`（場面1）を書く
    - 合格の保証、「公式」と紛らわしい言い方、試験の出題の傾向の断定はしない
    - サムネイル：`thumb_a`・`thumb_b`・`thumb_note` と、読み手の困りごとを会話にした `thumb_chat`（台本にある事実だけ。`patterns/outputs/video.md` の4）。型と赤丸・ハンコは自動で変わる
    - `issue: 2`（練習問題）を基本に、`patterns/persona.md` の8原則に合わせる：宿題は「自分の言葉で説明してください」の問いにしてよい、新しい用語は3つまで・初出で言い換え、そのステップに「よくある誤解」か限界があれば1場面にする、5分前後
@@ -194,9 +217,13 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 5. 別の目の点検：サブエージェントに台本と章のそのステップの本文・確認問題・出典だけを渡し、`patterns/outputs/video_review.md` で点検させる。A（事実）は全部直す
 6. ブランチ `learn/<日付>-exam` でプルリクエスト（自動マージの対象）。マージ後、release の日の見回りで日本語チャンネルに public で投稿される
 
+## ショート動画（2026-12-18 佐藤さんの決定）
+
+検定対策の本編（`exam-*`）を投稿したら、`.github/workflows/shorts.yml` が毎日1本（18:37）、縦のショート（約1分）を作って日本語チャンネルに投稿する。中身は本編の練習問題 → 正解と理由の頭 → 「解説の続きは本編の動画で」。作るのは `scripts/short.py`（本編と同じ声。`--slides` で縦の画面だけ）、投稿は `scripts/youtube_upload.py <id> --short`、記録は `video/<id>/short.json`。説明欄に本編・講座のステップ・10問力試しのリンク（`utm_content=short`）。台本の `short: {q_say, a_say, end_say}` で文を変えられ、`short: false` で作らない。毎日の分を止めるときは `video/PAUSE` に `SHORTS` の行を書く。試すときは Actions の shorts を `privacy: none` で動かす
+
 ## 「今日の転職向けの動画を作って」と頼まれたら（週2回の自動実行も同じ。2026-12-10）
 
-場面2（会社の研修がないので、ひとりで学ぶしかない）と②転職検討者に向けた CAREER シリーズ。原稿の正本は sdb-course の `scripts/career_intro.py`（無料の「宇宙業界の仕事入門」6ステップ。数字は出典を確かめ済み）。手本は `video/career-s3/script.yaml` と `figures/career-s3.yaml`。
+場面2（会社の研修がないので、ひとりで学ぶしかない）と②転職検討者に向けた CAREER シリーズ。原稿の正本は sdb-course の `scripts/career_intro.py`（無料の「宇宙業界の仕事入門」6ステップ。数字は出典を確かめ済み）。手本は `video/career-s3/script.yaml` と `figures/career-s3.yaml`（絵の図）。
 
 1. `video/career-*/` を見て、まだ台本の無いステップを選ぶ（s3 → s1 → s2 → s4 → s5 → s6。s3 の対応表がいちばん「自分の経験は通用するか」（課題5）に答えるので先）。1回に1本。全部あれば作らず報告して終わる
 2. `patterns/outputs/video_learnings.md` を読む。そのステップの本文・練習問題・説明させる問い・出典を読む。**台本の事実はそこにあるものだけ**（数字・会社の名前・求人の数を足さない）
@@ -204,6 +231,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
    - `series: CAREER`、`kicker: 宇宙業界の仕事入門`、`scene: 2`、`issue:`（対応表のステップは 5、ほかは中身に合わせる）、`playlist: 宇宙業界の仕事入門（転職を考えている方へ・無料）`
    - `release:` は、今ある career の台本のいちばん遅い release から3〜4日後（週2本。火曜と金曜）
    - 題名（`yt_title`）は頭に「宇宙業界に転職」か「宇宙業界の仕事」。40字前後。`tags` に persona.md の場面2の SEO の言葉
+   - **図は絵で描く**（`type: illust`。手本は `figures/career-s3.yaml`）。`python scripts/figures.py career-<ステップ>` で作って1枚ずつ見て直し、`python scripts/verify_script.py --art video/career-<ステップ>/script.yaml` を通す
    - 場面：表紙（読み手の困りごとの問い）→ この動画で押さえること → 本文の要点（図2枚以上）→ 練習問題（そのステップの4択から1問）→ 正解と理由 → 宿題（そのステップの「自分の言葉で説明してください」）→ cta（`career/intro/<ステップ>/`）
    - サムネイル：`thumb_a`・`thumb_b`・`thumb_note` と `thumb_chat`（手本は `video/career-s3/script.yaml`。台本にある事実だけ。`patterns/outputs/video.md` の4）
    - cta の credits の1行目は「表は目安です。転職や採用を約束するものではありません」。「転職できる」「採用される」「年収が上がる」は書かない。特定の会社を勧めない
@@ -222,7 +250,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
    - 「自動」の手：週に8本まで。直してよいのは、台本の `yt_title`・`thumb`・summary・`links`、`description.txt`、まだ投稿していない台本の `release` だけ。投稿済みの動画の中身（ナレーション、場面）は直さない
    - 「次の台本」の手：`video_learnings.md` に決まりとして足す（台本を書くタスクが読む）
    - 「人」の手：報告で佐藤さんに頼む（1回に3件まで。どの動画の、Studio のどこで、何をするか）。コメントへの返信は自動ではしない
-   - 「提案」の手（ショート動画、講座のページへの動画の貼り付け）：合図が2週続いたら、報告で1行だけ提案する
+   - 「提案」の手（講座のページへの動画の貼り付け）：合図が2週続いたら、報告で1行だけ提案する
    - 打った手は、すべて actions.jsonl に1行ずつ書く（形は video_playbook.md）
 5. 合格の保証、「公式」と紛らわしい言い方、釣りの題名（中身と違う題名）は使わない。事実は変えない
 6. ブランチ `learn/<日付>-yt` でプルリクエスト（自動マージの対象）。マージされると yt-update が YouTube 側の題名・説明・サムネイルを直す
@@ -255,7 +283,7 @@ noteへの投稿は、利用者の Mac の定期タスク「noteへの自動投�
 
 ## 守ること
 
-- 出典のない数字、仕様、金額、事例を書かない。確認できなければ【要確認】を付け、章末に理由を書く
+- 出典のない数字、仕様、金額、事例を書かない。確認できなければ書かない（2026-12-13 佐藤さんの決定。本文に【要確認】などの印を付けない。「要確認」の節も作らない。確かめきれなかった点は、書かずにプルリクエストの説明欄に書く）
 - `material` に書かれた現場のメモは、最優先の素材として使う。書かれていない事例を作らない
 - 変わりやすい値は `_variables.yml` に置き、本文では `{{< var ... >}}` で参照する
 - 特定の事業者やサービスを勧めない

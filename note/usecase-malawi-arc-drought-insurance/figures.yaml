@@ -1,0 +1,36 @@
+# note記事「国の干ばつ保険を衛星データの雨量で払う：マラウイ」の図。見出し画像は figures.html の thumbnail で作る。
+figures:
+- id: fig-1
+  type: split
+  alt: 衛星とモデルに任せることと、人が行うこと
+  link: ＋
+  left:
+    title: 衛星とモデルに任せる
+    items:
+    - 10日ごとの雨量を推定
+    - 作物の水不足を計算
+    - 影響を受けた人数を推計
+  right:
+    title: 人が行う
+    items:
+    - 作物と暮らしの前提を決める
+    - 現地の調査と突き合わせる
+    - 支払いと使い道を決める
+  note: 2016年に外れたのは雨量ではなく、人が入れた作物の前提
+- id: fig-2
+  type: bar
+  alt: 2015/16年のマラウイの保険と、干ばつの対応費用
+  unit: 万ドル
+  source: ActionAid（2017年）、African Risk Capacity。対応費用は2016年7月の計画の見積もり
+  items:
+  - label: 保険料
+    value: 470
+  - label: 支払われた額
+    value: 810
+  - label: 保険の上限
+    value: 3000
+    muted: true
+  - label: 対応費用
+    value: 39500
+    note: 見積もり
+    muted: true

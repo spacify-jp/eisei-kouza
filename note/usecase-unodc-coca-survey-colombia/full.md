@@ -8,7 +8,7 @@
 - 2011年の調査に使った画像は、Landsat 7が87枚、Landsat 5が5枚、SPOT 4が5枚。目視で判読し、14回・172時間の確認飛行で直した[1]。雲で画像が得られなかった約15%は、周りの増減の傾向から推計した[1]
 - 衛星で分かるのは「畑の面積」まで。0.25haより小さな畑は見落としやすく、補正している[1]。2024年の面積（約261,000ha）は、方法をめぐる政府との意見の違いで、公表が大きく遅れた[3][4]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-unodc-coca-survey-colombia&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-unodc-coca-survey-colombia&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -81,7 +81,7 @@
 
 ## 費用の考え方
 
-- **データ**：2011年の調査の画像の大半はLandsatでした[1]。Landsatの画像は現在、米国地質調査所から無償で配られています【要確認】。SPOTなどの商用の画像を足すと、その分の購入費がかかります
+- **データ**：2011年の調査の画像の大半はLandsatでした[1]。Landsatの画像は現在、米国地質調査所から無償で配られています。SPOTなどの商用の画像を足すと、その分の購入費がかかります
 - **解析**：目視の判読が中心で、技術者の人件費が費用の中心になります。2011年の報告書には、画像処理の専門家5人を含む技術者の体制が書かれています[1]
 - **確認**：確認飛行（2011年は172時間[1]）は、飛行機と安全の確保が必要で、軽くない費用です
 - **補正の調査**：小さな畑の補正には、細かい画像を使った標本調査が要ります[1]

@@ -1,0 +1,50 @@
+衛星データでEUDRの調達地を確かめる：年3,990ユーロの照合と限界
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eudr-plot-check&utm_content=top#quiz
+
+■ この動画の内容
+EUの森林減少防止規則（EUDR）は2026年12月30日から適用。原料の生産区画の位置情報を、衛星データの森林減少の地図と照合する仕組みを、公表されている年額、日陰栽培のコーヒーやカカオを見分けられない限界まで6分で解説します。
+
+▶ RFPの作成と相見積もりの相談は、フォームから
+https://spacify-jp.github.io/eisei-kouza/register.html?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eudr-plot-check
+
+▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の対策講座、第1〜2章も無料
+https://satellite-to-decision.com/learn/#quiz?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eudr-plot-check&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eudr-plot-check&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eudr-plot-check&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eudr-plot-check&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eudr-plot-check&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eudr-plot-check&utm_content=about
+
+■ 章立て
+0:00 衛星データでEUDRの調達地を確かめる
+0:37 Satellite to Decision とは
+1:02 どこで、誰が、何のために
+1:51 業務の流れの、どこに入るか
+2:35 衛星に任せることと、人が行うこと
+3:19 何を決める材料になるか
+3:56 2026年時点の限界
+4:49 社内で聞ける人がいなくても
+5:05 無償の衛星データで、どこまでできるか
+5:49 費用の考え方（公表されている年額）
+6:47 向いている条件、向いていない条件
+7:41 自社の調達で検討する方へ
+8:01 社内で聞ける人がいなくても
+
+■ 出典と表記
+出典：LiveEO「TradeAware」の料金とよくある質問のページ https://www.live-eo.com/tradeaware-pricing
+出典：LiveEO プレスリリース「LiveEO launches free EUDR compliance tool TradeAware Lite」（2024年3月13日）
+出典：Regulation (EU) 2023/1115（第2条、第9条）、European Commission「Deforestation Regulation implementation」
+出典：Finnish Customs「Application of the Deforestation Regulation delayed another year」（規則(EU) 2025/2650、2025年12月19日採択）
+出典：Mongabay（2025年12月19日）Freitas Beyer, Köthke & Lippe (2025) Remote Sensing 17(17), 3012 の紹介
+価格：LiveEO の料金ページの公表価格（2026年11月4日に確認）。ユーロ建て。見積もりではありません
+音声：AivisSpeech: Lux（ACML 1.0）/ Style-Bert-VITS2　案内役：Lux
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。

@@ -8,7 +8,7 @@
 - 衛星の解析結果が、噴火警戒レベルや立入規制の判断にどう使われているか
 - 国の枠組みの外で同じ監視をするとき、費用がかかる所
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-volcano-insar-inflation&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-volcano-insar-inflation&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -84,7 +84,7 @@
 
 - **運用**：公表情報を読み、地上観測と合わせて判断する人の時間と研修
 - **解析（自前で行う場合）**：自分で干渉解析をするなら、SARのデータと解析の人員が要ります。だいち2号のデータを民間が買う場合の価格は、ここでは書きません
-- **無償データで成り立つか**：欧州のSentinel-1は無償で、干渉解析もできます。ただし、国土地理院の説明では、だいち2号のLバンド（波長約24cm）は森林で枝葉を透過して幹や地表で反射するため、森林の多い日本でも高い干渉性が得られます。Cバンド（波長約6cm）より短い波長は、植生の透過性が下がります[5]。植生に覆われた山体では、無償データだけで同じ結果が出るとは限りません【要確認】
+- **無償データで成り立つか**：欧州のSentinel-1は無償で、干渉解析もできます。ただし、国土地理院の説明では、だいち2号のLバンド（波長約24cm）は森林で枝葉を透過して幹や地表で反射するため、森林の多い日本でも高い干渉性が得られます。Cバンド（波長約6cm）より短い波長は、植生の透過性が下がります[5]。植生に覆われた山体では、無償データだけで同じ結果が出るとは限りません
 
 ## 向いている条件、向いていない条件
 

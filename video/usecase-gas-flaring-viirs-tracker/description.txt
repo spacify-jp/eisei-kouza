@@ -1,0 +1,51 @@
+衛星データ入門：夜の熱から世界のガスフレア167bcmを推定する仕組み
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-gas-flaring-viirs-tracker&utm_content=top#quiz
+
+■ この動画の内容
+世界銀行は、米国の衛星のセンサー（VIIRS）が夜に捉える熱から、油田で燃やされるガス（ガスフレア）の量をフレアの地点ごと・国ごとに推定し、毎年公表しています。2025年は167bcmで、9か国が世界の83%を占めました。推定であって実測ではないこと、約750mの画素、2026年の計算方法の変更、消えた炎の漏れは見えないという限界、費用のかかる所、向き不向きまで、6分で見ていきます。
+
+▶ 無料の10問力試しで、今の理解を確かめる
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-gas-flaring-viirs-tracker#quiz
+
+▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の対策講座、第1〜2章も無料
+https://satellite-to-decision.com/learn/#quiz?utm_source=youtube&utm_medium=video&utm_campaign=usecase-gas-flaring-viirs-tracker&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-gas-flaring-viirs-tracker&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-gas-flaring-viirs-tracker&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-gas-flaring-viirs-tracker&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-gas-flaring-viirs-tracker&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-gas-flaring-viirs-tracker&utm_content=about
+
+■ 章立て
+0:00 油田で燃やされるガスを、夜の衛星で数える
+0:36 Satellite to Decision とは
+1:00 どこで、誰が、何のために
+1:45 衛星はどうやってフレアを数えるか
+2:29 2025年、何が分かったか
+3:15 衛星に任せることと、人が行うこと
+3:57 何を決める材料になるか
+4:28 2026年時点の限界
+5:27 社内で聞ける人がいなくても
+5:43 無償のデータで、どこまでできるか
+6:15 費用がかかる所（概算の考え方）
+7:03 向いている条件、向いていない条件
+7:39 別の事例と並べると、共通の原理が見える
+8:26 検定の範囲で、力試しを
+8:53 社内で聞ける人がいなくても
+
+■ 出典と表記
+出典：World Bank GFMR「Global Gas Flaring Data」 https://www.worldbank.org/en/programs/gasflaringreduction/global-flaring-data
+出典：World Bank「Global Gas Flaring Tracker Report」（2026年6月）
+出典：World Bank GGFR「Gas Flaring Estimates: Methodology for Determining the Gas Flare Volumes from Satellite Data」（以前の較正の方法）
+比較の事例：Global Fishing Watch の VIIRS と AIS の照合（ユースケース集「信号を出さない漁船の分布を毎晩つかむ」）
+費用：使う側の費用の公開された金額は無く、概算の金額は置いていない（仮定は費用のかかる所だけ）
+音声：AivisSpeech: fumifumi（ACML 1.0）/ Style-Bert-VITS2　案内役：fumifumi
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。

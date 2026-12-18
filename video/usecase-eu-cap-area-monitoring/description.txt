@@ -1,0 +1,55 @@
+衛星データ入門：アイルランドは農業補助金の約110万区画を3色で判定
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eu-cap-area-monitoring&utm_content=top#quiz
+
+■ この動画の内容
+EUの農業補助金では、申告された区画を衛星で継続して見る「面積監視システム（AMS）」が2023年から義務になりました。アイルランドの約110万区画を緑・黄・赤に分ける仕組みを例に、業務のどこに入るか、何を決める材料になるか、小さな区画と雲が残す限界、無償データでどこまでできるか、有償画像の概算、向き不向きまで見ていきます。
+
+▶ 無料の10問力試しで、今の理解を確かめる
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eu-cap-area-monitoring#quiz
+
+▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の対策講座、第1〜2章も無料
+https://satellite-to-decision.com/learn/#quiz?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eu-cap-area-monitoring&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eu-cap-area-monitoring&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eu-cap-area-monitoring&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eu-cap-area-monitoring&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eu-cap-area-monitoring&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=usecase-eu-cap-area-monitoring&utm_content=about
+
+■ 章立て
+0:00 補助金の全区画を、衛星で3色判定
+0:20 Satellite to Decision とは
+0:46 どこで、誰が、何のために
+1:41 判定は、信号と同じ3色
+2:32 業務の流れの、どこに入るか（仮の例）
+3:30 衛星に任せることと、人が行うこと
+4:16 何を決める材料になるか
+4:53 2026年時点の限界
+5:50 社内で聞ける人がいなくても
+6:08 小さな区画は、どれだけ手間になるか
+7:03 無償の衛星で、どこまでできるか
+7:43 有償の画像を足すと、いくらか（概算）
+8:43 向いている条件、向いていない条件
+9:28 別の事例と並べると、共通の原理が見える
+10:15 無料の10問で、力試しを
+10:46 社内で聞ける人がいなくても
+
+■ 出典と表記
+出典：アイルランド農業・食料・海洋省「Area Monitoring System (AMS)」（2025年7月更新） https://www.gov.ie/en/publication/5ce8b-area-monitoring-system-ams
+出典：Agriland（2023年8月、同省の提供記事。色の意味と知らせ方） https://www.agriland.ie/farming-news/area-monitoring-system-everything-you-need-to-know
+出典：欧州会計検査院「Special Report 04/2020」 https://op.europa.eu/webpub/eca/special-reports/new-tech-in-agri-monitoring-4-2020/en/index.html
+出典：欧州委員会「Implementing Regulation (EU) 2022/1173」 https://eur-lex.europa.eu/eli/reg_impl/2022/1173/2024-09-08/eng
+出典：AMA（オーストリア）の発表資料「Austria's area monitoring for CAP」（ESAの会合、2024年11月27日）
+価格：Apollo Mapping の PlanetScope のページ（2026年12月17日に確認） https://apollomapping.com/planetscope-satellite-imagery
+概算の計算（例として置いた値）：250km²×2.25ドル×4回＝2,250ドル、×150円＝337,500円
+比較の事例：Global Forest Watch（ユースケース集「森林減少の衛星データのアラートを重ねて使う」）
+音声：小春音アミ（あみたろの声素材工房）/ Style-Bert-VITS2　案内役：小春音アミ
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。

@@ -282,11 +282,8 @@ def sentinel_page(series, cases_done):
             total += 1
         b += ["", ': {tbl-colwidths="[36,40,10,14]"}']
     b += ["", "## 出典", ""] + [f"{i}. {x}" for i, x in enumerate(doc["sources"], 1)]
-    b += ["", "各ユースケースの出典は、[" + series["casebook"]["short"] + "](../casebook/index.qmd)の個別の記事に載せています。", "",
-          "## 要確認", "",
-          "- 番号のない「解析の流れ」と「苦手なこと」は、一般的な手順と、各ユースケースの下調べをもとにまとめたものです。個別の記事を公開するときに、出典と照らし合わせます",
-          "- ユースケースの一覧は下調べの段階のものを含みます。リンクのあるものが、記事として公開済みです",
-          "- 衛星の機数や撮影の間隔は、運用の状況で変わります"]
+    b += ["", "各ユースケースの出典は、[" + series["casebook"]["short"] + "](../casebook/index.qmd)の個別の記事に載せています。",
+          "ユースケースの一覧のうち、リンクのあるものが、記事として公開済みです。衛星の機数や撮影の間隔は、運用の状況で変わります。"]
     write_page("learn/sentinel.qmd", "Sentinelで見られるユースケースと解析手法",
                "ユースケース別に、使う衛星と解析の流れを早見表で", "\n".join(b),
                "toc-depth: 2\npaywall: true\npaywall-sections: 1\n")
@@ -344,10 +341,7 @@ def english_pages(series, cases_done):
             total += 1
         b += ["", ': {tbl-colwidths="[36,40,10,14]"}']
     b += ["", "## Sources", ""] + [f"{i}. {x}" for i, x in enumerate(en["sources"], 1)]
-    b += ["", "## To be verified", "",
-          "- Steps and limitations without a source number are summaries based on common practice and on our background research for each use case. They will be checked against the sources when each article is published",
-          "- The list includes use cases that are still at the research-note stage. Linked items have a published article (in Japanese)",
-          "- The number of satellites in operation and the revisit interval change over time"]
+    b += ["", "Linked use cases have a published article (in Japanese). The number of satellites in operation and the revisit interval change over time."]
     write_page("en/learn/sentinel.qmd", "Use Cases and Analysis Methods with Sentinel",
                "Which satellite and which method, by use case", "\n".join(b),
                EN_HEAD + "toc-depth: 2\npaywall: true\npaywall-sections: 1\nfilters:\n  - ../../design/paywall.lua\n")
@@ -502,8 +496,8 @@ NOTE_FOOTER_HEAD = "Satellite to Decision について"
 NOTE_FOOTER_LEAD = "衛星データを「使う側」の判断材料を、どの衛星会社にも解析会社にも属さない立場で発信しています。"
 # 最後のバナー。最初の2枚は講座のサイト（2026-12-10、佐藤さんの依頼「note に講座へのリンクを積極的に貼る」。前の ban-learn＝旧サイトの学習プログラムは外した）
 NOTE_BANNERS = [
-    ("ban-sdb-quiz", "https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_content=footer#quiz"),
-    ("ban-sdb-career", "https://spacify-jp.github.io/sdb-course/career/intro/?utm_source=note&utm_medium=article&utm_content=footer"),
+    ("ban-sdb-quiz", "https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_content=footer#quiz"),
+    ("ban-sdb-career", "https://satellite-to-decision.com/career/intro/?utm_source=note&utm_medium=article&utm_content=footer"),
     ("ban-casebook", "https://spacify-jp.github.io/eisei-kouza/casebook/index.html"),
     ("ban-report", "https://spacify-jp.github.io/eisei-kouza/landscape/index.html"),
     ("ban-youtube", "https://www.youtube.com/@Satellite-to-Decision-JP"),
@@ -685,7 +679,7 @@ def nav():
         course_lines.append(f"- [{c['title']}](course-{c['id']}.qmd)　公開 {done} 章 / 全 {total} 章")
     # 検定の対策講座は、章立て（syllabus/）ではなく、そのまま配る学習アプリ（learn/sdb/app/）。入口だけ一覧に載せる
     if (ROOT / "learn" / "sdb" / "index.qmd").exists():
-        course_lines.append("- [サテライトデータビジネス検定 対策講座（非公式）](sdb/index.qmd)　はじめに＋11章＋模擬試験2回")
+        course_lines.append("- [サテライトデータビジネス検定 対策講座](sdb/index.qmd)　はじめに＋11章＋模擬試験2回")
     n_sentinel, sdoc = sentinel_page(series, cases)
     method_rows = "\n".join(f"| [{m['name']}](sentinel.qmd#{m['id']}) | {m['satellite']} | {m['examples']} |"
                             for m in sdoc["methods"])

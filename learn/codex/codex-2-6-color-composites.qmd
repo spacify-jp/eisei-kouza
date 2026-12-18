@@ -156,12 +156,3 @@ AIが作った合成の画像の説明と、コードの抜粋から、問題を
 4. 米国地質調査所（USGS）「What are the band designations for the Landsat satellites?」（Landsat 8と9：Band 2が青、Band 3が緑、Band 4が赤、Band 5が近赤外（0.85〜0.88μm）、Band 6と7が短波赤外、30m。Landsat 7：Band 4が近赤外） <https://www.usgs.gov/faqs/what-are-band-designations-landsat-satellites>
 5. ESA「S2 Products」SentiWiki（Level-2Aの10m用のフォルダにB2、B3、B4、B8、TCI。20m用にB1〜B7、B8A、B11、B12、TCIがあり、B8は入れずB8Aを使う。処理の版04.00（2022年1月25日）以降は、（画素の値＋BOA_ADD_OFFSET）÷QUANTIFICATION_VALUEで地表の反射率に直す。画素の値0は欠けた値） <https://sentiwiki.copernicus.eu/web/s2-products>
 6. ESA「S2 Processing」SentiWiki（反射率にQUANTIFICATION_VALUE（既定で10000）をかけて整数にする。付属情報にQUANTIFICATION_VALUEとRADIO_ADD_OFFSETの値がある） <https://sentiwiki.copernicus.eu/web/s2-processing>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **「反射率は多くの場所で0.3より小さい」「上限0.3は多くの場所で妥当」**：出典では確かめていない経験的な目安です。本文では「固定の数字を黙って当てない」と書き、割合を見て決める手順にしています
-- **製品に付くTCI（見るための画像）の作り方**：出典5はTCIが10m用と20m用のフォルダにあることを示していますが、どの帯をどう明るさに直したかは、この章では確かめていません。本文ではTCIの中身に触れていません
-- **出典1の合成の帯の組み合わせ**：出典1はLandsatの帯で説明しています。本文のSentinel-2の帯への置き換え（短波赤外B12、近赤外B8A、緑B3）は、出典3の波長の表に基づく当てはめで、出典1に書かれた組み合わせそのものではありません
-- **「近赤外の中央値が赤より低い画像は、植生のある地域ではまれ」**：出典2の植物の性質からの推論で、実際の画像で確かめていません

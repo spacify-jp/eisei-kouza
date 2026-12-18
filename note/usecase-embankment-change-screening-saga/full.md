@@ -8,7 +8,7 @@
 - 佐賀市約431km²の実証で公表された数字（151か所の抽出、17か所中15か所の再現）[1]と、見落とした変化の種類
 - 「従来の調査より50%超の費用減」が見積もりである理由と、提案で確かめること
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-embankment-change-screening-saga&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-embankment-change-screening-saga&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -46,7 +46,7 @@ Synspective社は、建設コンサルタントの株式会社藤山と共同事
 
 **誤検出の数と、再現できなかった理由は公表されていない。** 公表されているのは、再現した数（17か所中15か所）と抽出の合計（151か所）です。151か所のうち現地で確かめた結果や、誤検出の割合は書かれていません[1]。
 
-**変化が「盛土」かどうかは、衛星では決まらない。** 衛星が示すのは、植生や地表の変化があった場所です。それが許可を受けた工事か、届出のない盛土か、農地や林地の通常の作業かは、台帳や許可の記録との照合と、現地の確認で決まります【要確認】。
+**変化が「盛土」かどうかは、衛星では決まらない。** 衛星が示すのは、植生や地表の変化があった場所です。それが許可を受けた工事か、届出のない盛土か、農地や林地の通常の作業かは、台帳や許可の記録との照合と、現地の確認で決まります。
 
 ## （仮）自社の業務に入れるなら
 

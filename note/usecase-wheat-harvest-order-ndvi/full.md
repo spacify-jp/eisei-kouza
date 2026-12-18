@@ -8,7 +8,7 @@
 - 効果は、従来の穂水分・整粒割合と目視による順番決めと同等の精度を、少ない手間で出せること。乾燥にかかる燃料は従来と同等で、減ってはいない[1]
 - 従来法の穂水分の測定は、約20本の穂を刈って105℃で24時間乾かす作業で[2]、衛星はこの手間を圃場の数だけ省く。ただし、NDVIは相対的な値で、現地の基準となる圃場が要る[3]
 
-（ここに ban-sdb-quiz.png｜https://spacify-jp.github.io/sdb-course/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-wheat-harvest-order-ndvi&utm_content=top#quiz）
+（ここに ban-sdb-quiz.png｜https://satellite-to-decision.com/learn/?utm_source=note&utm_medium=article&utm_campaign=usecase-wheat-harvest-order-ndvi&utm_content=top#quiz）
 
 ## どんな使い方か
 
@@ -44,7 +44,7 @@
 
 **衛星では分からないこと**
 
-- **穂水分の値そのもの**。NDVIは色と葉の量の指標で、水分計ではありません。従来法の「穂水分40%を成熟期とし、1日1.5%の低下で日数を予測する」[2]という判断を、衛星が直接置き換えるわけではありません【要確認】
+- **穂水分の値そのもの**。NDVIは色と葉の量の指標で、水分計ではありません。従来法の「穂水分40%を成熟期とし、1日1.5%の低下で日数を予測する」[2]という判断を、衛星が直接置き換えるわけではありません
 - **乾燥機の受け入れ能力と、天気の見通し**。順番の最終判断は、施設の能力と予報を見て人が行います
 
 ## （仮）自社の業務に入れるなら

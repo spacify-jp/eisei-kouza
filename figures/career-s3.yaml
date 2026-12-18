@@ -1,32 +1,74 @@
 # 転職向けの動画「今の経験は、宇宙業界のどの仕事に当たるか」（career-s3）の図。事実は台本と、sdb-course の無料の「宇宙業界の仕事入門」ステップ3にあるものだけ。
+# 2026-12-10：箱と矢印の図をやめ、絵を描く型（illust）に描き直した（佐藤さんの決定）
 figures:
   - id: map
-    type: cards
-    alt: 今の経験と、近い衛星データの仕事。法人営業は衛星データ・解析サービスの営業、企画・事業開発は新しい用途の事業づくり、データ分析・GISは解析と成果物づくり、法務・調達・購買は契約とライセンス
-    columns: 2
-    items:
-      - title: 法人営業
-        text: → 衛星データ・解析サービスの営業
+    type: illust
+    cols: 2
+    nobadge: true
+    height: 210
+    alt: 今の経験と、近い衛星データの仕事。法人営業は衛星データ・解析サービスの営業、企画・事業開発は新しい用途の事業づくりと実証の企画、データ分析・GISは解析と成果物づくり、法務・調達・購買は契約、ライセンス、国の制度への対応
+    note: 会社や職種によって中身は違う。考える手がかりとしての目安
+    panels:
+      - bg: office
+        ground: floor
+        caption: "法人営業 → データと解析の営業"
         role: human
-      - title: 企画・事業開発
-        text: → 新しい用途の事業づくり、実証の企画
-      - title: データ分析・GIS
-        text: → 解析、成果物づくり
-      - title: 法務・調達・購買
-        text: → 契約、ライセンス、国の制度への対応
+        art:
+          - {a: person, x: .2, y: .98, pose: point, face: smile, shirt: "#12314f", size: 1.3}
+          - {a: board, x: .55, y: .55, size: .8}
+          - {a: person, x: .85, y: .98, pose: think, face: flat, shirt: "#8a949c", hair: long, skin: 1, size: 1.2, flip: true}
+          - {a: satellite, x: .55, y: .2, size: .6}
+      - bg: day
+        ground: farm
+        caption: "企画・事業開発 → 新しい用途"
+        role: gold
+        art:
+          - {a: bulb, x: .25, y: .3, size: .8}
+          - {a: person, x: .3, y: .98, pose: cheer, face: happy, shirt: "#ff6b2c", size: 1.3}
+          - {a: field, x: .72, y: .9, size: 1}
+          - {a: satellite, x: .78, y: .22, size: .6}
+          - {a: label, x: .7, y: .5, text: "実証の企画", color: navy}
+      - bg: office
+        ground: floor
+        caption: "データ分析・GIS → 解析"
+        role: satellite
+        art:
+          - {a: person, x: .25, y: .98, pose: laptop, face: smile, shirt: "#2f6fb3", hair: bun, skin: 2, size: 1.3}
+          - {a: map, x: .65, y: .55, size: .9}
+          - {a: magnifier, x: .85, y: .8, size: .6}
+          - {a: satellite, x: .82, y: .2, size: .55}
+      - bg: office
+        ground: floor
+        caption: "法務・調達・購買 → 契約"
+        role: none
+        art:
+          - {a: doc, x: .25, y: .6, size: .9, stamp: true, title: 契約}
+          - {a: law, x: .55, y: .55, size: .8}
+          - {a: person, x: .82, y: .98, pose: hold, face: flat, shirt: "#3f8f4a", size: 1.3, flip: true}
+          - {a: label, x: .45, y: .18, text: "ライセンス・国の制度", color: navy}
 
   - id: split
-    type: split
-    alt: 対応表の見方。近い仕事は今の経験で話せること、足しておきたい知識は自分で学ぶこと。法人営業の例では、課題を聞いて提案する力はすでにあり、足りないのはデータの種類と価格の決まり方
-    link: ＋
-    left:
-      title: 今の経験で話せること
-      items:
-        - お客さんの課題を聞く
-        - 提案する
-    right:
-      title: 自分で学ぶこと
-      items:
-        - データの種類と選び方
-        - 価格の決まり方
+    type: illust
+    between: "＋"
+    alt: 対応表の見方。近い仕事は今の経験で話せること、足しておきたい知識は自分で学ぶこと。法人営業の例では、課題を聞いて提案する力はすでにあり、足りないのはデータの種類と選び方、価格の決まり方
     note: 法人営業から、衛星データの営業に移る場合の例
+    panels:
+      - bg: office
+        ground: floor
+        caption: "今の経験で話せること"
+        role: human
+        art:
+          - {a: person, x: .25, y: .98, pose: point, face: smile, shirt: "#12314f", size: 1.1, say: "お困りごとは？"}
+          - {a: person, x: .78, y: .98, pose: think, face: worried, shirt: "#8a949c", hair: long, skin: 1, size: 1, flip: true}
+          - {a: doc, x: .55, y: .72, size: .5, title: 提案}
+          - {a: check, x: .9, y: .2, size: .5, ok: true}
+      - bg: day
+        ground: grass
+        caption: "自分で学ぶこと"
+        role: gold
+        art:
+          - {a: books, x: .2, y: .9, size: .8}
+          - {a: person, x: .5, y: .98, pose: laptop, face: smile, shirt: "#ff6b2c", size: 1}
+          - {a: satellite, x: .8, y: .2, size: .6}
+          - {a: coins, x: .85, y: .92, size: .55}
+          - {a: label, x: .45, y: .22, text: "データの種類・価格", color: navy}

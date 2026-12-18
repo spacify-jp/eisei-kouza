@@ -1,0 +1,53 @@
+衛星データ入門：費用は3つに分ける｜無償と商用の違い、買う前の5手順
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-data-cost&utm_content=top#quiz
+
+■ この動画の内容
+衛星データを仕事で使うときの費用は、画像の値段だけでは決まりません。データ代、解析、現地の確認の3つに分けて考えます。無償データと商用データの違い、すでに撮られた画像（アーカイブ）とこれから撮る注文（新規撮像）の違い、買う前に確かめる4つの利用条件を絵で見て、見積もりの前に書くメモを一緒に作ります。宿題つき。
+
+▶ 章の本文と出典、ケース問題3問は、章のページから
+https://spacify-jp.github.io/eisei-kouza/learn/common/common-data-cost.html?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-data-cost
+
+▶ まず無料の10問力試し（約5分）。サテライトデータビジネス検定の対策講座、第1〜2章も無料
+https://satellite-to-decision.com/learn/#quiz?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-data-cost&utm_content=cert
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-data-cost&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-data-cost&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-data-cost&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-data-cost&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=lecture-common-data-cost&utm_content=about
+
+■ 章立て
+0:00 衛星データの費用は、3つに分けて考える
+0:16 Satellite to Decision とは
+0:41 できるようになること
+1:03 練習問題：販売会社に、最初に確認することは？
+1:27 正解はイ：過去は、過去の画像でしか分からない
+2:07 無償は図書館、商用は書店
+3:00 無償データの条件は、データごとに違う
+3:48 よくある誤解：頼めば、いつでも撮れる？
+4:45 社内で聞ける人がいなくても
+5:01 費用は3つ：データ代、解析、確認
+5:44 価格と同じくらい大切な、4つの利用条件
+6:31 一緒にやってみよう：見積もりの前のメモを5行
+7:17 買うまでの5つの手順
+7:50 宿題：ケース問題 問2
+8:21 宿題を解いたら、章のページで答え合わせ
+8:32 社内で聞ける人がいなくても
+
+■ 出典と表記
+出典：欧州委員会「Copernicus Sentinel data licence」、USGS（Landsatの利用条件、2018年4月の記事）、JAXA「ALOS-2 / PALSAR-2 観測プロダクト」
+出典：ESA「Sentinel-1 Mission」、Tellus「衛星データ一覧」「PALSAR-2_L2.1」、経済産業省の資料（2022年3月、Tellusの整備）
+出典：環境省「地盤沈下観測等における衛星活用マニュアル」（2017年3月）、JAXA「ALOS-2基本観測シナリオ（第4版）」（2025年10月）
+出典：防衛研究所「画像データの購入 仕様書」（2025年9月）、岩手県・高知県の仕様書
+出典：JAXA「だいち4号」事業者募集の質問一覧（2024年10月）、日本宇宙フォーラムの調査（2011年6月）
+町役場の工業団地、測量会社の見積書、5行のメモは作例です（架空）
+音声：AivisSpeech: fumifumi（ACML 1.0）/ Style-Bert-VITS2　案内役：fumifumi
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。

@@ -1,0 +1,108 @@
+# 検定対策の動画「衛星は何のために飛んでいるか（観測・気象・通信）」（exam-ch02-s1）の図。事実は台本と講座の第2章 s1 にあるものだけ。
+# 動画の図は絵で描く（illust。2026-12-10 佐藤さんの決定）
+figures:
+  - id: roles
+    type: illust
+    cols: 2
+    alt: 衛星の役目の例を4つの絵で。地球観測衛星は多くが低軌道から地表や海を細かく測る。気象衛星ひまわりは静止軌道から同じ範囲を見続ける（地球観測衛星の一種）。通信衛星は地上どうしの通信や放送を宇宙で中継する。測位衛星は位置を測るための電波を送り、GPSなどがある
+    note: "出どころ：CONSEO衛星データガイドブック（2022年12月）／ESA「Types of orbits」／気象庁"
+    panels:
+      - bg: space
+        ground: none
+        caption: "地球観測：多くは低軌道で細かく"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .86, size: .8}
+          - {a: satellite, x: .5, y: .22, size: .8}
+          - {a: light, from: [.5, .3], to: [.5, .64]}
+          - {a: magnifier, x: .14, y: .5, size: .7}
+          - {a: label, x: .78, y: .14, text: "地表・海・大気", color: navy}
+      - bg: space
+        ground: none
+        caption: "気象（観測の一種）：静止軌道"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .78, size: .95}
+          - {a: satellite, x: .5, y: .14, size: .6}
+          - {a: cloud, x: .32, y: .58, size: .8}
+          - {a: cloud, x: .68, y: .64, size: .6}
+          - {a: label, x: .8, y: .22, text: "ひまわり", color: warm}
+      - bg: day
+        ground: sea
+        caption: "通信：地上どうしを中継"
+        role: human
+        art:
+          - {a: satellite, x: .5, y: .16, size: .7}
+          - {a: station, x: .16, y: .92, size: .8}
+          - {a: ship, x: .8, y: .92, size: .6}
+          - {a: radar, from: [.18, .62], to: [.46, .22], size: .5}
+          - {a: radar, from: [.54, .22], to: [.78, .7], size: .5}
+      - bg: day
+        ground: city
+        caption: "測位：位置を測る（GPSなど）"
+        role: gold
+        art:
+          - {a: satellite, x: .22, y: .16, size: .55}
+          - {a: satellite, x: .78, y: .14, size: .55}
+          - {a: pin, x: .5, y: .74, size: .9}
+          - {a: person, x: .78, y: .98, pose: hold, face: smile, shirt: "#2f6fb3", size: .8, flip: true}
+          - {a: car, x: .3, y: .96, size: .7}
+
+  - id: optical-sar
+    type: illust
+    between: VS
+    alt: 観測する衛星の2つの種類。光学衛星は太陽の光で撮り、画像は人の目で見た景色に近く読み取りやすいが、雲に隠れた所や夜は撮れない。SAR衛星は自分で電波を出して測るので雲を通して夜でも撮れるが、画像の見え方が写真と違い、読み取りに慣れが要る
+    note: "出どころ：講座の第2章 ステップ1の本文（センサの違いは第4章）"
+    panels:
+      - bg: day
+        ground: farm
+        caption: "光学：太陽の光で撮る"
+        role: satellite
+        art:
+          - {a: sun, x: .12, y: .14}
+          - {a: satellite, x: .58, y: .14, kind: optical, size: .8}
+          - {a: light, from: [.58, .22], to: [.55, .8]}
+          - {a: cloud, x: .5, y: .44, size: 1.2}
+          - {a: person, x: .16, y: .98, pose: think, face: worried, shirt: "#ff6b2c", size: .85, say: "雲で見えない…"}
+      - bg: night
+        ground: farm
+        caption: "SAR：自分で電波を出す"
+        role: satellite
+        art:
+          - {a: moon, x: .14, y: .14}
+          - {a: satellite, x: .6, y: .14, kind: sar, size: .8}
+          - {a: radar, from: [.58, .22], to: [.5, .78], size: .8}
+          - {a: cloud, x: .5, y: .44, size: 1.2}
+          - {a: check, x: .86, y: .36, size: .8}
+          - {a: label, x: .6, y: .88, text: "雲を通し、夜も撮れる", color: warm}
+
+  - id: geo-delay
+    type: illust
+    between: VS
+    alt: 通信衛星の2つの置き方。静止軌道の通信衛星は見渡しが利くが、地上から静止衛星を経て別の地上局に届くまで電波は少なくとも約7万2千km走り、1回の中継で約0.24秒かかる。低軌道の通信網は地面に近いので遅れが小さい一方、1機から見える範囲が狭く通り過ぎていくので、多数の衛星を網のように並べる
+    note: "出どころ：ESA「Types of orbits」／JAXA「地球観測衛星の基礎知識」。0.24秒は講座の本文の計算（約7万2千km÷光の速さ）"
+    panels:
+      - bg: space
+        ground: none
+        caption: "静止軌道：1回の中継で約0.24秒"
+        role: none
+        art:
+          - {a: satellite, x: .5, y: .12, size: .6}
+          - {a: earth, x: .5, y: .92, size: .7}
+          - {a: station, x: .16, y: .99, size: .5}
+          - {a: station, x: .84, y: .99, size: .5, flip: true}
+          - {a: radar, from: [.14, .8], to: [.3, .44], size: .35}
+          - {a: radar, from: [.7, .44], to: [.86, .8], size: .35}
+          - {a: big, x: .5, y: .44, text: "0.24", unit: 秒, size: .75}
+      - bg: space
+        ground: none
+        caption: "低軌道：多数を網のように"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .8, size: .95}
+          - {a: orbit, x: .5, y: .66, size: .95}
+          - {a: satellite, x: .14, y: .5, size: .4}
+          - {a: satellite, x: .36, y: .36, size: .4}
+          - {a: satellite, x: .64, y: .34, size: .4}
+          - {a: satellite, x: .86, y: .48, size: .4}
+          - {a: label, x: .5, y: .12, text: "遅れは小さい", color: warm}

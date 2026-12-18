@@ -153,11 +153,3 @@ AIが書いたコードの抜粋と、その説明から、5つの塊と12項目
 2. ESA「S2 Processing」SentiWiki（QUANTIFICATION_VALUEは10000。ずらしは処理の版04.00から、2022年1月25日に導入。シーン分類の表：3が雲の影、4が植物、5が植物以外、6が水、8と9が雲、10が薄い雲） <https://sentiwiki.copernicus.eu/web/s2-processing>
 3. 米国地質調査所（USGS）「How do I use a scale factor with Landsat Level-2 science products?」（Collection 2の地表反射率は、画素の値×0.0000275−0.2） <https://www.usgs.gov/faqs/how-do-i-use-scale-factor-landsat-level-2-science-products>
 4. 農研機構 農村工学研究部門「Sentinel-2衛星データを用いた水田の取水開始時期の把握手法」（2019年8月。2018年4月8日〜6月7日に24回の観測、うち晴天8回） <https://www.naro.go.jp/publicity_report/publication/files/Sentinel-2_man_2.pdf>
-
-## 要確認
-
-公開前に、専門家の確認が必要な箇所です。
-
-- **ずらしの適用範囲**：出典2は、ずらしが処理の版04.00から2022年1月25日に導入されたとしています。それより前の観測分も、後の再処理で版04.00以降になっていることがあります。「2022年1月25日に始まりました」の表現が、再処理されたデータの読者に誤解を与えないか確認してください
-- **12項目の観点の並び**：共通の観点12項目は、この教材の章の型（`patterns/chapter_types/codex.md`）の一覧をもとに、見る塊を割り当てたものです。業界の標準ではなく、この教材の決まりです。本文でその旨を明示する必要があるか確認してください
-- **例1の「負の小さな値」**：Sentinel-2の画素の値（10000倍の整数）にLandsatの決まりを当てたときの振る舞いを、計算の筋道から書いています。実際の値で確かめた記述ではありません

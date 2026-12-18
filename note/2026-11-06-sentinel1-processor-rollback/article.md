@@ -59,21 +59,3 @@ Sentinel-1 は、無償で公開されているレーダー衛星で[6]、地盤
 6. ESA「Time to say goodbye to Sentinel-1A」 https://www.esa.int/Applications/Observing_the_Earth/Copernicus/Sentinel-1/Time_to_say_goodbye_to_Sentinel-1A
 7. Sentinel-1 MPC「Quality Disclaimers」 https://sar-mpc.eu/disclaimers/
 8. Copernicus Data Space Ecosystem「Copernicus Sentinel-1D Data Unavailability on 26 October 2026」（2026年10月27日、更新あり） https://dataspace.copernicus.eu/news/2026-10-27-copernicus-sentinel-1d-data-unavailability-26-october-2026
-
-## 要確認
-
-公開前に、原文と照合してください。
-
-- **品質の注意書きの422番と423番は、この下書きの作成時に機械で開けませんでした**（https://sar-mpc.eu/disclaimers/422/ と https://sar-mpc.eu/disclaimers/423/ 。出典1の本文にあるリンクです）。問題の中身、対象の衛星と期間は確かめていません。本文では「知らせの本文には書かれていません」とだけ書いています。公開前に2件を開き、対象が日本の陸域の標準の製品（IWモード）に関係するかどうかを確かめてください。関係がはっきりすれば、「まだ言えません」の段落を書き換えられます
-- 「前の版の 4.0.3 に一時的に戻した」「理由は注意書き422番と423番で報告された品質の問題」「新しい版が動き出したら知らせる」は出典1の記述です（temporarily rolled back to the previous version 4.0.3）。出典1には、戻す前の版が 4.1.1 だとは書かれていません。「4.1.1 から戻した」は、出典3（10月21日に 4.1.1 が運用に入った）と出典1（前の版の 4.0.3 に戻した）を合わせた読みです
-- 戻した知らせの日付は、出典2では10月29日（14時19分の掲載。時刻が世界時かどうかは書かれていません）、出典1では10月30日です。戻した作業そのものの日時は、どちらにも書かれていません。「更新から8日以内」「遅くとも10月29日まで」は、出典3の10月21日と出典2の10月29日からの計算です
-- 「10月21日に運用に入った」「版の番号 4.1.1 が製品の付属情報に記録される」は出典3の記述です（deployed on 21st of October 2026 / tag version 4.1.1 of the operational processor in the corresponding product metadata）
-- 「Sentinel-1D で10月28日から29日のデータが取り戻せない」は出典4の記述です（A Satellite issue affected Sentinel-1D from 28-10-2026 to 29-10-2026 / an unrecoverable loss of data）。出典2では、10月28日の世界時21時30分ごろから、29日の15時29分までとされています。10月30日の時事解説では、この件を【要確認】としていました。あちらの記事の差し替えも検討してください
-- 「10月26日から27日の欠け」は出典8の記述です（A Satellite issue affected Sentinel-1D from 26-10-2026 to 27-10-2026, inducing an unrecoverable loss of data）。出典2では、26日の世界時16時20分から、27日の17時32分までとされています。「1週間で2回目」は、出典8と出典4の日付からの数え方です
-- 「11月1日の世界時10時46分ごろから、Sentinel-1、2、3 の配信に遅れ」「撮ったデータの一部」「原因は調査中」は出典5の記述です（a degradation in data timeliness / a subset of the acquired data）。「データが失われたとは書かれていません」は、出典5に損失の記述がないことによります。失われていない、と書かれているわけではありません。日本時間（19時46分ごろ）は、こちらで換算しました。出典2の11月1日の掲載分は、題名では 1C、1D、2B、2C、3A、3B の6機、本文では 3C を加えた7機を挙げています。本文では機数を書いていません。公開時点で復旧の知らせが出ていれば、差し替えてください
-- 「無償で公開されている」は出典6の記述によります（Sentinel のデータは無償で、誰でも使える形で公開されている、という趣旨の文）。出典6には発表日が書かれていません
-- 「品質の注意書きは、対象の衛星と期間、状態が1件ごとに載る」は、出典7の一覧の形からの説明です。機械で読めた一覧には、422番と423番は含まれていませんでした。SAR-MPC を「Sentinel-1 の製品の品質を見ている組織」と書いたのは、この記事での言い換えです。正式な名前と役割を、出典7のサイトで確かめてください
-- 「版がもう一度変わると読めます」は、出典1の「一時的に（temporarily）」と「新しい版が動き出したら知らせる（once the new processor version is activated）」からの読みです
-- 「地盤変位の監視は、同じ場所を繰り返し撮った画像を並べて傾向を見る」「届く早さを当てにする使い方では、遅れが納期に響く」は一般的な説明で、出典にそのままの記述はありません
-- 日本語の訳語（「処理ソフト」「品質の注意書き」「取り戻せない損失」）は、この記事での言い換えです。原文は processor、quality disclaimer、unrecoverable loss of data です
-- この下書きは、原文を機械で読み取った内容をもとに書いています。数字と言い回しを原文で確かめてください
