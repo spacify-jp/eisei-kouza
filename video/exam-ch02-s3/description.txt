@@ -1,0 +1,47 @@
+軌道の傾きと太陽同期軌道とは｜サテライトデータビジネス検定 第2章③
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s3&utm_content=top#quiz
+
+■ この動画の内容
+サテライトデータビジネス検定の第2章、ステップ3です。軌道の傾きは、衛星の真下の点がどこまで北や南へ行けるかを決めます。傾き約51.6度のISS、35度のTRMM、北極と南極の近くを通る極軌道を比べたうえで、地球観測でよく使う太陽同期軌道が、同じ緯度の上空を毎回同じ地方時に通る仕組みと、静止軌道との見分け方を、データを使う側の目で解説します。
+
+▶ 宿題の手がかりと本文・出典は、無料の講座の第2章 ステップ3で（ログイン不要）
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s3#ch02/s3
+
+▶ 無料の講座のトップ（第1〜2章と10問の力試し）
+https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s3
+
+▶ Kindle 版の教科書（1,980円）
+https://satellite-to-decision.com/book/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s3
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s3&utm_content=about-3
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s3&utm_content=about-4
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s3&utm_content=about-5
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s3&utm_content=about-6
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s3&utm_content=about
+
+■ 章立て
+0:00 毎回同じ時刻に撮れる軌道とは？
+0:18 この動画で押さえること
+0:37 軌道の傾きで、届く緯度が決まる
+1:25 太陽同期軌道は、毎回同じ地方時
+2:28 よくある誤解、静止軌道と同じ？
+3:03 練習問題
+3:29 正解はイ
+3:59 宿題
+4:32 続きは、無料の講座で
+
+■ 出典と表記
+出典　NASA Earth Observatory「Catalog of Earth Satellite Orbits」／ESA「Types of orbits」
+出典　JAXA 第一宇宙技術部門「地球観測衛星の基礎知識」
+出典　ESA「S2 Mission」（SentiWiki）／NASA「Landsat 9」（ミッションの概要）
+傾き・高さ・時刻の数字は章の本文のもの（各出典で確認済み）で、作例ではない
+音声：AivisSpeech: Lux（ACML 1.0）/ Style-Bert-VITS2　案内役：Lux
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
