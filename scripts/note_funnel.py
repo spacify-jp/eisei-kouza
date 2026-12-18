@@ -179,6 +179,9 @@ def check(folder: Path, c, pub_keys):
         mark.append(f"題名が長い（{len(ttl)}字。{TITLE_MAX}字まで。だれ向け・数字・得られるものを残して削る）")
     if ttl and not re.search(r"[0-9０-９一二三四五六七八九十]", ttl):
         mark.append("題名に数字が無い（本文にある数字か「3つ」などを入れると一覧で選ばれやすい）")
+    # 題名の軸（2026-12-19 佐藤さんの決定）：「衛星データ」と「AI」がよく検索されるので、題名は「衛星データ」を軸に、できれば「衛星データ × AI」
+    if ttl and "衛星データ" not in ttl:
+        mark.append("題名に「衛星データ」が無い（題名は「衛星データ」を軸に。中身に AI があれば「衛星データ×AI」。通信・測位・検定名が主役で不自然なときだけ無くてよい）")
     if meta.get("tags") and not any(str(x).lstrip("#") in BROAD_TAGS for x in meta["tags"]):
         mark.append(f"広く読まれているタグが無い（{'・'.join(BROAD_TAGS[:8])} などから中身に合うものを1つ）")
     if meta.get("scene") not in (1, 2, 3, 4):
