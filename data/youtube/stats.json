@@ -1,27 +1,27 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "channels": {
   "ja": {
    "name": "Satellite to Decision JP",
-   "subscribers": 84,
-   "views": 412,
-   "videos": 73,
+   "subscribers": 85,
+   "views": 425,
+   "videos": 75,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
-     "source": "RELATED_VIDEO",
-     "views": 80,
-     "minutes": 107
-    },
-    {
      "source": "SUBSCRIBER",
      "views": 73,
-     "minutes": 6
+     "minutes": 5
+    },
+    {
+     "source": "RELATED_VIDEO",
+     "views": 73,
+     "minutes": 105
     },
     {
      "source": "YT_SEARCH",
-     "views": 34,
+     "views": 38,
      "minutes": 13
     },
     {
@@ -31,8 +31,8 @@
     },
     {
      "source": "NO_LINK_OTHER",
-     "views": 17,
-     "minutes": 47
+     "views": 18,
+     "minutes": 48
     },
     {
      "source": "EXT_URL",
@@ -51,10 +51,10 @@
     }
    ],
    "last_28d": {
-    "views": 246,
-    "subscribersGained": 3,
+    "views": 244,
+    "subscribersGained": 4,
     "subscribersLost": 0,
-    "averageViewPercentage": 12.770000000000001
+    "averageViewPercentage": 13.54
    },
    "search_terms_28d": [
     {
@@ -75,15 +75,15 @@
   "en": {
    "name": "Satellite to Decision ",
    "subscribers": 1,
-   "views": 235,
+   "views": 237,
    "videos": 46,
    "unanswered_comments": "取れない（HTTP 403）。videos[].comments の件数で代える",
    "ctr": "API に無い（Studio で見る）",
    "traffic_28d": [
     {
      "source": "YT_SEARCH",
-     "views": 89,
-     "minutes": 27
+     "views": 92,
+     "minutes": 26
     },
     {
      "source": "RELATED_VIDEO",
@@ -92,7 +92,7 @@
     },
     {
      "source": "NO_LINK_OTHER",
-     "views": 8,
+     "views": 9,
      "minutes": 6
     },
     {
@@ -122,10 +122,10 @@
     }
    ],
    "last_28d": {
-    "views": 193,
-    "subscribersGained": 0,
+    "views": 197,
+    "subscribersGained": 1,
     "subscribersLost": 0,
-    "averageViewPercentage": 13.48
+    "averageViewPercentage": 12.990000000000002
    },
    "search_terms_28d": [
     {
@@ -154,7 +154,7 @@
    "published": "2026-11-16",
    "yt_title": "衛星データ解析のAIへの頼み方：指示に必ず入れる7項目と、途中の値で確かめる型",
    "duration": "PT15M9S",
-   "views": 51,
+   "views": 52,
    "likes": 0,
    "comments": 0,
    "minutes": 54,
@@ -213,25 +213,25 @@
    "likes": 0,
    "comments": 0,
    "minutes": 21,
-   "avg_view_sec": 95,
-   "avg_view_pct": 22.6,
-   "subs_gained": 0,
+   "avg_view_sec": 89,
+   "avg_view_pct": 21.1,
+   "subs_gained": 1,
    "subs_lost": 0,
    "retention": {
     "0.05": [
-     0.615,
-     0.077
+     0.571,
+     0.067
     ],
     "0.25": [
-     0.231,
-     0.358
+     0.214,
+     0.353
     ],
     "0.5": [
-     0.231,
+     0.214,
      0.471
     ],
     "0.95": [
-     0.077,
+     0.071,
      0.482
     ]
    }
@@ -358,8 +358,8 @@
    "likes": 0,
    "comments": 0,
    "minutes": 17,
-   "avg_view_sec": 172,
-   "avg_view_pct": 19.8,
+   "avg_view_sec": 147,
+   "avg_view_pct": 17.0,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -372,7 +372,7 @@
    "published": "2026-11-15",
    "yt_title": "衛星データで農地パトロールの筆を約50%減らす：農業委員会の5つの手順と限界",
    "duration": "PT15M6S",
-   "views": 13,
+   "views": 14,
    "likes": 0,
    "comments": 0,
    "minutes": 28,
@@ -683,7 +683,7 @@
    "comments": 0,
    "minutes": 0,
    "avg_view_sec": 1,
-   "avg_view_pct": 0.4,
+   "avg_view_pct": 0.3,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -796,6 +796,42 @@
    "subs_lost": 0
   },
   {
+   "vid": "exam-ch01-s1",
+   "id": "lVnv4Zob2A8",
+   "title": "宇宙開発の歴史を5分で｜サテライトデータビジネス検定 第1章①",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-08",
+   "yt_title": "宇宙開発の歴史を5分で｜サテライトデータビジネス検定 第1章①",
+   "duration": "PT5M45S",
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 0,
+   "avg_view_pct": 0,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "exam-ch01-s3",
+   "id": "OnK5HeHTW64",
+   "title": "宇宙条約とISSの国際協力｜サテライトデータビジネス検定 第1章③",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-09",
+   "yt_title": "宇宙条約とISSの国際協力｜サテライトデータビジネス検定 第1章③",
+   "duration": "PT4M54S",
+   "views": 5,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 10,
+   "avg_view_pct": 3.6,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-codex-5-21-atmospheric-gas",
    "id": "Ku0xHd0Dflo",
    "title": "衛星データで都市の二酸化窒素を見る：Sentinel-5Pの月平均は何日分か",
@@ -868,6 +904,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "exam-ch01-s8",
+   "id": "HUw-iMhQFFQ",
+   "title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-15",
+   "yt_title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
+   "duration": "PT6M37S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 36,
+   "avg_view_pct": 9.1,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "lecture-agri-harvest-order",
    "id": "KGR3pjrLMpc",
    "title": "衛星データで刈り取りの順番を決める：成熟期マップの5つの手順と5つの限界",
@@ -897,10 +951,10 @@
    "views": 4,
    "likes": 0,
    "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 18,
-   "avg_view_pct": 2.4,
-   "subs_gained": 0,
+   "minutes": 1,
+   "avg_view_sec": 25,
+   "avg_view_pct": 3.3,
+   "subs_gained": 1,
    "subs_lost": 0
   },
   {
@@ -1008,6 +1062,24 @@
    "minutes": 5,
    "avg_view_sec": 84,
    "avg_view_pct": 28.1,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "usecase-aquaculture-ocean-data-en",
+   "id": "7kaXrpmdf_8",
+   "title": "Daily satellite ocean data maps for aquaculture feeding decisions",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-27",
+   "yt_title": "Daily satellite ocean data maps for aquaculture feeding decisions",
+   "duration": "PT6M24S",
+   "views": 4,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 2,
+   "avg_view_pct": 0.6,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1156,24 +1228,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "exam-ch01-s3",
-   "id": "OnK5HeHTW64",
-   "title": "宇宙条約とISSの国際協力｜サテライトデータビジネス検定 第1章③",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-09",
-   "yt_title": "宇宙条約とISSの国際協力｜サテライトデータビジネス検定 第1章③",
-   "duration": "PT4M54S",
-   "views": 3,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 0,
-   "avg_view_sec": 10,
-   "avg_view_pct": 3.6,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
    "vid": "lecture-agri-carbon-credit",
    "id": "mts4mYLC7BM",
    "title": "衛星データで中干しの延長を証明できるか：J-クレジットの証拠と5つの限界",
@@ -1318,20 +1372,20 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-aquaculture-ocean-data-en",
-   "id": "7kaXrpmdf_8",
-   "title": "Daily satellite ocean data maps for aquaculture feeding decisions",
-   "channel": "en",
+   "vid": "usecase-cems-earthquake-damage-grading",
+   "id": "mnMoCZlIFQM",
+   "title": "衛星データで地震の被害を地図に：トルコ地震、初動40時間、建物・街区4,042",
+   "channel": "ja",
    "kind": "usecase",
-   "published": "2026-11-27",
-   "yt_title": "Daily satellite ocean data maps for aquaculture feeding decisions",
-   "duration": "PT6M24S",
+   "published": "2026-12-04",
+   "yt_title": "衛星データで地震の被害を地図に：トルコ地震、初動40時間、建物・街区4,042",
+   "duration": "PT8M29S",
    "views": 3,
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 2,
-   "avg_view_pct": 0.6,
+   "avg_view_sec": 41,
+   "avg_view_pct": 8.1,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1372,6 +1426,24 @@
    "subs_lost": 0
   },
   {
+   "vid": "usecase-nakaboshi-flooding-check-en",
+   "id": "cJT0CpisgPU",
+   "title": "Checking rice-paddy carbon credits with satellite SAR",
+   "channel": "en",
+   "kind": "usecase",
+   "published": "2026-11-28",
+   "yt_title": "Checking rice-paddy carbon credits with satellite SAR",
+   "duration": "PT6M40S",
+   "views": 3,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 59,
+   "avg_view_pct": 14.8,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
    "vid": "usecase-soil-carbon-credit-remote-sensing-en",
    "id": "L6xfq6OqJ4I",
    "title": "Soil carbon credits from satellites and AI: 3.03 million credits in Mexico",
@@ -1400,17 +1472,58 @@
    "duration": "PT5M10S",
    "views": 2,
    "likes": 0,
-   "comments": 0
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 11,
+   "avg_view_pct": 3.8,
+   "subs_gained": 0,
+   "subs_lost": 0
   },
   {
-   "vid": "exam-ch01-s1",
-   "id": "lVnv4Zob2A8",
-   "title": "宇宙開発の歴史を5分で｜サテライトデータビジネス検定 第1章①",
+   "vid": "exam-ch01-s2",
+   "id": "uDNKyDulvpM",
+   "title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
    "channel": "ja",
    "kind": "exam",
    "published": "2026-12-08",
-   "yt_title": "宇宙開発の歴史を5分で｜サテライトデータビジネス検定 第1章①",
-   "duration": "PT5M45S",
+   "yt_title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
+   "duration": "PT4M56S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 0,
+   "avg_view_sec": 23,
+   "avg_view_pct": 8.0,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "exam-ch01-s4",
+   "id": "Cwff9m8xUQk",
+   "title": "ランドサット無償化と災害チャータ｜サテライトデータビジネス検定 第1章④",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-10",
+   "yt_title": "ランドサット無償化と災害チャータ｜サテライトデータビジネス検定 第1章④",
+   "duration": "PT6M15S",
+   "views": 2,
+   "likes": 0,
+   "comments": 0,
+   "minutes": 1,
+   "avg_view_sec": 95,
+   "avg_view_pct": 25.3,
+   "subs_gained": 0,
+   "subs_lost": 0
+  },
+  {
+   "vid": "exam-ch01-s5",
+   "id": "Cm0tQhDWdB4",
+   "title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-12",
+   "yt_title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
+   "duration": "PT6M50S",
    "views": 2,
    "likes": 0,
    "comments": 0,
@@ -1419,19 +1532,6 @@
    "avg_view_pct": 0,
    "subs_gained": 0,
    "subs_lost": 0
-  },
-  {
-   "vid": "exam-ch01-s8",
-   "id": "HUw-iMhQFFQ",
-   "title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-15",
-   "yt_title": "低軌道1kgの打ち上げ費用は20分の1、H3の失敗｜サテライトデータビジネス検定 第1章⑧",
-   "duration": "PT6M37S",
-   "views": 2,
-   "likes": 0,
-   "comments": 0
   },
   {
    "vid": "lecture-agri-municipal-spec",
@@ -1470,20 +1570,20 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-cems-earthquake-damage-grading",
-   "id": "mnMoCZlIFQM",
-   "title": "衛星データで地震の被害を地図に：トルコ地震、初動40時間、建物・街区4,042",
+   "vid": "usecase-amti-island-tracker-reclamation",
+   "id": "v1LJ9cbJXaQ",
+   "title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
    "channel": "ja",
    "kind": "usecase",
-   "published": "2026-12-04",
-   "yt_title": "衛星データで地震の被害を地図に：トルコ地震、初動40時間、建物・街区4,042",
-   "duration": "PT8M29S",
+   "published": "2026-12-15",
+   "yt_title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
+   "duration": "PT9M47S",
    "views": 2,
    "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 41,
-   "avg_view_pct": 8.1,
+   "avg_view_sec": 26,
+   "avg_view_pct": 4.4,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1520,24 +1620,6 @@
    "minutes": 9,
    "avg_view_sec": 286,
    "avg_view_pct": 52.0,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "usecase-nakaboshi-flooding-check-en",
-   "id": "cJT0CpisgPU",
-   "title": "Checking rice-paddy carbon credits with satellite SAR",
-   "channel": "en",
-   "kind": "usecase",
-   "published": "2026-11-28",
-   "yt_title": "Checking rice-paddy carbon credits with satellite SAR",
-   "duration": "PT6M40S",
-   "views": 2,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 1,
-   "avg_view_sec": 59,
-   "avg_view_pct": 14.8,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1588,54 +1670,10 @@
    "duration": "PT6M21S",
    "views": 2,
    "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "exam-ch01-s2",
-   "id": "uDNKyDulvpM",
-   "title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-08",
-   "yt_title": "衛星データはどこが配る？NASA・ESA・JAXA｜サテライトデータビジネス検定 第1章②",
-   "duration": "PT4M56S",
-   "views": 1,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "exam-ch01-s4",
-   "id": "Cwff9m8xUQk",
-   "title": "ランドサット無償化と災害チャータ｜サテライトデータビジネス検定 第1章④",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-10",
-   "yt_title": "ランドサット無償化と災害チャータ｜サテライトデータビジネス検定 第1章④",
-   "duration": "PT6M15S",
-   "views": 1,
-   "likes": 0,
-   "comments": 0,
-   "minutes": 1,
-   "avg_view_sec": 95,
-   "avg_view_pct": 25.3,
-   "subs_gained": 0,
-   "subs_lost": 0
-  },
-  {
-   "vid": "exam-ch01-s5",
-   "id": "Cm0tQhDWdB4",
-   "title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-12",
-   "yt_title": "NASAとH3、国が民間から買う時代へ｜サテライトデータビジネス検定 第1章⑤",
-   "duration": "PT6M50S",
-   "views": 1,
-   "likes": 0,
    "comments": 0,
    "minutes": 0,
-   "avg_view_sec": 0,
-   "avg_view_pct": 0,
+   "avg_view_sec": 11,
+   "avg_view_pct": 2.9,
    "subs_gained": 0,
    "subs_lost": 0
   },
@@ -1656,6 +1694,19 @@
    "avg_view_pct": 2.4,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "exam-ch01-tf",
+   "id": "wkETd9Mvkmw",
+   "title": "ISSは米国が単独？よくある誤解4問｜サテライトデータビジネス検定 第1章⑨",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-16",
+   "yt_title": "ISSは米国が単独？よくある誤解4問｜サテライトデータビジネス検定 第1章⑨",
+   "duration": "PT5M8S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "lecture-agri-service-selection",
@@ -1692,6 +1743,19 @@
    "avg_view_pct": 0,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "lecture-codex-6-25-briefing-vendors",
+   "id": "9bkcf7z6LVA",
+   "title": "衛星データ解析の依頼文：AIの「精度95%・検収30日」の落とし穴",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-15",
+   "yt_title": "衛星データ解析の依頼文：AIの「精度95%・検収30日」の落とし穴",
+   "duration": "PT12M39S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "report-infra-cases-overseas-en",
@@ -1748,19 +1812,6 @@
    "subs_lost": 0
   },
   {
-   "vid": "usecase-amti-island-tracker-reclamation",
-   "id": "v1LJ9cbJXaQ",
-   "title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
-   "channel": "ja",
-   "kind": "usecase",
-   "published": "2026-12-15",
-   "yt_title": "衛星データ入門：南シナ海の約70の岩礁と90超の拠点を画像で追う",
-   "duration": "PT9M47S",
-   "views": 1,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "vid": "usecase-chusankan-patrol-en",
    "id": "idBYuxwbwVY",
    "title": "Cutting field patrols in half with satellites",
@@ -1795,6 +1846,19 @@
    "avg_view_pct": 0,
    "subs_gained": 0,
    "subs_lost": 0
+  },
+  {
+   "vid": "usecase-eu-cap-area-monitoring",
+   "id": "m1L99Fn6zEE",
+   "title": "衛星データ入門：アイルランドは農業補助金の約110万区画を3色で判定",
+   "channel": "ja",
+   "kind": "usecase",
+   "published": "2026-12-16",
+   "yt_title": "衛星データ入門：アイルランドは農業補助金の約110万区画を3色で判定",
+   "duration": "PT11M7S",
+   "views": 1,
+   "likes": 0,
+   "comments": 0
   },
   {
    "vid": "usecase-global-renewables-watch-en",
@@ -1882,19 +1946,6 @@
    "comments": 0
   },
   {
-   "vid": "exam-ch01-tf",
-   "id": "wkETd9Mvkmw",
-   "title": "ISSは米国が単独？よくある誤解4問｜サテライトデータビジネス検定 第1章⑨",
-   "channel": "ja",
-   "kind": "exam",
-   "published": "2026-12-16",
-   "yt_title": "ISSは米国が単独？よくある誤解4問｜サテライトデータビジネス検定 第1章⑨",
-   "duration": "PT5M8S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
    "vid": "exam-ch02-s1",
    "id": "gu9jsS7FODM",
    "title": "衛星の役目と軌道、観測・気象・通信｜サテライトデータビジネス検定 第2章①",
@@ -1908,6 +1959,19 @@
    "comments": 0
   },
   {
+   "vid": "exam-ch02-s2",
+   "id": "314DQi-jzdY",
+   "title": "低軌道・中軌道・静止軌道の違い｜サテライトデータビジネス検定 第2章②",
+   "channel": "ja",
+   "kind": "exam",
+   "published": "2026-12-17",
+   "yt_title": "低軌道・中軌道・静止軌道の違い｜サテライトデータビジネス検定 第2章②",
+   "duration": "PT4M33S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
    "vid": "lecture-codex-4-18-ml-classification",
    "id": "E1SrDnL0c3A",
    "title": "衛星データの機械学習による分類：確認用で99.8%が出たら、答えが漏れている",
@@ -1916,19 +1980,6 @@
    "published": "2026-12-04",
    "yt_title": "衛星データの機械学習による分類：確認用で99.8%が出たら、答えが漏れている",
    "duration": "PT21M31S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "lecture-codex-6-25-briefing-vendors",
-   "id": "9bkcf7z6LVA",
-   "title": "衛星データ解析の依頼文：AIの「精度95%・検収30日」の落とし穴",
-   "channel": "ja",
-   "kind": "lecture",
-   "published": "2026-12-15",
-   "yt_title": "衛星データ解析の依頼文：AIの「精度95%・検収30日」の落とし穴",
-   "duration": "PT12M39S",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -1955,6 +2006,19 @@
    "published": "2026-12-16",
    "yt_title": "衛星データ入門：費用は3つに分ける｜無償と商用の違い、買う前の5手順",
    "duration": "PT8M50S",
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  {
+   "vid": "lecture-common-optical-sar",
+   "id": "wfBzPRXGAPY",
+   "title": "衛星データ入門：光学とSARの違いと選び方、3つの問いで決める",
+   "channel": "ja",
+   "kind": "lecture",
+   "published": "2026-12-17",
+   "yt_title": "衛星データ入門：光学とSARの違いと選び方、3つの問いで決める",
+   "duration": "PT6M25S",
    "views": 0,
    "likes": 0,
    "comments": 0
@@ -1994,19 +2058,6 @@
    "published": "2026-11-27",
    "yt_title": "Mapping coral reef habitats with free satellite data",
    "duration": "PT6M18S",
-   "views": 0,
-   "likes": 0,
-   "comments": 0
-  },
-  {
-   "vid": "usecase-eu-cap-area-monitoring",
-   "id": "m1L99Fn6zEE",
-   "title": "衛星データ入門：アイルランドは農業補助金の約110万区画を3色で判定",
-   "channel": "ja",
-   "kind": "usecase",
-   "published": "2026-12-16",
-   "yt_title": "衛星データ入門：アイルランドは農業補助金の約110万区画を3色で判定",
-   "duration": "PT11M7S",
    "views": 0,
    "likes": 0,
    "comments": 0
