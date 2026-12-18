@@ -1,8 +1,10 @@
 {
- "updated": "2026-12-18T09:59+09:00",
+ "updated": "2026-12-19T06:10+09:00",
  "source": "note のダッシュボード（note の集計）",
  "notes": {
-  "nc5401106faeb": 1,
+  "n7420cbcc6cf6": 1,
+  "n035f496e3777": 2,
+  "nc5401106faeb": 2,
   "n8e0317fab5eb": 1,
   "n36a7ab46fcac": 3,
   "n813d4fa9efa5": 3,
@@ -10,7 +12,7 @@
   "n6226068caf0f": 2,
   "nc2a73f265f6f": 5,
   "n8d49bfe81f81": 3,
-  "nedeec984b595": 11,
+  "nedeec984b595": 12,
   "nf5c66b771ebf": 0,
   "n42908ac5eb28": 4,
   "n602d04e5cbbd": 3,
@@ -23,7 +25,7 @@
   "nb533dbedaa01": 3,
   "n72f59bb53776": 0,
   "n230cdd1c275a": 3,
-  "n3b34034f7e5e": 7,
+  "n3b34034f7e5e": 8,
   "n49b0b2b31c98": 3,
   "n7a6a396ed141": 10,
   "n35051efd2386": 0,
@@ -45,9 +47,9 @@
   "ne7fe03d7aa9d": 6,
   "ne7c2753a333a": 6,
   "n7881e51ef784": 4,
-  "ne47239d2dafb": 20,
+  "ne47239d2dafb": 21,
   "nd943eb8f98f4": 4,
-  "nd8cdc2022b7c": 16,
+  "nd8cdc2022b7c": 20,
   "n6cfb56bc506a": 15,
   "nc314921e86a3": 9,
   "n10e1c82feebd": 2,
@@ -60,7 +62,7 @@
   "nb99e9b22fc1a": 3,
   "nac97cc660a21": 15,
   "nad00a6d69ec5": 4,
-  "ncf023ccf0c3d": 6,
+  "ncf023ccf0c3d": 7,
   "nfa4c01a77aed": 1,
   "n7217993837f1": 2,
   "ndced2027f575": 29,
@@ -74,22 +76,62 @@
   "n257002d2178e": 8
  },
  "detail": {
-  "nc5401106faeb": {
+  "n7420cbcc6cf6": {
    "all": {
     "pv": 1,
-    "imp": 17,
-    "likes": 1,
+    "imp": 37,
+    "likes": 0,
     "comments": 0
    },
    "d28": {
     "pv": 1,
-    "imp": 17,
-    "likes": 1,
+    "imp": 37,
+    "likes": 0,
     "comments": 0
    },
    "d7": {
     "pv": 1,
-    "imp": 17,
+    "imp": 37,
+    "likes": 0,
+    "comments": 0
+   }
+  },
+  "n035f496e3777": {
+   "all": {
+    "pv": 2,
+    "imp": 37,
+    "likes": 2,
+    "comments": 0
+   },
+   "d28": {
+    "pv": 2,
+    "imp": 37,
+    "likes": 2,
+    "comments": 0
+   },
+   "d7": {
+    "pv": 2,
+    "imp": 37,
+    "likes": 2,
+    "comments": 0
+   }
+  },
+  "nc5401106faeb": {
+   "all": {
+    "pv": 2,
+    "imp": 25,
+    "likes": 1,
+    "comments": 0
+   },
+   "d28": {
+    "pv": 2,
+    "imp": 25,
+    "likes": 1,
+    "comments": 0
+   },
+   "d7": {
+    "pv": 2,
+    "imp": 25,
     "likes": 1,
     "comments": 0
    }
@@ -97,19 +139,19 @@
   "n8e0317fab5eb": {
    "all": {
     "pv": 1,
-    "imp": 51,
+    "imp": 58,
     "likes": 1,
     "comments": 0
    },
    "d28": {
     "pv": 1,
-    "imp": 51,
+    "imp": 58,
     "likes": 1,
     "comments": 0
    },
    "d7": {
     "pv": 1,
-    "imp": 51,
+    "imp": 58,
     "likes": 1,
     "comments": 0
    }
@@ -117,19 +159,19 @@
   "n36a7ab46fcac": {
    "all": {
     "pv": 3,
-    "imp": 47,
+    "imp": 56,
     "likes": 2,
     "comments": 0
    },
    "d28": {
     "pv": 3,
-    "imp": 47,
+    "imp": 56,
     "likes": 2,
     "comments": 0
    },
    "d7": {
     "pv": 3,
-    "imp": 47,
+    "imp": 56,
     "likes": 2,
     "comments": 0
    }
@@ -137,19 +179,19 @@
   "n813d4fa9efa5": {
    "all": {
     "pv": 3,
-    "imp": 50,
+    "imp": 52,
     "likes": 1,
     "comments": 0
    },
    "d28": {
     "pv": 3,
-    "imp": 50,
+    "imp": 52,
     "likes": 1,
     "comments": 0
    },
    "d7": {
     "pv": 3,
-    "imp": 50,
+    "imp": 52,
     "likes": 1,
     "comments": 0
    }
@@ -236,20 +278,20 @@
   },
   "nedeec984b595": {
    "all": {
-    "pv": 11,
-    "imp": 21,
+    "pv": 12,
+    "imp": 22,
     "likes": 2,
     "comments": 2
    },
    "d28": {
-    "pv": 11,
-    "imp": 21,
+    "pv": 12,
+    "imp": 22,
     "likes": 2,
     "comments": 2
    },
    "d7": {
-    "pv": 11,
-    "imp": 21,
+    "pv": 12,
+    "imp": 22,
     "likes": 2,
     "comments": 2
    }
@@ -269,7 +311,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 19,
+    "imp": 16,
     "likes": 0,
     "comments": 0
    }
@@ -277,13 +319,13 @@
   "n42908ac5eb28": {
    "all": {
     "pv": 4,
-    "imp": 16,
+    "imp": 18,
     "likes": 0,
     "comments": 0
    },
    "d28": {
     "pv": 4,
-    "imp": 16,
+    "imp": 18,
     "likes": 0,
     "comments": 0
    },
@@ -309,7 +351,7 @@
    },
    "d7": {
     "pv": 1,
-    "imp": 15,
+    "imp": 13,
     "likes": 0,
     "comments": 0
    }
@@ -329,7 +371,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 14,
+    "imp": 12,
     "likes": 0,
     "comments": 0
    }
@@ -349,7 +391,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 7,
+    "imp": 6,
     "likes": 0,
     "comments": 0
    }
@@ -369,7 +411,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 13,
+    "imp": 12,
     "likes": 0,
     "comments": 0
    }
@@ -389,7 +431,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 9,
+    "imp": 8,
     "likes": 0,
     "comments": 0
    }
@@ -409,7 +451,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 11,
+    "imp": 10,
     "likes": 0,
     "comments": 0
    }
@@ -429,7 +471,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 12,
+    "imp": 10,
     "likes": 0,
     "comments": 0
    }
@@ -437,19 +479,19 @@
   "nb533dbedaa01": {
    "all": {
     "pv": 3,
-    "imp": 31,
+    "imp": 33,
     "likes": 0,
     "comments": 0
    },
    "d28": {
     "pv": 3,
-    "imp": 31,
+    "imp": 33,
     "likes": 0,
     "comments": 0
    },
    "d7": {
-    "pv": 2,
-    "imp": 16,
+    "pv": 1,
+    "imp": 15,
     "likes": 0,
     "comments": 0
    }
@@ -457,19 +499,19 @@
   "n72f59bb53776": {
    "all": {
     "pv": 0,
-    "imp": 28,
+    "imp": 30,
     "likes": 0,
     "comments": 0
    },
    "d28": {
     "pv": 0,
-    "imp": 28,
+    "imp": 30,
     "likes": 0,
     "comments": 0
    },
    "d7": {
     "pv": 0,
-    "imp": 15,
+    "imp": 16,
     "likes": 0,
     "comments": 0
    }
@@ -477,38 +519,38 @@
   "n230cdd1c275a": {
    "all": {
     "pv": 3,
-    "imp": 34,
+    "imp": 37,
     "likes": 0,
     "comments": 0
    },
    "d28": {
     "pv": 3,
-    "imp": 34,
+    "imp": 37,
     "likes": 0,
     "comments": 0
    },
    "d7": {
     "pv": 0,
-    "imp": 8,
+    "imp": 10,
     "likes": 0,
     "comments": 0
    }
   },
   "n3b34034f7e5e": {
    "all": {
-    "pv": 7,
+    "pv": 8,
     "imp": 170,
     "likes": 7,
     "comments": 0
    },
    "d28": {
-    "pv": 7,
+    "pv": 8,
     "imp": 170,
     "likes": 7,
     "comments": 0
    },
    "d7": {
-    "pv": 0,
+    "pv": 1,
     "imp": 23,
     "likes": 0,
     "comments": 0
@@ -517,19 +559,19 @@
   "n49b0b2b31c98": {
    "all": {
     "pv": 3,
-    "imp": 198,
+    "imp": 211,
     "likes": 8,
     "comments": 0
    },
    "d28": {
     "pv": 3,
-    "imp": 198,
+    "imp": 211,
     "likes": 8,
     "comments": 0
    },
    "d7": {
     "pv": 1,
-    "imp": 63,
+    "imp": 71,
     "likes": 1,
     "comments": 0
    }
@@ -537,19 +579,19 @@
   "n7a6a396ed141": {
    "all": {
     "pv": 10,
-    "imp": 171,
+    "imp": 180,
     "likes": 1,
     "comments": 0
    },
    "d28": {
     "pv": 10,
-    "imp": 171,
+    "imp": 180,
     "likes": 1,
     "comments": 0
    },
    "d7": {
-    "pv": 5,
-    "imp": 41,
+    "pv": 4,
+    "imp": 50,
     "likes": 0,
     "comments": 0
    }
@@ -569,7 +611,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 10,
+    "imp": 9,
     "likes": 0,
     "comments": 0
    }
@@ -589,7 +631,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 8,
+    "imp": 7,
     "likes": 0,
     "comments": 0
    }
@@ -609,7 +651,7 @@
    },
    "d7": {
     "pv": 0,
-    "imp": 8,
+    "imp": 6,
     "likes": 0,
     "comments": 0
    }
@@ -637,19 +679,19 @@
   "ne91d8d057508": {
    "all": {
     "pv": 5,
-    "imp": 120,
+    "imp": 123,
     "likes": 0,
     "comments": 0
    },
    "d28": {
     "pv": 5,
-    "imp": 120,
+    "imp": 123,
     "likes": 0,
     "comments": 0
    },
    "d7": {
     "pv": 0,
-    "imp": 27,
+    "imp": 29,
     "likes": 0,
     "comments": 0
    }
@@ -683,7 +725,7 @@
    },
    "d28": {
     "pv": 1,
-    "imp": 109,
+    "imp": 100,
     "likes": 1,
     "comments": 0
    },
@@ -702,14 +744,14 @@
     "comments": 0
    },
    "d28": {
-    "pv": 4,
-    "imp": 57,
-    "likes": 1,
+    "pv": 3,
+    "imp": 49,
+    "likes": 0,
     "comments": 0
    },
    "d7": {
     "pv": 0,
-    "imp": 4,
+    "imp": 3,
     "likes": 0,
     "comments": 0
    }
@@ -723,7 +765,7 @@
    },
    "d28": {
     "pv": 1,
-    "imp": 38,
+    "imp": 37,
     "likes": 1,
     "comments": 0
    },
@@ -737,19 +779,19 @@
   "n14b4420fdda7": {
    "all": {
     "pv": 4,
-    "imp": 47,
+    "imp": 48,
     "likes": 0,
     "comments": 0
    },
    "d28": {
     "pv": 3,
-    "imp": 38,
+    "imp": 37,
     "likes": 0,
     "comments": 0
    },
    "d7": {
     "pv": 1,
-    "imp": 5,
+    "imp": 6,
     "likes": 0,
     "comments": 0
    }
@@ -763,7 +805,7 @@
    },
    "d28": {
     "pv": 6,
-    "imp": 25,
+    "imp": 19,
     "likes": 0,
     "comments": 0
    },
@@ -782,7 +824,7 @@
     "comments": 0
    },
    "d28": {
-    "pv": 1,
+    "pv": 0,
     "imp": 7,
     "likes": 0,
     "comments": 0
@@ -803,7 +845,7 @@
    },
    "d28": {
     "pv": 0,
-    "imp": 13,
+    "imp": 12,
     "likes": 0,
     "comments": 0
    },
@@ -837,19 +879,19 @@
   "nef061366dd2b": {
    "all": {
     "pv": 4,
-    "imp": 32,
+    "imp": 33,
     "likes": 2,
     "comments": 0
    },
    "d28": {
     "pv": 2,
-    "imp": 21,
+    "imp": 22,
     "likes": 0,
     "comments": 0
    },
    "d7": {
     "pv": 0,
-    "imp": 5,
+    "imp": 6,
     "likes": 0,
     "comments": 0
    }
@@ -863,7 +905,7 @@
    },
    "d28": {
     "pv": 1,
-    "imp": 43,
+    "imp": 37,
     "likes": 0,
     "comments": 0
    },
@@ -902,8 +944,8 @@
     "comments": 0
    },
    "d28": {
-    "pv": 5,
-    "imp": 50,
+    "pv": 4,
+    "imp": 49,
     "likes": 0,
     "comments": 0
    },
@@ -922,8 +964,8 @@
     "comments": 0
    },
    "d28": {
-    "pv": 2,
-    "imp": 38,
+    "pv": 1,
+    "imp": 37,
     "likes": 1,
     "comments": 0
    },
@@ -936,19 +978,19 @@
   },
   "ne47239d2dafb": {
    "all": {
-    "pv": 20,
+    "pv": 21,
     "imp": 20,
     "likes": 0,
     "comments": 0
    },
    "d28": {
-    "pv": 16,
-    "imp": 17,
+    "pv": 14,
+    "imp": 15,
     "likes": 0,
     "comments": 0
    },
    "d7": {
-    "pv": 0,
+    "pv": 1,
     "imp": 1,
     "likes": 0,
     "comments": 0
@@ -976,19 +1018,19 @@
   },
   "nd8cdc2022b7c": {
    "all": {
-    "pv": 16,
+    "pv": 20,
     "imp": 50,
     "likes": 1,
     "comments": 0
    },
    "d28": {
-    "pv": 12,
+    "pv": 15,
     "imp": 48,
     "likes": 1,
     "comments": 0
    },
    "d7": {
-    "pv": 0,
+    "pv": 4,
     "imp": 3,
     "likes": 0,
     "comments": 0
@@ -1002,7 +1044,7 @@
     "comments": 0
    },
    "d28": {
-    "pv": 13,
+    "pv": 9,
     "imp": 58,
     "likes": 0,
     "comments": 0
@@ -1023,7 +1065,7 @@
    },
    "d28": {
     "pv": 8,
-    "imp": 37,
+    "imp": 31,
     "likes": 0,
     "comments": 0
    },
@@ -1072,19 +1114,19 @@
   "n79233e1192f4": {
    "all": {
     "pv": 0,
-    "imp": 35,
+    "imp": 36,
     "likes": 0,
     "comments": 0
    },
    "d28": {
     "pv": 0,
-    "imp": 27,
+    "imp": 28,
     "likes": 0,
     "comments": 0
    },
    "d7": {
     "pv": 0,
-    "imp": 3,
+    "imp": 4,
     "likes": 0,
     "comments": 0
    }
@@ -1097,7 +1139,7 @@
     "comments": 0
    },
    "d28": {
-    "pv": 6,
+    "pv": 5,
     "imp": 15,
     "likes": 0,
     "comments": 0
@@ -1138,7 +1180,7 @@
    },
    "d28": {
     "pv": 0,
-    "imp": 15,
+    "imp": 11,
     "likes": 0,
     "comments": 0
    },
@@ -1192,19 +1234,19 @@
   "nac97cc660a21": {
    "all": {
     "pv": 15,
-    "imp": 54,
+    "imp": 55,
     "likes": 1,
     "comments": 0
    },
    "d28": {
-    "pv": 15,
-    "imp": 41,
+    "pv": 14,
+    "imp": 42,
     "likes": 1,
     "comments": 0
    },
    "d7": {
     "pv": 1,
-    "imp": 1,
+    "imp": 2,
     "likes": 0,
     "comments": 0
    }
@@ -1218,7 +1260,7 @@
    },
    "d28": {
     "pv": 2,
-    "imp": 31,
+    "imp": 25,
     "likes": 0,
     "comments": 0
    },
@@ -1231,18 +1273,23 @@
   },
   "ncf023ccf0c3d": {
    "all": {
-    "pv": 6,
-    "imp": 16,
+    "pv": 7,
+    "imp": 17,
     "likes": 0,
     "comments": 0
    },
    "d28": {
-    "pv": 2,
-    "imp": 15,
+    "pv": 3,
+    "imp": 16,
     "likes": 0,
     "comments": 0
    },
-   "d7": null
+   "d7": {
+    "pv": 1,
+    "imp": 1,
+    "likes": 0,
+    "comments": 0
+   }
   },
   "nfa4c01a77aed": {
    "all": {
@@ -1253,7 +1300,7 @@
    },
    "d28": {
     "pv": 1,
-    "imp": 22,
+    "imp": 16,
     "likes": 0,
     "comments": 0
    },
@@ -1268,7 +1315,7 @@
    },
    "d28": {
     "pv": 1,
-    "imp": 19,
+    "imp": 13,
     "likes": 0,
     "comments": 0
    },
@@ -1287,7 +1334,7 @@
     "comments": 0
    },
    "d28": {
-    "pv": 22,
+    "pv": 19,
     "imp": 21,
     "likes": 1,
     "comments": 0
@@ -1358,16 +1405,11 @@
    },
    "d28": {
     "pv": 2,
-    "imp": 16,
+    "imp": 4,
     "likes": 0,
     "comments": 0
    },
-   "d7": {
-    "pv": 1,
-    "imp": 0,
-    "likes": 0,
-    "comments": 0
-   }
+   "d7": null
   },
   "n023d45b35b7e": {
    "all": {
@@ -1417,7 +1459,7 @@
     "comments": 0
    },
    "d28": {
-    "pv": 1,
+    "pv": 0,
     "imp": 2,
     "likes": 0,
     "comments": 0
@@ -1445,60 +1487,62 @@
    "label": "全期間",
    "range": null,
    "total": {
-    "imp": 3463,
-    "pv": 359,
-    "likes": 40,
+    "imp": 3603,
+    "pv": 371,
+    "likes": 42,
     "comments": 3
    }
   },
   "d28": {
    "label": "過去28日間",
-   "range": "2026/11/21〜2026/12/18",
+   "range": "2026/11/22〜2026/12/19",
    "total": {
-    "imp": 2815,
-    "pv": 272,
-    "likes": 36,
+    "imp": 2878,
+    "pv": 266,
+    "likes": 37,
     "comments": 3
    }
   },
   "d7": {
    "label": "過去7日間",
-   "range": "2026/12/12〜2026/12/18",
+   "range": "2026/12/13〜2026/12/19",
    "total": {
-    "imp": 792,
-    "pv": 59,
-    "likes": 11,
+    "imp": 901,
+    "pv": 68,
+    "likes": 13,
     "comments": 2
    }
   }
  },
  "referrers": {
   "all": {
-   "no referrer": 200,
-   "note.com": 102,
-   "Google": 27,
+   "no referrer": 204,
+   "note.com": 106,
+   "Google": 29,
    "www.bing.com": 25,
-   "teams.public.onecdn.static.microsoft": 2,
+   "teams.public.onecdn.static.microsoft": 3,
    "www.aocr.org": 2,
    "duckduckgo.com": 1,
    "safe.menlosecurity.com": 1
   },
   "d28": {
-   "no referrer": 155,
-   "note.com": 77,
-   "Google": 20,
+   "no referrer": 142,
+   "note.com": 80,
+   "Google": 22,
    "www.bing.com": 17,
    "www.aocr.org": 2,
    "duckduckgo.com": 1,
-   "safe.menlosecurity.com": 1
+   "safe.menlosecurity.com": 1,
+   "teams.public.onecdn.static.microsoft": 1
   },
   "d7": {
-   "no referrer": 27,
-   "note.com": 19,
+   "no referrer": 31,
+   "note.com": 22,
    "Google": 9,
    "www.bing.com": 3,
-   "www.aocr.org": 2
+   "www.aocr.org": 2,
+   "teams.public.onecdn.static.microsoft": 1
   }
  },
- "followers": 5
+ "followers": 7
 }
