@@ -70,8 +70,8 @@ plan:
   - {n: 8, type: 1, scene: 1, title: "RTK・CLAS・MADOCA-PPPの違いと選び方　精度・待ち時間・使える場所を1つの表で（方式で比べる）", keyword: "RTK CLAS MADOCA-PPP 違い", src: "sdb-course course/fields/gnss-biz/ch01.json・gnss-basic/ch01.json、内閣府 みちびき公式サイトの各サービスの仕様（qzss.go.jp）。会社名・製品名・価格は表に入れない（2026-12-15 佐藤さんの決定）", site: gnssbiz}
   - {n: 9, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第1回】会社の研修がない人の、衛星データの学び方の全体像", keyword: "衛星データ 独学", src: "scripts/career_intro.py の s5、ch01", site: career}
   # 2026-12-18 読み物の枠（型2＝常識の逆）。note のおすすめとスキに乗る記事。根拠は無料の教材だけ。題名は45字以内・数字か具体物を頭に
-  - {n: 43, type: 2, scene: 1, title: "衛星画像は、細かく見えるほどよいわけではない　30cmより10mが向く3つの場面", keyword: "空間分解能", src: "sdb-course ch02 の「空間分解能と観測幅は、高さとモードで決まる」、glossary.js", site: ch02}
-  - {n: 10, type: 1, scene: 3, title: "サテライトデータビジネス検定の過去問はある？　代わりに使える練習問題と、解き方のコツ", keyword: "サテライトデータビジネス検定 過去問", src: "exam/（過去問は使っていない、オリジナルの4択と正直に書く）", site: quiz}
+  - {n: 43, type: 2, scene: 1, title: "衛星画像は、細かく見えるほどよいわけではない　粗い画像が向く3つの場面", keyword: "空間分解能", src: "sdb-course ch02 の「空間分解能と観測幅は、高さとモードで決まる」、glossary.js", site: ch02}
+  - {n: 10, type: 1, scene: 3, title: "サテライトデータビジネス検定の過去問はある？　代わりに解ける問題と道具4つと解き方のコツ", keyword: "サテライトデータビジネス検定 過去問", src: "exam/（過去問は使っていない、オリジナルの4択と正直に書く）", site: quiz}
   - {n: 11, type: 1, scene: 1, title: "光学衛星とSAR衛星、どちらを選ぶか　場面別の選び方と、雲の日でも撮れる衛星が苦手なこと", keyword: "光学衛星 SAR 違い 選び方", src: "glossary.js、ch02、sdb-course course/fields/eo-basic/ch01.json、casebook の SAR と光学の事例", site: eo}
   - {n: 12, type: 1, scene: 1, title: "スマホと衛星が直接つながる通信（衛星ダイレクト通信）　できること・できないこと", keyword: "衛星ダイレクト通信 とは", src: "sdb-course course/fields/satcom-basic/ch01.json・satcom-biz/ch01.json、総務省の衛星ダイレクト通信の公開資料（一次資料を開いて確かめる）。会社名・料金は表に入れない", site: satcom}
   - {n: 44, type: 2, scene: 2, title: "宇宙業界の仕事は、ロケットを作る人だけではない　「使う」側の仕事の見つけ方", keyword: "宇宙業界 仕事", src: "scripts/career_intro.py の s1（つくる・打ち上げる・受け取る・使う）", site: career}
