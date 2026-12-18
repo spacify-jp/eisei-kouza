@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "creator": "s_to_decision",
  "followers": 5,
- "note_count": 68,
+ "note_count": 70,
  "pv_source": "pv.json",
  "pv_updated": "2026-12-13T23:54+09:00",
  "periods": {
@@ -54,6 +54,44 @@
   }
  },
  "notes": [
+  {
+   "key": "nc5401106faeb",
+   "title": "Satellite to Decision とは　衛星データを「使う側」の学び場を作った理由と、読者に約束すること",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-17T19:27:50+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#自己紹介",
+    "#衛星データ",
+    "#サテライトデータビジネス検定",
+    "#衛星データ入門"
+   ],
+   "images": 14
+  },
+  {
+   "key": "n8e0317fab5eb",
+   "title": "衛星データは何から勉強する？　社内に聞ける人がいない人の最初の1週間",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-17T17:25:58+09:00",
+   "likes": 1,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#独学",
+    "#衛星データ",
+    "#リモートセンシング",
+    "#衛星データ入門"
+   ],
+   "images": 18
+  },
   {
    "key": "n36a7ab46fcac",
    "title": "サテライトデータビジネス検定の勉強法　6科目の範囲と、何から始めるか",
@@ -446,7 +484,7 @@
    "folder": "2026-11-27-osaka-water-joint-leak-screening",
    "series": "時事解説",
    "published": "2026-11-29T22:25:35+09:00",
-   "likes": 7,
+   "likes": 8,
    "comments": 0,
    "pv": 2,
    "pv_7d": 1,
