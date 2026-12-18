@@ -56,6 +56,7 @@ types:
 # 書き終えたら、毎日の定期実行が段階の mix と slots に合わせて、下に新しい案を足していく（同じ題材・同じ検索の言葉は使わない）。
 # scene：1 社内に聞ける人がいない／2 ひとりで学ぶ・転職／3 名刺や履歴書に書きたい／4 担当業界の事例
 # src：書くときの根拠（無料で公開しているものだけ。会員の章・模擬試験は使わない）
+# axis: ai の行は「衛星データ × AI」を軸にした案（2026-12-19 佐藤さんの決定。patterns/outputs/note_funnel.md の「題名の軸」）。
 # from: gsc の行は、Search Console の検索の言葉から毎週の定期実行が足した案（patterns/outputs/note_funnel.md の「検索の言葉から題材を足す」）
 plan:
   - {n: 1, type: 5, scene: 1, title: "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）", keyword: "衛星データ 入門", src: "sdb-course course/chapters/ch01.js・ch02.js、scripts/career_intro.py、exam/、articles/", site: quiz}
@@ -72,35 +73,47 @@ plan:
   # 2026-12-18 読み物の枠（型2＝常識の逆）。note のおすすめとスキに乗る記事。根拠は無料の教材だけ。題名は45字以内・数字か具体物を頭に
   - {n: 43, type: 2, scene: 1, title: "衛星画像は、細かく見えるほどよいわけではない　粗い画像が向く3つの場面", keyword: "空間分解能", src: "sdb-course ch02 の「空間分解能と観測幅は、高さとモードで決まる」、glossary.js", site: ch02}
   - {n: 10, type: 1, scene: 3, title: "サテライトデータビジネス検定の過去問はある？　代わりに解ける問題と道具4つと解き方のコツ", keyword: "サテライトデータビジネス検定 過去問", src: "exam/（過去問は使っていない、オリジナルの4択と正直に書く）", site: quiz}
-  - {n: 11, type: 1, scene: 1, title: "光学衛星とSAR衛星、どちらを選ぶか　場面別の選び方と、雲の日でも撮れる衛星が苦手なこと", keyword: "光学衛星 SAR 違い 選び方", src: "glossary.js、ch02、sdb-course course/fields/eo-basic/ch01.json、casebook の SAR と光学の事例", site: eo}
+  - {n: 11, type: 1, scene: 1, title: "衛星データは光学とSAR、どちらを選ぶ？　場面別の選び方と苦手な3つのこと", keyword: "光学衛星 SAR 違い 選び方", src: "glossary.js、ch02、sdb-course course/fields/eo-basic/ch01.json、casebook の SAR と光学の事例", site: eo}
+  - {n: 46, type: 1, scene: 4, axis: ai, title: "衛星データ×AIで何ができる？　公開事例5つの精度と人が確かめる所", keyword: "衛星データ AI", src: "eisei-kouza casebook/fixed-asset-change-ai-nagano.qmd・basemap-change-detection.qmd・illegal-dumping-ai-shizuoka.qmd・river-vegetation-screening.qmd・kanagawa-mountain-patrol-ai.qmd（数字は各記事の出典のとおり）", site: industry}
   - {n: 12, type: 1, scene: 1, title: "スマホと衛星が直接つながる通信（衛星ダイレクト通信）　できること・できないこと", keyword: "衛星ダイレクト通信 とは", src: "sdb-course course/fields/satcom-basic/ch01.json・satcom-biz/ch01.json、総務省の衛星ダイレクト通信の公開資料（一次資料を開いて確かめる）。会社名・料金は表に入れない", site: satcom}
-  - {n: 44, type: 2, scene: 2, title: "宇宙業界の仕事は、ロケットを作る人だけではない　「使う」側の仕事の見つけ方", keyword: "宇宙業界 仕事", src: "scripts/career_intro.py の s1（つくる・打ち上げる・受け取る・使う）", site: career}
-  - {n: 13, type: 1, scene: 3, title: "サテライトデータビジネス検定の難易度は？　範囲の広さと、準備にかかる時間の考え方", keyword: "サテライトデータビジネス検定 難易度", src: "exam/（公式の情報だけ。合格率は書かない）", site: exam}
-  - {n: 14, type: 1, scene: 1, title: "衛星データの値段の調べ方　無料・アーカイブ・新規撮像の違いと、公開事例の実際の金額", keyword: "衛星データ 価格", src: "glossary.js（アーカイブデータ・新規撮像・ライセンス）、casebook のうち公開の金額が出典つきで書かれた事例（固定資産の現況確認、5G基地局の3D地図、生育診断など）", site: quiz}
+  - {n: 44, type: 2, scene: 2, title: "宇宙業界の4つの仕事　ロケットだけでなく、衛星データを「使う」側の見つけ方", keyword: "宇宙業界 仕事", src: "scripts/career_intro.py の s1（つくる・打ち上げる・受け取る・使う）", site: career}
+  - {n: 47, type: 2, scene: 1, axis: ai, title: "衛星データ×AIでも、AIだけでは決まらない　人の確認が残る3つの理由", keyword: "衛星データ AI 精度", src: "eisei-kouza casebook/fixed-asset-change-ai-nagano.qmd（検出精度88.3%、人の修正が前提）・basemap-change-detection.qmd（適合率75.8%）・parking-space-detection.qmd（約75%、画像では分からないこと）", site: ai}
+  - {n: 13, type: 1, scene: 3, title: "サテライトデータビジネス検定の難易度は？　衛星データの基礎6科目の広さと準備の考え方", keyword: "サテライトデータビジネス検定 難易度", src: "exam/（公式の情報だけ。合格率は書かない）", site: exam}
+  - {n: 14, type: 1, scene: 1, title: "衛星データの値段の調べ方　無料・アーカイブ・新規撮像の3つの違いと公開事例の金額", keyword: "衛星データ 価格", src: "glossary.js（アーカイブデータ・新規撮像・ライセンス）、casebook のうち公開の金額が出典つきで書かれた事例（固定資産の現況確認、5G基地局の3D地図、生育診断など）", site: quiz}
+  - {n: 48, type: 1, scene: 4, axis: ai, title: "衛星データとAIで不法投棄を探す　静岡と茨城、2県の実証を比べる", keyword: "衛星データ AI 不法投棄", src: "eisei-kouza casebook/illegal-dumping-ai-shizuoka.qmd・illegal-dumping-ibaraki-spot-ai.qmd", site: industry}
   - {n: 15, type: 1, scene: 2, title: "宇宙ビジネスに未経験から転職するとき、今の経験はどの仕事に当たるか（対応表つき）", keyword: "宇宙ビジネス 転職 未経験", src: "scripts/career_intro.py の s3（対応表）", site: career}
-  - {n: 45, type: 2, scene: 1, title: "「毎日撮れる衛星」でも、毎日は見られない　雲と再訪間隔の3つの落とし穴", keyword: "再訪間隔", src: "ch02 の「回帰日数と再訪間隔を読み分ける」、glossary.js（光学センサ・SARセンサ）", site: ch02}
+  - {n: 45, type: 2, scene: 1, title: "衛星データは「毎日撮れる」でも毎日は見られない　雲と再訪間隔の3つの落とし穴", keyword: "再訪間隔", src: "ch02 の「回帰日数と再訪間隔を読み分ける」、glossary.js（光学センサ・SARセンサ）", site: ch02}
+  - {n: 49, type: 1, scene: 4, axis: ai, title: "衛星データとAIで固定資産税の調査はどこまで？　検出精度88.3%の中身", keyword: "衛星データ AI 固定資産税", src: "eisei-kouza casebook/fixed-asset-change-ai-nagano.qmd" , site: industry}
   - {n: 16, type: 4, scene: 4, title: "自治体の衛星データ活用事例まとめ　業務ごとに、費用・精度・できないことを並べる", keyword: "衛星データ 自治体 活用", src: "casebook の自治体の事例（農地パトロール、固定資産税、不法投棄、盛土、都市計画基礎調査など）、sdb-course articles/industry/public/", site: industry}
   - {n: 17, type: 1, scene: 1, title: "低軌道と静止衛星の通信の違い　遅延・カバー範囲・雨の影響を、使う場面から比べる", keyword: "低軌道 静止衛星 通信 違い", src: "sdb-course course/fields/satcom-basic/ch01.json・satcom-biz/ch01.json。会社名・料金は表に入れない", site: satcom}
+  - {n: 50, type: 4, scene: 4, axis: ai, title: "衛星データ×AIの公開事例まとめ　インフラ・防災・環境の10件を精度つきで", keyword: "衛星データ AI 事例", src: "eisei-kouza casebook/のうち題名か本文に AI・機械学習がある事例（grep で探す。精度・件数は各記事の出典のとおり、順位は付けない）", site: industry}
   - {n: 18, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第2回】宇宙開発の流れを1時間でつかむ　第1章の読み方", keyword: "宇宙開発 歴史", src: "ch01", site: ch01}
   - {n: 19, type: 1, scene: 4, title: "気象データを仕事に使う始め方　アメダス・解析雨量・推計気象分布・GPVの違いと、手に入れる先", keyword: "気象データ ビジネス 活用", src: "sdb-course course/fields/wx-data/ch01.json、気象庁の公開ページ（一次資料を開いて確かめる）", site: wxdata}
-  - {n: 20, type: 1, scene: 1, title: "回帰日数と再訪間隔の違い　「毎日撮れる」を読み違えないために", keyword: "回帰日数 再訪間隔", src: "ch02 の「回帰日数と再訪間隔を読み分ける」", site: ch02}
+  - {n: 51, type: 1, scene: 1, axis: ai, title: "衛星データ×AIの精度の読み方　適合率75.8%と検出精度88.3%は何が違う？", keyword: "衛星データ AI 精度 見方", src: "eisei-kouza casebook/basemap-change-detection.qmd・fixed-asset-change-ai-nagano.qmd・solar-pv-nationwide-s2.qmd（適合率・再現率・F1値の定義は記事にある範囲だけ）", site: quiz}
+  - {n: 20, type: 1, scene: 1, title: "衛星データの「毎日撮れる」を読み違えない　回帰日数と再訪間隔の2つの違い", keyword: "回帰日数 再訪間隔", src: "ch02 の「回帰日数と再訪間隔を読み分ける」", site: ch02}
   - {n: 21, type: 4, scene: 3, title: "サテライトデータビジネス検定の対策ロードマップ　無料で解ける練習問題の場所まとめ", keyword: "サテライトデータビジネス検定 対策", src: "sdb-course learn/（10問力試し・弱点診断・暗記カード・章末テスト）", site: diag}
-  - {n: 22, type: 1, scene: 4, title: "干渉SAR（InSAR）でできること・できないこと　地盤沈下・堤防・ダムの公開事例の精度を比べる", keyword: "干渉SAR 地盤沈下", src: "casebook の InSAR の事例（空港の滑走路、ロックフィルダム、道路のり面、河川堤防、トンネル、火山）、sdb-course course/fields/eo-basic/ch01.json", site: eo}
+  - {n: 52, type: 1, scene: 4, axis: ai, title: "衛星データとAIで水道管の漏水リスクを点数化　20万件を特定した仕組みと限界", keyword: "衛星データ AI 水道 漏水", src: "eisei-kouza casebook/water-leak-risk-ai.qmd", site: industry}
+  - {n: 22, type: 1, scene: 4, title: "衛星データで地盤沈下を見る干渉SAR（InSAR）　公開事例6つの精度とできないこと", keyword: "干渉SAR 地盤沈下", src: "casebook の InSAR の事例（空港の滑走路、ロックフィルダム、道路のり面、河川堤防、トンネル、火山）、sdb-course course/fields/eo-basic/ch01.json", site: eo}
   - {n: 23, type: 1, scene: 1, title: "自社で気象データを使うとき、予報業務の許可が要る場合・要らない場合", keyword: "予報業務許可 とは", src: "気象庁「予報業務の許可について」（一次資料を開いて確かめる）、sdb-course course/fields/wx-data/ch01.json。個別の判断は気象庁に確かめるよう書く", site: wxdata}
-  - {n: 24, type: 1, scene: 1, title: "低軌道・静止軌道の違い　衛星の高さで、撮れるものと頻度が変わる理由", keyword: "低軌道 静止軌道 違い", src: "ch02 の「軌道の高さで分ける」", site: ch02}
-  - {n: 25, type: 1, scene: 4, title: "農業で衛星データはどう使われているか　作付け確認と生育の見方を、公開の事例で読む", keyword: "衛星データ 農業 活用", src: "casebook の農業の事例、sdb-course articles/industry/agri/", site: industry}
+  - {n: 53, type: 1, scene: 1, axis: ai, title: "無料の衛星データと機械学習で太陽光パネルを地図に　全国571km²の研究から", keyword: "衛星データ 機械学習 太陽光", src: "eisei-kouza casebook/solar-pv-nationwide-s2.qmd、sdb-course ch01 の無償データ", site: eo}
+  - {n: 24, type: 1, scene: 1, title: "衛星データは高さで変わる　低軌道・静止軌道の違いと、撮れるもの・頻度の2つの差", keyword: "低軌道 静止軌道 違い", src: "ch02 の「軌道の高さで分ける」", site: ch02}
+  - {n: 25, type: 1, scene: 4, title: "衛星データ×農業の使われ方　作付け確認と生育診断、2つの見方を公開事例で読む", keyword: "衛星データ 農業 活用", src: "casebook の農業の事例、sdb-course articles/industry/agri/", site: industry}
+  - {n: 54, type: 2, scene: 2, axis: ai, title: "衛星データ×AIの仕事は、AIを作る人だけではない　人が担う3つの役割", keyword: "衛星データ AI 仕事", src: "sdb-course scripts/career_intro.py の s1・s3、eisei-kouza casebook/kanagawa-mountain-patrol-ai.qmd の「人が行うこと」（候補を現地で確かめる・変化が何かを判断する・対応の優先順位を決める）", site: career}
   - {n: 26, type: 1, scene: 1, title: "GNSSのなりすまし・妨害とは　位置情報を仕事に使う前に確かめること", keyword: "GNSS なりすまし 対策", src: "sdb-course course/fields/gnss-basic/ch01.json、note/ のみちびきのなりすまし対策の時事解説（内閣府の発表）。製品・会社は勧めない", site: gnss}
   - {n: 27, type: 4, scene: 2, title: "宇宙業界への転職で読んでおきたい無料の資料まとめ　業界の地図・求人の読み方・学び方", keyword: "宇宙業界 転職 勉強", src: "sdb-course career/、career/intro/", site: career}
-  - {n: 28, type: 1, scene: 1, title: "太陽同期軌道とは　毎回同じ時刻に撮る理由を、1枚の図で", keyword: "太陽同期軌道 とは", src: "ch02 の「軌道の傾きと太陽同期軌道」", site: ch02}
-  - {n: 29, type: 1, scene: 4, title: "防災で衛星データはどう使われているか　浸水と土砂の把握で、できること・できないこと", keyword: "衛星データ 防災", src: "casebook の防災の事例、articles/industry/", site: industry}
+  - {n: 55, type: 1, scene: 4, axis: ai, title: "衛星データとAIで河川の樹木を4分類　一致8割以上でも分からない2つのこと", keyword: "衛星データ AI 河川", src: "eisei-kouza casebook/river-vegetation-screening.qmd", site: industry}
+  - {n: 28, type: 1, scene: 1, title: "衛星データが毎回同じ時刻に撮れる理由　太陽同期軌道を1枚の図で", keyword: "太陽同期軌道 とは", src: "ch02 の「軌道の傾きと太陽同期軌道」", site: ch02}
+  - {n: 29, type: 1, scene: 4, title: "衛星データ×防災　浸水と土砂の2つの把握で、できること・できないこと", keyword: "衛星データ 防災", src: "casebook の防災の事例、articles/industry/", site: industry}
+  - {n: 56, type: 1, scene: 4, axis: ai, title: "衛星データとAIで地図の更新箇所を探す　建物検出の適合率75.8%の使い方", keyword: "衛星データ AI 変化検知", src: "eisei-kouza casebook/basemap-change-detection.qmd", site: industry}
   - {n: 30, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第3回】衛星の種類と軌道を1時間で　第2章の読み方", keyword: "人工衛星 種類", src: "ch02", site: ch02}
-  - {n: 31, type: 1, scene: 1, title: "衛星コンステレーションとは　小型衛星をたくさん飛ばすと、何が変わるか", keyword: "衛星コンステレーション とは", src: "ch01 の「小型衛星と衛星コンステレーション」", site: ch01}
+  - {n: 31, type: 1, scene: 1, title: "衛星コンステレーションで衛星データはどう変わる？　小型衛星を多く飛ばす意味", keyword: "衛星コンステレーション とは", src: "ch01 の「小型衛星と衛星コンステレーション」", site: ch01}
+  - {n: 57, type: 1, scene: 1, axis: ai, title: "衛星データの浸水域を無料ツールで調べる　前後2枚のレーダー画像で分かること", keyword: "衛星データ 浸水 無料", src: "sdb-course scripts/flood.py（lab/flood/ のページの文・できないこと）、course/fields/eo-basic/ch01.json", site: eo}
   - {n: 32, type: 1, scene: 2, title: "宇宙業界の求人票の読み方　「衛星データ」の仕事に書かれている言葉を読み解く", keyword: "衛星データ 仕事", src: "scripts/career_intro.py", site: career}
-  - {n: 33, type: 4, scene: 1, title: "衛星データの用語、最初に覚えたい20語　意味と、取り違えやすい言葉", keyword: "リモートセンシング 用語", src: "glossary.js（科目1・2）", site: cards}
+  - {n: 33, type: 4, scene: 1, title: "衛星データの用語、最初に覚えたい20語　意味と取り違えやすい言葉", keyword: "リモートセンシング 用語", src: "glossary.js（科目1・2）", site: cards}
   - {n: 34, type: 1, scene: 3, title: "衛星データの資格にはどんなものがあるか　学んだことを名刺や履歴書で示す方法", keyword: "衛星データ 資格", src: "exam/、courses/（独自資格は当社のものと明記）", site: exam}
   - {n: 35, type: 1, scene: 1, title: "衛星データで「できないこと」　分解能・頻度・天候・納期の4つの制約", keyword: "衛星データ できないこと", src: "ch02、career_intro.py の s4", site: quiz}
   - {n: 36, type: 7, scene: 2, series: "独学の道筋", title: "【独学の道筋 第4回】解いて覚える　章末テストと暗記カードの回し方", keyword: "宇宙ビジネス 勉強 何から", src: "learn/ の章末テスト・暗記カード・弱点診断", site: cards}
-  - {n: 37, type: 1, scene: 4, title: "インフラ点検で衛星データはどう使われているか　地盤の動きを見る仕組みと、現地確認の役割", keyword: "衛星データ インフラ 点検", src: "casebook のインフラの事例、report-infra-cases-japan", site: industry}
+  - {n: 37, type: 1, scene: 4, title: "衛星データ×インフラ点検　地盤の動きを見る仕組みと、現地確認が要る2つの理由", keyword: "衛星データ インフラ 点検", src: "casebook のインフラの事例、report-infra-cases-japan", site: industry}
   - {n: 38, type: 1, scene: 1, title: "みちびき（準天頂衛星）とは　GPSとの違いと、仕事で効く場面", keyword: "みちびき とは", src: "ch02 の「測位衛星とみちびきの軌道」", site: ch02}
   - {n: 39, type: 1, scene: 1, title: "宇宙のごみ（スペースデブリ）問題とは　衛星を使う側が知っておきたいルール", keyword: "スペースデブリ とは", src: "ch02 の「宇宙のごみ問題と、軌道を使うためのルール」", site: ch02}
   - {n: 40, type: 1, scene: 4, title: "ネットワークRTKの費用の考え方　月額・端末・基地局を自分で持つ場合との比べ方", keyword: "ネットワークRTK 料金", src: "sdb-course course/fields/gnss-biz/ch01.json、公開の一次資料。会社名・製品名・価格は表に入れない", site: gnssbiz}
