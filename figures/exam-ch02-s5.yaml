@@ -1,0 +1,102 @@
+# 検定対策の動画「空間分解能と観測幅は、高さとモードで決まる」（exam-ch02-s5）の図。事実は台本と講座の第2章 s5 にあるものだけ。
+# 動画の図は絵で描く（illust。2026-12-10 佐藤さんの決定）
+figures:
+  - id: height-res
+    type: illust
+    between: VS
+    alt: カメラの1画素が見込む角度は決まっているので、真下を撮るとき、地上で1画素が受け持つ幅は衛星の高さにほぼ比例する。同じカメラを高度600kmから300kmに下ろすと、1画素の幅も、一度に撮れる帯の幅である観測幅も、どちらもおよそ半分になる。低く飛ぶほど細かく、そのかわり狭くなる
+    note: "出どころ　CONSEO衛星データガイドブック／JAXA「地球観測衛星の基礎知識」（高さは本文の例）"
+    panels:
+      - bg: day
+        ground: city
+        caption: "高く飛ぶ　広いが粗い"
+        role: none
+        art:
+          - {a: satellite, x: .5, y: .1, size: .42, kind: optical}
+          - {a: light, from: [.5, .16], to: [.5, .9], size: 1.25}
+          - {a: house, x: .22, y: .96, size: .6}
+          - {a: tree, x: .4, y: .96, size: .6}
+          - {a: car, x: .62, y: .96, size: .6}
+          - {a: house, x: .8, y: .96, size: .6}
+          - {a: big, x: .8, y: .22, text: "600", unit: km, size: .6}
+      - bg: day
+        ground: city
+        caption: "低く飛ぶ　細かいが狭い"
+        role: satellite
+        art:
+          - {a: satellite, x: .5, y: .5, size: .42, kind: optical}
+          - {a: light, from: [.5, .56], to: [.5, .9], size: .62}
+          - {a: house, x: .22, y: .96, size: .6}
+          - {a: tree, x: .4, y: .96, size: .6}
+          - {a: car, x: .62, y: .96, size: .6}
+          - {a: house, x: .8, y: .96, size: .6}
+          - {a: big, x: .8, y: .22, text: "300", unit: km, size: .6}
+          - {a: label, x: .26, y: .2, text: "画素幅も観測幅も半分", color: blue}
+
+  - id: modes
+    type: illust
+    alt: だいち2号のSARには観測モードがいくつかある。最も細かいスポットライトモードは分解能1〜3mで観測幅25km、高分解能モードは分解能3m、6m、10mで観測幅50〜70km、広域観測モードは分解能100mか60mで観測幅350kmか490km。地すべりの1か所を詳しく見るか、県全体の浸水の広がりをつかむかで、選ぶモードが変わる
+    note: "出どころ　JAXA「だいち2号（ALOS-2）プレスキット」（2014年4月）"
+    panels:
+      - bg: day
+        ground: forest
+        caption: "スポットライト　幅25km"
+        role: satellite
+        art:
+          - {a: satellite, x: .5, y: .1, size: .4, kind: sar}
+          - {a: radar, from: [.5, .16], to: [.5, .5], size: .4}
+          - {a: mountain, x: .45, y: .96, size: .9}
+          - {a: magnifier, x: .82, y: .6, size: .6}
+          - {a: big, x: .5, y: .62, text: "1〜3", unit: m, size: .5}
+          - {a: label, x: .5, y: .42, text: "分解能", color: navy}
+      - bg: day
+        ground: farm
+        caption: "高分解能　幅50〜70km"
+        role: gold
+        art:
+          - {a: satellite, x: .5, y: .1, size: .4, kind: sar}
+          - {a: radar, from: [.5, .16], to: [.5, .5], size: .65}
+          - {a: field, x: .3, y: .96, size: .8}
+          - {a: house, x: .72, y: .96, size: .6}
+          - {a: tree, x: .9, y: .96, size: .55}
+          - {a: big, x: .5, y: .62, text: "3・6・10", unit: m, size: .5}
+          - {a: label, x: .5, y: .42, text: "分解能", color: navy}
+      - bg: day
+        ground: city
+        caption: "広域観測　幅350・490km"
+        role: human
+        art:
+          - {a: satellite, x: .5, y: .1, size: .4, kind: sar}
+          - {a: radar, from: [.5, .16], to: [.5, .5], size: .9}
+          - {a: map, x: .8, y: .78, size: .6}
+          - {a: house, x: .3, y: .96, size: .5}
+          - {a: tree, x: .52, y: .96, size: .5}
+          - {a: big, x: .5, y: .62, text: "60・100", unit: m, size: .5}
+          - {a: label, x: .5, y: .42, text: "分解能", color: navy}
+
+  - id: pixel-myth
+    type: illust
+    between: VS
+    alt: カタログに書かれた分解能の数字は、1画素が地上で受け持つ幅で示されていることが多く、その大きさの物の形まではっきり見えるという意味ではない。物の形を見分けるには何画素かにまたがる大きさが要るので、見たい物の大きさより余裕をもって細かいデータを選ぶ。細かいデータほど同じ面積でもデータの量が増え、扱う手間もかかる
+    note: "講座の第2章 ステップ5「ここがポイント」より"
+    panels:
+      - bg: day
+        ground: city
+        caption: "1画素ぶんの大きさ"
+        role: none
+        art:
+          - {a: satellite, x: .5, y: .1, size: .4, kind: optical}
+          - {a: car, x: .62, y: .96, size: .5}
+          - {a: question, x: .62, y: .62, size: .5}
+          - {a: tree, x: .88, y: .96, size: .55}
+          - {a: person, x: .2, y: .96, pose: think, face: worried, shirt: "#2f6fb3", say: 形が分からない…}
+      - bg: day
+        ground: city
+        caption: "何画素かにまたがる"
+        role: satellite
+        art:
+          - {a: satellite, x: .5, y: .1, size: .4, kind: optical}
+          - {a: office, x: .66, y: .96, size: 1.0, floors: 6}
+          - {a: magnifier, x: .4, y: .5, size: .55}
+          - {a: person, x: .2, y: .96, pose: point, face: happy, shirt: "#ff6b2c"}
+          - {a: label, x: .5, y: .28, text: "余裕をもって細かく", color: blue}
