@@ -1,0 +1,27 @@
+type: 1
+stage: 認知
+scene: 1
+issue: 3
+metric: pv
+keyword: 光学衛星 SAR 違い 選び方
+format: lp
+site: eo
+next: {title: "衛星データの仕事、全体の地図　何を、どの順に学べばよいか（無料の教材だけで歩く完全ガイド）", url: "https://note.com/s_to_decision/n/n813d4fa9efa5"}
+sources:
+  - "sdb-course course/fields/eo-basic/ch01.json の s1（強み3つ〔広さ・繰り返し・アーカイブ〕、Sentinel-2 の観測幅290km〔ESA〕、できないこと、無料のデータから考える順番）"
+  - "sdb-course course/fields/eo-basic/ch01.json の s2（光学のしくみ、Sentinel-2 13バンド・10m/20m/60m〔ESA〕、赤と近赤外、Landsat 9 熱赤外100m・30m〔USGS〕、雲被覆率と目での確認、雲の影）と理解チェック"
+  - "sdb-course course/fields/eo-basic/ch01.json の s3（SARのしくみ、JAXA の「昼夜天候によらず観測ができること」、Sentinel-1 Cバンド・IW 観測幅250km・5m×20m〔ESA〕、だいち2号 Lバンド約24cm〔国土地理院〕、水面が暗く写る、ゆがみと影、解析結果で受け取る）と理解チェック eo-basic-ch01-s3-1"
+  - "sdb-course course/fields/eo-basic/ch01.json の x1（事例A JAXA 観測後2時間程度で速報・5時間程度で抽出、事例B 国土地理院 8年分・精度おおむね3cm程度、4つの書き出し）と after の説明させる問い、tf（熱赤外は気温と別）"
+images: "パネルは note_panels.py で作る。写真は note-funnel/_photos/ の生成AIのイメージ（文字なし）を使い回す"
+tags: [衛星データ, 衛星データ入門, SAR, リモートセンシング, 防災]
+figures:
+  p01: {"alt": "こんなこと、ありませんか　光学とSARのどちらがいいか聞かれて困る（衛星データは写真のような画像だと思っている、台風の翌朝に光学を頼もうとしている、SARの白黒の画像が読めない）", "kind": "チェックリスト＋写真", "photo": "s2d-001-limits.jpg"}
+  p02: {"alt": "結論　光学は太陽の光の反射で見る（読みやすいが雲の下と夜は撮れない）、SARは電波のはね返りで見る（雲も夜も観測できるが読むのに慣れが要る）", "kind": "2つの対比＋写真", "photo": "s2d-007-aerial.jpg"}
+  p03: {"alt": "光学かSARかを選ぶ前に書き出す4つの問い（何がどこで変わったか、いつまでに、雲や夜の影響、だれがどう確かめるか）", "kind": "番号つきの一覧（図）"}
+  p04: {"alt": "光学の強み　Sentinel-2は13の波長帯、観測幅290km。赤と近赤外で植物の育ち具合を地図にできる", "kind": "数字の比べ（出典つき）"}
+  p05: {"alt": "SARの強みと苦手　昼夜・天候によらない、Lバンドは森の下へ届きやすい、写真と見え方が違い形のゆがみや影ができる", "kind": "カード（出典つき）"}
+  p06: {"alt": "2つの事例を比べる　事例A JAXAの浸水（観測後2時間程度で速報、価値は早さ）と事例B 国土地理院の地面の動き（8年分、価値は積み重ね）", "kind": "表（図）"}
+  p07: {"alt": "練習問題　台風の直後で厚い雲が残るとき、浸水の範囲を早く知るのに向くもの（答え　SARの観測データ）", "kind": "練習問題"}
+  p08: {"alt": "まとめ　どちらが上ではなく場面で選ぶ（光学、SAR、先に4つの問い）", "kind": "まとめ"}
+  ban-cta-eo: {"alt": "光学とSARの選び方を練習問題で。地球観測の基礎講座 第1章（無料）", "kind": "サイトへのバナー"}
+  thumbnail: {"alt": "光学かSARか　4つの問いで決める", "kind": "見出し画像", "photo": "s2d-001-limits.jpg"}
