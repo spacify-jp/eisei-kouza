@@ -32,6 +32,8 @@ readings:
   - {from: "JAXA", to: "ジャクサ"}
   - {from: "ESA", to: "イーサ"}
   - {from: "NASA", to: "ナサ"}
+  - {from: "ISRO", to: "イスロ"}
+  - {from: "CSA", to: "シーエスエー"}
   - {from: "NACA", to: "エヌエーシーエー"}
   - {from: "L-4S", to: "ラムダよんエス"}
   - {from: "SpaceX", to: "スペースエックス"}

@@ -42,6 +42,18 @@ policy:
   mlit_policy: 2026年8月               # 国土交通省インフラ分野の衛星データ利用に関する取組方針の策定
 
 # サイトとシリーズの名前。変えるときは、ここを直すだけでよい（メニューの文字は _quarto.yml）。
+# 運営・監修メンバーの出身（2026-12-19 佐藤さんの依頼「YouTube動画に、このサービスの運営社の出身者について初めに触れて」）。
+# 正本は spacify-jp/sdb-course の data/team.json（機関名だけ・名前は出さない・在籍の確認がとれた所だけ）。あちらを直したら、ここもそろえる。
+# 動画は表紙のすぐ後に「team」の場面が自動で入る（scripts/video.py の team_scene。台本に team: false で外せる）。
+# 機関そのものが運営・認定・公認しているように読める書き方はしない。note の添え書き（各機関・各社が〜ではありません）は外さない
+team:
+  orgs: [NASA, ESA, JAXA, ISRO, CSA, ゴールドマン・サックス, ブラックロック]
+  orgs_en: [NASA, ESA, JAXA, ISRO, CSA, Goldman Sachs, BlackRock]
+  text: の出身メンバーや現メンバーが運営・監修しています
+  note: 各機関・各社が運営・認定しているものではありません
+  note_en: Not operated or endorsed by these organizations.
+  regions: ドイツ、カナダ、日本、台湾にて事業展開中
+  regions_en: Operating in Germany, Canada, Japan and Taiwan
 site:
   name: Satellite to Decision
   url: "https://spacify-jp.github.io/eisei-kouza/"
