@@ -1,59 +1,138 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "creator": "s_to_decision",
- "followers": 5,
- "note_count": 70,
+ "followers": 7,
+ "note_count": 74,
  "pv_source": "pv.json",
- "pv_updated": "2026-12-13T23:54+09:00",
+ "pv_updated": "2026-12-19T06:10+09:00",
  "periods": {
   "all": {
-   "imp": 2738,
-   "pv": 305,
-   "likes": 29,
-   "comments": 1
+   "imp": 3603,
+   "pv": 371,
+   "likes": 42,
+   "comments": 3
   },
   "d28": {
-   "imp": 2430,
-   "pv": 259,
-   "likes": 29,
-   "comments": 1
+   "imp": 2878,
+   "pv": 266,
+   "likes": 37,
+   "comments": 3
   },
   "d7": {
-   "imp": 661,
-   "pv": 49,
-   "likes": 1,
-   "comments": 0
+   "imp": 901,
+   "pv": 68,
+   "likes": 13,
+   "comments": 2
   }
  },
  "referrers": {
   "all": {
-   "no referrer": 173,
-   "note.com": 84,
-   "www.bing.com": 23,
-   "Google": 20,
-   "teams.public.onecdn.static.microsoft": 2,
+   "no referrer": 204,
+   "note.com": 106,
+   "Google": 29,
+   "www.bing.com": 25,
+   "teams.public.onecdn.static.microsoft": 3,
+   "www.aocr.org": 2,
    "duckduckgo.com": 1,
-   "safe.menlosecurity.com": 1,
-   "www.aocr.org": 1
+   "safe.menlosecurity.com": 1
   },
   "d28": {
-   "no referrer": 160,
-   "note.com": 61,
-   "www.bing.com": 21,
-   "Google": 14,
+   "no referrer": 142,
+   "note.com": 80,
+   "Google": 22,
+   "www.bing.com": 17,
+   "www.aocr.org": 2,
    "duckduckgo.com": 1,
    "safe.menlosecurity.com": 1,
-   "www.aocr.org": 1
+   "teams.public.onecdn.static.microsoft": 1
   },
   "d7": {
-   "note.com": 24,
+   "no referrer": 31,
+   "note.com": 22,
    "Google": 9,
-   "no referrer": 8,
-   "www.bing.com": 7,
-   "www.aocr.org": 1
+   "www.bing.com": 3,
+   "www.aocr.org": 2,
+   "teams.public.onecdn.static.microsoft": 1
   }
  },
  "notes": [
+  {
+   "key": "nf9f26bb4cbe8",
+   "title": "RTK・CLAS・MADOCA-PPPの違いと選び方　精度・待ち時間・使える場所を1つの図で（方式で比べる）",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-19T07:29:25+09:00",
+   "likes": 0,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#GNSS",
+    "#みちびき",
+    "#RTK",
+    "#衛星測位",
+    "#衛星データ入門"
+   ],
+   "images": 20
+  },
+  {
+   "key": "n43c6138c0ffb",
+   "title": "NISAR 早わかりレポート 2026年12月版　無料で使える L帯のレーダー衛星を、使う側から読む",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-19T07:25:46+09:00",
+   "likes": 0,
+   "comments": 0,
+   "pv": null,
+   "pv_7d": null,
+   "pv_28d": null,
+   "hashtags": [
+    "#宇宙ビジネス",
+    "#衛星データ",
+    "#サテライトデータビジネス検定"
+   ],
+   "images": 3
+  },
+  {
+   "key": "n7420cbcc6cf6",
+   "title": "無料で使える衛星データの入り口まとめ　Sentinel・Landsat・だいちを、目的別にどう選ぶか",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-18T12:28:36+09:00",
+   "likes": 0,
+   "comments": 0,
+   "pv": 1,
+   "pv_7d": 1,
+   "pv_28d": 1,
+   "hashtags": [
+    "#無料",
+    "#衛星データ",
+    "#Sentinel",
+    "#LANDSAT",
+    "#衛星データ入門"
+   ],
+   "images": 18
+  },
+  {
+   "key": "n035f496e3777",
+   "title": "宇宙業界の仕事の種類　「つくる・打ち上げる・受け取る・使う」の4つで見る業界の地図",
+   "folder": null,
+   "series": "不明",
+   "published": "2026-12-18T10:02:16+09:00",
+   "likes": 2,
+   "comments": 0,
+   "pv": 2,
+   "pv_7d": 2,
+   "pv_28d": 2,
+   "hashtags": [
+    "#転職",
+    "#宇宙ビジネス",
+    "#衛星データ",
+    "#宇宙業界"
+   ],
+   "images": 12
+  },
   {
    "key": "nc5401106faeb",
    "title": "Satellite to Decision とは　衛星データを「使う側」の学び場を作った理由と、読者に約束すること",
@@ -62,14 +141,14 @@
    "published": "2026-12-17T19:27:50+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
-   "pv_7d": null,
-   "pv_28d": null,
+   "pv": 2,
+   "pv_7d": 2,
+   "pv_28d": 2,
    "hashtags": [
     "#自己紹介",
     "#衛星データ",
-    "#サテライトデータビジネス検定",
-    "#衛星データ入門"
+    "#衛星データ入門",
+    "#サテライトデータビジネス検定"
    ],
    "images": 14
   },
@@ -81,9 +160,9 @@
    "published": "2026-12-17T17:25:58+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
-   "pv_7d": null,
-   "pv_28d": null,
+   "pv": 1,
+   "pv_7d": 1,
+   "pv_28d": 1,
    "hashtags": [
     "#独学",
     "#衛星データ",
@@ -100,9 +179,9 @@
    "published": "2026-12-15T19:26:27+09:00",
    "likes": 2,
    "comments": 0,
-   "pv": null,
-   "pv_7d": null,
-   "pv_28d": null,
+   "pv": 3,
+   "pv_7d": 3,
+   "pv_28d": 3,
    "hashtags": [
     "#資格",
     "#勉強法",
@@ -119,14 +198,14 @@
    "published": "2026-12-15T12:26:46+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
-   "pv_7d": null,
-   "pv_28d": null,
+   "pv": 3,
+   "pv_7d": 3,
+   "pv_28d": 3,
    "hashtags": [
     "#独学",
     "#衛星データ",
-    "#サテライトデータビジネス検定",
-    "#衛星データ入門"
+    "#衛星データ入門",
+    "#サテライトデータビジネス検定"
    ],
    "images": 11
   },
@@ -138,9 +217,9 @@
    "published": "2026-12-15T07:26:21+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
-   "pv_7d": null,
-   "pv_28d": null,
+   "pv": 2,
+   "pv_7d": 2,
+   "pv_28d": 2,
    "hashtags": [
     "#宇宙ビジネス",
     "#衛星データ",
@@ -156,9 +235,9 @@
    "published": "2026-12-15T01:22:52+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
-   "pv_7d": null,
-   "pv_28d": null,
+   "pv": 2,
+   "pv_7d": 2,
+   "pv_28d": 2,
    "hashtags": [
     "#衛星データ",
     "#リモートセンシング",
@@ -175,9 +254,9 @@
    "published": "2026-12-14T07:25:51+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
-   "pv_7d": null,
-   "pv_28d": null,
+   "pv": 5,
+   "pv_7d": 5,
+   "pv_28d": 5,
    "hashtags": [
     "#宇宙ビジネス",
     "#衛星データ",
@@ -193,9 +272,9 @@
    "published": "2026-12-14T01:25:32+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": null,
-   "pv_7d": null,
-   "pv_28d": null,
+   "pv": 3,
+   "pv_7d": 3,
+   "pv_28d": 3,
    "hashtags": [
     "#資格",
     "#リスキリング",
@@ -213,9 +292,9 @@
    "published": "2026-12-13T22:20:45+09:00",
    "likes": 2,
    "comments": 2,
-   "pv": null,
-   "pv_7d": null,
-   "pv_28d": null,
+   "pv": 12,
+   "pv_7d": 12,
+   "pv_28d": 12,
    "hashtags": [
     "#宇宙ビジネス",
     "#衛星データ",
@@ -249,9 +328,9 @@
    "published": "2026-12-11T00:28:52+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 1,
-   "pv_7d": 1,
-   "pv_28d": 1,
+   "pv": 4,
+   "pv_7d": 3,
+   "pv_28d": 4,
    "hashtags": [],
    "images": 11
   },
@@ -263,9 +342,9 @@
    "published": "2026-12-11T00:27:33+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": 2,
-   "pv_7d": 2,
-   "pv_28d": 2,
+   "pv": 3,
+   "pv_7d": 1,
+   "pv_28d": 3,
    "hashtags": [
     "#衛星画像",
     "#衛星データ",
@@ -288,7 +367,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 1,
-   "pv_7d": 1,
+   "pv_7d": 0,
    "pv_28d": 1,
    "hashtags": [],
    "images": 6
@@ -302,7 +381,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 1,
-   "pv_7d": 1,
+   "pv_7d": 0,
    "pv_28d": 1,
    "hashtags": [
     "#転職",
@@ -323,7 +402,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 2,
-   "pv_7d": 2,
+   "pv_7d": 0,
    "pv_28d": 2,
    "hashtags": [
     "#転職",
@@ -342,7 +421,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 1,
-   "pv_7d": 1,
+   "pv_7d": 0,
    "pv_28d": 1,
    "hashtags": [
     "#転職",
@@ -363,7 +442,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 5,
-   "pv_7d": 5,
+   "pv_7d": 0,
    "pv_28d": 5,
    "hashtags": [
     "#仕事",
@@ -387,7 +466,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 2,
-   "pv_7d": 2,
+   "pv_7d": 0,
    "pv_28d": 2,
    "hashtags": [
     "#データ",
@@ -405,9 +484,9 @@
    "published": "2026-12-10T10:21:59+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 2,
-   "pv_7d": 2,
-   "pv_28d": 2,
+   "pv": 3,
+   "pv_7d": 1,
+   "pv_28d": 3,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -448,7 +527,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 3,
-   "pv_7d": 3,
+   "pv_7d": 0,
    "pv_28d": 3,
    "hashtags": [
     "#インフラ",
@@ -465,9 +544,9 @@
    "published": "2026-11-29T22:26:20+09:00",
    "likes": 7,
    "comments": 0,
-   "pv": 7,
+   "pv": 8,
    "pv_7d": 1,
-   "pv_28d": 7,
+   "pv_28d": 8,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -486,9 +565,9 @@
    "published": "2026-11-29T22:25:35+09:00",
    "likes": 8,
    "comments": 0,
-   "pv": 2,
+   "pv": 3,
    "pv_7d": 1,
-   "pv_28d": 2,
+   "pv_28d": 3,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -507,9 +586,9 @@
    "published": "2026-11-28T22:47:45+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": 6,
-   "pv_7d": 2,
-   "pv_28d": 6,
+   "pv": 10,
+   "pv_7d": 4,
+   "pv_28d": 10,
    "hashtags": [
     "#防災",
     "#GIS",
@@ -571,7 +650,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 3,
-   "pv_7d": 1,
+   "pv_7d": 0,
    "pv_28d": 3,
    "hashtags": [
     "#GIS",
@@ -591,9 +670,9 @@
    "published": "2026-11-26T10:35:52+09:00",
    "likes": 1,
    "comments": 1,
-   "pv": 10,
-   "pv_7d": 0,
-   "pv_28d": 10,
+   "pv": 11,
+   "pv_7d": 1,
+   "pv_28d": 11,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -613,7 +692,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 5,
-   "pv_7d": 1,
+   "pv_7d": 0,
    "pv_28d": 5,
    "hashtags": [
     "#GIS",
@@ -633,9 +712,9 @@
    "published": "2026-11-22T07:26:14+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": 18,
-   "pv_7d": 3,
-   "pv_28d": 18,
+   "pv": 19,
+   "pv_7d": 1,
+   "pv_28d": 19,
    "hashtags": [
     "#防災",
     "#GIS",
@@ -677,7 +756,7 @@
    "comments": 0,
    "pv": 4,
    "pv_7d": 0,
-   "pv_28d": 4,
+   "pv_28d": 3,
    "hashtags": [
     "#防災",
     "#GIS",
@@ -717,8 +796,8 @@
    "published": "2026-11-17T21:26:45+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 3,
-   "pv_7d": 2,
+   "pv": 4,
+   "pv_7d": 1,
    "pv_28d": 3,
    "hashtags": [
     "#GIS",
@@ -739,8 +818,8 @@
    "likes": 0,
    "comments": 0,
    "pv": 9,
-   "pv_7d": 1,
-   "pv_28d": 9,
+   "pv_7d": 0,
+   "pv_28d": 6,
    "hashtags": [
     "#独学",
     "#GIS",
@@ -762,8 +841,8 @@
    "likes": 0,
    "comments": 0,
    "pv": 2,
-   "pv_7d": null,
-   "pv_28d": 2,
+   "pv_7d": 0,
+   "pv_28d": 0,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -804,7 +883,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 0,
-   "pv_7d": null,
+   "pv_7d": 0,
    "pv_28d": 0,
    "hashtags": [
     "#GIS",
@@ -826,7 +905,7 @@
    "comments": 0,
    "pv": 4,
    "pv_7d": 0,
-   "pv_28d": 4,
+   "pv_28d": 2,
    "hashtags": [
     "#インフラ",
     "#GIS",
@@ -847,7 +926,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 1,
-   "pv_7d": 1,
+   "pv_7d": 0,
    "pv_28d": 1,
    "hashtags": [
     "#GIS",
@@ -868,9 +947,9 @@
    "published": "2026-11-16T00:08:42+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 4,
-   "pv_7d": 0,
-   "pv_28d": 4,
+   "pv": 6,
+   "pv_7d": 2,
+   "pv_28d": 3,
    "hashtags": [
     "#転職",
     "#宇宙ビジネス",
@@ -894,7 +973,7 @@
    "comments": 0,
    "pv": 6,
    "pv_7d": 0,
-   "pv_28d": 6,
+   "pv_28d": 4,
    "hashtags": [
     "#農業",
     "#GIS",
@@ -915,7 +994,7 @@
    "comments": 0,
    "pv": 4,
    "pv_7d": 0,
-   "pv_28d": 4,
+   "pv_28d": 1,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -934,9 +1013,9 @@
    "published": "2026-11-16T00:06:19+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 20,
+   "pv": 21,
    "pv_7d": 1,
-   "pv_28d": 20,
+   "pv_28d": 14,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -956,8 +1035,8 @@
    "likes": 0,
    "comments": 0,
    "pv": 4,
-   "pv_7d": null,
-   "pv_28d": 4,
+   "pv_7d": 0,
+   "pv_28d": 3,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -976,9 +1055,9 @@
    "published": "2026-11-16T00:04:39+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": 16,
-   "pv_7d": 2,
-   "pv_28d": 16,
+   "pv": 20,
+   "pv_7d": 4,
+   "pv_28d": 15,
    "hashtags": [
     "#独学",
     "#GIS",
@@ -1002,7 +1081,7 @@
    "comments": 0,
    "pv": 15,
    "pv_7d": 0,
-   "pv_28d": 15,
+   "pv_28d": 9,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -1021,9 +1100,9 @@
    "published": "2026-11-16T00:03:01+09:00",
    "likes": 1,
    "comments": 0,
-   "pv": 6,
-   "pv_7d": 0,
-   "pv_28d": 6,
+   "pv": 9,
+   "pv_7d": 3,
+   "pv_28d": 8,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -1042,9 +1121,9 @@
    "published": "2026-11-16T00:02:17+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 1,
-   "pv_7d": 0,
-   "pv_28d": 1,
+   "pv": 2,
+   "pv_7d": 1,
+   "pv_28d": 2,
    "hashtags": [
     "#防災",
     "#2",
@@ -1053,8 +1132,8 @@
     "#衛星データ",
     "#リモートセンシング",
     "#sar",
-    "#災害データ",
-    "#衛星データ入門"
+    "#衛星データ入門",
+    "#災害データ"
    ],
    "images": 5
   },
@@ -1067,7 +1146,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 0,
-   "pv_7d": 0,
+   "pv_7d": null,
    "pv_28d": 0,
    "hashtags": [
     "#GIS",
@@ -1110,7 +1189,7 @@
    "comments": 0,
    "pv": 6,
    "pv_7d": 0,
-   "pv_28d": 6,
+   "pv_28d": 5,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -1129,9 +1208,9 @@
    "published": "2026-11-15T23:59:10+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 0,
-   "pv_7d": 0,
-   "pv_28d": 0,
+   "pv": 2,
+   "pv_7d": 2,
+   "pv_28d": 2,
    "hashtags": [
     "#独学",
     "#GIS",
@@ -1154,7 +1233,7 @@
    "comments": 0,
    "pv": 1,
    "pv_7d": 0,
-   "pv_28d": 1,
+   "pv_28d": 0,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -1173,9 +1252,9 @@
    "published": "2026-11-15T23:57:32+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 7,
-   "pv_7d": 2,
-   "pv_28d": 7,
+   "pv": 8,
+   "pv_7d": 1,
+   "pv_28d": 8,
    "hashtags": [
     "#自治体",
     "#GIS",
@@ -1219,8 +1298,8 @@
    "likes": 1,
    "comments": 0,
    "pv": 15,
-   "pv_7d": 3,
-   "pv_28d": 15,
+   "pv_7d": 1,
+   "pv_28d": 14,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -1240,7 +1319,7 @@
    "comments": 0,
    "pv": 4,
    "pv_7d": 0,
-   "pv_28d": 4,
+   "pv_28d": 2,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -1260,9 +1339,9 @@
    "published": "2026-11-15T23:54:27+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 6,
-   "pv_7d": 0,
-   "pv_28d": 6,
+   "pv": 7,
+   "pv_7d": 1,
+   "pv_28d": 3,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -1282,7 +1361,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 1,
-   "pv_7d": 1,
+   "pv_7d": null,
    "pv_28d": 1,
    "hashtags": [
     "#GIS",
@@ -1303,7 +1382,7 @@
    "comments": 0,
    "pv": 2,
    "pv_7d": 0,
-   "pv_28d": 2,
+   "pv_28d": 1,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -1323,8 +1402,8 @@
    "likes": 1,
    "comments": 0,
    "pv": 29,
-   "pv_7d": 1,
-   "pv_28d": 29,
+   "pv_7d": null,
+   "pv_28d": 19,
    "hashtags": [
     "#独学",
     "#GIS",
@@ -1367,7 +1446,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 3,
-   "pv_7d": 2,
+   "pv_7d": 1,
    "pv_28d": 3,
    "hashtags": [
     "#GIS",
@@ -1390,7 +1469,7 @@
    "comments": 0,
    "pv": 1,
    "pv_7d": null,
-   "pv_28d": 1,
+   "pv_28d": 0,
    "hashtags": [
     "#GIS",
     "#衛星画像",
@@ -1409,7 +1488,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 14,
-   "pv_7d": 1,
+   "pv_7d": null,
    "pv_28d": 2,
    "hashtags": [
     "#GIS",
@@ -1446,9 +1525,9 @@
    "published": "2026-10-22T01:47:00+09:00",
    "likes": 0,
    "comments": 0,
-   "pv": 22,
-   "pv_7d": 3,
-   "pv_28d": 4,
+   "pv": 23,
+   "pv_7d": 1,
+   "pv_28d": 5,
    "hashtags": [],
    "images": 7
   },
@@ -1461,8 +1540,8 @@
    "likes": 0,
    "comments": 0,
    "pv": 5,
-   "pv_7d": 0,
-   "pv_28d": 1,
+   "pv_7d": null,
+   "pv_28d": 0,
    "hashtags": [
     "#衛星データ",
     "#衛星データ解析",
@@ -1479,7 +1558,7 @@
    "likes": 0,
    "comments": 0,
    "pv": 8,
-   "pv_7d": 0,
+   "pv_7d": null,
    "pv_28d": 0,
    "hashtags": [
     "#衛星データ"
