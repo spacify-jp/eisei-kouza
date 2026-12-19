@@ -1,0 +1,52 @@
+測位衛星とみちびきの軌道とは｜サテライトデータビジネス検定 第2章④
+
+▶ 無料で学ぶ：サテライトデータビジネス検定 対策講座の10問力試しと第1〜2章
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s4&utm_content=top#quiz
+
+■ この動画の内容
+サテライトデータビジネス検定の第2章、ステップ4です。GPSなどの測位衛星で位置を決めるには、なぜ同時に4機以上の衛星が見えている必要があるのか。日本のみちびきが、ビル街や山あいでGPSの衛星の不足をどう補うのか。周期が静止軌道と同じ約1日なのに、日本の真上近くに長くとどまる準天頂軌道の仕組みと、静止軌道との見分け方を、データを使う側の目で解説します。
+
+▶ 宿題の手がかりと本文・出典は、無料の講座の第2章 ステップ4で（ログイン不要）
+https://satellite-to-decision.com/learn/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s4#ch02/s4
+
+▶ 無料の講座のトップ（第1〜2章と10問の力試し）
+https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s4
+
+▶ Kindle 版の教科書（1,980円）
+https://satellite-to-decision.com/book/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s4
+
+■ Satellite to Decision について
+衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。
+NASA・ESA・JAXA・ISRO・CSA、ゴールドマン・サックス、ブラックロックの出身メンバーや現メンバーが運営・監修しています（各機関・各社が運営・認定しているものではありません）。
+こんな方のために作っています：
+・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s4&utm_content=about-4
+・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s4&utm_content=about-5
+・名刺や履歴書に書いて、知識の水準を伝えたい方 → 検定の勉強法と、当社の独自資格（SD認定 衛星データビジネス活用／衛星データ解析実技。サテライトデータビジネス検定とは別のものです） https://satellite-to-decision.com/exam/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s4&utm_content=about-6
+・担当業界の最新の活用事例が少ない方 → 業界ごとの活用事例と市場（市場を読む） https://satellite-to-decision.com/articles/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s4&utm_content=about-7
+LINE で新しい記事（火曜・金曜の朝） https://line.me/R/ti/p/@690hrwei
+サイト：https://satellite-to-decision.com/?utm_source=youtube&utm_medium=video&utm_campaign=exam-ch02-s4&utm_content=about
+
+■ 章立て
+0:00 位置を測るのに、衛星が4機要るのはなぜ？
+0:16 運営・監修しているのは
+0:30 この動画で押さえること
+0:48 4機以上が見えて、位置が決まる
+1:40 軌道の選び方は、国によって違う
+2:12 みちびきが、GPSに足すもの
+2:58 みちびきの体制
+3:32 よくある誤解、準天頂軌道は静止軌道と同じ？
+4:30 練習問題
+5:03 正解はエ
+5:30 宿題
+5:55 続きは、無料の講座で
+
+■ 出典と表記
+出典　CONSEO事務局「CONSEO衛星データガイドブック」（2022年12月）／GPS.gov「Space Segment」
+出典　内閣府 みちびき公式サイト「測位衛星の3種類の軌道」「みちびきの軌道」／内閣府「準天頂衛星システム『みちびき』は日本版のGPSです」（2024年7月）
+出典　内閣府 総合科学技術会議 評価専門調査会 参考資料「準天頂衛星システムについて」／内閣府「準天頂衛星システムの開発・整備・運用に関する方針（2025）概要」
+出典　Impress Watch「国産GPS『みちびき7号機』打上げ成功 当面は6機体制で運用」（2026年8月12日）
+高度・時間・角度の数字は講座の本文と出典のとおりで、作例ではない
+音声：AivisSpeech: TANAKA（ACML 1.0）/ Style-Bert-VITS2　案内役：TANAKA
+
+Satellite to Decision ｜ 地球観測データを、事業の意思決定へ。
+どの衛星会社にも解析会社にも属さない立場で作っています。
