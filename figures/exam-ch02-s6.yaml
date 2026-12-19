@@ -1,0 +1,94 @@
+# 検定対策の動画「回帰日数と再訪間隔を読み分ける」（exam-ch02-s6）の図。事実は台本と講座の第2章 s6 にあるものだけ。
+# 動画の図は絵で描く（illust。2026-12-10 佐藤さんの決定）
+figures:
+  - id: swath-fill
+    type: illust
+    alt: 高度786kmの衛星は1周に約100分かかり、その間に地球が自転するので、1日分の観測の帯は赤道の上で約2,800kmおきに並び、その間は撮れずに残る。Sentinel-2の観測幅は290kmなので、1日の周回数をわずかにずらして毎日帯の位置を少しずつ横へ動かし、10日ほどで赤道をひととおり覆う。実際、Sentinel-2の1機あたりの回帰は10日
+    note: "出どころ　ESA「S2 Mission」（SentiWiki）。約2,800kmは講座の本文の概算"
+    panels:
+      - bg: space
+        ground: none
+        caption: "1日目　帯は約2,800kmおき"
+        role: none
+        art:
+          - {a: earth, x: .5, y: .62, size: .9}
+          - {a: satellite, x: .3, y: .16, size: .38, kind: optical}
+          - {a: light, from: [.3, .22], to: [.3, .66], size: .5}
+          - {a: pin, x: .72, y: .7, size: .5}
+          - {a: big, x: .7, y: .34, text: "2,800", unit: km, size: .5}
+      - bg: space
+        ground: none
+        caption: "毎日、帯を少しずらす"
+        role: satellite
+        art:
+          - {a: earth, x: .5, y: .62, size: .9}
+          - {a: satellite, x: .42, y: .16, size: .38, kind: optical}
+          - {a: light, from: [.42, .22], to: [.42, .66], size: .5}
+          - {a: calendar, x: .8, y: .3, size: .55, text: "2日目"}
+          - {a: label, x: .76, y: .56, text: "幅290km", color: blue}
+      - bg: space
+        ground: none
+        caption: "10日ほどで赤道を覆う"
+        role: gold
+        art:
+          - {a: earth, x: .5, y: .62, size: .9}
+          - {a: satellite, x: .22, y: .16, size: .38, kind: optical}
+          - {a: calendar, x: .8, y: .3, size: .55, text: "10日"}
+          - {a: check, x: .5, y: .74, size: .55}
+          - {a: label, x: .5, y: .5, text: "Sentinel-2の例", color: navy}
+
+  - id: revisit
+    type: illust
+    between: VS
+    alt: Sentinel-2は1機あたり10日で同じ軌道に戻り、2機を組み合わせると赤道で5日ごとに撮れる。同じ軌道に2機を半周ずらして置けば、片方が通った場所をもう片方が半分の日数で通る。それでも回帰日数は1機ごとの軌道で決まる数なので10日のままで、短くなるのは同じ地点を撮る間隔である再訪間隔のほう
+    note: "出どころ　ESA「S2 Mission」（SentiWiki）"
+    panels:
+      - bg: day
+        ground: farm
+        caption: "1機　10日で同じ軌道に"
+        role: none
+        art:
+          - {a: satellite, x: .3, y: .14, size: .4, kind: optical}
+          - {a: light, from: [.3, .2], to: [.3, .86], size: .5}
+          - {a: field, x: .32, y: .96, size: .8}
+          - {a: house, x: .78, y: .96, size: .55}
+          - {a: calendar, x: .74, y: .46, size: .9, text: "10日"}
+      - bg: day
+        ground: farm
+        caption: "2機　赤道で5日ごと"
+        role: satellite
+        art:
+          - {a: satellite, x: .22, y: .14, size: .36, kind: optical}
+          - {a: satellite, x: .62, y: .14, size: .36, kind: optical}
+          - {a: light, from: [.22, .2], to: [.25, .86], size: .45}
+          - {a: field, x: .32, y: .96, size: .8}
+          - {a: tree, x: .82, y: .96, size: .55}
+          - {a: big, x: .72, y: .56, text: "5", unit: 日, size: .65}
+          - {a: label, x: .64, y: .36, text: "再訪間隔が縮む", color: blue}
+
+  - id: tilt
+    type: illust
+    between: VS
+    alt: だいち2号は衛星の姿勢を傾けて左右どちらも観測でき、隣の軌道からも同じ場所を狙えるので、回帰日数の14日より短く、緊急観測では日本付近ならおおむね12時間以内に撮れる。日本の上空を通るのは昼の12時ごろと夜の0時ごろで、SARなので夜の通過も使える。ただし斜めから撮った画像は真下寄りの画像と見え方が違うので、変化を比べるときは同じ軌道、同じ角度の画像どうしを選ぶ
+    note: "出どころ　JAXA「だいち2号（ALOS-2）プレスキット」（2014年4月）"
+    panels:
+      - bg: night
+        ground: city
+        caption: "傾けて、隣の軌道からも狙う"
+        role: satellite
+        art:
+          - {a: moon, x: .12, y: .14, size: .5}
+          - {a: satellite, x: .78, y: .14, size: .4, kind: sar}
+          - {a: radar, from: [.76, .22], to: [.4, .84], size: .5}
+          - {a: mountain, x: .3, y: .96, size: .8}
+          - {a: house, x: .7, y: .96, size: .5}
+          - {a: big, x: .3, y: .3, text: "12時間", unit: 以内, size: .45}
+          - {a: label, x: .3, y: .5, text: "緊急観測・日本付近", color: blue}
+      - bg: office
+        ground: floor
+        caption: "比べるのは同じ角度どうし"
+        role: human
+        art:
+          - {a: laptop, x: .3, y: .8, size: .7}
+          - {a: magnifier, x: .22, y: .5, size: .5}
+          - {a: person, x: .72, y: .96, pose: point, face: smile, shirt: "#ff6b2c", flip: true, say: 同じ角度で比べる}
