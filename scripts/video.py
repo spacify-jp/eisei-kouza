@@ -71,6 +71,10 @@ L = {
                     "どの衛星会社にも解析会社にも属さない立場で作っています。"],
            # 資格の案内（全動画の最後に入る）
            "intro_heading": "Satellite to Decision とは",
+           # 冒頭の運営・監修メンバーの出身（2026-12-19。中身は _variables.yml の team）
+           "team_heading": "運営・監修しているのは",
+           "team_say": lambda orgs, text: ("はじめに、この動画を作っている Satellite to Decision について。"
+                                           + "、".join(orgs[:-2]) + "と、" + "、".join(orgs[-2:]) + text + "。"),
            # 場面（patterns/persona.md）。決め台詞は「衛星を軸に。」、場面は読み手の困りごとの言い方で（2026-12-09）
            "intro_items": ["社内で聞ける人がいない：検定対策講座と練習問題", "研修がなく、ひとりで学ぶ：学ぶ順番と仕事の対応表", "名刺や履歴書に書きたい：検定の準備と独自資格", "担当業界の事例が少ない：業界ごとの活用事例"],
            "intro_sub": "講座はこちら（QRコードでも開けます）",
@@ -79,6 +83,7 @@ L = {
                          "無料の講座のアドレスとQRコードは、画面のとおりです。"),
            "about_head": "■ Satellite to Decision について",
            "about_body": ["衛星を軸に。Satellite to Decision は、どの衛星会社にも解析会社にも属しません。",
+                          "NASA・ESA・JAXA・ISRO・CSA、ゴールドマン・サックス、ブラックロックの出身メンバーや現メンバーが運営・監修しています（各機関・各社が運営・認定しているものではありません）。",
                           "こんな方のために作っています：",
                           "・衛星データのことを社内で聞ける人がいない方 → サテライトデータビジネス検定の対策講座（第1〜2章と10問力試しは無料） https://satellite-to-decision.com/",
                           "・宇宙業界への転職で、ひとりで学ぶ方 → 学ぶ順番と、今の経験と仕事の対応表 https://satellite-to-decision.com/career/",
@@ -100,6 +105,9 @@ L = {
            "foot": ["Satellite to Decision | From Earth observation data to business decisions.",
                     "Made independently of any satellite operator or analytics company."],
            "intro_heading": "About Satellite to Decision",
+           "team_heading": "Who runs Satellite to Decision",
+           "team_say": lambda orgs, text: ("First, a word about who makes this video. Satellite to Decision is run and supervised by "
+                                           "alumni and current members of " + ", ".join(orgs[:-1]) + " and " + orgs[-1] + "."),
            "intro_items": ["No one to teach you at work? Short steps and practice questions", "Changing careers into space? A self-study path", "Show what you can do: certifications as a yardstick"],
            "intro_sub": "Website (scan the QR code to open)",
            "intro_say": ("Satellites at the core. Satellite to Decision, which makes this video, is here "
@@ -107,6 +115,7 @@ L = {
                          "The website address and QR code are on screen."),
            "about_head": "About Satellite to Decision",
            "about_body": ["Satellites at the core. Satellite to Decision is independent of any satellite operator or analytics company.",
+                          "Run and supervised by alumni and current members of NASA, ESA, JAXA, ISRO, CSA, Goldman Sachs and BlackRock (not operated or endorsed by these organizations).",
                           "Made for:",
                           "- People with no one at work to teach them satellite data -> free introductory chapters and practice questions https://satellite-to-decision.com/en/",
                           "- People changing careers into the space industry -> a self-study path you can follow on your own",
@@ -560,6 +569,30 @@ def slide_intro(s, ctx):
     return frame("", "", body, ctx["series"], dark=True)
 
 
+def slide_team(s, ctx):
+    """運営・監修メンバーの出身（冒頭。2026-12-19）。機関名を札で並べ、添え書きを必ず出す。"""
+    body = [f'<circle cx="{W - 100}" cy="{H + 200}" r="700" fill="none" stroke="{LINE}" stroke-width="3"/>',
+            logo(1640, 150, 0.26),
+            text(100, 260, wrap(s["heading"], 22)[:1], 60, WHITE, "900")]
+    x, y, h = 100, 340, 96
+    for o in s.get("orgs", []):
+        w = int(sum(26 if ord(c) < 0x3000 else 44 for c in o) + 80)
+        if x + w > W - 100:
+            x, y = 100, y + h + 24
+        body.append(f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="18" fill="{WHITE}"/>')
+        body.append(f'<rect x="{x}" y="{y}" width="12" height="{h}" rx="6" fill="{ORANGE}"/>')
+        body.append(text(x + 46, y + h / 2 + 16, [o], 44, NAVY, "900"))
+        x += w + 24
+    y += h + 90
+    body.append(text(100, y, wrap(s["text"], 34)[:2], 44, WHITE, "bold", lh=1.35))
+    y += 44 * 1.35 * len(wrap(s["text"], 34)[:2]) + 30
+    if s.get("regions"):
+        body.append(text(100, y, [s["regions"]], 32, SLATE, "bold"))
+        y += 60
+    body.append(text(100, H - 90, [s["note"]], 28, SLATE))
+    return frame("", "", body, ctx["series"], dark=True)
+
+
 def slide_cert(s, ctx):
     """資格の案内（全動画の最後）。2つの資格を大きなカードで見せる。"""
     body = [f'<circle cx="{W - 100}" cy="{H + 200}" r="700" fill="none" stroke="{LINE}" stroke-width="3"/>',
@@ -583,8 +616,20 @@ def slide_cert(s, ctx):
 
 
 SLIDES = {"cover": slide_cover, "bullets": slide_bullets, "figure": slide_figure, "table": slide_table,
-          "code": slide_code, "prompt": slide_prompt, "steps": slide_steps, "cta": slide_cta, "cert": slide_cert, "intro": slide_intro, "promo": slide_promo}
+          "code": slide_code, "prompt": slide_prompt, "steps": slide_steps, "cta": slide_cta, "cert": slide_cert, "intro": slide_intro, "promo": slide_promo, "team": slide_team}
 
+
+
+def team_scene(ctx):
+    """運営・監修メンバーの出身の場面（表紙のすぐ後。2026-12-19）。中身は _variables.yml の team。"""
+    t = yaml.safe_load((ROOT / "_variables.yml").read_text(encoding="utf-8")).get("team", {})
+    en = LANG == "en"
+    orgs = t.get("orgs_en" if en else "orgs", [])
+    shown = ("Alumni and current members of these organizations run and supervise our courses" if en
+             else "これらの機関・会社" + t.get("text", ""))
+    return {"kind": "team", "heading": L[LANG]["team_heading"], "orgs": orgs, "text": shown,
+            "regions": t.get("regions_en" if en else "regions", ""), "note": t.get("note_en" if en else "note", ""),
+            "say": L[LANG]["team_say"](orgs, t.get("text", ""))}
 
 
 def intro_scene(ctx, vid=""):
@@ -991,11 +1036,14 @@ def build(vid, slides_only=False):
     work.mkdir(exist_ok=True)
     scenes = ctx["scenes"]
     # 資格の案内を、必ず最後に入れる（台本に無くても自動で足す。cert: false で外せる）
+    # 運営・監修メンバーの出身を、表紙のすぐ後（表紙が無ければ先頭）に入れる（2026-12-19 佐藤さんの依頼。team: false で外せる）
+    if ctx.get("team", True) and not any(sc["kind"] == "team" for sc in scenes):
+        scenes.insert(1 if scenes and scenes[0]["kind"] == "cover" else 0, team_scene(ctx))
     if ctx.get("intro", True) and not any(sc["kind"] == "intro" for sc in scenes):
-        pos = 0 if ctx.get("intro_first") else (1 if scenes and scenes[0]["kind"] == "cover" else 0)
+        pos = 0 if ctx.get("intro_first") else next((i + 1 for i, sc in enumerate(scenes[:2]) if sc["kind"] == "team"), 1 if scenes and scenes[0]["kind"] == "cover" else 0)
         scenes.insert(pos, intro_scene(ctx, vid))
     if ctx.get("promo", True) is not False and not any(sc["kind"] == "promo" for sc in scenes):
-        mid = [i for i, sc in enumerate(scenes) if sc["kind"] not in ("cover", "cta", "cert", "intro")]
+        mid = [i for i, sc in enumerate(scenes) if sc["kind"] not in ("cover", "cta", "cert", "intro", "team")]
         if len(mid) >= 4:   # 本編が短い動画には入れない
             scenes.insert(mid[len(mid) // 2] + 1, promo_scene(ctx, vid))
     if ctx.get("cert", True) and not any(sc["kind"] == "cert" for sc in scenes):
@@ -1003,7 +1051,7 @@ def build(vid, slides_only=False):
             if sc["kind"] == "cta" and sc.get("say"):
                 sc["say"] = re.sub(r"\s*(ご視聴ありがとうございました[。！]?|Thanks for watching[.!]?)\s*$", "", sc["say"].strip())
         scenes.append(cert_scene(ctx, vid))
-    body_idx = [i for i, sc in enumerate(scenes) if sc["kind"] not in ("cover", "cta", "cert", "intro", "promo")]
+    body_idx = [i for i, sc in enumerate(scenes) if sc["kind"] not in ("cover", "cta", "cert", "intro", "promo", "team")]
     agenda = [sc.get("heading", "") for i, sc in enumerate(scenes) if i in body_idx]
     for i, s in enumerate(scenes):
         CURRENT.clear()
